@@ -1,0 +1,85 @@
+{
+ "slug": "theriac-pisonem",
+ "lang": "grc",
+ "recipe_align": true,
+ "author": "Galen",
+ "title_lat": "De theriaca ad Pisonem",
+ "title_eng": "On Theriac to Piso",
+ "edition_desc": "Kühn's edition (vol. 14, 1827)",
+ "edition_short": "Kühn",
+ "citation": "ed. C. G. Kühn, vol. 14 (1827), cited by page",
+ "marker_label": "page",
+ "bt_style": "Greek medical prose of the 2nd century AD (Galen), drug recipes",
+ "text_credit": "Greek text CC BY-SA 4.0 (First1KGreek, keyboarded from Kühn)",
+ "prior_translations": "A scholar's English translation exists: R. Leigh, On Theriac to Piso, Attributed to Galen: A Critical Edition with Translation and Commentary (Brill, 2015 [2016]). A critical edition with a French translation: V. Boudon-Millot (2016). An unreviewed machine translation into English of Kühn XIV, the volume containing this work, was posted at Source Library (sourcelibrary.org) during 2026. This draft was made from Kühn's Greek alone.",
+ "claim": "The work comes down under Galen's name; whether he wrote it is disputed.",
+ "tei": "data/raw_xml/urn_cts_greekLit_tlg0057.tlg079.1st1K-grc1.xml",
+ "urn": "urn:cts:greekLit:tlg0057.tlg079.1st1K-grc1",
+ "source_note": "First1KGreek tlg0057.tlg079.1st1K-grc1 (Kühn vol. 14 pp. 210-294), CC BY-SA 4.0",
+ "text": {
+  "normalize": "greek",
+  "skip": [
+   "note",
+   "app",
+   "rdg",
+   "teiHeader"
+  ]
+ },
+ "unit": {
+  "break": {
+   "tag": "pb",
+   "attr": "n",
+   "ref": "{n}"
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "tag": "div",
+    "match": {
+     "subtype": "chapter"
+    },
+    "attr": "n"
+   }
+  ],
+  "reset_ref_on_level": false,
+  "sentence_end": [
+   ".",
+   ";"
+  ],
+  "sentence_end_strip": "",
+  "not_sentence_end_re": null,
+  "min_tokens": 25,
+  "ref_sort": "doc",
+  "chapter_sort": "doc",
+  "book_sort": "doc",
+  "id": {
+   "prefix": "K14.",
+   "range": "-"
+  },
+  "locus": {
+   "prefix": "K. XIV ",
+   "range": "–"
+  },
+  "keep": null,
+  "extra": {},
+  "marker_re": "\\[(\\d+)\\]"
+ },
+ "tagger": {
+  "name": "odycy_precomputed",
+  "path": "data/lemmatized/galen/urn_cts_greekLit_tlg0057.tlg079.1st1K-grc1.jsonl",
+  "align_window": 12
+ },
+ "lexicon": {
+  "name": "lsj"
+ },
+ "targets": {
+  "rule": "galen",
+  "pos": [
+   "NOUN",
+   "ADJ"
+  ],
+  "cap": 8
+ },
+ "spec": "firstdrafts_v02_spec.md (the Galen thresholds, unchanged)",
+ "description": "On Theriac to Piso (De theriaca ad Pisonem), attributed to Galen: a machine first draft in English with the Greek beside it, two independent renderings, the machine checks and the passages the checks flag. Unverified; for reading and correcting."
+}

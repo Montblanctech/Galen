@@ -1,0 +1,104 @@
+{
+ "front_end": "pipeline/firstdrafts/generic.py",
+ "config": {
+  "slug": "comp-sec-locos",
+  "lang": "grc",
+  "author": "Galen",
+  "title_lat": "De compositione medicamentorum secundum locos",
+  "title_eng": "On the Composition of Drugs by Place",
+  "edition_desc": "Kühn's edition (vols. 12-13, 1826-27)",
+  "edition_short": "Kühn",
+  "citation": "ed. C. G. Kühn, vols. 12-13 (1826-27), cited by volume and page",
+  "marker_label": "page",
+  "bt_style": "Greek medical prose of the 2nd century AD (Galen), drug recipes",
+  "text_credit": "Greek text CC BY-SA 4.0 (First1KGreek, keyboarded from Kühn)",
+  "prior_translations": "",
+  "claim": "",
+  "tei": "data/raw_xml/derived/urn_cts_greekLit_tlg0057.tlg076.1st1K-grc1.pages.xml",
+  "urn": "urn:cts:greekLit:tlg0057.tlg076.1st1K-grc1",
+  "source_note": "First1KGreek tlg0057.tlg076.1st1K-grc1 (Kühn vols. 12.378-13.361, ten books; page breaks normalized to vol.page), CC BY-SA 4.0",
+  "text": {
+   "normalize": "greek",
+   "skip": [
+    "note",
+    "app",
+    "rdg",
+    "teiHeader"
+   ]
+  },
+  "unit": {
+   "reset_ref_on_level": false,
+   "sentence_end": [
+    ".",
+    ";"
+   ],
+   "sentence_end_strip": "",
+   "not_sentence_end_re": null,
+   "min_tokens": 25,
+   "ref_sort": "doc",
+   "chapter_sort": "doc",
+   "book_sort": "doc",
+   "keep": null,
+   "extra": {},
+   "break": {
+    "tag": "pb",
+    "attr": "n",
+    "ref": "{n}"
+   },
+   "levels": [
+    {
+     "name": "book",
+     "tag": "div",
+     "match": {
+      "subtype": "book"
+     },
+     "attr": "n"
+    },
+    {
+     "name": "chapter",
+     "tag": "div",
+     "match": {
+      "subtype": "chapter"
+     },
+     "attr": "n"
+    }
+   ],
+   "id": {
+    "prefix": "K",
+    "range": "-"
+   },
+   "locus": {
+    "prefix": "K. ",
+    "range": "–"
+   },
+   "marker_re": "\\[(\\d+\\.\\d+)\\]"
+  },
+  "tagger": {
+   "name": "odycy_precomputed",
+   "path": "data/lemmatized/galen/urn_cts_greekLit_tlg0057.tlg076.1st1K-grc1.jsonl",
+   "align_window": 12
+  },
+  "lexicon": {
+   "name": "lsj"
+  },
+  "targets": {
+   "rule": "galen",
+   "pos": [
+    "NOUN",
+    "ADJ"
+   ],
+   "cap": 8,
+   "thin_max_senses": 1,
+   "freq_top_n": 5000
+  },
+  "spec": "firstdrafts_v02_spec.md (the Galen thresholds, unchanged)",
+  "description": "Galen, On the Composition of Drugs by Place: recipes arranged by the part of the body, head to foot. Not yet run.",
+  "profile": "generic"
+ },
+ "config_sha256": "c0f6d81bb27540ba100cbf8e389c1f6a86c6f7edf7753c9b859c6316eff00589",
+ "tei_sha256": "90f212a828d18a4f64d3040ee15e00c9ac140cf9fc90a52e2dcd712266da6c5b",
+ "tagger": "odycy_precomputed",
+ "tagger_versions": null,
+ "lexicon_version": "1.3.15",
+ "n_drafted_words": 144152
+}

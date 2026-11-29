@@ -1,0 +1,19 @@
+{
+ "model": "opus-5-5",
+ "n_units": 990,
+ "n_responses": 990,
+ "n_ok": 990,
+ "missing_units": [],
+ "refusals": [],
+ "backends": {
+  "cc": 564,
+  "api_batch": 426
+ },
+ "problems": [
+  "K13.153-13.154: page-marker count differs",
+  "K12.916-12.917: page-marker count differs",
+  "K12.509-12.510: page-marker count differs",
+  "K12.392-12.393: page-marker count differs",
+  "K12.472-12.473: page-marker count differs"
+ ]
+}

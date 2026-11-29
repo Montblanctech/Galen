@@ -14,6 +14,8 @@
 - [*On the Shoulder Dislocated in Ways Hippocrates Did Not See*](https://montblanctech.github.io/Galen/first-drafts/de-humero/) (De humero iis modis prolapso quos Hippocrates non vidit)
 - [*On Difficulty of Breathing*](https://montblanctech.github.io/Galen/first-drafts/difficultate-respirationis/) (De difficultate respirationis)
 
+Listed apart on the site, made the same way but not counted among the thirteen: [*On the Mixtures and Powers of Simple Drugs*](https://montblanctech.github.io/Galen/first-drafts/simpl-med/), [*On the Composition of Drugs by Place*](https://montblanctech.github.io/Galen/first-drafts/comp-sec-locos/), [*On Antidotes*](https://montblanctech.github.io/Galen/first-drafts/de-antidotis/) and [*On Theriac to Piso*](https://montblanctech.github.io/Galen/first-drafts/theriac-pisonem/) (attributed to Galen; authorship disputed).
+
 Reproducible infrastructure for making the Galenic corpus without scholarly English translation legible as a problem for
 translators and machine-translation research. Two phases, released together as of v2.0:
 

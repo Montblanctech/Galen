@@ -1,0 +1,26 @@
+{
+ "model": "fable-5-1",
+ "n_units": 990,
+ "n_responses": 990,
+ "n_ok": 989,
+ "missing_units": [],
+ "refusals": [
+  "K12.422-12.423"
+ ],
+ "backends": {
+  "cc": 564,
+  "api_batch": 426
+ },
+ "problems": [
+  "K13.117-13.118: page-marker count differs",
+  "K13.161-13.162: page-marker count differs",
+  "K13.15-13.16: page-marker count differs",
+  "K12.916-12.917: page-marker count differs",
+  "K12.928-12.929: page-marker count differs",
+  "K12.804-12.805: page-marker count differs",
+  "K12.865-12.866: page-marker count differs",
+  "K12.576-12.577: page-marker count differs",
+  "K12.422-12.423: no translation object (refusal)",
+  "K12.443-12.444: page-marker count differs"
+ ]
+}

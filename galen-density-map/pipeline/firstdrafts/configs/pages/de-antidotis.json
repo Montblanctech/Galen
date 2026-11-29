@@ -1,0 +1,28 @@
+{
+ "slug": "de-antidotis",
+ "_note": "Page config (2026-11-29): page.py builds docs/first-drafts/de-antidotis/ from outputs/firstdrafts/de-antidotis/ as a Galen work page with a flags line per passage. Not a stage config: every stage ran on configs/de-antidotis.json.",
+ "parts": [
+  {
+   "slug": "de-antidotis",
+   "books": "1-2",
+   "label": "Kühn page",
+   "prompt": "same neutral prompt as the other works, no glossary, fresh context; renderings and checks through the Claude Code CLI, which adds a fixed preamble of its own to every prompt",
+   "gate": "judge gate 20/20 on the first draw (seed 20261201)",
+   "notes": [
+    "JUDGE_SEED_NOTE.md"
+   ]
+  }
+ ],
+ "title_lat": "De antidotis",
+ "title_eng": "On Antidotes",
+ "kuhn_vol": "XIV",
+ "kuhn_pages": "1-209",
+ "page_text": {
+  "lat_line": "De antidotis · Kühn XIV 1-209 · books 1-2",
+  "cite_tail": "Kühn XIV 1-209, books 1-2"
+ },
+ "source_note": "First1KGreek tlg0057.tlg078.1st1K-grc1 (Kühn 1827, vol. 14 pp. 1-209; books 1-2), CC BY-SA 4.0",
+ "description": "Galen, On Antidotes (De antidotis), books 1-2: a machine first draft in English with the Greek beside it, two independent renderings, the machine checks and the passages the checks flag. Unverified; for reading and correcting.",
+ "apart_note": "Rendered and checked through the Claude Code command-line tool.",
+ "prior_translations": "No complete published translation into English by a scholar that we know of. Book 1, chapters 1-5 and 7: English by S. Mucci, with an edition of the Greek of those chapters (PhD thesis, Warwick, 2023). The whole work: a German translation by L. Winkler (Marburg dissertation, 1980, unpublished). An unreviewed machine translation into English of Kühn XIV, the volume containing this work, was posted at Source Library (sourcelibrary.org) during 2026."
+}

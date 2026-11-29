@@ -180,7 +180,7 @@ HAVE_DATA = (out_dir("de-comate") / "term_table.csv").exists() and (REPO / "docs
 @pytest.mark.skipif(not HAVE_DATA, reason="term tables or drafts pages not in this checkout")
 def test_real_index_every_locus_has_an_anchor():
     slugs = T.galen_slugs()
-    assert len(slugs) == 13
+    assert len(slugs) == 16   # the 13 series works and the three of configs/pages/ (2026-11-29)
     rows = T.read_rows(slugs)
     anchors = {s: T.page_anchors(s, REPO / "docs" / "first-drafts") for s in slugs}
     ix = T.build(rows, anchors)

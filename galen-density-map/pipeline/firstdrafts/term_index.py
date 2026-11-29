@@ -201,9 +201,26 @@ def modal(c: Counter) -> str:
     return min(k for k, v in c.items() if v == top)
 
 
+def _extra_works() -> dict[str, dict]:
+    """Galen works published outside the series with a one-part page config (configs/pages/<slug>.json, 2026-11-29:
+    Composition by Place, On Antidotes, On Theriac to Piso): slug -> titles and Kühn volume, as in common.WORKS.
+    A work published in two parts with different citation systems (Simple Drugs 1-11) is not indexed."""
+    out = {}
+    for p in sorted((Path(__file__).resolve().parent / "configs" / "pages").glob("*.json")):
+        c = json.loads(p.read_text(encoding="utf-8"))
+        if len(c.get("parts") or []) == 1 and c["parts"][0]["slug"] == c["slug"]:
+            out[c["slug"]] = {k: c[k] for k in ("title_lat", "title_eng", "kuhn_vol")}
+    return out
+
+
+EXTRA = _extra_works()
+ALL_WORKS = {**WORKS, **EXTRA}
+ROMAN = {12: "XII", 13: "XIII", 14: "XIV"}
+
+
 def galen_slugs() -> list[str]:
-    """Every Galen work (common.WORKS order) that has a term table on disk."""
-    return [s for s in WORKS if (out_dir(s) / "term_table.csv").exists()]
+    """Every Galen work (common.WORKS order, then the works of configs/pages/) that has a term table on disk."""
+    return [s for s in ALL_WORKS if (out_dir(s) / "term_table.csv").exists()]
 
 
 UNIT_ID = re.compile(r'<div class="unit[^"]*" id="([^"]+)"')
@@ -232,7 +249,16 @@ def read_rows(slugs: list[str]) -> list[dict]:
 
 
 def kuhn(slug: str, page: str) -> str:
-    return f"K. {WORKS[slug]['kuhn_vol']} {page}" if slug in WORKS else page
+    """K. <vol> <page>. A work over two volumes cites its pages as vol.page (comp-sec-locos 12.378 -> K. XII 378)."""
+    v, _, pg = page.partition(".")
+    if slug in EXTRA and pg and v.isdigit() and int(v) in ROMAN:
+        return f"K. {ROMAN[int(v)]} {pg}"
+    return f"K. {ALL_WORKS[slug]['kuhn_vol']} {page}" if slug in ALL_WORKS else page
+
+
+def short_locus(slug: str, k: str) -> str:
+    """The page label on the index page: the page alone, or volume and page for a work over two volumes."""
+    return k[3:] if slug in EXTRA and "-" in EXTRA[slug]["kuhn_vol"] else k.split(" ")[-1]
 
 
 def build(rows: list[dict], anchors: dict[str, dict[str, str]]) -> dict:
@@ -394,11 +420,11 @@ def page_data(ix: dict) -> dict:
         for p in r["works"]:
             units = list(dict.fromkeys((l["unit"], l["kuhn"], l["file"]) for l in p["loci"]))
             pw.append([widx[p["work"]], p["n"], [[d, n] for d, _, n in p["A"]], [[d, n] for d, _, n in p["B"]],
-                       [[u, k.split(" ")[-1], fidx.get(f, -1)] for u, k, f in units], usual(p), p["modal_core"]])
+                       [[u, short_locus(p["work"], k), fidx.get(f, -1)] for u, k, f in units], usual(p), p["modal_core"]])
         out.append([r["lemma"], r["lsj_headword"], r["lsj_first_sense"], GROUPS.index(r["group"]), r["pos"][0], r["n"],
                     -1 if r["cross_work_agreement"] is None else r["cross_work_agreement"], r["distinct_modal"],
                     int(bool(r["flag_A"])), int(bool(r["flag_B"])), strip_greek(" ".join([r["lemma"]] + r["variants"] + [r["lsj_headword"]])) + " " + r["lsj_key"].lower(), pw, r.get("global_core") or ""])
-    return {"works": [[w, WORKS[w]["title_lat"], WORKS[w]["title_eng"], WORKS[w]["kuhn_vol"]] for w in works], "files": files,
+    return {"works": [[w, ALL_WORKS[w]["title_lat"], ALL_WORKS[w]["title_eng"], ALL_WORKS[w]["kuhn_vol"]] for w in works], "files": files,
             "groups": [GROUP_LABEL[g] for g in GROUPS], "lemmas": out}
 
 
@@ -446,7 +472,7 @@ table.w th{{font-weight:normal;color:var(--mut);font-size:.85em}}
 </style></head><body>
 <div class=banner><strong>Machine first drafts, unverified.</strong> The renderings below are language-model output that no scholar has checked; the groups are a keyword heuristic. Use this index to find where to look. <a href="{esc(base)}">All drafts</a></div>
 <h1>Galen First Drafts: term index</h1>
-<p class=small>{sm['lemmas']:,} Greek target lemmas ({sm['occurrences']:,} occurrences) across the {sm['n_works']} Galen works published as machine first drafts. For each lemma: the first sense of its LSJ entry, the works and Kühn pages where it is a target term, and how rendering A (<code>claude-fable-5-1</code>) and rendering B (<code>claude-opus-5-5</code>) translated it in each work. Renderings are compared after the normalisation the drafts' agreement check uses (lower case, stop words off, singular), with degree words and endings also set aside (rare, rarer and more rarely count as one). <span class="tag div">diverges</span> means the usual rendering of the lemma is not the same in every work it occurs in ({sm['diverging']:,} of the {sm['in_two_or_more_works']:,} lemmas found in two or more works); each work was translated with a term memory of that work only. Tap a lemma to see its works; each page number links to the passage in the draft.</p>
+<p class=small>{sm['lemmas']:,} Greek target lemmas ({sm['occurrences']:,} occurrences) across {sm['n_works']} Galen works published as machine first drafts (Simple Drugs, published in two parts with different citation systems, is not indexed). For each lemma: the first sense of its LSJ entry, the works and Kühn pages where it is a target term, and how rendering A (<code>claude-fable-5-1</code>) and rendering B (<code>claude-opus-5-5</code>) translated it in each work. Renderings are compared after the normalisation the drafts' agreement check uses (lower case, stop words off, singular), with degree words and endings also set aside (rare, rarer and more rarely count as one). <span class="tag div">diverges</span> means the usual rendering of the lemma is not the same in every work it occurs in ({sm['diverging']:,} of the {sm['in_two_or_more_works']:,} lemmas found in two or more works); each work was translated with a term memory of that work only. Tap a lemma to see its works; each page number links to the passage in the draft.</p>
 <details><summary class=small>Most divergent terms across works (three or more works)</summary><ol class=small>{top_html}</ol></details>
 <div class=bar><input type=search id=q placeholder="Search Greek (accents optional), LSJ key, or English: e.g. κῶμα, krasis, plaster" autocomplete=off aria-label="Search terms">
 <div class=chips id=chips></div></div>

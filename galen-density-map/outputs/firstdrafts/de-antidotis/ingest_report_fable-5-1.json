@@ -1,0 +1,12 @@
+{
+ "model": "fable-5-1",
+ "n_units": 209,
+ "n_responses": 209,
+ "n_ok": 209,
+ "missing_units": [],
+ "refusals": [],
+ "backends": {
+  "cc": 209
+ },
+ "problems": []
+}

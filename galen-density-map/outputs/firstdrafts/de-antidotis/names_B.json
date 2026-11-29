@@ -1,0 +1,2210 @@
+{
+ "work": "de-antidotis",
+ "rendering": "B",
+ "units": 209,
+ "pairs": 1942,
+ "flags": 197,
+ "per_1000_pairs": 101.4,
+ "by_check": {
+  "body parts: intruder": 18,
+  "body parts: missing": 6,
+  "drug names: intruder": 75,
+  "drug names: missing": 98
+ },
+ "items": [
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "wine"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.11-12",
+   "bead": 4,
+   "greek": "τὸ γοῦν ἀπὸ Κνίδου κάλλιστον μέλι φαινόμενον οἷς εἶπον ἄρτι γνωρίσμασιν, ὡς ἐγγὺς εἶναι τῷ Θασίῳ τε καὶ Ὑμηττίῳ, κακίαν οὐ μικρὰν ἐνδείκνυται χρονίζον, εἰς οἰνώδη μεταβάλλον ποιότητα.",
+   "english": "Thus the honey from Cnidus appears very fine by the distinguishing marks I have just stated, so that it comes close to the Thasian and the Hymettian. Yet when it is kept a long time it shows no small defect, changing to a winy quality."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "wine"
+   ],
+   "unit_id": "K14.17-18",
+   "bead": 3,
+   "greek": "τὸ δὲ μονιμώτερον ἐπὶ τῶν κεραμίων ἀποτίθεται πρότερον, ὥσπερ καὶ τοὺς ἄλλους ἐστὶ παρ' ἡμῖν δι' ἔτους θερμαίνειν διόλου.",
+   "english": "The more lasting wine is set aside in the jars first, just as it is our practice to warm the others too continuously throughout the year."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "myrrh"
+   ],
+   "unit_id": "K14.22-23",
+   "bead": 6,
+   "greek": "θαμνῶδες δ' ἐστὶ φυτὸν ἡ κύτισος, εἰς ὕψος ἀνῆκον ὅσον αἱ μυῤῥίναι.",
+   "english": "Cytisus is a shrubby plant, growing to about the height of myrtles."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "myrtles"
+   ],
+   "unit_id": "K14.22-23",
+   "bead": 6,
+   "greek": "θαμνῶδες δ' ἐστὶ φυτὸν ἡ κύτισος, εἰς ὕψος ἀνῆκον ὅσον αἱ μυῤῥίναι.",
+   "english": "Cytisus is a shrubby plant, growing to about the height of myrtles."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "hands"
+   ],
+   "unit_id": "K14.26-27",
+   "bead": 0,
+   "greek": "αὐτίκα γέ τοι πολλὰ τῶν Ἀθήνησι πιπρασκομένων, ἔχει μόρια πολλὰ κατακεκρυμμένα μὲν ἐν τῷ βάθει, καὶ διὰ τοῦτο μὴ βλεπόμενα, δριμύτητα δὲ τῷ μέλιτι παρέχοντα, τῷ χρόνῳ δὲ ἐπιπολῆς γίνεται τὰ θύμα, καθάπερ καὶ τἄλλα ὅσα τῶν ἑτερογενῶν ἐμφέρεται τῷ μέλιτι, καὶ πολλὰ τῶν πιπρασκομένων ἐν Ῥώμῃ τοιαῦτα φαίνεται, πλὴν εἰ τρίβωνες ὄντες οἱ κομίζοντες αὐτὰ φθάσειαν ἀφελεῖν ὅσα τῶν θύμων ἐπεπόλασεν, ὡς τοὺς πολλοὺς ἐξαπατᾶσθαι γευομένους [27] τοῦ μέλιτος, ἐπικρατοῦσαν ἔχοντος τὴν τῶν θύμων ποιότητα.",
+   "english": "For instance, many of the honeys sold at Athens contain many particles that are hidden in the depth, and for this reason are not seen, but which impart pungency to the honey; in time, however, the pieces of thyme come to the surface, just as do all the other things of a different kind that are carried in the honey. Many of the honeys sold in Rome also appear to be of this sort, unless those who bring them, being old hands, have first removed whatever of the thyme has risen to the surface, so that most people are deceived when they taste [27] the honey, although it has the quality of the thyme predominating."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "wines"
+   ],
+   "unit_id": "K14.28",
+   "bead": 3,
+   "greek": "ὁ δὲ Τμωλίτης ἀπὸ τοῦ λόφου καθ' ὃν γίνεται. Τμῶλος γὰρ αὐτῷ τοὔνομα.",
+   "english": "It is clear that you must select the best of these very wines by the marks of recognition stated before, just as I said in the case of honey."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:7.10.55"
+   ],
+   "unit_id": "K14.28-29",
+   "bead": 1,
+   "greek": "τὸν ἄριστον οὖν ἐν τούτοις ἐκλέξῃ, τοῖς εἰρημένοις γνωρίσμασι κρίνων.",
+   "english": "You will therefore select the best among these, judging by the distinguishing marks already stated."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:9.3.15"
+   ],
+   "unit_id": "K14.31-32",
+   "bead": 6,
+   "greek": "Κλῦθι Νέρων, ἱλαρήν μιν ἐπικλείουσι, Γαλήνην, Εὔδιον, ἣ κυανῶν οὐκ ὄθεται λιμένων.",
+   "english": "Hear, Nero: they call it gladsome, Galene, serene, which takes no heed of dark-blue harbours."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thapsia"
+   ],
+   "unit_id": "K14.33",
+   "bead": 0,
+   "greek": "[33] Οὐδ' εἴ τις μήκωνος ἀπεχθέα δράγματα θλίψας, Χανδὸν ὑπὲρ στυγνῆς χεῖλος ἔχοι κύλικος. Οὐδ' εἰ κωνείου πλήσοι γένυν, οὐκ ἀκονίτου, Μέμψατο δ' οὐ ψυχροῦ χυλὸν ὑοσκυάμου.",
+   "english": "[33] Not even if someone, having crushed hateful handfuls of poppy, should hold his lip greedily over the gloomy cup; nor if he should fill his jaw with hemlock, nor with aconite; nor would he find fault with the juice of cold henbane; nor hot thapsia and the swift-killing drink of Medea; nor indeed the ulcers of bloody cantharides."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "arm"
+   ],
+   "unit_id": "K14.33",
+   "bead": 2,
+   "greek": "Οὐ ζοφερῆς ἔχιός τε καὶ ἀλγεινοῖο κεράστου Τύμματα, καὶ ξηρῆς διψάδος οὐκ ἀλέγοι. Σκορπίος οὐκ ἐπὶ τήνδε κορύσσεται, οὐδὲ μὲν αὐτὴ Ἀσπὶς, ἀδηρίτων ἰὸν ἔχουσα γόων.",
+   "english": "The scorpion does not arm itself against this [antidote], nor indeed the asp itself, which holds a venom of uncontested lamentations."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "eyes"
+   ],
+   "unit_id": "K14.33-34",
+   "bead": 3,
+   "greek": "Ἢ ὁπόταν περὶ γαστρὶ κυκώμενον ἔνδοθι πνεῦμα Κυμαίνῃ, κωφὸν κῦμα βιαζόμενον. Ἢ ὅτ' ἐνὶ στροφάλιγγι ἀπηνέϊ κυμήνειεν Ἔντερον, ἢ ταναοῦ σφυγμὸν ἔχωσι κόλου, Ἢ ὁπόταν χολόεντες ὅλον δέμας, ἔξοχα δ' ὄσσε, Καὶ μερόπων χροιὴν πάμπαν ἀνηνάμενοι, Ἴκτερον ἱλάσκωνται ἀπηνέα, μηδ' ἐπὶ θοίνας, Εἰ καί σφιν μακρὸν Ζεὺς πετάσειε πέρας Νεύοιεν, μοῦνον δὲ κατηφέα θυμὸν ἔχοντες, Φεύγωσι σφετέρων ἤθεα κηδομένων.",
+   "english": "Easily, too, you would bring a remedy for the swollen stomach, and would heal swift, rolling asthma; or when the wind, stirred up within about the belly, surges, forcing on a mute wave; or when the intestine swells in a harsh twisting, or they have a throbbing of the long colon; or when, bilious over the whole body and above all in the eyes, and having wholly renounced the colour of mortals, they propitiate harsh icterus, and do not incline towards feasts, even if Zeus should spread out for them a long boundary, but, having only a downcast spirit, they flee the haunts of those who care for them."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "eyes"
+   ],
+   "unit_id": "K14.35",
+   "bead": 0,
+   "greek": "[35] Εἰ δέ που ἢ κακόεργον ἴδοις ἐπὶ σώμασιν ὦχρον, Ῥύσαις ὑδρηλὴν νοῦσον ἐπεσσυμένην, Καὶ φαέων ἀμβλεῖαν ἄφαρ λάμψειεν ὀπωπὴν Τῷ, καὶ ἀρχομένης οὐκ ἀλέγοις φθίσιος.",
+   "english": "[35] And if perhaps you should see a baneful pallor upon bodies, you would ward off the watery disease as it rushes on; and at once it would make the dulled sight of the eyes shine bright for that man, and you need not trouble yourself about incipient phthisis."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "loins"
+   ],
+   "unit_id": "K14.35",
+   "bead": 3,
+   "greek": "Νεφρῶν δ' ἡνίκα φῶτα κατ' ἰξύος ἄλγος ἐπείγοι, Θαῤῥῶν τοιαύτην ἐξελάσεις ὀδύνην, Καὶ μογερῶν στέρνων ἀπολύσεται ἔμπυον ἰλὺν, Πινομένη πολλοὺς μέχρις ἐπ' ἠελίους.",
+   "english": "And when pain of the kidneys presses upon a man down along the loins, with confidence you will drive out such pain; and she will release the purulent sludge from the toiling chest, being drunk until many suns have passed."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "mallow"
+   ],
+   "unit_id": "K14.35-36",
+   "bead": 0,
+   "greek": "Ἀλθαίνει, καὶ λοιμὸν ἀηδέα, πᾶσαν ἐπ' ἠὼ Δύσπνοον, ἐκ τοίης παρθέμενος πόσιος, [36] Καὶ κυνὸς ὑδροφόβην γενύων λυσσῶσαν ἐρινὺν Φεύξεται εὐόδμῳ γαῦρος ἐπ' ἀντιδότῳ.",
+   "english": "It heals both the loathsome pestilence and the man short of breath all through the night until dawn, once he has taken to himself a draught of this kind;"
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "shin"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.35-36",
+   "bead": 4,
+   "greek": "Νυκτὶ δ' ὁμῶς ὅσσοις περ ἐπώδυνος ἕσπεται ὄρφνη, Εὐνάστειραν ἔχοις τειρομένων πρόποσιν.",
+   "english": "At dawn you should mix it, soothing the onset of the evil, for those to whom the sun shines painfully; and likewise at night, for those whom darkness attends full of pain, you would have a sleep-bringing draught for the afflicted."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:9.3.15"
+   ],
+   "unit_id": "K14.35-36",
+   "bead": 5,
+   "greek": "Ἰοβόλων δ' εἰ καὶ τις ὑπὸ γναμπτῆρι δαμείη, Ἢ μογερὸν κυανοῦ πῶμα λάβοι θανάτου, Ἴσην δ' ἐντύναιο κατ' ὀρφναίην τε καὶ ἠὼ, Δαμναμένοις ἱλαρὴν παρθέμενος κύλικα.",
+   "english": "And if someone has been overcome by the bending fang of venomous creatures, or has taken a grievous draught of dark death, prepare an equal dose both in the darkness and at dawn, setting a cheering cup before those who are being overpowered."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "heads"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.37",
+   "bead": 2,
+   "greek": "Τῶν δ' αὐτῶν οὐράς τε καὶ ἰοβόλους ἀπὸ κόρσας Τάμνοις, καὶ κενεὰς γαστέρας ἐξερύοις.",
+   "english": "Of these same snakes you should cut off the tails and the venomous heads, and draw out the empty bellies."
+  },
+  {
+   "check": "body parts",
+   "kind": "missing",
+   "values": [
+    "gums"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.37",
+   "bead": 3,
+   "greek": "Οὖλα γὰρ ἀμφοτέρῳ φερέει ἐπὶ τύμμασι ἄχθη, Λυγρὸν ὑπ' οὐραίην ἰὸν ἔχων φολίδα.",
+   "english": "For the creature carries baneful burdens in its blows at both ends, having baleful venom under its tail-scale."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "scale"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.37",
+   "bead": 3,
+   "greek": "Οὖλα γὰρ ἀμφοτέρῳ φερέει ἐπὶ τύμμασι ἄχθη, Λυγρὸν ὑπ' οὐραίην ἰὸν ἔχων φολίδα.",
+   "english": "For the creature carries baneful burdens in its blows at both ends, having baleful venom under its tail-scale."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "foot"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.37",
+   "bead": 5,
+   "greek": "Λοίγια δὲ σταλάουσι σὺν αἵματι, τῶν ἀπὸ πέζαν Ἐκτὸς ἔχων, ἱλαρὴν δέρξεται ἀντολίην.",
+   "english": "For deadly things drip down with the blood; he who keeps his foot (?) clear of them shall look upon a cheerful sunrise."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "spine"
+   ],
+   "unit_id": "K14.37-38",
+   "bead": 1,
+   "greek": "Ἡνίκα δὲ σκολιαί γε ἀποῤῥείωσιν ἄκανθαι, Καὶ κακὸν οἰδήνῃ νῶτον ὕπερθεν ἔχις Ἐκτὸς ἕλοι, ζείοντα καταψύχων κυκεῶνα, Ὄφρ' ἑκὰς ἐντύναις σάρκας ἀπεχθομένας Ἑρπυστῶν τ' ἰόεντας ἀποῤῥίψειεν ἀκάνθας Πάμπαν ὑπ' εὐδίφρου χειρὸς ἐλεγχομένας.",
+   "english": "And when the curved spines fall away, and the viper swells its evil back above, let him take it out, cooling the seething mixture, so that you may prepare apart the hated flesh and may throw away the venomous spines of the reptiles, searched out thoroughly by a diligent hand."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "head"
+   ],
+   "unit_id": "K14.38-39",
+   "bead": 0,
+   "greek": "Αὐτίκα δὲ σκίλλην τριχώδεσιν ἄμμιγα φλοιοῖς, Σταιτὶ περιπλάσας, θάλπε κατὰ φλογιῆς Ὄφρα κεν ὀπταλέην τε καὶ οὐ σκληρὴν περὶ κόρσην Ἐντείναις σποδιῆς ἠρέμα δαιομένης, Καί ῥ' ὅτε θαλπομένη ῥῆξαι σέλας ἔκτοθι πυρσοῦ Κάτθεο, καὶ τρισσὴν σαρκὸς ἔχεις μερίδα, [39] Ὄλμοις, καὶ στρυφνοῖο βάλοις δυοῖν ὀρόβοιο, Ἐν δ' ὑπέρῳ μίξας συνδονέων μυχόθεν Αἴνυσο, καὶ δινήεντας ἀνάπλασσε τροχίσκους, Τοὺς δ' ἑκὰς ἠελίου ψύχεο τερσομένους.",
+   "english": "Straightway take squill together with its hairy skins, coat it all round with dough, and warm it over the flame, until, in gently burning ash, you render it roasted and not hard about its head; and when, as it warms, the blaze breaks through, set it outside the fire, and you have a threefold portion of the flesh [39] for the mortars; and add two of astringent bitter vetch, and, mixing them with the pestle and shaking them together from the bottom, take it up and mould round pastilles, and set them to cool away from the sun as they dry."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "skins"
+   ],
+   "unit_id": "K14.38-39",
+   "bead": 0,
+   "greek": "Αὐτίκα δὲ σκίλλην τριχώδεσιν ἄμμιγα φλοιοῖς, Σταιτὶ περιπλάσας, θάλπε κατὰ φλογιῆς Ὄφρα κεν ὀπταλέην τε καὶ οὐ σκληρὴν περὶ κόρσην Ἐντείναις σποδιῆς ἠρέμα δαιομένης, Καί ῥ' ὅτε θαλπομένη ῥῆξαι σέλας ἔκτοθι πυρσοῦ Κάτθεο, καὶ τρισσὴν σαρκὸς ἔχεις μερίδα, [39] Ὄλμοις, καὶ στρυφνοῖο βάλοις δυοῖν ὀρόβοιο, Ἐν δ' ὑπέρῳ μίξας συνδονέων μυχόθεν Αἴνυσο, καὶ δινήεντας ἀνάπλασσε τροχίσκους, Τοὺς δ' ἑκὰς ἠελίου ψύχεο τερσομένους.",
+   "english": "Straightway take squill together with its hairy skins, coat it all round with dough, and warm it over the flame, until, in gently burning ash, you render it roasted and not hard about its head; and when, as it warms, the blaze breaks through, set it outside the fire, and you have a threefold portion of the flesh [39] for the mortars; and add two of astringent bitter vetch, and, mixing them with the pestle and shaking them together from the bottom, take it up and mould round pastilles, and set them to cool away from the sun as they dry."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "scale"
+   ],
+   "unit_id": "K14.38-39",
+   "bead": 1,
+   "greek": "Τῶν δ' ἤτοι δραχμὰς μὲν ὑπὸ πλάστιγγος ἀφέλκοις Δοιὰς, τὴν πέμπτην παρθέμενος δεκάδα, Ἥμισυ θηρείοιο βαλὼν τροχοειδέος ἄρτου, Καὶ δολιχὸν σταθμῷ τόσσον ἔχοι πέπερι.",
+   "english": "Of these draw off from the scale-pan two drachmas, setting beside them the fifth decad, adding half as much of the wheel-shaped viper bread; and let long pepper have as much by weight."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "iris"
+   ],
+   "unit_id": "K14.38-39",
+   "bead": 3,
+   "greek": "Δώδεκα δὲ ξηροῖο ῥόδου δραχμαῖσιν ἰσάζοις Φύλλα, καὶ Ἰλλυρίην ἴριδα κατθέμενος, Κυανέης μίξαιο μελιπτόρθου γλυκυρίζης Τόσσον, καὶ γλυκερῆς σπέρματα βουνιάδος.",
+   "english": "To twelve drachmas make equal the leaves of dry rose, and, putting in Illyrian iris, mix in as much of dark, honey-sprouted liquorice, and seeds of sweet navew."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "cinquefoil"
+   ],
+   "unit_id": "K14.39-40",
+   "bead": 1,
+   "greek": "στοιχὰς δ' οὐκ ἀπάνευθε μένοι, Οὐδέ νυ πετροσέλινον. ἠδ' εὐώδης καλαμίνθη, Δριμύ τε τερμίνθου δάκρυ λιβυστιάδος, Ζιγγίβερι θερμὸν, κ' εὔκλωνον πενταπέτηλον, Τὰς δοιὰς δραχμῶν πάντα φέροι τριάδας Αὐτίκα, καὶ πολίου πίσυρας ὁλκὰς βαρυέσσας.",
+   "english": "Nor should stoechas stay far off, nor indeed rock-parsley; and fragrant calamint, and the pungent tear of the Libyan terebinth, hot ginger, and well-sprigged cinquefoil: let all of these bring two triads of drachms each; and straightway four weighty holkai of polion."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "gentian"
+   ],
+   "unit_id": "K14.40-41",
+   "bead": 0,
+   "greek": "Ἠδὲ χαμαιζήλου πτόρθους ἄγοις πίτυος, Καὶ στύρακος, μήου τε καὶ βοτρυόεντος ἀμώμου, Καὶ νάρδου, Γαλάτης ἣν ἐκόμισσεν ἀνὴρ, Λημνιάδος μίλτοιο, καὶ ἐκ· Πόντοιο βάλοιο Φοῦ, καὶ Κρηταίης σπέρμα χαμαιδρυάδος, [41] Μαλαβάθρου καλὰ φύλλα, καὶ ὀπταλέην χαλκῖτιν, Μίσγεσθαι ῥίζης οὐ δίχα γεντιάδος Ἄνισον, χυλόν θ' ὑποκιστίδος, ἠδέ νυ καρπὸν Βαλσάμου, λιπαρὸν κόμμι διῃνάμενος, Καὶ μαράθρου σπέρμα, καὶ Ἰδαῖον καρδάμωμον, Καὶ ψαφαρὸν στήσεις παρθέμενος σέσελι.",
+   "english": "And bring shoots of the ground-hugging pine, and of storax, of meum and of clustered amomum, and of nard, which a Galatian man brought, of Lemnian ruddle; and from Pontus put in phu, and the seed of Cretan chamaedrys, [41] the fair leaves of malabathrum, and roasted chalcitis. Let anise be mixed in, not without the root of gentian, and the juice of hypocistis, and also the fruit of balsam, moistening the oily gum; and the seed of fennel, and Idaean cardamom, and you will weigh out dry seseli, setting it beside them."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "genitals"
+   ],
+   "unit_id": "K14.40-41",
+   "bead": 3,
+   "greek": "Καὶ σαγαπηνὸν ἄγοις τετράδα τοσσατίην, Δοιὰς δ' εἰσάξεις, τά περ Ἴστριος ἔκβαλε κάστωρ Μήδεα, καὶ λεπτὴν ῥίζαν ἀριστολόχου, Δαύκου τε σπέρμα, καὶ αὐαλέην ἄσφαλτον Ἰοβόλων κοίταις ἀντία δαιομένην.",
+   "english": "And bring sagapenum, a tetrad of the same amount. Two you will bring in of the genitals which the Istrian beaver casts off, and the slender root of aristolochia, and the seed of daucus, and dry asphalt, which is burned against the lairs of venom-casting creatures."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.42-43",
+   "bead": 2,
+   "greek": "πολίου Κρητικοῦ, σεσέλεως, στύρακος, θλάσπεως, ἄμμεως, χαμαίδρυος, χαμαιπίτυος, ὑποκιστίδος, χυλοῦ μαλαβάθρου, νάρδου Κελτικῆς, γεντιανῆς ῥίζης, ἀνίσου, μείου ἀθαμαντικοῦ, μαράθρου σπέρματος, Λημνίας μίλτου, χαλκίτεως ὀπτῆς, ἀμώμου, ἀκόρου, φοῦ Ποντικοῦ, βαλσάμου καρποῦ, ὑπερικοῦ, ἀκακίας, κόμμεως, καρδαμώμου, ἑκάστου δραχ. δ΄.",
+   "english": "Of Cretan polium, seseli, storax, thlaspi, ammi, chamaedrys, chamaepitys, hypocist, juice of malabathrum, Celtic nard, gentian root, anise, Athamantic meum, fennel seed, Lemnian ruddle, roasted chalcitis, amomum, acorus, Pontic phu, fruit of balsam, hypericum, acacia, gum, cardamom, 4 drachms of each."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.32"
+   ],
+   "unit_id": "K14.45-46",
+   "bead": 2,
+   "greek": "βέλτιον δ' αὐτὰ τὰ τῶν ἀμπέλων εἶναι κλήματα.",
+   "english": "Better still that this be the cuttings of the vines themselves."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.14"
+   ],
+   "unit_id": "K14.45-46",
+   "bead": 5,
+   "greek": "καλῶς δὲ ἑψηθεισῶν αὐτῶν, ὥσπερ εἰ καί τις ἐσθίειν ἔμελλεν, ἐξαίρειν μὲν χρὴ τοῦ ὕδατος, ἀφαιρεῖν δὲ τὰς σάρκας, ἄνευ τοῦ συναφαιρεῖν τι τῶν ἀκανθῶν, καὶ ταύτας ἀκριβῶς λειώσαντα, μιγνύειν ἄρτου καθαρωτάτου, καλῶς ἐξηρασμένου βραχύ τι.",
+   "english": "When they have been well boiled, as if someone were going to eat them, one must take them out of the water and remove the flesh without removing along with it any of the spines; and, having carefully pounded this flesh smooth, mix with it a small amount of the purest bread, well dried."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "tin"
+   ],
+   "unit_id": "K14.47-48",
+   "bead": 5,
+   "greek": "ἡ δ' ἀπόθεσις ἐν ἀγγείῳ καττιτερινῷ ἢ ὑαλίνῳ ἢ χρυσῷ γινέσθω.",
+   "english": "Let the storage be in a vessel of tin, or of glass, or of gold."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "tin"
+   ],
+   "unit_id": "K14.47-48",
+   "bead": 6,
+   "greek": "τὸ μὲν οὖν ὑάλινον καὶ τὸ χρυσοῦν οὐδεμίαν ἔχει τὴν δόλωσιν, ὁ δὲ καττιτερινὸς μίξει μολύβδου δολοῦται.",
+   "english": "Now the glass vessel and the gold one admit of no adulteration, but tin is adulterated by an admixture of lead."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.63"
+   ],
+   "unit_id": "K14.51-52",
+   "bead": 2,
+   "greek": "Ἡδυχρόου δέ τι μάγμα, μάρου μὲν ἔχει δύο δραχμὰς, Ἴσας δ' αὖ ἀσάρου τε, καὶ ἀμαράκου, ἀσπαλάθου τε Καὶ σχοίνου, καλάμου τ' εὐώδεος, ἐκ πόντου τε Φοῦ, ξυλοβαλσάμου τ', ὀποβαλσάμου τε δραχμὰς τρεῖς, Καὶ κιναμώμου εἰσὶν ἴσαι, καὶ κόστου ἐπ' αὐτῷ.",
+   "english": "A magma of hedychroum contains two drachms of marum, and equal amounts again of asarum, and of amaracus, and of aspalathus, and of schoenus, and of fragrant calamus, and of phu from Pontus; of xylobalsamum and of opobalsamum three drachms, and of cinnamomum there are equal amounts, and of costus besides."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:9.3.4"
+   ],
+   "unit_id": "K14.54-55",
+   "bead": 2,
+   "greek": "εἴτε δ', ὡς οὐδέτερον ὄνομα τὸ σαγαπηνὸν ἐθέλεις λέγειν, εἴτε δ', ὡς ἀρσενικὸν, ὅλον τοῦτο καλῶν σαγαπηνὸν ὀπὸν, ἔστι γὰρ ὄντως ὀπὸς νάρθηκός τινος ὁμοίου τῷ πάνακι, διήνεγκεν οὐδέν.",
+   "english": "Whether you wish to say sagapenum as a neuter noun, or as a masculine, calling the whole thing 'sagapenic juice' (for it is in truth the juice of a certain narthex similar to panax), makes no difference."
+  },
+  {
+   "check": "body parts",
+   "kind": "missing",
+   "values": [
+    "tongue"
+   ],
+   "unit_id": "K14.64",
+   "bead": 3,
+   "greek": "Ἀντωνίνῳ γοῦν σκευάζων τὴν θηριακὴν ἐθεασάμην ἀγγεῖα πολλὰ ξύλινα, τὰ μὲν ἐπὶ Τραϊανοῦ ταῖς ἀποθήκαις ἐγκαθέντα μετὰ κινναμώμου, τὰ δὲ ἐπ' Ἀδριανοῦ, τὰ δὲ ἐπ' Ἀντωνίνου τοῦ μετὰ τὸν Ἀδριανὸν ἄρξαντος, καὶ πάντα γε τῷ ὁμογενεῖ κινναμώμῳ σαφῶς ἀλλήλων ὑπερεῖχε, κατά τε τὴν τῆς γεύσεως, καὶ τῆς ὀσφρήσεως ἀτονίαν καὶ εὐτονίαν, ὅσον καὶ τῷ χρόνῳ, καὶ μέντοι κομισθέντος ποτὲ ἐκ τῆς βαρβάρου, γλωττοκωμίου μακροῦ πηχέων δ΄.",
+   "english": "And all of them, with cinnamon of the same kind, clearly surpassed one another in the weakness and strength of taste and of smell, in the same measure as they also differed in age. And moreover, when once there had been brought from the barbarian country a long case (glōttokomion), four cubits"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "sumach"
+   ],
+   "unit_id": "K14.69-70",
+   "bead": 0,
+   "greek": "ἓν μὲν γὰρ ὁτιοῦν εἰ δέοι προσενέγκασθαι, καθάπερ εἰ τύχοι ῥοῦν, ἢ ἀψίνθιον, ἢ ἴριν, ἢ γεντιανὴν, ἢ ὁτιοῦν ἄλλο τοιοῦτο φάρμακον, εἰ [70] διπλάσιον αὐτοῦ μοχθηρὸν ἀντὶ τοῦ καλλίστου προσφέροι τις, ἢ εἴσωθεν, ἢ ἔξωθεν ἐν τῷ σώματι, βλάψει διπλάσιον.",
+   "english": "For if one had to administer some single thing on its own, as for instance sumach, or wormwood, or iris, or gentian, or any other such drug, then if [70] someone were to administer double the quantity of it in a poor quality instead of the finest, whether internally or externally on the body, it will do double harm."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.18.37"
+   ],
+   "unit_id": "K14.73-74",
+   "bead": 0,
+   "greek": "ἐφεξῆς δὲ τῆς προγεγραμμένης ὁ Ἀνδρόμαχος Ἰνδικὴν νάρδον κελεύει βαλεῖν, ἥνπερ καὶ στάχυν ὀνομάζομεν νάρδου, καίτοι ῥίζαν οὖσαν, ἀπὸ τῆς πρὸς τοὺς ἀστάχυας ὁμοιότητος κατὰ τὴν μορφὴν, ἐφ' ἧς φυλάττεσθαι [74] χρὴ, μή πως ἀποδῷ τις ἡμῖν τὴν ἔκπλυτον ὀνομαζομένην.",
+   "english": "Next after the aforementioned, Andromachus orders Indian nard to be put in, which we also call the spike of nard, although it is a root, from its resemblance in shape to ears of grain; in its case one must be on guard [74] lest someone sell us the so-called 'washed-out' kind."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "ears"
+   ],
+   "unit_id": "K14.73-74",
+   "bead": 0,
+   "greek": "ἐφεξῆς δὲ τῆς προγεγραμμένης ὁ Ἀνδρόμαχος Ἰνδικὴν νάρδον κελεύει βαλεῖν, ἥνπερ καὶ στάχυν ὀνομάζομεν νάρδου, καίτοι ῥίζαν οὖσαν, ἀπὸ τῆς πρὸς τοὺς ἀστάχυας ὁμοιότητος κατὰ τὴν μορφὴν, ἐφ' ἧς φυλάττεσθαι [74] χρὴ, μή πως ἀποδῷ τις ἡμῖν τὴν ἔκπλυτον ὀνομαζομένην.",
+   "english": "Next after the aforementioned, Andromachus orders Indian nard to be put in, which we also call the spike of nard, although it is a root, from its resemblance in shape to ears of grain; in its case one must be on guard [74] lest someone sell us the so-called 'washed-out' kind."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.16.8"
+   ],
+   "unit_id": "K14.77-78",
+   "bead": 6,
+   "greek": "ἐφεξῆς δὲ τῶν προγεγραμμένων ὁ Ἀνδρόμαχος ἐν τῇ συνθέσει τῆς θηριακῆς ἔγραψε, ζιγγίβερι καὶ πενταπέτηλον ὅπερ ἐστὶ πεντάφυλλον πόαν ἐμβάλλομεν, οὔτε παραποιούμενα φάρμακα καὶ πᾶσι γιγνωσκόμενα.",
+   "english": "Next after the ingredients written above, Andromachus wrote in the composition of the theriac: 'we put in ginger and pentapetalon, that is, the five-leaved herb', drugs that are not adulterated and are known to everyone."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.82-83",
+   "bead": 4,
+   "greek": "αἱ ῥίζαι δὲ τῶνδε, ζιγγιβέρεως, ἴρεως, ῥήου, πενταφύλλου, κόστου, νάρδου Ἰνδικῆς, νάρδου Κελτικῆς, γεντιανῆς, μήου, ἀκόρου, φοῦ, ἀριστολοχίας λεπτῆς.",
+   "english": "Of the herbs: scordium, calamint, horehound, stoechas, dittany, polium, chamaedrys, chamaepitys, hypericum, centaury. The roots are these: ginger, iris, rheon, pentaphyllon, costus, Indian nard, Celtic nard, gentian, meum, acorus, phu, thin birthwort."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "hypocistis"
+   ],
+   "unit_id": "K14.84-85",
+   "bead": 0,
+   "greek": "πάντες δὲ οἱ ὀποὶ οἴνῳ διαβρεχέσθωσαν, ὥστε καὶ λυθῆναι καὶ πρὸς τὴν λείωσιν ἐπιτήδειοι γενέσθαι, ὁ τοῦ [85] σαγαπηνοῦ, ὁ τοῦ πάνακος, ὁ τῆς μήκωνος, ὃν δὴ καὶ μηκώεινόν τε καὶ ὄπιον ὀνομάζουσιν, ἥ τε ἀκακία, ὅταν ὑγροτέρα σοι δόξῃ, καὶ δύσκοπτος ὑπάρχῃ, ὅ τε τῆς ὑποκυστίδος χυλὸς καὶ ὁ τῆς γλυκυῤῥίζης.",
+   "english": "Let all the juices be steeped in wine, so that they both dissolve and become suitable for trituration: the juice of [85] sagapenum, that of panax, that of the poppy, which they also call mēkōeinon and opium, and acacia, when it seems to you rather moist and is hard to pound, and the juice of hypocistis and that of liquorice."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "chest"
+   ],
+   "unit_id": "K14.92-93",
+   "bead": 0,
+   "greek": "Τοῖς ῥευματιζομένοις δὲ τὸν θώραχ' ὅλον [93] Δώσεις, ἀφεψῶν εἰς ὕδωρ δεσμίδιον Πολίου, τὸ μὲν βέλτιον, ἢ τοῦ Κρητικοῦ, Ἢ καὶ Σκυθικοῦ τὸ κρεῖσσον, τοῦ Ποντικοῦ Θᾶττον.",
+   "english": "To those who suffer from flux over the whole chest [93] you will give it, boiling down in water a small bundle of polium, the better being that of the Cretan kind, or also of the Scythian, the stronger, sooner than the Pontic."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.18.37"
+   ],
+   "unit_id": "K14.96",
+   "bead": 0,
+   "greek": "[96] Σκεύαζε δ' αὐτὴν, σκιλλίνων κυκλισκίων Δὶς εἴκοσι δραχμὰς, χἀτέρας δὶς τέσσαρας, Ἀρτισκίων δὲ θηριακῶν δὶς δώδεκα, Μέλανός τε πεπέρεως καὶ ὀπίου καὶ μάγματος Ξηροῦ, πάλαι κληθέντος ἡδυχρόου μύρου, Τῶν τ' ἐξ ἑκάστου μίγματος δὶς δώδεκα, Ξηροῦ γλυκυῤῥίζου χυλαρίου δραχμὰς δέκα, Καὶ δύ' ἐπὶ ταύταις, καὶ ῥόδων ξηρῶν ἴσας, Καὶ κινναμώμου, καὶ ὀποβαλσάμου καλοῦ, Ἧς τ' Ἰλλυριοὶ πέμπουσιν ἴσας ἴρεως, Λευκοῦ τ' ἀγαρικοῦ, βουνιάδος τοῦ σπέρματος, Τούτων ἑκάστου τὰς ἴσας δυώδεκα, Καὶ Κρητικὸν σκόρδιον ἑνὶ τούτων ἴσον, Σμύρνης, κρόκου, ῥᾶ, πετροσελίνου, στοιχάδος, Ξηρᾶς καλαμίνθης, πενταφύλλου ῥιζίων, Καὶ τοῦ πρασίου σπέρματος τῶν σφαιρίων, Λευκοῦ πεπέρεως καὶ μακροῦ, τῆς Ἰνδικῆς Νάρδου στάχυος, λιβάνου τε καὶ τερμινθίνης,",
+   "english": "[96] Prepare it thus: of the squill discs twice twenty drachms, and twice four more; of theriac pastilles twice twelve; of black pepper, and of opium, and of dry magma, formerly called the hedychroum unguent, of each, for the mixture, twice twelve; of the dry juice of liquorice ten drachms and two besides, and of dry roses the same amount; and of cinnamon, and of good opobalsamum, and of the iris which the Illyrians send, the same amount; of white agaric and of the seed of navew, of each of these the same, twelve; and Cretan scordium equal to one of these; of myrrh, saffron, rha, petroselinon, stoechas, dry calamint, the roots of pentaphyllon, and of the little balls of the seed of prasion, of white and of long pepper, of the spike of Indian nard, of frankincense and of terebinth resin,"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.97",
+   "bead": 0,
+   "greek": "[97] Κόστου τε λευκοῦ, καὶ ἔτι δικτάμνου πόας, Σχοίνου τε, μὴ τῶν καρφίων, τοῦ δ' ἄνθεος, Ξηροῦ τ' ἀβρέκτου ζιγγιβέρεως τὰς ἴσας, Κασίας μελαίνης τοῦ φλοιοῦ, τούτων πάλιν Δὶς τρεῖς ἑκάστου μίγματος δραχμῆς σταθμῷ, Πολίου τε καὶ φοῦ Ποντικοῦ, καὶ θλάσπεως, Χαμαίδρυός τε καὶ στύρακος, καὶ κόμμεως, Καὶ γεντιανῆς, καὶ ἀκόρου, μήου τ' ἔτι Καὶ καρδαμώμου, καὶ μαράθρου τοῦ σπέρματος Ὑποκυστίδος χυλοῦ τε, καὶ χαλκίτιδος Ὀπτῆς, ὑπερικοῦ σπέρματος τοῦ Κρητικοῦ, Χυλοῦ τ' ἀκακίας τῆς καλῆς ὑγρᾶς ἔτι, Καθαρᾶς τε νάρδου Κελτικῆς, καὶ Λημνίας, Χαμαιπίτυός τε καὶ ἄμμεως καὶ σεσέλεως, Ἀνισαρίου τε σπέρματος πεφρυγμένου, Βότρυός τ' ἀμώμου, μαλαβάθρου φύλλων ἴσας, Πάντων δ' ἑκάστου δύο δραχμὰς ρ΄.",
+   "english": "[97] of white costus, and also of the herb dittany, of schoenus (not the stalks, but the flower), of dry, unsoaked ginger, equal amounts, and of the bark of black cassia; of these, again, of each ingredient twice three by weight of the drachm."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "hypocistis"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.97",
+   "bead": 1,
+   "greek": "ἐπιτίθει, Καὶ βαλσάμου, καρποῦ τε τὰς αὐτὰς δύο.",
+   "english": "Of polium, and of Pontic phu, and of thlaspi, of chamaedrys, and of storax, and of gum, and of gentian, and of acorus, and further of meum, and of cardamom, and of the seed of fennel, and of the juice of hypocistis, and of roasted chalcitis, of the seed of Cretan hypericum, and of the juice of good acacia, still moist, and of pure Celtic nard, and of Lemnian earth, of chamaepitys, and of ammi, and of seseli, and of roasted anise seed, and of the cluster of amomum, of the leaves of malabathrum, equal amounts: of all these put in two drachms (ρ΄) of each, and of balsam, that is of its fruit, the same two."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "castoreum"
+   ],
+   "unit_id": "K14.100",
+   "bead": 2,
+   "greek": "Θηριακὴν ᾧδ' ἄν τις ἐπικεράσαιτο, Δαύκου μὲν καρπὸς, πάνακός τ' ὀπὸς, ἀσφάλτου τε Καὶ σαγαπηνὸν ἴσον, καὶ χαλβάνη, ἄμμι δ' αὖτις, Λεπτὴ ἀριστολοχία, καὶ ὄρχις κάστορος εἴη, Καὶ κενταυρίου κόμης ἶσον αὖτις ἐπ' αὐτοῖς Διπλάσιον, στύρακός τε καὶ ἄμμεως, ἀνίσου τε Καὶ φοῦ, καὶ πολίοιο κόμης, μήου τ' ἀκόρου τε.",
+   "english": "Thus might one mix the theriac: of daucus the fruit, and juice of panax, and of bitumen, and sagapenum in equal amount, and galbanum, and again ammi, slender aristolochia, and let there be testicle of beaver, and of the foliage of centaury an equal amount; again, in addition to these, double: of storax and of ammi, and of anise, and of phu, and of the foliage of polium, of meum and of acorus."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.100",
+   "bead": 2,
+   "greek": "Θηριακὴν ᾧδ' ἄν τις ἐπικεράσαιτο, Δαύκου μὲν καρπὸς, πάνακός τ' ὀπὸς, ἀσφάλτου τε Καὶ σαγαπηνὸν ἴσον, καὶ χαλβάνη, ἄμμι δ' αὖτις, Λεπτὴ ἀριστολοχία, καὶ ὄρχις κάστορος εἴη, Καὶ κενταυρίου κόμης ἶσον αὖτις ἐπ' αὐτοῖς Διπλάσιον, στύρακός τε καὶ ἄμμεως, ἀνίσου τε Καὶ φοῦ, καὶ πολίοιο κόμης, μήου τ' ἀκόρου τε.",
+   "english": "Thus might one mix the theriac: of daucus the fruit, and juice of panax, and of bitumen, and sagapenum in equal amount, and galbanum, and again ammi, slender aristolochia, and let there be testicle of beaver, and of the foliage of centaury an equal amount; again, in addition to these, double: of storax and of ammi, and of anise, and of phu, and of the foliage of polium, of meum and of acorus."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "cinquefoil"
+   ],
+   "unit_id": "K14.100-101",
+   "bead": 1,
+   "greek": "ἔμβαλ' ἑκάστου, Καὶ μὴν καὶ πεπέρεως μακροῦ, ἑτέρην δ' ἐπὶ τῇδε, Ἀργεννὴν, ῥῆόν τε ἴσον, ξανθοῖό τε χάλτην. Κωρυκίου τε κρόκου, καὶ ῥίζαν πενταπετήλου, Καὶ δέ νυ, καὶ καλάμην, ἶσα σχοίνου τ' εὐώδους.",
+   "english": "and indeed also of long pepper, and besides this the other, the white; and an equal amount of rheon, and the tresses (χάλτην) of yellow Corycian crocus, and the root of cinquefoil, and moreover reed, and equal amounts of fragrant rush."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "sweet root"
+   ],
+   "unit_id": "K14.100-101",
+   "bead": 4,
+   "greek": "Διπλάσιον δ' ἔστω σκορδίου, γογγυλίδος τε Σπέρματος ἀγροτέρης, ἴριδός τε, ῥόδων τε πέτηλα Ξηρὰ, καὶ ἀγαρικὸν, ῥίζης ἐπὶ τοῖσι γλυκείης Χυλὸς, καὶ βαλσάμου ὀπὸς, καὶ κινναμώμου, Καὶ δριμὺ ζιγγίβερι δραχμὰς β΄.",
+   "english": "Let there be double of scordium, and of the seed of the wild turnip, and of iris, and dry petals of roses, and agaric, and in addition to these the juice of the sweet root, and the juice of balsam, and of cinnamon, and pungent ginger, two drachmas."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.63"
+   ],
+   "unit_id": "K14.101-102",
+   "bead": 1,
+   "greek": "Ἡδυχρόου δέ τι μάγμα, μάρου μὲν ἔχει δύο δραχμάς. Ἴσας δ' αὖτ' ἀσάρου, καὶ ἀμαράκου, ἀσπαλάθου τε, Καὶ σχοίνου καλάμου τ' εὐώδεος, ἐκ πόντου τε Φοῦ, ξυλοβαλσάμου τ' ὀποβαλσάμου τε δραχμὰς τρεῖς.",
+   "english": "The magma of hedychroum contains two drachms of marum, and equal amounts again of asarum, of amaracus and of aspalathus, and of schoenus and fragrant calamus, and of phu from Pontus; and three drachms of xylobalsamum and of opobalsamum."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "hypocistis"
+   ],
+   "unit_id": "K14.106-107",
+   "bead": 11,
+   "greek": "ὑποκυστίδος χυλοῦ δραχ. στ΄.",
+   "english": "of juice of hypocistis, 6 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.106-107",
+   "bead": 12,
+   "greek": "ἀκόρου δραχ. β΄.",
+   "english": "of acorus, 2 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "hypocistis"
+   ],
+   "unit_id": "K14.109",
+   "bead": 2,
+   "greek": "ὑποκυστίδος χυλοῦ δραχ. στ΄.",
+   "english": "of juice of hypocistis 6 dr.,"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.109",
+   "bead": 8,
+   "greek": "ἀκόρου, φοῦ Ποντικοῦ, σαγαπηνοῦ, βαλσάμου καρποῦ, ὑπερικοῦ, Ἰλλυρίδος, ἀνὰ δραχ. β΄.",
+   "english": "of acorus, Pontic phu, sagapenum, fruit of balsam, hypericum, Illyrian [iris], 2 dr. each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.109-110",
+   "bead": 15,
+   "greek": "τριφύλλου σπέρματος δραχ. ε΄.",
+   "english": "seed of trefoil, 5 drachmas;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.109-110",
+   "bead": 19,
+   "greek": "τριφύλλου ῥίζης δραχ. ε΄. ὀβολοὺς γ΄.",
+   "english": "root of trefoil, 5 drachmas 3 obols;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "hypocistis"
+   ],
+   "unit_id": "K14.110-111",
+   "bead": 0,
+   "greek": "ὑποκυστίδος [111] χυλοῦ δραχμὰς στ΄.",
+   "english": "of juice of hypocistis [111] 6 drachms;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.111-112",
+   "bead": 1,
+   "greek": "τριφύλλου ῥίζης δραχ. δ΄. ἢ τοῦ σπέρματος δραχ. γ΄.",
+   "english": "of the root of trefoil 4 dr., or of its seed 3 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.63"
+   ],
+   "unit_id": "K14.111-112",
+   "bead": 4,
+   "greek": "ἀσάρου δραχ. β΄.",
+   "english": "of asarum 2 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.111-112",
+   "bead": 5,
+   "greek": "ἀκόρου δραχ. γ΄. ὀβολοὺς γ΄ S\".",
+   "english": "of acorus 3 dr. 3½ obols;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "sweet root"
+   ],
+   "unit_id": "K14.111-112",
+   "bead": 11,
+   "greek": "[Ἀντίδοτος ἀσύγκριτος ἣν συνέθηκα, ποιοῦσα πρὸς πάντα τὰ ἐντὸς πάθη, ὡς Νικόστρατος.] ♃ Ῥίζης γλυκείας, μαλαβάθρου φύλλου, ὀποβαλσάμου, ἀγαρικοῦ, κινναμώμου ἀνὰ δραχ. ιγ΄.",
+   "english": "[An incomparable antidote which I compounded, effective against all internal affections, as Nicostratus (made it).] ℞ Of sweet root, of malabathrum leaf, of opobalsamum, of agaric, of cinnamon, 13 dr. each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.111-112",
+   "bead": 12,
+   "greek": "ζιγγιβέρεως, τριφύλλου σπέρματος, ἀμώμου, πηγάνου ἀγρίου σπέρματος, ἀρκευθίδων μὴ πεπείρων ξηρῶν ἀνὰ δραχ. ιε΄.",
+   "english": "of ginger, of trefoil seed, of amomum, of the seed of wild rue, of unripe dried juniper berries, 15 dr. each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "hypocistis"
+   ],
+   "unit_id": "K14.111-112",
+   "bead": 14,
+   "greek": "ὀποῦ μήκωνος ἴσον, καστορίου, πεπέρεως μακροῦ, ὑποκυστίδος χυλοῦ, κύφεως ἀνὰ δραχ. ιβ΄. ὀβολοὺς β΄.",
+   "english": "of castoreum, of long pepper, of the juice of hypocistis, of kyphi, 12 dr. 2 obols each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.112-113",
+   "bead": 4,
+   "greek": "ἀκόρου δραχ. ε΄.",
+   "english": "of acorus 5 drachms;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.63"
+   ],
+   "unit_id": "K14.112-113",
+   "bead": 13,
+   "greek": "ἀνίσου, ἀσάρου, ἀγαρικοῦ, σκίγκου, ἀνὰ δραχμὰς στ΄.",
+   "english": "of anise, of asarum, of agaric, of skink, of each 6 drachms;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "hypocistis"
+   ],
+   "unit_id": "K14.113-114",
+   "bead": 22,
+   "greek": "ὑποκυστίδος χυλοῦ ιβ΄.",
+   "english": "of juice of hypocistis 12;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.8.5"
+   ],
+   "unit_id": "K14.115-116",
+   "bead": 3,
+   "greek": "θλάσπεως ι΄. Καὶ σεσέλεως, ὀποβαλσάμου, σχοίνου τε καὶ Στοιχάδος, κόστου, χαλβάνης, τερμινθίνης, Μακροῦ πεπέρεως, καστορίου τε Ποντικοῦ, Ὑποκυστίδος χυλοῦ τε, καὶ στύρακος καλοῦ, Ὀποπάνακος, καὶ μαλαβάθρου φύλλων νέου, Πάντων ἑκάστου τὰς ἴσας δὶς δ΄.",
+   "english": "And of seseli, of opobalsamum, of schoenus and of stoechas, of costus, of galbanum, of terebinth resin, of long pepper, and of Pontic castoreum, and of the juice of hypocistis, and of good storax, of opopanax, and of fresh leaves of malabathrum: of each of all these equal amounts, twice 4."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "hypocistis"
+   ],
+   "unit_id": "K14.115-116",
+   "bead": 3,
+   "greek": "θλάσπεως ι΄. Καὶ σεσέλεως, ὀποβαλσάμου, σχοίνου τε καὶ Στοιχάδος, κόστου, χαλβάνης, τερμινθίνης, Μακροῦ πεπέρεως, καστορίου τε Ποντικοῦ, Ὑποκυστίδος χυλοῦ τε, καὶ στύρακος καλοῦ, Ὀποπάνακος, καὶ μαλαβάθρου φύλλων νέου, Πάντων ἑκάστου τὰς ἴσας δὶς δ΄.",
+   "english": "And of seseli, of opobalsamum, of schoenus and of stoechas, of costus, of galbanum, of terebinth resin, of long pepper, and of Pontic castoreum, and of the juice of hypocistis, and of good storax, of opopanax, and of fresh leaves of malabathrum: of each of all these equal amounts, twice 4."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.63"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.116-117",
+   "bead": 1,
+   "greek": "Τοῦ Κρητικοῦ τε ταὐτὸ δικτάμνου μέρος, Ἀνίσου τε καὶ ἀσάρου τε γ΄. δραχ.",
+   "english": "Since, then, Damocrates mentioned kyphi, which is itself also a compounded preparation, he did well for this reason to append its preparation, written next in order."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.116-117",
+   "bead": 2,
+   "greek": "Ἀκόρου τε καὶ φοῦ, καὶ σαγαπηνοῦ τὰς ἴσας, Ἀθαμαντικοῦ μήου τε καὶ τῆς ἀκακίας, Σκίγκου τε γαστρὸς, ὑπερικοῦ τε σπέρματος. Τούτων ἴσα πάντων ἀνὰ β΄.",
+   "english": "Kyphi is not anything single, nor a simple mixture; nor does any land bear it as such, nor is it drawn off as a juice."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "incense"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.116-117",
+   "bead": 3,
+   "greek": "S\". Ὁλκάδας, οἴνου τὸ μέτριον, καὶ μέλιτος Τὸ σύμμετρον, ὡς τάσδ᾿ ὁμοίως οὕτως σκεύασον.",
+   "english": "The Egyptians burn it as incense to certain of the gods, having prepared it as I shall relate."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "skin"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.116-117",
+   "bead": 5,
+   "greek": "Τὸ κῦφι δ᾿ οὐδέν ἐστιν οὐδὲ μίγμ᾿ ἁπλοῦν, Οὐδ᾿ αὐτὸ γῆ φέρει τις, οὐδ᾿ ὀπίζεται. Αἰγύπτιοι δὲ τοῦτο τῶν θεῶν τισιν Ἐπιθυμιῶσι σκευάσαντες, ὡς φράσω.",
+   "english": "Taking white raisins, the fattest, they remove the skin and all the seeds."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "cyperus"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.118",
+   "bead": 5,
+   "greek": "τῆς καλῆς Καθαρᾶς, κυπείρου γ΄.",
+   "english": "of cyperus 3 drachms,"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "incense"
+   ],
+   "unit_id": "K14.118",
+   "bead": 7,
+   "greek": "δὲ καλάμου τοῦ μυρεψικοῦ δραχμὰς, Μέλιτος τὸ μέτριον, παντελῶς οἴνου βραχὺ, Βδέλλιον, οἶνον, σμύρναν εἰς θυΐδιον Βαλόντες, εὖ τρίβουσιν ὡς μέλιτος πάχος Ὑγροῦ ποιῆσαι, καὶ προσαποδόντες μέλι Τὴν σταφίδα συντρίβουσιν, εἶτα λεῖα δὲ Ἅπαντα καταμίξαντες ἐκ τούτου κύκλους Βραχεῖς ποιοῦντες θυμιῶσι τοῖς θεοῖς.",
+   "english": "Putting the bdellium, the wine and the myrrh into a small mortar, they triturate them well so as to give them the thickness of liquid honey, and, adding honey besides, they pound the raisin together with it; then, having mixed in all the ingredients, finely ground, they make small discs from this and burn them as incense to the gods."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "chest"
+   ],
+   "unit_id": "K14.119-120",
+   "bead": 0,
+   "greek": "Ἄλλη σφόδρα καλὴ πρὸς φθισικοὺς κεχρονισμένους Τοὺς θ᾿ αἷμ᾿ ἀνάγοντας, καὶ πυρέσσοντας λάθρα, [120] Καὶ τοὺς ἔχοντας ἀσθενῆ θώρηκα, Καὶ τοὺς στομαχικοὺς, ἡπατικοὺς, νεφριτικοὺς, Καὶ πρὸς ἅ προεῖπον πάντα.",
+   "english": "Another, exceedingly good, for chronic phthisical patients, and for those bringing up blood and those who are feverish latently, [120] and for those who have a weak chest, and for stomachic, hepatic and nephritic patients, and for all the conditions I mentioned before."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.23.2"
+   ],
+   "unit_id": "K14.120-121",
+   "bead": 4,
+   "greek": "Τὰ μὲν ἄλλα κόψας σῆθε λεπτῷ κοσκίνῳ, Μόνον δὲ τὸ ψύλλιον εἰς ὅλμον βαλὼν, Κόψον πολὺ πλέον, ἵνα λάβῃς ὅσον θέλῃς.",
+   "english": "Pound the other ingredients and sift them through a fine sieve; but the fleawort alone you are to put into a mortar and pound a much larger quantity of it, so that you may take as much as you wish."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.121-122",
+   "bead": 5,
+   "greek": "Κυρηναϊκοῦ τοῦ καλοῦ δραχμὴν ὀποῦ, Ἀκόρου τε καὶ φοῦ καστορίου τε καὶ ἀσάρου, Καὶ καρδαμώμου σπέρματος καὶ κόμμεως, Χυλοῦ τ᾿ ἀκακίας, τῆς ἀρίστης ἴρεως, Καθαροῦ σαγαπηνοῦ, ὑπερικοῦ τοῦ Κρητικοῦ, Τούτων ἑκάστου β΄. δραχμὰς ῥεπέστερον, Ὀποβαλσάμου τε τοῦ διαυγοῦς γ΄.",
+   "english": "Prepare it with these ingredients: of fine Cyrenaic juice one drachm; of acorus, and of phu, of castoreum and of asarum, and of cardamom seed and of gum, of juice of acacia, of the best iris, of pure sagapenum, of Cretan hypericum, of each of these 2 drachms, on the heavy side of the scale; and of translucent opobalsamum 3"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.63"
+   ],
+   "unit_id": "K14.121-122",
+   "bead": 5,
+   "greek": "Κυρηναϊκοῦ τοῦ καλοῦ δραχμὴν ὀποῦ, Ἀκόρου τε καὶ φοῦ καστορίου τε καὶ ἀσάρου, Καὶ καρδαμώμου σπέρματος καὶ κόμμεως, Χυλοῦ τ᾿ ἀκακίας, τῆς ἀρίστης ἴρεως, Καθαροῦ σαγαπηνοῦ, ὑπερικοῦ τοῦ Κρητικοῦ, Τούτων ἑκάστου β΄. δραχμὰς ῥεπέστερον, Ὀποβαλσάμου τε τοῦ διαυγοῦς γ΄.",
+   "english": "Prepare it with these ingredients: of fine Cyrenaic juice one drachm; of acorus, and of phu, of castoreum and of asarum, and of cardamom seed and of gum, of juice of acacia, of the best iris, of pure sagapenum, of Cretan hypericum, of each of these 2 drachms, on the heavy side of the scale; and of translucent opobalsamum 3"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "scale"
+   ],
+   "unit_id": "K14.121-122",
+   "bead": 5,
+   "greek": "Κυρηναϊκοῦ τοῦ καλοῦ δραχμὴν ὀποῦ, Ἀκόρου τε καὶ φοῦ καστορίου τε καὶ ἀσάρου, Καὶ καρδαμώμου σπέρματος καὶ κόμμεως, Χυλοῦ τ᾿ ἀκακίας, τῆς ἀρίστης ἴρεως, Καθαροῦ σαγαπηνοῦ, ὑπερικοῦ τοῦ Κρητικοῦ, Τούτων ἑκάστου β΄. δραχμὰς ῥεπέστερον, Ὀποβαλσάμου τε τοῦ διαυγοῦς γ΄.",
+   "english": "Prepare it with these ingredients: of fine Cyrenaic juice one drachm; of acorus, and of phu, of castoreum and of asarum, and of cardamom seed and of gum, of juice of acacia, of the best iris, of pure sagapenum, of Cretan hypericum, of each of these 2 drachms, on the heavy side of the scale; and of translucent opobalsamum 3"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.18.37"
+   ],
+   "unit_id": "K14.122-123",
+   "bead": 0,
+   "greek": "δραχμὰς, Ὀποβαλσάμῳ δὲ ταὐτὸ ψυλλίου βάρος, Λευκοῦ τε πεπέρεως, πετροσελίνου, Κελτικῆς [123] Στάχυός τε νάρδου, μαλαβάθρου φύλλου νέου Αἰθιοπικοῦ τε, καὶ κυμίνου σπέρματος, Ἀθαμαντικοῦ μήου τε, κἀμώμου καλοῦ, Μήκωνος, ὀπίου, γεντιανῆς καὶ βαλσάμου, Στήσας ἑκάστου δραχμὰς δ΄.",
+   "english": "drachms, and of fleawort the same weight as of the opobalsam; of white pepper, of parsley, of Celtic [123] [nard] and of spike of nard, of fresh leaf of malabathrum, and of seed of Ethiopian cumin, of Athamantic meum, and of fine amomum, of poppy, of opium, of gentian and of balsam, setting four drachms by weight of each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.23.2"
+   ],
+   "unit_id": "K14.122-123",
+   "bead": 0,
+   "greek": "δραχμὰς, Ὀποβαλσάμῳ δὲ ταὐτὸ ψυλλίου βάρος, Λευκοῦ τε πεπέρεως, πετροσελίνου, Κελτικῆς [123] Στάχυός τε νάρδου, μαλαβάθρου φύλλου νέου Αἰθιοπικοῦ τε, καὶ κυμίνου σπέρματος, Ἀθαμαντικοῦ μήου τε, κἀμώμου καλοῦ, Μήκωνος, ὀπίου, γεντιανῆς καὶ βαλσάμου, Στήσας ἑκάστου δραχμὰς δ΄.",
+   "english": "drachms, and of fleawort the same weight as of the opobalsam; of white pepper, of parsley, of Celtic [123] [nard] and of spike of nard, of fresh leaf of malabathrum, and of seed of Ethiopian cumin, of Athamantic meum, and of fine amomum, of poppy, of opium, of gentian and of balsam, setting four drachms by weight of each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.124-125",
+   "bead": 2,
+   "greek": "Ῥίζης τριφύλλου ε΄.",
+   "english": "and of long pepper one and a half;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.124-125",
+   "bead": 3,
+   "greek": "πολίου τὰς ἴσας, Ὀποβαλσάμου τρεῖς, πετροσελίνου δ΄. Ἀρκευθίδων τῶν λιπαρῶν, καὶ ἀκόρου δύο, Ῥᾶ Ποντικοῦ, μήου τε, δικτάμνου δύο, Τουτέστι ἀνὰ δύο, φοῦ τε τὰς αὐτὰς β΄.",
+   "english": "of saffron twelve, and of cassia twice four; of the root of trefoil five, of polium the same; of opobalsam three, of petroselinon four; of oily juniper berries and of acorus two; of Pontic rha, of meum, of dittany two, that is, two each, and of phu the same, two; and of ammoniac incense likewise;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "cassia"
+   ],
+   "unit_id": "K14.124-125",
+   "bead": 3,
+   "greek": "πολίου τὰς ἴσας, Ὀποβαλσάμου τρεῖς, πετροσελίνου δ΄. Ἀρκευθίδων τῶν λιπαρῶν, καὶ ἀκόρου δύο, Ῥᾶ Ποντικοῦ, μήου τε, δικτάμνου δύο, Τουτέστι ἀνὰ δύο, φοῦ τε τὰς αὐτὰς β΄.",
+   "english": "of saffron twelve, and of cassia twice four; of the root of trefoil five, of polium the same; of opobalsam three, of petroselinon four; of oily juniper berries and of acorus two; of Pontic rha, of meum, of dittany two, that is, two each, and of phu the same, two; and of ammoniac incense likewise;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "saffron"
+   ],
+   "unit_id": "K14.124-125",
+   "bead": 3,
+   "greek": "πολίου τὰς ἴσας, Ὀποβαλσάμου τρεῖς, πετροσελίνου δ΄. Ἀρκευθίδων τῶν λιπαρῶν, καὶ ἀκόρου δύο, Ῥᾶ Ποντικοῦ, μήου τε, δικτάμνου δύο, Τουτέστι ἀνὰ δύο, φοῦ τε τὰς αὐτὰς β΄.",
+   "english": "of saffron twelve, and of cassia twice four; of the root of trefoil five, of polium the same; of opobalsam three, of petroselinon four; of oily juniper berries and of acorus two; of Pontic rha, of meum, of dittany two, that is, two each, and of phu the same, two; and of ammoniac incense likewise;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.18.37"
+   ],
+   "unit_id": "K14.127-128",
+   "bead": 2,
+   "greek": "στάχυος Ἰνδικῆς δραχμὰς, Σμύρνης τε χρηστῆς, καὶ ὀπίου, μηκωνείου, Ὑποκιστίδος τε χυλοῦ, καὶ ὀποβαλσάμου, Ὀποπάνακός τε τοῦ καθαροῦ καὶ προσφάτου, Καὶ καστορίου καὶ λιβάνου πάντων ἴσα, Ἀνὰ ιβ΄.",
+   "english": "of good myrrh, and of opium, of meconium, and of juice of hypocistis, and of opobalsam, and of opopanax, pure and fresh, and of castoreum and of frankincense, of all equal amounts, 12 drachms each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "bdellium"
+   ],
+   "unit_id": "K14.129",
+   "bead": 2,
+   "greek": "Βδέλλης ὄνυχός τε τῆς διαυγοῦς, ὡς δραχμὴν, Μέλιτός τε λίτρας ε΄.",
+   "english": "of bdellium and of onycha, the translucent kind, about a drachm; and of honey 5 litrai and a little more."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "henbane"
+   ],
+   "unit_id": "K14.130",
+   "bead": 3,
+   "greek": "μηκωναρίου τοῦ σπέρματος, Τρεῖς κινναμώμου τοῦ καλοῦ δραχμὰς σταθμῷ. Ῥοὸς δὲ χυλοῦ Παταρικῆς ἢ Συριακῆς Τρὶς κε΄.",
+   "english": "[130] and of henbane seed three times 4; three times 2 dr. of the seed of the poppy (mēkōnarion); three drachms by weight of good cinnamon; of the juice of sumach, Pataran or Syrian, three times 25, and of the other twice twelve."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "sumach"
+   ],
+   "unit_id": "K14.130",
+   "bead": 3,
+   "greek": "μηκωναρίου τοῦ σπέρματος, Τρεῖς κινναμώμου τοῦ καλοῦ δραχμὰς σταθμῷ. Ῥοὸς δὲ χυλοῦ Παταρικῆς ἢ Συριακῆς Τρὶς κε΄.",
+   "english": "[130] and of henbane seed three times 4; three times 2 dr. of the seed of the poppy (mēkōnarion); three drachms by weight of good cinnamon; of the juice of sumach, Pataran or Syrian, three times 25, and of the other twice twelve."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "sumach"
+   ],
+   "unit_id": "K14.130-131",
+   "bead": 0,
+   "greek": "Χυλὸν δ᾿ ὁμοίως κατ᾿ ἰδίαν τὸν τῆς ῥοὸς Διάβρεχε καὶ πρόσβαλλε τοῖς εἰρημένοις, Καὶ πάλιν ἑνώσας λεῖα καὶ σεσησμένα, Τὰ λοιπὰ πάντα προσαποδώσεις μίγματα, Ἑφθοῦ τε μέλιτος Ἀττικοῦ βαλὼν βραχὺ, Πάλιν λέανον ὡς γενέσθ᾿ ἓν φάρμακον Ἐκ τῆς θυΐδος εἰς ὑαλοῦν ἀγγεῖον, [131] Καὶ κασσιτερινὸν μετακόμιζ᾿ ἡνωμένον.",
+   "english": "Likewise steep separately the juice of the sumach and add it to the things already mentioned; and, having again united them, you will then add all the remaining ingredients, ground smooth and sifted. Putting in a little boiled Attic honey, grind it smooth again, so that it becomes a single drug, and, once it is unified, transfer it from the mortar into a glass vessel [131] and into a tin one."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "wine"
+   ],
+   "unit_id": "K14.130-131",
+   "bead": 4,
+   "greek": "Δι᾿ ὕδατος ὀμβρίου δὲ τοῖς πυρουμένοις, Ἀπυρέτοισι δὲ καὶ διὰ κράματος δίδου, Ἤτοι δ᾿ ἀπὸ μύρτων ἢ γλυκέος τοῦ Κρητικοῦ.",
+   "english": "To the feverish give it in rain water; to those without fever give it also in mixed wine, made either from myrtles or from the sweet Cretan."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "resin"
+   ],
+   "unit_id": "K14.139",
+   "bead": 4,
+   "greek": "δοτέον δὲ καὶ καυλοὺς μαλάχης ἡψημένους ἐπιμελῶς φαγεῖν, ἢ γλήχωνος χειροπληθοῦς μετὰ γλυκέος τριβέντος πίνειν, ἢ κυκλαμίνου ῥίζαν τριβεῖσαν μετ᾿ οἴνου· ἢ κεδρίας ὅσον ὀβολοῦ ἑνὸς, ἢ ἡμιώβολον, γλυκεῖ διεὶς πότιζε.",
+   "english": "One should also give stalks of mallow, carefully boiled, to eat; or a handful of pennyroyal ground with sweet wine to drink; or root of cyclamen ground with wine; or dissolve cedar resin, as much as one obol, or half an obol, in sweet wine and give it to drink."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "mushroom"
+   ],
+   "unit_id": "K14.139-140",
+   "bead": 3,
+   "greek": "[Πρὸς μύκητας.] Τοῖς δὲ μύκητας εἰληφόσι δοτέον ῥαφάνους ὠμὰς, ὥστε πλείστας ἐσθίειν· δοτέον καὶ οἶνον ἄκρατον καὶ κονίας κληματίνης ἀφέψημα, καὶ νίτρον λεανθὲν μετ᾿ ὄξους· ἢ τρύγα οἴνου καύσας, καὶ τρίψας μεθ᾿ ὕδατος δίδου πίνειν· ἢ ἀψίνθιον μετ᾿ ὄξους· ἢ πήγανον λεῖον μετ᾿ ὄξους· ποιεῖ δὲ καὶ αὐτὸ καθ᾿ αὑτὸ ἐσθιόμενον πήγανον.",
+   "english": "[Against mushrooms.] To those who have taken mushrooms one must give raw radishes, so that they eat as many as possible; one must also give unmixed wine, and a decoction of lye of vine-wood ash, and nitron ground fine with vinegar; or burn lees of wine, grind them with water and give them to drink; or wormwood with vinegar; or rue ground smooth with vinegar; and rue eaten by itself on its own also does the work."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "rennet"
+   ],
+   "unit_id": "K14.142",
+   "bead": 4,
+   "greek": "[Πρὸς τὰς τοῦ γάλακτος ἐκθρομβώσεις.] Πρὸς δὲ τὰς τοῦ γάλακτος ἐκθρομβώσεις συμφέρει ποτίζειν ὄξος· διδόναι δὲ χρὴ καὶ πητυὰν μεθ᾿ ὕδατος κρηναίου ἢ σιλφίου καὶ θείου τὸ ἴσον λεανθέντα μετ᾿ ὀξυκράτου διδόναι πίνειν.",
+   "english": "[Against the curdlings of milk.] Against the curdlings of milk it is beneficial to give vinegar to drink; one must also give rennet with spring water; or give equal amounts of silphium and sulphur, ground smooth, to drink with oxycrate."
+  },
+  {
+   "check": "body parts",
+   "kind": "missing",
+   "values": [
+    "muscles"
+   ],
+   "unit_id": "K14.143",
+   "bead": 4,
+   "greek": "ὁ δὲ Μῦς Ἀπολλώνιος ὄξει δριμυτάτῳ ἐπότιζε, καὶ μετὰ ἅλμης ἐχρήσατο.",
+   "english": "Apollonius Mys gave them the sharpest vinegar to drink, and also used it with brine."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "lead"
+   ],
+   "unit_id": "K14.144-145",
+   "bead": 3,
+   "greek": "Οὐ μὰ τὸν ἐν Τρίκκῃ πρηὺν θεὸν, οὐ μὰ τὸν ὑψοῦ Ἠέλιον σπείροντα θεοῖς φαεσίμβροτον αἴγλην, Οὐ μὰ θεῶν σκηπτοῦχον, ὑπερμενέα Κρονίωνα. Οὔτε μέ τις δώροισι παρήγαγεν, οὔθ᾿ ὑπ᾿ ἀνάγκης, Οὔτε χάριν φιλίης ἑτέρῳ κακὰ νεῖμαι ὑπέστην.",
+   "english": "So one can find Heliodorus too, at the beginning of his Apolytika addressed to Nicomachus, writing thus: No, by the gentle god in Tricca; no, by Helios on high, who scatters for the gods the radiance that brings light to mortals; no, by the sceptre-bearer of the gods, the most mighty son of Cronus: neither did anyone lead me astray with gifts, nor did I act under compulsion, nor for the sake of friendship did I undertake to deal out evils to another."
+  },
+  {
+   "check": "body parts",
+   "kind": "missing",
+   "values": [
+    "muscles"
+   ],
+   "unit_id": "K14.146",
+   "bead": 6,
+   "greek": "[Προφυλακτικὰ θανασίμων φαρμάκων Ἀπολλωνίου Μυός.] ♃ Πηγάνου φύλλα κ΄. κάρυα βασιλικὰ β΄.",
+   "english": "[Prophylactics against deadly drugs, of Apollonius Mys.] Take: leaves of rue, 20; royal nuts (walnuts), 2."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.17.1"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.147",
+   "bead": 10,
+   "greek": "[Ἀντίδοτος Κωδίου Τούκου, ᾗ καὶ Κρατερὸς ἐχρήσατο.] ♃ Πρασίου, ἱερᾶς βοτάνης, πηγάνου ἀγρίου σπέρματος, σκορδίου, ῥάμνου ῥίζης τοῦ φλοιοῦ, ἑκάστου τὸ ἴσον, μέλιτι ἀναλάμβανε καὶ δίδου, πρὸς μὲν τὰ θηρία δραχ. β΄. μετ᾿ οἴνου, πρὸς δὲ τὰ θανάσιμα μετ᾿ οἰνομέλιτος καὶ ἐλαίου.",
+   "english": "take up in honey and give, against venomous beasts 2 dr. with wine, against deadly [drugs] with oenomel and oil."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.148",
+   "bead": 13,
+   "greek": "κόστου, μήου, ἀσάρου, ἀκόρου, δαύκου Κρητικοῦ σπέρματος, πετροσελίνου, νάρδου Ἰνδικῆς, λίθου νηστωρίτου ἀνὰ δραχ. δ΄.",
+   "english": "costus, meum, asarum, acorus, seed of Cretan daucus, rock-parsley, Indian nard, nestorite stone, 4 dr. each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.63"
+   ],
+   "unit_id": "K14.148",
+   "bead": 13,
+   "greek": "κόστου, μήου, ἀσάρου, ἀκόρου, δαύκου Κρητικοῦ σπέρματος, πετροσελίνου, νάρδου Ἰνδικῆς, λίθου νηστωρίτου ἀνὰ δραχ. δ΄.",
+   "english": "costus, meum, asarum, acorus, seed of Cretan daucus, rock-parsley, Indian nard, nestorite stone, 4 dr. each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.148-149",
+   "bead": 0,
+   "greek": "[Ἐν ἄλλαις γραφαῖς οὕτως ἔχει.] ♃ Ναρδοστάχυος, πεπέρεως λευκοῦ, κόστου, μήου, ἀσάρου, ἀκόρου, ὀποβαλσάμου, [149] δαύκου Κρητικοῦ σπέρματος, πετροσελίνου σπέρματος, ἑκάστου ἀνὰ δραχ. δ΄.",
+   "english": "[In other copies it reads thus.] Take: spikenard, white pepper, costus, meum, asarum, acorus, opobalsam, [149] seed of Cretan daucus, seed of parsley, 4 drachms of each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.63"
+   ],
+   "unit_id": "K14.148-149",
+   "bead": 0,
+   "greek": "[Ἐν ἄλλαις γραφαῖς οὕτως ἔχει.] ♃ Ναρδοστάχυος, πεπέρεως λευκοῦ, κόστου, μήου, ἀσάρου, ἀκόρου, ὀποβαλσάμου, [149] δαύκου Κρητικοῦ σπέρματος, πετροσελίνου σπέρματος, ἑκάστου ἀνὰ δραχ. δ΄.",
+   "english": "[In other copies it reads thus.] Take: spikenard, white pepper, costus, meum, asarum, acorus, opobalsam, [149] seed of Cretan daucus, seed of parsley, 4 drachms of each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.148-149",
+   "bead": 5,
+   "greek": "κόστου, μήου, ἀκόρου, ἀγαρικοῦ, σκορδίου, δαύκου Κρητικοῦ, πετροσελίνου ἀνὰ δραχ. δ΄.",
+   "english": "costus, meum, acorus, agaric, scordium, Cretan daucus, parsley, 4 drachms each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "hypocist"
+   ],
+   "unit_id": "K14.150-151",
+   "bead": 0,
+   "greek": "νάρδου Ἰνδικῆς, σμύρνης Τρωγλοδύτιδος, σχοίνου ἄνθους, κινναμώμου, χαρακίου, [151] κόστου προσφάτου, πεπέρεως μακροῦ, ὑποκυστίδος, πολίου, πεπέρεως περεατικοῦ, σκορδίου, μήου Κρητικοῦ, καρδαμώμου ἀνὰ δραχ. δ΄.",
+   "english": "Indian nard, Troglodytic myrrh, flower of schoenus, cinnamon, charakion, [151] fresh costus, long pepper, hypocist, polium, perea-tic (?) pepper, scordium, Cretan meum, cardamom, of each 4 dr."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "barley"
+   ],
+   "unit_id": "K14.150-151",
+   "bead": 1,
+   "greek": "λιβάνου ἄῤῥενος, χόνδρου ὀποβαλσάμου, δικτάμνου ἀνὰ δραχ. στ΄.",
+   "english": "Male frankincense, grains of opobalsam (?), dittany, of each 6 dr."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.150-151",
+   "bead": 6,
+   "greek": "[Ἡ διὰ τῶν αἱμάτων πρὸς τὰ θανάσιμα τῶν φαρμάκων, καὶ παντὸς ἰοβόλου πληγήν.] ♃ Πεπέρεως μακροῦ καὶ λευκοῦ, κόστου, ἀκόρου, κρόκου, φοῦ, μήου, δικτάμνου Κρητικοῦ, ἀμμωνιακοῦ, ἀγαρικοῦ ἀνὰ δραχ. β΄.",
+   "english": "[The antidote made with bloods, against deadly drugs and the bite of every venomous creature.] ♃ Long and white pepper, costus, acorus, saffron, phu, meum, Cretan dittany, ammoniacum, agaric, of each 2 dr."
+  },
+  {
+   "check": "body parts",
+   "kind": "missing",
+   "values": [
+    "hip"
+   ],
+   "unit_id": "K14.151-152",
+   "bead": 3,
+   "greek": "[Περὶ τῆς διὰ σκίγκου ἀντιδότου, περὶ θηριακῆς, καὶ ἑκατονταμιγμάτου.] Ἀντίδοτος Μιθριδάτου Εὐπάτορος, ἡ διὰ σκίγκου λεγομένη, ποιοῦσα πρὸς τὰ θανάσιμα τῶν φαρμάκων, καὶ πρὸς πᾶσαν φθοροποιὸν ὕλην, καὶ παντὸς ἰοβόλου πληγὴν, καὶ πρὸς τὰς τῶν ἐντὸς διαθέσεις, καὶ πρὸς συλλήψεις συνεργεῖ, κατάγει ἔμμηνα· καὶ τὰ ἐναποθνήσκοντα ἔμβρυα, καὶ τὰ κατεχόμενα δεύτερα λύει, καὶ τοῖς κατὰ περίοδον πυρετοῖς βοηθεῖ, καὶ παρέτοις, τρομώδεσιν, ὀπισθοτονικοῖς, ἰσχιαδικοῖς, ποδαγρικοῖς, καὶ πρὸς πᾶσαν νευρικὴν συμπάθειαν.",
+   "english": "[On the antidote made with skink, on theriac, and on the hundred-ingredient antidote.] Antidote of Mithridates Eupator, the so-called antidote made with skink. It is effective against the deadly drugs, against every destructive matter, against the bite of every venomous creature, and for the affections of the internal parts. It also assists conception and draws down the menses."
+  },
+  {
+   "check": "body parts",
+   "kind": "missing",
+   "values": [
+    "nerves"
+   ],
+   "unit_id": "K14.151-152",
+   "bead": 3,
+   "greek": "[Περὶ τῆς διὰ σκίγκου ἀντιδότου, περὶ θηριακῆς, καὶ ἑκατονταμιγμάτου.] Ἀντίδοτος Μιθριδάτου Εὐπάτορος, ἡ διὰ σκίγκου λεγομένη, ποιοῦσα πρὸς τὰ θανάσιμα τῶν φαρμάκων, καὶ πρὸς πᾶσαν φθοροποιὸν ὕλην, καὶ παντὸς ἰοβόλου πληγὴν, καὶ πρὸς τὰς τῶν ἐντὸς διαθέσεις, καὶ πρὸς συλλήψεις συνεργεῖ, κατάγει ἔμμηνα· καὶ τὰ ἐναποθνήσκοντα ἔμβρυα, καὶ τὰ κατεχόμενα δεύτερα λύει, καὶ τοῖς κατὰ περίοδον πυρετοῖς βοηθεῖ, καὶ παρέτοις, τρομώδεσιν, ὀπισθοτονικοῖς, ἰσχιαδικοῖς, ποδαγρικοῖς, καὶ πρὸς πᾶσαν νευρικὴν συμπάθειαν.",
+   "english": "[On the antidote made with skink, on theriac, and on the hundred-ingredient antidote.] Antidote of Mithridates Eupator, the so-called antidote made with skink. It is effective against the deadly drugs, against every destructive matter, against the bite of every venomous creature, and for the affections of the internal parts. It also assists conception and draws down the menses."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.151-152",
+   "bead": 5,
+   "greek": "♃ Σκίγκου, σαγαπηνοῦ, ἀκόρου, φοῦ, ὑπερικοῦ, ἀκακίας, ἴρεως, μήου, κόμμεως ἀνὰ δραχ. β΄.",
+   "english": "It helps periodic fevers, and the paralysed, the tremulous, those with opisthotonus, sufferers from sciatica, the gouty, and it is good for every sympathetic affection of the nerves. The preparation is as follows. ♃ Of skink, sagapenum, acorus, phu, hypericum, acacia, iris, meum, gum, 2 dr. each;"
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "head"
+   ],
+   "unit_id": "K14.151-152",
+   "bead": 7,
+   "greek": "μηκωναρίου σπέρματος δραχ. ε΄.",
+   "english": "of poppy-head seed 5 dr. and two obols;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "hypocistis"
+   ],
+   "unit_id": "K14.152-153",
+   "bead": 1,
+   "greek": "καὶ διώβολον, ὑποκυστίδος χυλοῦ, ὀποπάνακος, σμύρνης, λιβάνου ἄῤῥενος, καστορίου, πεπέρεως μακροῦ, κύφεως, μαλαβάθρου φύλλων ἀνὰ δραχ. στ΄.",
+   "english": "of the juice of hypocistis, opopanax, myrrh, male frankincense, castoreum, long pepper, kyphi, leaves of malabathrum 6 drachms each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.153-154",
+   "bead": 4,
+   "greek": "τριφύλλου σπέρματος δ΄.",
+   "english": "of seed of trefoil 4,"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.63"
+   ],
+   "unit_id": "K14.154-155",
+   "bead": 12,
+   "greek": "ἀσάρου δραχ. δ΄.",
+   "english": "of asarum 4 drachms,"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.155-156",
+   "bead": 8,
+   "greek": "ἀκόρου δραχ. στ΄. ὀβολοὺς γ΄.",
+   "english": "of acorus 6 dr. 3 obols;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.21.7"
+   ],
+   "unit_id": "K14.155-156",
+   "bead": 37,
+   "greek": "ὀποπάνακος ἴσον, ὀρμίνου σπέρματος η΄.",
+   "english": "of opopanax the same; of seed of horminum 8;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.5.7"
+   ],
+   "unit_id": "K14.157",
+   "bead": 3,
+   "greek": "ἑλενίου ῥίζης δραχ. ε΄. ὀβολοὺς γ΄.",
+   "english": "of the root of helenium, 5 drachms 3 obols;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.23.2"
+   ],
+   "unit_id": "K14.157",
+   "bead": 19,
+   "greek": "ψυλλίου σπέρματος δ΄.",
+   "english": "of the seed of fleawort, 4;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.157",
+   "bead": 25,
+   "greek": "τριφύλλου καρποῦ δραχ. ι΄.",
+   "english": "of the fruit of trefoil, 10 drachms;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "hypocistis"
+   ],
+   "unit_id": "K14.157",
+   "bead": 27,
+   "greek": "τευκρίου φύλλων, ὅ τινές φασιν εἶναι χαμαίδρυν, δραχμὴν μίαν, ὑποκυστίδος χυλοῦ δραχμὰς β΄.",
+   "english": "of the leaves of teucrium, which some say is chamaedrys, one drachm; of the juice of hypocistis, 2½ drachms;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "sumach"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.158",
+   "bead": 1,
+   "greek": "ῥοὸς τοῦ ἐπὶ τὰ ὄψα δραχ. ε΄.",
+   "english": "culinary sumach (the kind used on relishes), 5 dr. 3 obols; root of cotyledon,"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.158",
+   "bead": 13,
+   "greek": "ἀκόρου, ἀσάρου ἀνὰ ἴσον, σχοίνου δραχ. η΄.",
+   "english": "acorus, asarum, of each the same; schoenus, 8 dr., but some do not put it in."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.63"
+   ],
+   "unit_id": "K14.158",
+   "bead": 13,
+   "greek": "ἀκόρου, ἀσάρου ἀνὰ ἴσον, σχοίνου δραχ. η΄.",
+   "english": "acorus, asarum, of each the same; schoenus, 8 dr., but some do not put it in."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.158",
+   "bead": 22,
+   "greek": "ἀκόρου δραχ. γ΄.",
+   "english": "acorus, 3 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "pomegranate"
+   ],
+   "unit_id": "K14.159-160",
+   "bead": 2,
+   "greek": "[Ἀντίδοτος Ἀντιπάτρου θηριακὴ, καὶ πρὸς ἀσπιδοδήκτους, προδιδομένη καὶ ἐπιδιδομένη, ᾗ χρῶμαι.] ♃ Γεντιανῆς δραχ. δ΄.",
+   "english": "and for [160] those with a bad stomach with 2 cyathi of pomegranate wine and an equal amount of water. [Antidote of Antipater, theriac, also for those bitten by asps, given beforehand and given afterwards, which I use.] ℞ Gentian 4 dr.;"
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "stomach"
+   ],
+   "unit_id": "K14.159-160",
+   "bead": 2,
+   "greek": "[Ἀντίδοτος Ἀντιπάτρου θηριακὴ, καὶ πρὸς ἀσπιδοδήκτους, προδιδομένη καὶ ἐπιδιδομένη, ᾗ χρῶμαι.] ♃ Γεντιανῆς δραχ. δ΄.",
+   "english": "and for [160] those with a bad stomach with 2 cyathi of pomegranate wine and an equal amount of water. [Antidote of Antipater, theriac, also for those bitten by asps, given beforehand and given afterwards, which I use.] ℞ Gentian 4 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "wine"
+   ],
+   "unit_id": "K14.159-160",
+   "bead": 2,
+   "greek": "[Ἀντίδοτος Ἀντιπάτρου θηριακὴ, καὶ πρὸς ἀσπιδοδήκτους, προδιδομένη καὶ ἐπιδιδομένη, ᾗ χρῶμαι.] ♃ Γεντιανῆς δραχ. δ΄.",
+   "english": "and for [160] those with a bad stomach with 2 cyathi of pomegranate wine and an equal amount of water. [Antidote of Antipater, theriac, also for those bitten by asps, given beforehand and given afterwards, which I use.] ℞ Gentian 4 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.159-160",
+   "bead": 3,
+   "greek": "τριφύλλου ῥίζης δραχ. δ΄. καὶ τοῦ καρποῦ δραχ. β΄.",
+   "english": "root of trefoil 4 dr., and of its fruit 2 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "grapes"
+   ],
+   "unit_id": "K14.159-160",
+   "bead": 10,
+   "greek": "σταφίδος ἀγρίας ἴσον, ἀκόρου δραχ. γ΄.",
+   "english": "stavesacre the same; acorus 3 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.159-160",
+   "bead": 10,
+   "greek": "σταφίδος ἀγρίας ἴσον, ἀκόρου δραχ. γ΄.",
+   "english": "stavesacre the same; acorus 3 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "rennet"
+   ],
+   "unit_id": "K14.161",
+   "bead": 2,
+   "greek": "πιτυᾶς νεβροῦ δραχ. γ΄. μέλι Ἀττικόν.",
+   "english": "of fawn's rennet 3 dr., Attic honey."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.161",
+   "bead": 5,
+   "greek": "τριφύλλου σπέρματος, ὀποπάνακος ἀνὰ δραχ. η΄.",
+   "english": "of trefoil seed and of opopanax, of each 8 dr.,"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.161",
+   "bead": 10,
+   "greek": "σμύρνης, κασσίας, καστορίου, σεσέλεως, ἠρυγγίου ῥίζης, ἑρπύλλου, ὀποῦ Κυρηναϊκοῦ, ἀνὰ δραχ. στ΄.",
+   "english": "of myrrh, of cassia, of castoreum, of seseli, of eryngium root, of creeping thyme, of Cyrenaic juice, of each 6 dr.,"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.161",
+   "bead": 16,
+   "greek": "[Θηριακὴ ἄλλη Αἰλίου Γάλλου σφόδρα ἐνεργής.] ♃ Τριφύλλου σπέρματος δραχ. ιβ΄.",
+   "english": "[Another theriac of Aelius Gallus, very efficacious.] ℞ Of trefoil seed 12 dr.,"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.162-163",
+   "bead": 2,
+   "greek": "[Θηριακὴ Ζήνωνος Λαοδικέως, ὡς Μηνουκιανὸς λαβὼν ἔδωκεν.] ♃ Καρδαμώμου κεκαθαρμένου καὶ ἀφῃρημένου τῶν λοβῶν, ἑρπύλλου, σελίνου σπέρματος, βρυωνίας ῥίζης, τριφύλλου σπέρματος, ἀνίσου, πετροσελίνου, μαράθρου ῥίζης καὶ τοῦ σπέρματος, ἄμμεως, ἀριστολοχίας λεπτῆς, ὀροβίνου ἀλεύρου, ὀποπάνακος, ἴσον ἑκάστου· κόψας ἰδίᾳ μίσγε, ἀναλάμβανε οἴνῳ αὐστηρῷ, καὶ ποίει τροχίσκους τριωβολιαίους.",
+   "english": "[Theriac of Zeno of Laodicea, as Menucianus received it and gave it.] ℞ Cardamom, cleaned and with its pods removed, creeping thyme, celery seed, bryony root, trefoil seed, anise, rock parsley, fennel root and its seed, ammi, slender aristolochia, bitter-vetch meal, opopanax, an equal amount of each. Pound each separately, then mix, take up in astringent wine, and make pastilles of three obols each."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.162-163",
+   "bead": 2,
+   "greek": "[Θηριακὴ Ζήνωνος Λαοδικέως, ὡς Μηνουκιανὸς λαβὼν ἔδωκεν.] ♃ Καρδαμώμου κεκαθαρμένου καὶ ἀφῃρημένου τῶν λοβῶν, ἑρπύλλου, σελίνου σπέρματος, βρυωνίας ῥίζης, τριφύλλου σπέρματος, ἀνίσου, πετροσελίνου, μαράθρου ῥίζης καὶ τοῦ σπέρματος, ἄμμεως, ἀριστολοχίας λεπτῆς, ὀροβίνου ἀλεύρου, ὀποπάνακος, ἴσον ἑκάστου· κόψας ἰδίᾳ μίσγε, ἀναλάμβανε οἴνῳ αὐστηρῷ, καὶ ποίει τροχίσκους τριωβολιαίους.",
+   "english": "[Theriac of Zeno of Laodicea, as Menucianus received it and gave it.] ℞ Cardamom, cleaned and with its pods removed, creeping thyme, celery seed, bryony root, trefoil seed, anise, rock parsley, fennel root and its seed, ammi, slender aristolochia, bitter-vetch meal, opopanax, an equal amount of each. Pound each separately, then mix, take up in astringent wine, and make pastilles of three obols each."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "swallow"
+   ],
+   "unit_id": "K14.162-163",
+   "bead": 5,
+   "greek": "ὁτὲ δὲ πλεονάκις, καὶ μάλιστα τοὺς συνεχῶς ἀπεμοῦντας, ποτὲ καὶ διὰ μυκτήρων ἔγχει, ἐὰν μὴ δύνηται καταπίνειν, ἤδη καταφερομένοις, καὶ ἄλλως δυσχερεῖ συμπτώματι περιπεπτωκόσι.",
+   "english": "Sometimes give it more often, especially to those who vomit continually. Sometimes also pour it in through the nostrils, if the patient cannot swallow, in those already sinking into stupor and in those who have otherwise fallen into some troublesome symptom."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.166",
+   "bead": 31,
+   "greek": "ἀκόρου δραχ. η΄.",
+   "english": "of acorus 8 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.32"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.168-169",
+   "bead": 2,
+   "greek": "♃ Μιθρέου καρκίνων ποταμίων ἐπὶ κλημάτων λευκῆς ἀμπέλου κεκαυμένων καὶ τετριμμένων μύστρα ι΄.",
+   "english": "℞ Of Mithreus: of river crabs burnt on twigs of the white vine and ground, 10 mystra;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.170-171",
+   "bead": 8,
+   "greek": "ἔστι δὲ καὶ θηριακὴ ἀγαθή.] ♃ Πετροσελίνου σπέρματος, ἄμμεως, ἀνίσου, ἑρπύλλου, βρυωνίας ῥίζης, μαράθρου σπέρματος, ὀροβίνου ἀλεύρου, ἀριστολοχίας μακρᾶς, τριφύλλου σπέρματος, ὀποπάνακος, καρδαμώμου τῶν λοβῶν χωρὶς τῆς ἐντεριώνης, ἀνὰ δραχ. δ΄.",
+   "english": "℞ Seed of parsley, ammi, anise, creeping thyme, root of bryony, seed of fennel, bitter-vetch meal, long aristolochia, seed of trefoil, opopanax, cardamom, the pods without the pith, 4 dr. each."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.170-171",
+   "bead": 8,
+   "greek": "ἔστι δὲ καὶ θηριακὴ ἀγαθή.] ♃ Πετροσελίνου σπέρματος, ἄμμεως, ἀνίσου, ἑρπύλλου, βρυωνίας ῥίζης, μαράθρου σπέρματος, ὀροβίνου ἀλεύρου, ἀριστολοχίας μακρᾶς, τριφύλλου σπέρματος, ὀποπάνακος, καρδαμώμου τῶν λοβῶν χωρὶς τῆς ἐντεριώνης, ἀνὰ δραχ. δ΄.",
+   "english": "℞ Seed of parsley, ammi, anise, creeping thyme, root of bryony, seed of fennel, bitter-vetch meal, long aristolochia, seed of trefoil, opopanax, cardamom, the pods without the pith, 4 dr. each."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.172",
+   "bead": 0,
+   "greek": "[172] ἔστι καὶ θηριακή.] ♃ Τριφύλλου σπέρματος, μαράθρου ῥίζης, ἀνὰ δραχ. στ΄.",
+   "english": "[172] It is also a theriac.] ℞ Of seed of trefoil, of root of fennel, 6 drachms each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.172",
+   "bead": 2,
+   "greek": "σκίγκου, ἑρπύλλου κλάδων, ἀνὰ δραχ. δ΄.",
+   "english": "of skink, of sprigs of creeping thyme, 4 drachms each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "gum"
+   ],
+   "unit_id": "K14.172-173",
+   "bead": 9,
+   "greek": "τρῖβε ἀμμωνιακὸν μεθ᾿ ὕδατος, ὥστε γλοιοῦ σχεῖν τὸ πάθος· τὸ δ᾿ ὑπολειπόμενον τοῦ ὕδατος ἕψε μετὰ νίτρου καὶ τῆς τρυγός.",
+   "english": "Grind the ammoniacum with water so that it takes on the consistency of a sticky gum. Boil the remainder of the water with the nitron and the lees."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "rennet"
+   ],
+   "unit_id": "K14.174-175",
+   "bead": 3,
+   "greek": "πιτυᾶς βάλλε λαγωοῦ δραχ. δ΄.",
+   "english": "Add rennet of a hare, 4 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "swallow"
+   ],
+   "unit_id": "K14.175-176",
+   "bead": 0,
+   "greek": "ἀνάπλαττε τροχίσκους κυάμου [176] Αἰγυπτίου τὸ μέγεθος, καὶ δίδου καταπίνειν β΄. καὶ οἴνου ἀκράτου κυάθους β΄.",
+   "english": "Form pastilles the size of an Egyptian [176] bean, and give two to swallow, together with two cyathi of unmixed wine."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.175-176",
+   "bead": 5,
+   "greek": "καστορίου, σιλφίου, τριφύλλου, ἀνὰ δραχ. α΄.",
+   "english": "castoreum, silphium, trefoil, 1 drachm each."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "grapes"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.176-177",
+   "bead": 8,
+   "greek": "καστορίου, ὀπίου, κρόκου, σμύρνης, ἴρεως Ἰλλυρικῆς, σταφίδος ἀγρίας, χαμαίδρυος, βρυωνίας ῥίζης, πυρέθρου, ἑκάστου τὸ ἴσον, οἴνῳ ἀνάπλαττε, καὶ δίδου δραχ. α΄. μετ᾿ οἴνου ἀκράτου κυάθους γ΄.",
+   "english": "Form into pastilles with wine, and give 1 dr. with 3 cyathi of unmixed wine."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.177-178",
+   "bead": 0,
+   "greek": "ἀριστολοχίας στρογγύλης, πευκεδάνου, σμύρνης, κενταυρίου, ἑρπύλλου, [178] χαμαίδρυος, χαμαιπίτυος, σκορπιακῆς βοτάνης, ἀναγαλλίδος, ἀσφάλτου ἀνὰ δραχ. β΄.",
+   "english": "of round aristolochia, peucedanum, myrrh, centaury, creeping thyme, [178] germander, ground pine, scorpion herb, anagallis, and asphalt, 2 dr. each."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.178-179",
+   "bead": 0,
+   "greek": "ἀσφάλτου, ἑρπύλλου, [179] σκορδίου, ῥοῦ, τριφύλλου, κενταυρίου, χαμαίδρυος, πεπέρεως λευκοῦ, ἀβροτόνου, κέστρου, πολίου, πιτυῶν ἐριφείων, ἀναγαλλίδος ἀνὰ δραχ. β΄.",
+   "english": "of asphalt, of creeping thyme, [179] of skordion, of sumach, of trefoil, of centaury, of germander, of white pepper, of southernwood, of kestron, of polion, of kids' rennet, of anagallis, 2 drachms each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "rennet"
+   ],
+   "unit_id": "K14.178-179",
+   "bead": 0,
+   "greek": "ἀσφάλτου, ἑρπύλλου, [179] σκορδίου, ῥοῦ, τριφύλλου, κενταυρίου, χαμαίδρυος, πεπέρεως λευκοῦ, ἀβροτόνου, κέστρου, πολίου, πιτυῶν ἐριφείων, ἀναγαλλίδος ἀνὰ δραχ. β΄.",
+   "english": "of asphalt, of creeping thyme, [179] of skordion, of sumach, of trefoil, of centaury, of germander, of white pepper, of southernwood, of kestron, of polion, of kids' rennet, of anagallis, 2 drachms each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "sumach"
+   ],
+   "unit_id": "K14.178-179",
+   "bead": 0,
+   "greek": "ἀσφάλτου, ἑρπύλλου, [179] σκορδίου, ῥοῦ, τριφύλλου, κενταυρίου, χαμαίδρυος, πεπέρεως λευκοῦ, ἀβροτόνου, κέστρου, πολίου, πιτυῶν ἐριφείων, ἀναγαλλίδος ἀνὰ δραχ. β΄.",
+   "english": "of asphalt, of creeping thyme, [179] of skordion, of sumach, of trefoil, of centaury, of germander, of white pepper, of southernwood, of kestron, of polion, of kids' rennet, of anagallis, 2 drachms each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.178-179",
+   "bead": 0,
+   "greek": "ἀσφάλτου, ἑρπύλλου, [179] σκορδίου, ῥοῦ, τριφύλλου, κενταυρίου, χαμαίδρυος, πεπέρεως λευκοῦ, ἀβροτόνου, κέστρου, πολίου, πιτυῶν ἐριφείων, ἀναγαλλίδος ἀνὰ δραχ. β΄.",
+   "english": "of asphalt, of creeping thyme, [179] of skordion, of sumach, of trefoil, of centaury, of germander, of white pepper, of southernwood, of kestron, of polion, of kids' rennet, of anagallis, 2 drachms each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:7.10.55"
+   ],
+   "unit_id": "K14.178-179",
+   "bead": 4,
+   "greek": "[Ἐπίθεμα σκορπιοπλήκτων.] ♃ Δάφνης φύλλα ἑψήσας μετ᾿ οἴνου, καὶ τρίψας ἐπιτίθει, ἢ κρίνων τὰς ῥίζας τρίψας μετ᾿ ὄξους, ἐπιτίθει.",
+   "english": "[An epithem for those stung by scorpions.] ℞ Boil bay leaves with wine, grind them and apply; or grind the roots of lilies with vinegar and apply."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "grapes"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.180",
+   "bead": 0,
+   "greek": "[180] σταφίδος ἀγρίας, πυρέθρου, θείου ἀπύρου, ἀπύρου, ἀνὰ δραχ. α΄.",
+   "english": "[180] of stavesacre, pellitory, unfired sulphur, unfired [sic], 1 dr. each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "grapes"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.180",
+   "bead": 8,
+   "greek": "[Ἀνδρέου, πρὸς φαλαγγιοδήκτους.] ♃ Ἀσταφίδος ἀγρίας, πυρέθρου, σμύρνης, ὀπίου, βρυωνίας, χαλβάνης ἴσον ἑκάστου, ἀνάπλασσε μετ᾿ οἴνου εὐώδους, καὶ διδοὺς δραχ. α΄. μετὰ γλυκέος κοτύλης μιᾶς.",
+   "english": "mould with fragrant wine, and give 1 dr. with one cotyle of sweet wine."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "grapes"
+   ],
+   "unit_id": "K14.181",
+   "bead": 0,
+   "greek": "[181] [Ἄλλο, σφόδρα γενναῖον.] ♃ Κάγχρυος, πηγάνου ἀγρίου καρποῦ, πεπέρεως λευκοῦ, ἀσταφίδος ἀγρίας, σμύρνης, ἑκάστου δραχ. α΄.",
+   "english": "[181] [Another, very excellent.] ℞ Cachrys, seed of wild rue, white pepper, stavesacre, myrrh, of each 1 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "grapes"
+   ],
+   "unit_id": "K14.181-182",
+   "bead": 1,
+   "greek": "[Ἄλλη Ἡρακλείδου Ταραντίνου πρὸς φαλάγγια, καὶ παντὸς ἑρπετοῦ πληγὰς, τὸ δ᾿ αὐτὸ πινόμενον βοηθεῖ.] ♃ Κάγχρυος, πηγάνου ἀγρίου σπέρματος, πεπέρεως λευκοῦ, σμύρνης, κόκκου κνιδίου, κόστου, πυρέθρου, ἀσταφίδος ἀγρίας, ἑκάστου τὸ ἴσον, κυπέρου διπλοῦν, ὄξει διαλύσας καὶ μέλιτι ἀναλαβὼν, ἐπιτίθει.",
+   "english": "[Another, of Heraclides of Tarentum, for phalangia and the bites of every creeping creature; the same also helps when drunk.] Take: cachrys, seed of wild rue, white pepper, myrrh, Cnidian berry, costus, pellitory, stavesacre, an equal amount of each; of cyperus double; dissolve in vinegar, take up with honey, and apply."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "grapes"
+   ],
+   "unit_id": "K14.181-182",
+   "bead": 2,
+   "greek": "[Ἄλλη πρὸς φαλάγγια, καὶ παντὸς ἰοβόλου ἑρπετοῦ πληγήν.] ♃ Ἀσταφίδος ἀγρίας, πυρέθρου, σμύρνης, ὀποῦ Λιβυκοῦ, ἀνὰ δραχ. δ΄.",
+   "english": "[Another, for phalangia and the bite of every venomous creeping creature.] Take: stavesacre, pellitory, myrrh, Libyan juice, 4 drachmas of each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "grapes"
+   ],
+   "unit_id": "K14.183",
+   "bead": 0,
+   "greek": "[183] [Ἄλλη.] ♃ Πηγάνου ἀγρίου σπέρματος, ἀγρίας ἀσταφίδος, εὐζώμου σπέρματος, κάγ χρυος, ἄγνου καρποῦ, κυπαρίσσου τῶν σφαιρίων, ἀνὰ ὀξύβαφον.",
+   "english": "[183] [Another.] ♃ Of the seed of wild rue, of wild stavesacre, of the seed of rocket, of kachrys, of the fruit of agnus, of the little balls of cypress, an oxybaphon each."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.183",
+   "bead": 8,
+   "greek": "καὶ ♃ Τριφύλλου καρποῦ ὅσον τριώβολον ἐν οἴνῳ κυάθου ἥμισυ.",
+   "english": "♃ of the fruit of trefoil, about a triobol, in half a kyathos of wine."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "rennet"
+   ],
+   "unit_id": "K14.183",
+   "bead": 10,
+   "greek": "καὶ πιτυᾶς νεβρείας δραχ. α΄. ἐν οἴνῳ.",
+   "english": "And of fawn's rennet, 1 drachm in wine."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "rennet"
+   ],
+   "unit_id": "K14.184",
+   "bead": 2,
+   "greek": "πιτυᾶς νεβροῦ, εἰ δὲ μὴ, λαγωοῦ δραχ. γ΄.",
+   "english": "of rennet of a fawn, or, failing that, of a hare, 3 drachms;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.184",
+   "bead": 7,
+   "greek": "[Ἡ τοῦ ἀγροίκου ἐχιοδήκτου.] ♃ Τριφύλλου, στάχυος, ὀρόβου ἠλεσμένου, πηγάνου ἀγρίου σπέρματος, ἀριστολοχίας στρογγύλης, ἀνὰ δραχ. η΄.",
+   "english": "[The countryman's remedy for one bitten by a viper.] ℞ Of trefoil, of stachys, of ground bitter vetch, of seed of wild rue, of round aristolochia, 8 drachms each."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.185",
+   "bead": 1,
+   "greek": "Μήου ἀπὸ ῥίζης ὁλκὴν διδραχμίαν ὀρύξας, Σὺν τῷ δ᾿ ἑρπύλλου κλῶνας ἰσοῤῥεπέας. Σὺν δ᾿ ὀπὸν ἐκ πάνακος στήσας ἴσον ἠδὲ τριφύλλου Καρπὸν, ὅσον δραχμῆς σταθμὸν ἄγοντα δίδου, Ἀνίσου, μαράθρου τε καὶ ἄμμιος, ἠδὲ σελίνου Ἐξ ἑνὸς, ἓν πληρῶν σπέρματος ὀξύβαφον.",
+   "english": "'Having dug up of meum, from the root, a weight of two drachms, together with it sprigs of creeping thyme of equal weight; and together with these, weighing out an equal amount of juice from panax, and of trefoil the fruit, give as much as brings the weight of a drachm; of anise, of fennel and of ammi, and of celery, one of each, filling one oxybaphon of seed."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.185",
+   "bead": 1,
+   "greek": "Μήου ἀπὸ ῥίζης ὁλκὴν διδραχμίαν ὀρύξας, Σὺν τῷ δ᾿ ἑρπύλλου κλῶνας ἰσοῤῥεπέας. Σὺν δ᾿ ὀπὸν ἐκ πάνακος στήσας ἴσον ἠδὲ τριφύλλου Καρπὸν, ὅσον δραχμῆς σταθμὸν ἄγοντα δίδου, Ἀνίσου, μαράθρου τε καὶ ἄμμιος, ἠδὲ σελίνου Ἐξ ἑνὸς, ἓν πληρῶν σπέρματος ὀξύβαφον.",
+   "english": "'Having dug up of meum, from the root, a weight of two drachms, together with it sprigs of creeping thyme of equal weight; and together with these, weighing out an equal amount of juice from panax, and of trefoil the fruit, give as much as brings the weight of a drachm; of anise, of fennel and of ammi, and of celery, one of each, filling one oxybaphon of seed."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.186",
+   "bead": 2,
+   "greek": "♃ Μήου ῥίζης, ἑρπύλλου, ὀποπάνακος, ἀνὰ δραχ. β΄.",
+   "english": "Take: of root of meum, of creeping thyme, of opopanax, 2 dr. each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.186",
+   "bead": 3,
+   "greek": "τριφύλλου σπέρματος δραχ. α΄.",
+   "english": "of trefoil seed 1 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.186-187",
+   "bead": 0,
+   "greek": "πηγάνου ἀγρίου σπέρματος, κυμίνου Αἰθιοπικοῦ, τριφύλλου σπέρματος, [187] ἀνὰ ὀξύβαφον, πάντα κόψας καὶ σήσας, ἀναλάμβανε ὄξει, ἐναποβεβρεγμένου κόμμεως, ὥστ᾿ ἔχειν τι κολλῶδες, καὶ ἀνάπλασσε τροχίσκους, καὶ ξήραινε ἐν σκιᾷ.",
+   "english": "of seed of wild rue, of Ethiopian cumin, of seed of trefoil, [187] an oxybaphon of each. Having pounded and sifted everything, take it up with vinegar in which gum has been steeped, so that it has something glutinous, and form pastilles, and dry them in the shade."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.186-187",
+   "bead": 8,
+   "greek": "[Δωροθέου φάρμακον ἐπιτετευγμένον πρὸς παντὸς ἑρπετοῦ πληγήν.] ♃ Ῥίζης φλόμου θήλεως τοῦ φλοιοῦ, τριφύλλου καρποῦ, ἀνὰ δραχ. α΄.",
+   "english": "[A successful remedy of Dorotheus for the bite of any reptile.] ♃ Of the bark of the root of female mullein, of the fruit of trefoil, 1 dr. each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "rennet"
+   ],
+   "unit_id": "K14.186-187",
+   "bead": 9,
+   "greek": "ὀποπάνακος, ἑρπύλλου, μήου, νεβροῦ πιτυᾶς, ἀνὰ δραχ. β΄.",
+   "english": "of opopanax, of creeping thyme, of meum, of fawn's rennet, 2 dr. each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.186-187",
+   "bead": 9,
+   "greek": "ὀποπάνακος, ἑρπύλλου, μήου, νεβροῦ πιτυᾶς, ἀνὰ δραχ. β΄.",
+   "english": "of opopanax, of creeping thyme, of meum, of fawn's rennet, 2 dr. each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "rennet"
+   ],
+   "unit_id": "K14.187-188",
+   "bead": 1,
+   "greek": "τὰ ξηρὰ κόψας καὶ σήσας ἀναλάμβανε οἴνῳ Ἀριουσίῳ· ἐν τούτῳ διαλυθείσης τῆς πιτυᾶς καὶ τοῦ ὀποπάνακος, ἀνάπλαττε τροχίσκους, καὶ δίδου πρὸς δύναμιν· τοῖς μὲν ἤδη συντόνως κατεχομένοις δραχ. α΄. καὶ οἴνου κοτύλην α΄.",
+   "english": "when the rennet and the opopanax have been dissolved in this, form pastilles, and give according to the strength: to those already severely gripped, 1 drachma with 1 cotyle of wine;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.188-189",
+   "bead": 11,
+   "greek": "τριφύλλου καρποῦ, ἴρεως Καρχηδονίας, ὀποπάνακος, ἀριστολοχίας μακρᾶς, ὀποῦ μήκωνος, ζιγγιβέρεως, ἑκάστου δραχ. η΄.",
+   "english": "fruit of trefoil, Carthaginian iris, opopanax, long aristolochia, poppy juice, ginger, 8 drachms of each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.188-189",
+   "bead": 12,
+   "greek": "κυμίνου Αἰθιοπικοῦ, σμύρνης, ἠρυγγίου, ὀποῦ Κυρηναϊκοῦ, κρόκου, ἑρπύλλου, κόστου, σαγαπηνοῦ, ἑκάστου δραχ. στ΄.",
+   "english": "Ethiopian cumin, myrrh, eryngium, Cyrenaic juice, saffron, creeping thyme, costus, sagapenum, 6 drachms of each."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.191",
+   "bead": 2,
+   "greek": "Τῆς Ἰλλυρικῆς. τὸ δ᾿ ἀπὸ ζιγγιβέρεως Ὀποπάνακός τε καὶ ὀπίου, μηκωνίου, Λιβανωτίδος ῥίζης τε, καὶ τοῦ Κρητικοῦ Παντὸς τριφύλλου σπέρματος δὶς δ΄.",
+   "english": "Of long aristolochia, and of the seed of wild rue, equal amounts, twelve each; sixteen of the root of the whitest bryony.'"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.192",
+   "bead": 0,
+   "greek": "[192] Ἑρπυλλαρίου δὲ τῆς πόας καὶ σμυρνίου, Καστορίοιό τε Ποντικοῦ πάντων ἴσα.",
+   "english": "[192] Of the herb of wild thyme (herpyllarion) and of smyrnium, and of Pontic castoreum, equal amounts of all."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "rennet"
+   ],
+   "unit_id": "K14.193-194",
+   "bead": 3,
+   "greek": "Ἔχε δὲ διὰ παντὸς πιτυὰν ἀποκειμένην Νεβρῶν ἐλάφου, καὶ μὲν ἂν τὴν πρόσφατον.",
+   "english": "Always keep rennet laid up from the fawns of the deer, and indeed by preference the fresh one; for it is kinder to the stomach than the old."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "rennet"
+   ],
+   "unit_id": "K14.193-194",
+   "bead": 5,
+   "greek": "Ἂν ἐπιτρέπωσιν οἱ δεδηγμένοι τόποι, Εἰς τὰ βαλανεῖά τ᾿ εἰσιέναι χρόνους τινὰς Μένοντας ἐν τούτοισι, καὶ μετ᾿ οὐ πολὺ Πάλιν ὡς προεῖπον, λαμβάνειν τὴν πιτυάν.",
+   "english": "Order them to stay awake and to walk about; if the bitten places permit, to go into the baths, remaining in them for some periods of time, and not long after, as I said before, to take the rennet again."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.32"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.195-196",
+   "bead": 0,
+   "greek": "Σκεύαζε δ᾿ αὐτὴν, καρκίνους τοὺς ποταμίους Ἐπὶ κληματίδων κατάκαιε λευκῆς ἀμπέλου, Τήρει τε λειῶν ἐπιμελῶς ἐν πυξίδι, [196] Καὶ γεντιανῆς τὴν ῥίζαν εὖ σεσησμένην Ἐν πυξίδι δ᾿ ἑτέρᾳ τῆς δὲ χρείας γενομένης Κατάπασον οἴνου τρισὶ κυάθοις ἡδέος, Μύστρα δὲ β΄.",
+   "english": "Prepare it thus: burn river crabs on twigs of the white vine, and keep them, carefully ground, in a box; [196] and the root of gentian, well sifted, in another box."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:7.10.31"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.195-196",
+   "bead": 0,
+   "greek": "Σκεύαζε δ᾿ αὐτὴν, καρκίνους τοὺς ποταμίους Ἐπὶ κληματίδων κατάκαιε λευκῆς ἀμπέλου, Τήρει τε λειῶν ἐπιμελῶς ἐν πυξίδι, [196] Καὶ γεντιανῆς τὴν ῥίζαν εὖ σεσησμένην Ἐν πυξίδι δ᾿ ἑτέρᾳ τῆς δὲ χρείας γενομένης Κατάπασον οἴνου τρισὶ κυάθοις ἡδέος, Μύστρα δὲ β΄.",
+   "english": "Prepare it thus: burn river crabs on twigs of the white vine, and keep them, carefully ground, in a box; [196] and the root of gentian, well sifted, in another box."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.5.7"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.197-198",
+   "bead": 2,
+   "greek": "τοῖς τρισὶν τούτοις δραχμὰς Τῆς Ἀττικῆς τε προπόλεως δὶς εἴκοσι, Ἀριστολοχίας, συμφύτου τ᾿ ἀνὰ τέσσαρας, Δὶς δύο πρασίου, καὶ ἑλενίου τὰς ἴσας, Χαμαιλέοντος τέσσαρας, τρεῖς σμυρνίου.",
+   "english": "Of the black earth, that is, ampelitis, twice 25 drachms; and of good litharge the same weight, and the same weight of bitumen, and an equal amount of oil."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "grapes"
+   ],
+   "unit_id": "K14.198-199",
+   "bead": 0,
+   "greek": "Τρεῖς δ᾿ ὀμφακίνης κηκίδος, ἕξ στυπτηρίας, Πολίου τε ταὐτὸ, χαλβάνης τ᾿ ὀβολοῦ πλέον, [199] Λιβάνου τ᾿ ἀτμήτου ιβ΄. ὁλκῆς ἥμισυ, Χαλκίτεως ὀπτῆς τε τέσσαρας δραχμὰς, Κενταυρίου λεπτοῦ τε δραχμὰς τρὶς β΄.",
+   "english": "Three of unripe oak-gall, six of alum, the same of polium, and of galbanum more than an obol, [199] of uncut frankincense twelve and half a drachm-weight, of roasted chalcitis four drachms, of fine (small) centaury thrice two drachms, twice five and ten of new Attic honey."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "rennet"
+   ],
+   "unit_id": "K14.200-201",
+   "bead": 0,
+   "greek": "Χρῆσθαι δὲ καὶ ταῖς ἀντιδότοις ποτήμασι Τοῖς ἐχιοδήκτοις, ἅς ἐκέλευσα προσφέρειν, Καὶ πητύας δὲ τῶν νεβρῶν αὐτοῖς δίδου, Καὶ γεντιανῆς, ὡς ἔφην, δεῖ προσφέρειν [201] Τοῖς λυσσοδήκτοις, καὶ τὰ λοίφ᾿, ὡς εἴπομεν Ποεῖν ἐπ᾿ ἐκείνων ταῦτα, καὶ τοῖς δ᾿ ἁρμόττει Ὀπόν τε Κυρηναῖον αὐτοῖς προσφέρειν.",
+   "english": "Use also the antidotes, the potions for those bitten by vipers, which I directed you to administer; and give them also the rennets of fawns; and of gentian too, as I said, one must administer [201] to those bitten by rabid animals; and as for the rest, as we said to do in those cases, do these things; and for these it is fitting also to administer Cyrenaic juice to them."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "bitumen"
+   ],
+   "unit_id": "K14.200-201",
+   "bead": 3,
+   "greek": "♃ Τριφύλλου ἀσφαλτώδους σπέρματος μέρος ἓν, ἀριστολοχίας στρογγύλης μέρος ἓν, πηγάνου ἀγρίου μέρος ἓν, ὀρόβου ἠλεσμένου μέρος ἓν, οἴνῳ ἀναλάμβανε καὶ ποίει τροχίσκους δραχ. δ΄.",
+   "english": "Take: seed of bituminous trefoil, one part; round aristolochia, one part; wild rue, one part; ground bitter vetch, one part; take up in wine and make troches of 4 drachms."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.200-201",
+   "bead": 3,
+   "greek": "♃ Τριφύλλου ἀσφαλτώδους σπέρματος μέρος ἓν, ἀριστολοχίας στρογγύλης μέρος ἓν, πηγάνου ἀγρίου μέρος ἓν, ὀρόβου ἠλεσμένου μέρος ἓν, οἴνῳ ἀναλάμβανε καὶ ποίει τροχίσκους δραχ. δ΄.",
+   "english": "Take: seed of bituminous trefoil, one part; round aristolochia, one part; wild rue, one part; ground bitter vetch, one part; take up in wine and make troches of 4 drachms."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.202",
+   "bead": 0,
+   "greek": "[202] Μήου ἀπὸ ῥίζης ὁλκὴν διδραχμίαν ὀρύξας, Σὺν τῷ δ᾿ ἑρπύλλου κλῶνας ἰσοῤῥεπέας.",
+   "english": "[202] Dig up from the root of meum a weight of two drachms, and with it sprigs of creeping thyme of equal weight."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.202",
+   "bead": 1,
+   "greek": "Σὺν δ᾿ ὀπὸν ἐκ πάνακος στήσας, ἴσον ἠδὲ τριφύλλου Καρπὸν, ὅσον δραχμῆς σταθμὸν ἄγοντα δίδου, Ἀνίσου, μαράθρου τε καὶ ἄμμιος, ἠδὲ σελίνου Ἐξ ἑνὸς, ἓν πληρῶν σπέρματος ὀξύβαφον.",
+   "english": "And with these, weighing out juice from panax in equal amount, and the fruit of trefoil, give as much as amounts to the weight of a drachm; of anise, of fennel and of ammi, and of celery, one of each,"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.202",
+   "bead": 7,
+   "greek": "τριφύλλου σπέρματος δραχ. β΄.",
+   "english": "trefoil seed 2 dr.,"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.202",
+   "bead": 8,
+   "greek": "ἑρπύλλου ξηροῦ δραχ. δ΄.",
+   "english": "dry creeping thyme 4 dr.,"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.202-203",
+   "bead": 4,
+   "greek": "τριφύλλου σπέρματος δραχ. δ΄.",
+   "english": "trefoil seed, 4 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "thyme"
+   ],
+   "unit_id": "K14.202-203",
+   "bead": 11,
+   "greek": "ἑρπύλλου δραχ. γ΄.",
+   "english": "creeping thyme, 3 dr.;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "white lead"
+   ],
+   "unit_id": "K14.204-205",
+   "bead": 0,
+   "greek": "ἁρμόττει δὲ καὶ λυσσοδήκτοις, καὶ πλευριτικοῖς, καὶ τοῖς ἐντὸς ἀλγήμασιν ἅπασιν, ὥσπερ γε καὶ τοῖς γυναικείοις πάθεσι, καὶ μετὰ ταύτην [205] πάλιν ἑτέραν πολύχρηστον ἔγραψεν ἐξ ρ΄.",
+   "english": "It is suitable also for those bitten by rabid animals, for pleuritics, and for all internal pains, just as it is also for women's affections. And after this one [205] he again wrote another, of many uses, composed of 100 [ingredients], especially, as he says, for deadly [poisons] and for those choked by white lead."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "hypocistis"
+   ],
+   "unit_id": "K14.206",
+   "bead": 21,
+   "greek": "ὑποκυστίδος χυλοῦ δραχ. στ΄.",
+   "english": "juice of hypocistis, 6 drachms;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.206",
+   "bead": 22,
+   "greek": "ἀκόρου δραχ. β΄.",
+   "english": "acorus, 2 drachms;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.18"
+   ],
+   "unit_id": "K14.207-208",
+   "bead": 15,
+   "greek": "πετροσελίνου, ἀγαρικοῦ, ὑπερικοῦ, ἀκόρου, ἠρυγγίου, ἀνὰ δραχ. ιστ΄.",
+   "english": "rock-parsley, agaric, hypericum, sweet flag, eryngium, 16 dr. each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "sweet root"
+   ],
+   "unit_id": "K14.207-208",
+   "bead": 16,
+   "greek": "καρδαμώμου, θλάσπεως, ἀκακίας, γλυκείας χυλοῦ δραχ. β΄.",
+   "english": "cardamom, thlaspi, acacia, juice of sweet-root 2 dr.;"
+  }
+ ]
+}

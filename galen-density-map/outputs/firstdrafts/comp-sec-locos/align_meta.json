@@ -1,0 +1,33 @@
+{
+ "units": 990,
+ "per_rendering": {
+  "A": {
+   "units_with_translation": 990,
+   "anchored": 935,
+   "markers_match": 981,
+   "bead_1:1": 3451,
+   "bead_1:2": 47,
+   "bead_2:1": 3485,
+   "bead_1:0": 5367
+  },
+  "B": {
+   "units_with_translation": 990,
+   "anchored": 875,
+   "markers_match": 985,
+   "bead_1:2": 416,
+   "bead_1:1": 3399,
+   "bead_2:1": 3608,
+   "bead_1:0": 4804,
+   "bead_0:1": 3
+  }
+ },
+ "term_table": {
+  "rows": 7823,
+  "with_lsj_entry": 7577,
+  "both_rendered": 7823,
+  "agree": 6017,
+  "disagree": 1806,
+  "uncertain_A": 105,
+  "uncertain_B": 218
+ }
+}

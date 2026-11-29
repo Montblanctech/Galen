@@ -1,0 +1,272 @@
+{
+ "work": "theriac-pisonem",
+ "rendering": "B",
+ "units": 85,
+ "pairs": 464,
+ "pairs_skipped_misaligned": 11,
+ "flags": 32,
+ "by_check": {
+  "negation: added": 13,
+  "negation: fewer than the greek": 6,
+  "negation: missing": 10,
+  "negation: more than the greek": 3
+ },
+ "items": [
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Many of them we also see fit to judge by smell: we find the vigour of their potency from the pungency of their emanation, and [222] the feebleness of their strength from the faintness of the odour. And we recognise whether a drug is of approved quality or not by making our own senses the criterion of the simple drugs.",
+   "unit_id": "K14.221-222",
+   "bead": 0,
+   "greek": "πολλὰ δ᾿ αὐτῶν διὰ τῆς ὀδμῆς κρίνειν ἐπινοοῦμεν, καὶ τὸ μὲν εὔτονον τῆς δυνάμεως ἐκ τοῦ πληκτικοῦ τῆς ἀποφορᾶς εὑρίσκομεν, τὸ [222] δ᾿ ἄτονον τῆς ἰσχύος διὰ τῆς ἐκλύσεως τοῦ ὀσφραντοῦ."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "γνωρίζωμεν δ᾿ εἰ δόκιμόν τε καὶ μὴ, κριτήριον τῶν ἁπλῶν φαρμάκων τὰς ἑαυτῶν αἰσθήσεις ποιησάμενοι, καὶ ταύταις αὐτὰ πειράσαντες τὸ πρῶτον, καὶ διὰ τῆς χρήσεως τε καὶ αἰσθήσεως τὸ πιστὸν αὐταῖς ἐργασάμενοι, οὕτω λοιπὸν προσάγοντες τῇ πείρᾳ τὸν λόγον, καὶ εἰς πάντα ὁδηγῷ χρώμενοι, καὶ τοῖς ἁπλοῖς φαρμάκοις δεόντως χρώμεθα, καὶ τὴν σύνθεσιν αὐτῶν τῇ τοῦ λόγου τέχνῃ ἀρίστην ποιούμεθα.",
+   "unit_id": "K14.221-222",
+   "bead": 1,
+   "english": "We first test the drugs by the senses, and through use and perception we establish the trustworthiness of the senses. Then, applying reason to experience and using it as a guide in everything, we both use the simple drugs as is fitting and make their compounding the best possible by the art of reason."
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "τίς δ᾿ οὐκ ἂν πεισθείη ῥᾳδίως τοὺς χυμοὺς τούτους, καὶ πρότερον κατὰ φύσιν εἶναι τοῖς σώμασιν, ὁρῶν τὸν μὲν ἰκτεριῶντα παρὰ τὸν καιρὸν τοῦ λαβεῖν τὸ χολαγωγὸν φάρμακον, ταχέως τε καθαιρόμενον τὴν τοσαύτην χολὴν, καὶ τοῦ πάθους εὐκόλως ἀπαλλασσόμενον; τὸν δὲ ὑδεριῶντα οὐδαμῶς τινι φαρμάκῳ, πᾶν τὸ ἐγκείμενον ὕδωρ τῇ γαστρὶ, ἅμα τῷ λαβεῖν αὐτίκα μάλα κενούμενον, καὶ ἐκ τῆς τοσαύτης παραχρῆμα κενώσεως, μηδ᾿ ὁτιοῦν, ἢ ὀλίγιστόν γε πάνυ τὸ ὑγρὸν ἐγκείμενον τοῖς σώμασιν ἔχοντα.",
+   "english": "And who would not readily be persuaded that these humours were also present in bodies beforehand, in accordance with nature, on seeing the jaundiced patient, at the very moment of taking the bile-drawing drug, quickly purged of so great a quantity of bile and easily freed from his affection; and the dropsical patient, by some drug, having all the water lying in his belly emptied out immediately upon taking it, and, after so great and so sudden an evacuation, having no fluid left lying in his body at all, or at any rate only very little?",
+   "unit_id": "K14.223-224",
+   "bead": 1
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For the basilisk (the creature is yellowish, and has three protuberances on its head) is, as they say, such that merely by being seen, and by being heard hissing, it kills those who hear it and those who see it; and also that, of the other animals, if any one so much as touches the [234] animal it has killed, that one too dies at once; and for this reason the whole race of the other wild beasts takes care not to be near it.",
+   "unit_id": "K14.233-234",
+   "bead": 0,
+   "greek": "ὁ μὲν γὰρ βασιλίσκος, ἔστι γὰρ τὸ θηρίον ὑπόξανθον, καὶ ἐπὶ τῇ κεφαλῇ τρεῖς ὑπεροχὰς ἔχον, ὥς φασιν, ὅτι καὶ ὁραθεὶς μόνον καὶ συρίττων ἀκουσθεὶς ἀναιρεῖ τοὺς ἀκούσαντας καὶ τοὺς ἰδόντας αὐτόν· καὶ ὅτι τῶν ἄλλων ζώων, εἴ τι καὶ ἅψαιτο τοῦ [234] ζώου ἀνῃρημένου, καὶ αὐτὸ τελευτᾷ εὐθέως, καὶ διὰ τοῦτο πᾶν αὐτοῦ τὸ γένος τῶν ἄλλων θηρίων ἐγγὺς εἶναι φυλάττεται."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "[236] ἡ μὲν ἀναπλέκουσα τὰς τρίχας εὐπρεπῶς, ἡ δὲ ἀποτέμνουσα τὰς ὑπεροχὰς τῶν ὀνύχων εὐφυῶς, εἶτα κελεύσασα σταφυλαῖς τε καὶ σύκοις κεκρυμμένον εἰσκομισθῆναι τὸ θηρίον, ἵνα, ὡς ἔφην, τοὺς φυλάττοντας λάθῃ, προπειρασαμένη αὐτὸ πρότερον ἐπὶ τούτων τῶν γυναικῶν, εἰ ὀξέως ἀναιρεῖν δύναται, καὶ μετὰ τὸ ταύτας ταχέως ἀνελεῖν λοιπὸν αὐτῇ, ἐφ᾿ ᾧ δὴ καὶ τὸν Αὔγουστον πάνυ καταπλαγῆναι λέγουσι, τῶν μὲν μέχρι τοῦ συναποθανεῖν αὐτῇ τοσαύτην φιλοστοργίαν, τῆς δὲ τὸ μὴ βουληθῆναι ζῇν δουλικῶς, ἀλλ᾿ ἑλέσθαι μᾶλλον ἀποθανεῖν εὐγενῶς.",
+   "unit_id": "K14.236",
+   "bead": 0,
+   "english": "[236] the one braiding her hair becomingly, the other skilfully paring the projecting ends of her nails. Then she ordered the creature to be brought in hidden among grapes and figs, so that, as I said, she might escape the notice of her guards; she first tested it beforehand on these women, to see whether it could kill swiftly, and after it had quickly killed them, she then [applied it] to herself."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἡ δὲ ἀμφίσβαινα, ἔστι δὲ τὸ ζῶον ἀμφικέφαλον, ὥσπερ δὴ καὶ τῶν πλοίων τὰ ἀμφίπρωρα, τῆς φύσεως τῷ περιττῷ τῆς οὐσίας δύο κεφαλὰς ἔχειν αὐτῇ χαρισαμένης, τοῦτο δή φασι τὸ ζῶον εἰ ὑπερβάλῃ γυνὴ κατὰ γαστρὸς ἔχουσα, ἐκτιτρώσκει τὸ παιδίον κακῶς, ὥστε οὐδὲν θαυμαστὸν, εἰ καὶ τὰ τῶν ἐχιδνῶν σώματα ἀποκοπέντων τοῖς τῶν μερῶν ἐκείνων ὁμοίως ἔτι πρὸς τὸ βοηθεῖν τὴν ἰσχὺν ἔχει.",
+   "unit_id": "K14.242-243",
+   "bead": 5,
+   "english": "The amphisbaena is a two-headed animal, just like the double-prowed among ships, nature having granted it, out of a surplus of substance, to have two heads. Of this animal they say that if a woman who is with child steps over it, she miscarries the infant disastrously."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "So it is no wonder if the bodies of vipers also, once those parts have been cut off, still likewise retain their strength for giving help.",
+   "unit_id": "K14.242-243",
+   "bead": 6,
+   "greek": "ἐπέδειξα γὰρ, ὡς οἶμαι, φιλοπόνως ὅτι καὶ ὅλα μὲν τὰ ζῶα τοῖς ἀνθρώποις βοηθεῖ ποτε, ἔσθ᾿ ὅτε δὲ καὶ αὐτὰ μόνα τὰ μέρη."
+  },
+  {
+   "check": "negation",
+   "kind": "more than the greek",
+   "greek": "εἰ γὰρ καὶ μόνος [249] ὁ οἶνος μιχθεὶς τοῖς θηρίοις τὸν ἀπ᾿ αὐτῶν τῶν θηρίων κίνδυνον ἐκφεύγειν ποιεῖ, δηλονότι καὶ ἡ θηριακὴ ἐκ τοσούτων καὶ τοιούτων τὴν σκευασίαν ἔχουσα παιώνιόν τι φάρμακον μᾶλλον, ἀλλ᾿ οὐκ ἀναιρετικὸν τῶν ἀνθρώπων γίνεται.",
+   "english": "For if even on its own [249] wine, mixed with the creatures, makes one escape the danger from those very creatures, it is clear that theriac too, which has its preparation from so many and such ingredients, becomes rather a Paeonian (healing) remedy, and not one destructive of human beings. For one must know this, which happens in the mixtures of drugs: that the power of each of the things mixed is no longer preserved, remaining the same and unchanged, altered in no respect.",
+   "unit_id": "K14.248-249",
+   "bead": 0
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "ἐπεὶ δ᾿ οὐκ ἔστιν ἀληθὴς ὁ λόγος οὗτος, ὡς δείξομεν, ἀλλ᾿ ἀλλοιοῦται, ὡς ἔφην, τὰ πάντα καὶ τρέπεται ῥᾳδίως καὶ εἰς ἄλληλα τὴν κρᾶσιν λαμβάνει, ἀνάγκη τῆς κράσεως δι᾿ ὅλων τῶν κιρναμένων γιγνομένης τὸ ἰσχυρότερον τοῦ ἥττονος [251] κρατεῖν, καὶ διὰ τοῦτο ἡμεῖς ταῖς ἐντέχνοις μίξεσι πρὸς τὴν χρείαν τῆς ἐνεργείας τὰς ποιότητας τῶν φαρμάκων ἐναλλάσσομεν, οὐκ ἂν δυναμένου τούτου γενέσθαι, εἰ μικρά τινα ἦν καὶ ἀπαθῆ καὶ ἄτρεπτα τῆς οὐσίας τὰ σώματα.",
+   "english": "But since this account is not true, as we shall show, and instead all things, as I said, are altered and readily changed and enter into blending with one another, it is necessary, since the blending takes place throughout the whole of the things being blended, that the stronger [251] prevail over the weaker. And for this reason we, by skilled mixtures, interchange the qualities of drugs according to the requirement of the action.",
+   "unit_id": "K14.250-251",
+   "bead": 0
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "This holds above all for the physician just mentioned, Asclepiades. It is to him more properly that I shall address my argument, since he does not take account of the still more evident changes and transformations in the body.",
+   "unit_id": "K14.250-251",
+   "bead": 2,
+   "greek": "τί γάρ ἐστιν εἰπεῖν, ὅταν μόνου τοῦ δακτύλου εἰς ψυχρὸν ὕδωρ κατατεθέντος ὅλου τοῦ σώματος ἐν τάχει ἡ τροπὴ γίνηται;"
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For many of these people, wishing to display their skill in hunting, and especially those who also profess to discover certain remedies against such things, lie about possessing the remedies; for we ourselves have never found them possessing any.",
+   "unit_id": "K14.255-256",
+   "bead": 1,
+   "greek": "πολλοὶ γὰρ αὐτῶν τὴν περὶ τὸ θηρεύειν τέχνην ἐπιδείκνυσθαι βουλόμενοι, καὶ μάλισθ᾿ ὅσοι καὶ φάρμακά τινα πρὸς τὰ τοιαῦτα εὑρίσκειν ἐπαγγέλλονται, τὸ μὲν ἔχειν τὰ φάρμακα ψεύδονται."
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "οὐ γὰρ εὕρομέν ποτε ἡμεῖς αὐτοὺς ἔχοντας, διὰ δὲ τοῦ πανουργεῖν τὰ θηρία τοὺς ὁρῶντας πλανῶσι, πρῶτον μὲν αὐτὰ θηρεύοντες οὐ τῷ δέοντι καιρῷ, ἀλλὰ μετὰ πολὺν τῆς φωλειᾶς τὸν χρόνον, ὅτε μηκέτ᾿ ἐστὶν ἀκμαῖα.",
+   "english": "Instead, by practising knavery with the creatures they lead the onlookers astray. First, they hunt them not at the proper season but after a long period of lying hidden in their dens, when they are no longer at their prime.",
+   "unit_id": "K14.255-256",
+   "bead": 2
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "λαβόντες δὲ αὐτὰ καὶ προεθίζουσιν ἑαυτοῖς πολλάκις καὶ τρέφουσιν οὐ ταῖς εἰθισμέναις τροφαῖς, ἀλλὰ σάρκας αὐτοῖς ἐπιδιδόντες καὶ συνεχῶς ἐνδάκνειν ἀναγκάζοντες, οὕτως ἐκ τοῦ στόματος αὐτῶν κενοῦσθαι ποιοῦσι τὸν ἰὸν καὶ δὴ καὶ μάζας τινὰς ἐπιδιδόντες ἐμφραττούσας τῶν ὀδόντων τὰ τρήματα καὶ οὕτω τούτων ἀσθενῆ γίνεται τὰ δήγματα, ὡς θαυμάζειν πάνυ τοὺς ὁρῶντας τὴν τοιαύτην αὐτῶν εἰς τὸ πανουργεῖν τέχνην οὐκ εἰδότας· ὁμοίως δ᾿ αὖ καὶ ἡ περὶ τὰ φάρμακα τῶν μιγνυμένων, ὡς ἔφην, ἀπειρία οὐκ ἔστιν ὀλίγη [257] αὐτίκα γέ τοι περὶ τὰ κάλλιστα τῶν ἐμβαλλομένων, κασσίαν λέγω καὶ τὸ κιννάμωμον αὐτὸ, οὐκ ὀλίγη τίς ἐστι διαφορὰ, καὶ πολλοὺς τῶν σκευαζόντων εἴωθε πλανᾷν.",
+   "english": "And having caught them, they also often accustom them beforehand to themselves, and they feed them not on their customary foods but by offering them flesh and forcing them to bite into it continually; in this way they cause the venom to be emptied out of their mouth. Moreover, they offer them certain barley-cakes that block up the perforations of the teeth, and so the bites of these creatures become weak, with the result that the onlookers, not knowing this art of theirs directed to knavery, are utterly amazed.",
+   "unit_id": "K14.256-257",
+   "bead": 0
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "In the same way, again, the inexperience of those who mix, as I said, in the matter of the drugs is not small. [257] For instance, with regard to the finest of the ingredients put in, I mean cassia and cinnamon itself, there is no small difference, and it is wont to lead many of the preparers astray.",
+   "unit_id": "K14.256-257",
+   "bead": 1,
+   "greek": "τό τε γὰρ καλούμενον ψευδοκιννάμωμον ὅμοιόν ἐστι τῷ ἀληθεῖ, κατὰ δὲ τὴν γεῦσιν καὶ τὴν ὀσμὴν πολὺ ἐνδεέστερον εὑρίσκεται."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "τὸ δὲ ξυλοκιννάμωμον διαφέρει τῷ ξυλῶδες εἶναι καὶ ἰσχυρὰς τὰς ῥάβδους ἔχειν καὶ οὐχ ὁμοίαν τὴν εὐωδίαν.",
+   "unit_id": "K14.256-257",
+   "bead": 2,
+   "english": "For what is called pseudo-cinnamon is similar to the true, but in taste and smell it is found to be much inferior."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "εἰκὸς δέ σε καὶ τὴν περὶ τὸ μακρὸν πέπερι γιγνομένην πανουργίαν μὴ ἀγνοεῖν.",
+   "unit_id": "K14.257-258",
+   "bead": 4,
+   "english": "It is pipe-like, wine-scented and has much aromatic quality, and is called zingiber by the local people."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "It is fitting, too, that you should not be ignorant of the fraud practised with long pepper. For some people mould it so that it has the same length as the true kind, put into it a little pellitory or mustard, and so deceive the taster by the biting quality of the taste.",
+   "unit_id": "K14.257-258",
+   "bead": 5,
+   "greek": "ἀναπλάσσοντες γάρ τινες αὐτὸ ἴσον τῷ ἀληθεῖ ἔχον τὸ μῆκος καὶ ἐνθέντες αὐτῷ τοῦ πυρέθρου ἢ τοῦ νάπυος ὀλίγον, οὕτω τῷ δηκτικῷ τῆς γεύσεως πλανῶσι τὸν γευόμενον."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἀρτίσκων σκιλλητικῶν δραχ. μη΄.",
+   "unit_id": "K14.258-259",
+   "bead": 7,
+   "english": "Squill pastilles, 48 drachms."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἐκείνων γὰρ μη΄. δραχμὰς βαλλόντων μέτρον, οὗτος μόνος μστ΄. δραχμὰς μόνας μίγνυσι τῇ ἀντιδότῳ.",
+   "unit_id": "K14.261-262",
+   "bead": 1,
+   "english": "For whereas they put in 48 drachms as the measure, he alone mixes only 46 drachms into the antidote."
+  },
+  {
+   "check": "negation",
+   "kind": "more than the greek",
+   "greek": "ἔνδον γὰρ φωλεύοντα, καὶ κατὰ μηδὲν διαφορούμενα πονηροτέραν συνάγει καὶ τὴν ἐν αὐτοῖς φθοροποιὸν δύναμιν, ὅτε καὶ τὸ καλούμενον γῆρας συλλέγειν εἴωθε πᾶς ὄφις, ὅπερ ἐστὶν ἐπίπαγός τις παχύτατος, συναγόμενος ἐν τῷ τῆς φωλείας χρόνῳ, καὶ τῷ χρόνῳ τῆς φωλείας μᾶλλον ἤπερ τῆς ἡλικίας τοῦ ζώου γῆρας τυγχάνον.",
+   "english": "They should not have been caught at just any season, but above all around the beginning of spring, when they cease from hibernation and at length come forth into open-air places, and no longer have so noxious a venom. For while they lie hibernating within, and are in no way dissipated, they also collect a more noxious destructive power within them.",
+   "unit_id": "K14.263-264",
+   "bead": 1
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Therefore one must not take them at once, but allow them some time both to enjoy the air and to be nourished on their accustomed pasture. These creatures feed on certain herbs, and also on animals that are able habitually to nourish them, such as buprestes, cantharides and the so-called pityokampai (pine caterpillars).",
+   "unit_id": "K14.263-264",
+   "bead": 3,
+   "greek": "νέμεται δὲ ταῦτα τὰ θηρία καὶ βοτάνης μέν τινας καὶ ζῶα καὶ τὰ συνήθως αὐτὰ τρέφειν δυνάμενα, ὥσπερ τὰς βουπρήστεις καὶ κανθαρίδας καὶ τὰς καλουμένας πιτυοκάμπας."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "πλανωμένου γὰρ ἐν τῷ σώματι τοῦ ῥεύματος ὁ πνεύμων ἀεὶ κινούμενος διὰ τὴν τῆς ἀναπνοῆς ἀνάγκην, καὶ διὰ τὸ μανὸν τοῦ σώματος δέξασθαι τὸ ῥεῦμα ῥᾳδίως δυνάμενος, τὸ πᾶν αὐτὸς ἐφ᾿ ἑαυτὸν ἕλκων, οὕτω πνίγει τὸν ἄνθρωπον, ὅπερ ἱστορικῶς ἐπὶ πολλῶν ἐγὼ τῇ πείρᾳ κατέμαθον, καὶ διὰ τοῦτο ἀποσυμβουλεύω μηδ᾿ ὅλως πίνειν ταῦτα τὰ φάρμακα.",
+   "unit_id": "K14.274-275",
+   "bead": 1,
+   "english": "For as the flux wanders about in the body, the lung, being always in motion because of the necessity of respiration, and being able to receive the flux easily on account of the rarity of its body, draws the whole of it to itself and in this way chokes the person. This I myself have learned by experience, through observation, in many cases, and for this reason I advise against drinking these drugs at all."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "διὸ καὶ ὁ μεθοδικῷ θεραπεύοντι κακῶς ἐμπεσὼν ἄθλιος, ὥσπερ ἀλόγῳ τινὶ καὶ αὐτῷ ὄντι θηρίῳ, πάντως τεθνήξεται, ἀκολούθως ἀπολλύμενος αὐτοῦ τῇ αἱρέσει, ἐπεὶ διὰ τὴν ἀκολουθίαν τοῦ δόγματος ἐξετάζειν τὴν αἰτίαν οὐ βούλεται.",
+   "unit_id": "K14.278-279",
+   "bead": 1,
+   "english": "Therefore the wretch who has unluckily fallen into the hands of one who treats in the Methodist way, as though into the hands of some irrational beast, he too being one, will certainly die, perishing in consistency with that man's sect, since, for the sake of the consistency of his doctrine, he is unwilling to examine the cause."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For if you hear that it was lean and thoroughly dry in body, and very red in the eyes, and with its tail hanging slack, and having foam flowing from its mouth, and if you learn that it also kept its tongue thrust out and coloured as if with bile, falling upon those it met and running irrationally, then again suddenly wishing to stand still, and biting, with a somewhat maniacal rage, those who had not been on their guard against it; if you hear that these things are so, you will at once understand that the dog had become rabid.",
+   "unit_id": "K14.278-279",
+   "bead": 4,
+   "greek": "εἰ γὰρ ἀκούσεις ὅτι ἰσχνὸς μὲν καὶ κατάξηρος τῷ σώματι, καὶ τοῖς ὄμμασιν ἐξέρυθρος, καὶ τὴν οὐρὰν παρειμένος καὶ τὸν ἀφρὸν ἐκ τοῦ στόματος ἔχων ῥέοντα, μάθοις δὲ ὅτι καὶ τὴν γλῶτταν ἔξω εἶχε προβεβλημένην καὶ ὥσπερ χολὴν κεχρωσμένην, ἐμπίπτων τε τοῖς ἐντυγχάνουσι καὶ ἀλόγως τρέχων, εἶτα πάλιν αἰφνίδιον ἑστάναι θέλων καὶ δάκνων μετ᾿ ὀργῆς τινος μανικωτέρας ἀπροοράτους αὐτοῦ γενομένους, εἰ ταῦτα ἀκούσῃς οὕτως ἔχοντα, εὐθέως μὲν συνήσεις λυττῶντα γεγονέναι τὸν κύνα."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For it had been feverish for a long time, and its body was very lean and weak in strength, scarcely able to keep alive even with much care; perceiving which from medical reasoning, I strongly forbade that any of the drug be given to it.",
+   "unit_id": "K14.285-286",
+   "bead": 4,
+   "greek": "τὸ μὲν γὰρ ἐπύρεττε χρονίως καὶ ἦν ἰσχνὸν αὐτῷ πάνυ τὸ σῶμα καὶ τὴν δύναμιν ἀσθενὲς, μόλις δὲ καὶ διὰ πολλῆς ἐπιμελείας διαζῇν δυνάμενον, ἅπερ ἐγὼ συνορῶν ἐκ τοῦ ἰατρικοῦ λογισμοῦ καὶ πάνυ διεκώλυον αὐτῷ δίδοσθαι τοῦ φαρμάκου."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἐγὼ μέν φημι τὴν μὲν δύναμιν αὐτὴν τῇ θηριακῇ μὴ ἔχειν τοὺς ἅλας, μὴ μέντοι τελέως αὐτῶν ἐξαφανίζεσθαι τὴν ἐπίκουρον ἰσχύν.",
+   "unit_id": "K14.287-288",
+   "bead": 2,
+   "english": "This is especially so since their body becomes ash in the fire, and they say that their power of giving aid is obliterated by the burning."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "I, for my part, say that the salts do not have the same power as theriac, but that their auxiliary strength is not, however, completely obliterated. For contact with fire renders many things better: sometimes it brings their nature, even when hidden, into the open, and some things it prepares to be well suited to whatever use we wish.",
+   "unit_id": "K14.287-288",
+   "bead": 3,
+   "greek": "πολλὰ γὰρ τὸ πυρὶ ὁμιλεῖν ἀποφαίνει κρείττονα, καὶ ποτὲ μὲν καὶ κρυπτομένην αὐτῶν τὴν φύσιν εἰς τὸ φανερὸν ἄγει, τινὰ δὲ καὶ πρὸς ἣν βουλόμεθα χρείαν εὐαρμόστως ἔχειν παρασκευάζει."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For first smoke will be seen coming out, copious, murky and very [292] turbid, signifying that the fire is now taking hold of the animals; at this point I urge you to take careful heed never to breathe in this smoke, since the air has been vitiated by the exhalation from the vipers. Then, when the vapour has ceased and you see a thin flame shooting up through the holes, then consider that they have been cooked as well as possible, and so lift the pot off the fire.",
+   "unit_id": "K14.291-292",
+   "bead": 0,
+   "greek": "τὸ μὲν γὰρ πρῶτον φανήσεται καπνὸς ἐξιὼν, πολὺς, ζοφώδης καὶ τεθολωμένος [292] πάνυ, σημαίνων ὅτι τὸ πῦρ ἤδη ἅπτεται τῶν θηρίων, ὅτε σε καὶ προσέχειν ἀκριβῶς παραινῶ, μήποτε ἀναπνεύσῃς τούτου καπνοῦ, κεκακωμένου τοῦ ἀέρος ὑπὸ τῆς ἀναθυμιάσεως τῶν ἐχιδνῶν."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "ginger that is not worm-eaten, 2 pounds.",
+   "unit_id": "K14.291-292",
+   "bead": 16,
+   "greek": "ζιγγιβέρεως ἀτρήτου λίτρας β΄."
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "ἐσκεύασα δ᾿ αὐτοὺς ἐγὼ, μὴ καύσας τὰ θηρία, ἀλλὰ τοὺς ἐξ αὐτῶν ἀρτίσκους΄, ὥσπερ ἐπὶ τῆς θηριακῆς ὑπέδειξα σκευάζεσθαι, ἀναμίξας τοῖς μετὰ τῶν θηρίων καιομένοις καὶ αὐτοὺς, ἵνα ἥν περ ἔχῃ πικρότητα ἐν αὐτοῖς, ἐν τῇ καύσει ταύτην ἀποβάλῃ, τοσοῦτον μέτρον τῶν ἀρτίσκων προσβάλλων, ὅσον περ ἐτεκμηράμην ἔχειν τὸν ἀριθμὸν τῶν τεσσάρων ἐχιδνῶν, καὶ ἀπέβησαν ὡς ἀληθῶς ἄριστοι, οὔτε τὸ ἐκ τῆς καύσεως σποδῶδες ἐν τῇ γεύσει ἔχοντες οὔτε μέλανες ὄντες τὴν χροιὰν, ἀλλὰ καὶ τὴν ποιότητα ἐν τῇ χρήσει ἥδιστοι γενόμενοι, καὶ τὴν δύναμιν πρὸς ἅπερ εἷπον αὐτοὺς ἰδίως ποιεῖν, ἐνεργεστέραν ἔχοντες.",
+   "english": "Instead I used the pastilles made from them, prepared as I showed in the case of the theriac, and mixed these too in with the things that are burned along with the beasts, so that whatever bitterness there is in them may be cast off in the burning. I added as great a measure of the pastilles as I reckoned to correspond to the number of the four vipers. And they turned out truly excellent: they did not have the ashy quality from the burning in the taste, nor were they black in colour, but in use they proved most pleasant in their quality.",
+   "unit_id": "K14.293",
+   "bead": 8
+  },
+  {
+   "check": "negation",
+   "kind": "more than the greek",
+   "greek": "ἔλεγες γὰρ ὅτι καὶ οἱ θεοὶ μὴ χρῶντες οὐ λαλοῦσιν. ἐνίοτε δὲ καὶ τὰ χρηστήρια σιωπᾷ, ποτὲ καὶ ἡ θάλασσα τοῖς χειμῶσι τὸ πλεῖσθαι οὐκ ἔχει.",
+   "english": "For you used to say that even the gods, when they are not giving oracles, do not speak; and sometimes the oracles too fall silent; at times also the sea in the stormy season does not allow sailing; and the streams of rivers cease flowing and after a time begin to flow again; and the earth does not always bring forth its fruits.",
+   "unit_id": "K14.294",
+   "bead": 2
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "τὰ δὲ ῥεῖθρα τῶν ποταμῶν παύεται ῥέοντα καὶ μετὰ χρόνον ἐπιῤῥεῖν πάλιν ἄρχεται καὶ ἡ γῆ τοὺς καρποὺς οὐκ ἀναφύει πάντοτε. μιμησάμενος οὖν σε κᾀγὼ οὐδὲν τῶν περὶ τῆς θηριακῆς ζητουμένων παρέλιπον, ἅμα καὶ σοι προτρεψάμενος ἡδέως χρῆσθαι τῷ φαρμάκῳ, ἐπεὶ καὶ πολυετῆ τῆς ζωῆς τὸν χρόνον ἡ χρῆσις αὐτοῦ παρέχεσθαι τετήρηται, ὄν πέρ εἰκότως ἐγὼ τῶν παρὰ θεῶν γενέσθαι σοι εὔχομαι.",
+   "english": "Imitating you, therefore, I too have left out none of the questions investigated concerning theriac, at the same time urging you also to make use of the medicine with pleasure, since its use has been observed to furnish a span of life of many years, which I fittingly pray may come to you among the gifts from the gods.",
+   "unit_id": "K14.294",
+   "bead": 3
+  }
+ ]
+}

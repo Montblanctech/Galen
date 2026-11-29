@@ -1,0 +1,47 @@
+{
+ "work": "theriac-pisonem",
+ "rendering": "A",
+ "units": 85,
+ "pairs": 448,
+ "pairs_skipped_misaligned": 6,
+ "flags": 4,
+ "by_check": {
+  "negation: added": 1,
+  "negation: missing": 2,
+  "negation: more than the greek": 1
+ },
+ "items": [
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For we do not think it sufficient to judge lime, because it is white like snow, by sight alone as being cooling; nor are we straightway persuaded that the rose, because it is red, for that reason also heats; but taking in addition, along with sight, the sense of touch as well, we find unerringly that the former heats to the point of burning, while as for the rose, perceiving in turn the coldness that belongs to it, we have come to believe with precision that it is among the things that cool. And so thereafter, judging precisely the power of each of the drugs through the same sense-perception, we discover, testing them by taste, that this one is salty or sharp, and that one bitter or sweet; while that one heats and another cools, and another moistens and yet another dries, the apprehension through touch has enabled us to recognise.",
+   "unit_id": "K14.220-221",
+   "bead": 1,
+   "greek": "καὶ οὕτω λοιπὸν ἀκριβῶς ἑκάστου τῶν φαρμάκων τὴν δυνάμιν διὰ τῆς αὐτῆς αἰσθήσεως κρίνοντες εὑρίσκομεν, τὸ μὲν ὅτι τόδε ἐστὶν ἁλμυρὸν, ἢ ὀξὺ, τὸ δ᾿, ὅτι πικρὸν, ἢ γλυκὺ, τῇ γεύσει δοκιμάζοντες αὐτά· τὸ δ᾿ ὅτι τὸ μὲν θερμαίνει, τὸ δὲ ψύχει, καὶ ἄλλο ὑγραίνει, ἕτερον δὲ ξηραίνει, ἡ διὰ τῆς ἁφῆς ἀντίληψις γνωρίζειν ἡμῖν παρέσχε."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἀρτίσκων σκιλλητικῶν δραχ. μη΄.",
+   "unit_id": "K14.258-259",
+   "bead": 6,
+   "english": "of squill trochisks, 48 drachms;"
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "πλανωμένου γὰρ ἐν τῷ σώματι τοῦ ῥεύματος ὁ πνεύμων ἀεὶ κινούμενος διὰ τὴν τῆς ἀναπνοῆς ἀνάγκην, καὶ διὰ τὸ μανὸν τοῦ σώματος δέξασθαι τὸ ῥεῦμα ῥᾳδίως δυνάμενος, τὸ πᾶν αὐτὸς ἐφ᾿ ἑαυτὸν ἕλκων, οὕτω πνίγει τὸν ἄνθρωπον, ὅπερ ἱστορικῶς ἐπὶ πολλῶν ἐγὼ τῇ πείρᾳ κατέμαθον, καὶ διὰ τοῦτο ἀποσυμβουλεύω μηδ᾿ ὅλως πίνειν ταῦτα τὰ φάρμακα.",
+   "unit_id": "K14.274-275",
+   "bead": 1,
+   "english": "For when the flux wanders about in the body, the lung, which is always in motion because of the necessity of respiration, and which, owing to the loose texture of its body, is able easily to receive the flux, draws the whole of it upon itself and thus chokes the man—something that I have learned by observation (ἱστορικῶς) through experience in many cases, and for this reason I advise against drinking these drugs at all."
+  },
+  {
+   "check": "negation",
+   "kind": "more than the greek",
+   "greek": "ἔλεγες γὰρ ὅτι καὶ οἱ θεοὶ μὴ χρῶντες οὐ λαλοῦσιν. ἐνίοτε δὲ καὶ τὰ χρηστήρια σιωπᾷ, ποτὲ καὶ ἡ θάλασσα τοῖς χειμῶσι τὸ πλεῖσθαι οὐκ ἔχει.",
+   "english": "For you used to say that even the gods, when they are not giving oracles, do not speak; and sometimes the oracular shrines too are silent; at times also the sea in its storms does not admit of being sailed; the streams of the rivers cease flowing and after a time begin to flow on again; and the earth does not bring forth its fruits at all times.",
+   "unit_id": "K14.294",
+   "bead": 2
+  }
+ ]
+}
