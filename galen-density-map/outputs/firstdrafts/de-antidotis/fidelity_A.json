@@ -1,0 +1,1061 @@
+{
+ "work": "de-antidotis",
+ "rendering": "A",
+ "units": 209,
+ "pairs": 1890,
+ "pairs_skipped_misaligned": 55,
+ "flags": 117,
+ "by_check": {
+  "more/less: counts differ": 1,
+  "negation: added": 16,
+  "negation: fewer than the greek": 8,
+  "negation: missing": 16,
+  "numbers: added": 49,
+  "numbers: missing": 27
+ },
+ "items": [
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4,
+    5
+   ],
+   "unit_id": "K14.2-3",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "ὃ γὰρ αὔταρκες αὐτῶν ἐστι μέγεθος εἰς τὸ μηδὲν παθεῖν προληφθέντων, τοῦτο αὐξηθὲν εἰς τετραπλάσιον ἢ πενταπλάσιον ἐπιδιδόμενον ὀνίνησι, καὶ οὐχ ἅπαξ γε τῆς ἡμέρας, ἀλλὰ δίς.",
+   "english": "For the quantity of them that is sufficient, when taken beforehand, to prevent one from suffering anything at all, this, increased to four or five times as much, is of benefit when given afterwards, and not once in the day but twice.",
+   "unit_id": "K14.2-3",
+   "bead": 2
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἐπεὶ δὲ τὴν ὑπὸ Δημητρίου τοῦ ἀρχιατροῦ σκευαζομένην ἀντίδοτον ἐπῄνει, μετὰ θάνατον αὐτοῦ γράψας Εὐφράτει τῷ καθολικῷ, παρ' οὖ τὰ πρὸς τὴν σύνθεσιν ἐλάμβανεν ἁπλᾶ φάρμακα, δηλῶσαι τίς αὐτῷ παρῆν τῶν λαμβανόντων σύνταξιν αὐτοκρατορικὴν, καὶ πυθόμενος ἐμὲ διὰ παντὸς αὐτῷ κατὰ πάσας τὰς συνθέσεις [5] παραγεγονέναι, σκευάζεσθαι μὲν ἐκέλευσεν ὑπὸ ἐμοῦ τὴν ἀντίδοτον.",
+   "unit_id": "K14.4-5",
+   "bead": 0,
+   "english": "But since he approved the antidote prepared by Demetrius the archiater, after the latter's death he wrote to Euphrates the katholikos, from whom Demetrius had been receiving the simple drugs for the composition, to indicate who among those receiving an imperial salary had been present with him; and having learned that I had been present with him throughout, at all the compoundings, [5] he ordered the antidote to be prepared by me."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K14.8-9",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "ἔνια δὲ μόνον οὐχὶ καθ' ἑκάστην ἡμέραν κομίζεται, καθάπερ τά τ' ἐκ τῆς Σικελίας καὶ τῆς μεγάλης Λιβύης καθ' ἕκαστον ἐνιαυτὸν ὥρᾳ θέρους ἀπό τε Κρήτης πολλὰ, τῶν ἐκεῖ βοτανικῶν ἀνδρῶν ὑπὸ Καίσαρος τρεφομένων, οὐκ αὐτῷ Καίσαρι μόνῳ, ἀλλὰ καὶ πάσῃ τῇ Ῥωμαίων πόλει, πλήρη πεμπόντων ἀγγεῖα ταυτὶ τὰ πλεκτὰ καλούμενα, διὰ τὸ τῶν λυγῶν εἶναι πλέγματα.",
+   "english": "Some are brought almost every day, as those from Sicily and Greater Libya each year in the season of summer, and from Crete many things, since the herbalists there, who are maintained by Caesar, send, not to Caesar alone but to the whole city of the Romans, full vessels, these so-called plaited ones, because they are wickerwork of withies.",
+   "unit_id": "K14.8-9",
+   "bead": 4
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Therefore I say that each of the simple drugs must also have been seen many times, so that we may hold in memory to what degree of pungency, or of sweetness, or of any of the other perceptible qualities it attains, the quantity of which cannot be made clear by discourse.",
+   "unit_id": "K14.11-12",
+   "bead": 2,
+   "greek": "διὸ καὶ πολλάκις ἑωρᾶσθαί φημι δεῖν ἕκαστον τῶν ἁπλῶν φαρμάκων, ἵνα διὰ μνήμης ἔχωμεν εἰς ὅσον ἥκει δριμύτητος, ἢ γλυκύτητος, ἤ τινος τῶν ἄλλων αἰσθητῶν ποιοτήτων, ὧν τὸ ποσὸν ἀδύνατον λόγῳ δηλωθῆναι."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K14.14-15",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K14.17-18",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "At any rate he speaks thus: 'And upon it he cast a bitter root, rubbing it between his hands, a slayer of pain, which stayed all his pains.' I advise the physician to be experienced, if possible, in all plants; if not, at least in most of them, and in those of which the use is great.",
+   "unit_id": "K14.29-30",
+   "bead": 2,
+   "greek": "λέγει γοῦν οὕτως· Ἐπὶ δὲ ῥίζαν βάλε πικρὴν Χερσὶ, διατρίψας ὀδυνήφατον, ἥ οἱ ἁπάσας Ἔσχ' ὀδύνας. ἔμπειρον εἶναι συμβουλεύω τὸν ἰατρὸν, εἰ οἷόν τε πάντων φυτῶν."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "εἰ δὲ μὴ, ἀλλὰ τῶν πλείστων γε, καὶ ὧν ἡ χρεία πολλή. γένη δ' αὐτῶν, εἰ δὲ βούλει διαφορὰς ὀνομάζειν, αἵδε εἰσὶν, δένδρα καὶ θάμνοι καὶ πόαι καὶ ἄκανθαι καὶ φρύγανα.",
+   "unit_id": "K14.29-30",
+   "bead": 3,
+   "english": "Their kinds—or, if you prefer to call them differences—are these: trees, shrubs, herbs, thorny plants, and undershrubs."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    30
+   ],
+   "unit_id": "K14.31-32",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "Οὐ θερμὴν θάψον τε καὶ ὠκύμορον πόμα Μήδης, Οὐδὲ μὲν αἱμηρῶν ἕλκεα κανθαρίδων.",
+   "english": "Nor would he heed the strikes of the dusky viper and of the painful horned serpent, and of the dry dipsas.",
+   "unit_id": "K14.33",
+   "bead": 1
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "Οὐ μὲν ἀπεχθόμενος καὶ δρύας ἀντιάσειε, Καὶ κατὰ φωλειὸν θερμὸς ἔνερθε μένοι. Οὐκ ἀλέγοι δρύϊνα ἂν ἀναίμακτον δ' ἔχει ἰὸν Αἱμόῤῥους, τοιῷ δαμναμένη πόματι.",
+   "english": "He would not heed the druina-snakes (δρύϊνα ἂν), and the haemorrhous holds its venom bloodless, subdued by such a draught.",
+   "unit_id": "K14.33",
+   "bead": 4
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Nor does the amphisbaena bring doom, nor now any toad feeding on the dry plains.",
+   "unit_id": "K14.33-34",
+   "bead": 2,
+   "greek": "Ῥεῖα δὲ καὶ στομάχοιο φέροις ἄκος οἰδήναντος, Καὶ θοὸν ἰήσαις ἆσθμα κυλινδόμενον."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.35-36",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4,
+    5
+   ],
+   "unit_id": "K14.39-40",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "Τοῖς δ' ἐπὶ κιννάμωμον ἰσάζεο, μηδὲ σε λήθη, Ἀγαρικὸν τούτοις ἰσοβαρὲς θέμεναι, [40] Ἤ ἔτι καὶ σμύρνης καὶ εὐόδμου κόστοιο Καὶ κρόκου, ὃν ἄντρον θρέψατο Κωρύκιον, Καὶ κασίην, Ἰνδήν τε βάλοις εὐώδεα νάρδον, Καὶ σχοῖνον νομάδων θαῦμα φέροις Ἀράβων, Καὶ λίβανον μίσγοιο, καὶ ἀγλαϊὴν στήσαιο Ἄμμιγα κυανέῳ κατθέμενος πεπέρει, Δικτάμνου τε κλῶνας, ἠδὲ χλοεροῦ πρασίοιο, Καὶ ῥῆον. στοιχὰς δ' οὐκ ἀπάνευθε μένοι, Οὐδέ νυ πετροσέλινον.",
+   "english": "To these add cinnamon in equal measure, and let it not escape you to set agaric of equal weight with these, [40] or further also of myrrh and of sweet-smelling costus and of crocus, which the Corycian cave nurtured; and cassia, and you should put in fragrant Indian nard, and you should bring sweet-rush (schoinos), the marvel of the nomad Arabs, and you should mix in frankincense, and you should set up the aglaïa (ἀγλαϊὴ), putting it in mixed with dark pepper, and sprigs of dittany, and of green horehound, and rhubarb (rheon).",
+   "unit_id": "K14.39-40",
+   "bead": 0
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Nor let stoechas remain afar, nor indeed rock-parsley; and fragrant calamint, and the pungent tear of the Libyan terebinth, hot ginger, and the well-branched five-leaf (cinquefoil): let all these bear two triads of drachms forthwith, and of polion four heavy weights (holkai).",
+   "unit_id": "K14.39-40",
+   "bead": 1,
+   "greek": "ἠδ' εὐώδης καλαμίνθη, Δριμύ τε τερμίνθου δάκρυ λιβυστιάδος, Ζιγγίβερι θερμὸν, κ' εὔκλωνον πενταπέτηλον, Τὰς δοιὰς δραχμῶν πάντα φέροι τριάδας Αὐτίκα, καὶ πολίου πίσυρας ὁλκὰς βαρυέσσας."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "♃ Ἀρτίσκων σκιλλητικῶν δραχ. μη΄.",
+   "unit_id": "K14.42",
+   "bead": 5,
+   "english": "Take: of squill troches, 48 drachms;"
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K14.43-44",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "But he ought not, having written everything in Greek, to have inserted this one Roman name alone among the Greek ones.",
+   "unit_id": "K14.43-44",
+   "bead": 3,
+   "greek": "ἐν ἐνὶ μέντοι διαφωνεῖ πρὸς τὴν ἔμμετρον γραφὴν τῷ τὴν ἔμμετρον δραχ. κδ΄."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "λειωθείσης δὲ ἀκριβῶς αὐτῆς μίγνυε τὸ τῶν λευκῶν ὀρόβων ἰσχυρῶς γάρ ἐστι τὸ τῶν μὴ λευκῶν πικρόν.",
+   "unit_id": "K14.50",
+   "bead": 5,
+   "english": "When it has been thoroughly ground fine, mix in the (meal) of white bitter vetch; for that of the non-white kind is strongly bitter."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    120
+   ],
+   "unit_id": "K14.50-51",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    20,
+    80,
+    100
+   ],
+   "unit_id": "K14.50-51",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "εἴτε δ', ὡς οὐδέτερον ὄνομα τὸ σαγαπηνὸν ἐθέλεις λέγειν, εἴτε δ', ὡς ἀρσενικὸν, ὅλον τοῦτο καλῶν σαγαπηνὸν ὀπὸν, ἔστι γὰρ ὄντως ὀπὸς νάρθηκός τινος ὁμοίου τῷ πάνακι, διήνεγκεν οὐδέν.",
+   "english": "Whether you wish to say sagapenum as a neuter noun, or as a masculine, calling the whole thing sagapenum juice (for it is in truth the juice of a certain ferula similar to panax), makes no difference.",
+   "unit_id": "K14.54-55",
+   "bead": 2
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    200
+   ],
+   "unit_id": "K14.64",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    30,
+    100
+   ],
+   "unit_id": "K14.64",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "[64] for not even for thirty years is its power preserved whole as it was from the beginning.",
+   "unit_id": "K14.64",
+   "bead": 0,
+   "greek": "[64] χρόνων ὁλόκληρον αὐτοῦ τὴν ἀπ' ἀρχῆς διασώζεσθαι δύναμιν."
+  },
+  {
+   "check": "more/less",
+   "kind": "counts differ",
+   "unit_id": "K14.70-71",
+   "bead": 5,
+   "greek": "ἐνέβαλλε γὰρ ἐκεῖ νος, ὥς φασιν, ὅταν ἠπόρει κινναμώμου, τὸ καρπήσιον, ὡς οὐδὲν ἀπολειπόμενον εἰς δύναμιν ἀρίστης κασσίας, καὶ πλεῖστον γοῦν αὐτοῦ κομίσας ἐγὼ διὰ τοῦτο, κατὰ τὴν γενομένην μοι τῶν ἀντολικῶν χωρίων ὁδοιπορίαν ἐπιμελῶς κατατιθέμενος, ἔχω μέχρι νῦν πάμπολυ, διασῶζον ὀσμήν τε καὶ γεῦσιν, εἰ καὶ μὴ τὴν ἴσην τῇ πρόσθεν, ἀλλ' οὐκ ἐξίτηλόν γε παντάπασιν.",
+   "english": "For he, as they say, whenever he lacked cinnamon, used to put in carpesium, as falling short in no respect of the power of the best cassia; and I, at any rate, having for this reason brought back a very great quantity of it on the journey I made through the eastern regions, and having carefully stored it away, still possess to this day a very great deal of it, preserving both its smell and its taste, even if not equal to what it had before, yet at least not entirely faded."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "πλείστης δ' οὔσης ἐν Κρήτῃ καὶ ταῖς Κυκλάσιν ὀνομαζομέναις νήσοις, ἀφ' οὖ καὶ τοὔνομα αὐτῇ κατὰ τὴν Ἰβηρικὴν θάλασσαν κειμέναις. εὐτροφωτέρα δέ ἐστι καὶ κρείττων ἡ ἐκ τῶν νήσων τῆς Κρητικῆς.",
+   "unit_id": "K14.75-76",
+   "bead": 2,
+   "english": "Stoechas grows abundantly in many parts of the earth, but since it is most plentiful in Crete and in the islands called the Cyclades—from which it also takes its name—lying in the Iberian sea, that from the islands is better nourished and superior to the Cretan."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K14.87-88",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "ψυγείσης δὲ λαμβάνειν ὅσον ἀφρωδέστερον ἐποχεῖται, μηδὲν ἔχον ἐν ἑαυτῷ μήτε πυῤῥὸν μήτε ξανθὸν μήτε ὠχρὸν, εἶτ' ἐξ αὐτοῦ πείρας ἕνεκα λαβόντα βραχὺ καὶ λειώσαντα θεάσασθαι μή τι κατὰ τὴν λείωσιν ἐμφαίνοιτο τῶν εἰρημένων χρωμάτων.",
+   "english": "When it has cooled, take whatever floats on top as the more frothy part, having in itself nothing either red or yellow or pale yellow; then, taking a little from it by way of test and triturating it, observe whether any of the colours mentioned appears in the course of the trituration.",
+   "unit_id": "K14.88-89",
+   "bead": 1
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    4
+   ],
+   "unit_id": "K14.92",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "Ὅταν δὲ νομίσῃς πάνυ καλῶς ὀπτὴν, Τότε στήσας αὐτῆς ὅσον ἄγει λίτρας βάρος, Ταύτῃ κατάμισγε λεπτοτάτῃ μίαν ἥμισυ Λίτραν, ἀλεύρου γεγονότος πεφρυγμένων Ὀρόβων ἐπ' ὀλίγον, καὶ παραχρῆμα λεοτριβῶν, Ποίησον οὕτω λεπτὰ πάνυ κυκλίσκια, Ξηρά τε γιγνόμενα, στῆσον ᾗ σοι φίλον· Βαλεῖν τοιοῦτον μίγμα γεγονὸς μὴ πάνυ, Τὴν θηριακήν τε λεγομένην, ἀπορῇς, φράσω, Ἧι καὶ λέγουσι τὸν Μιθριδάτην χρώμενον, Ὅτ' ἐγένετ' αὐτῷ θανάσιμα πιεῖν φάρμακα, Ἅπας' ἀνάγκη μετὰ τέκνων πολεμουμένων, Αὐτὸν μὲν οὐ λαβεῖν τινος αἴσθησιν βλάβης.",
+   "unit_id": "K14.94-95",
+   "bead": 1,
+   "english": "And when you judge it to be very thoroughly roasted, then, weighing out of it as much as comes to the weight of a litra, mix with this, when it is very fine, one and a half litrai of flour made from bitter vetch parched for a short while, and, grinding smooth at once, make in this way very thin little pastilles, and, once they have become dry, store them where you please."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4,
+    12
+   ],
+   "unit_id": "K14.96",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    100
+   ],
+   "unit_id": "K14.97",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K14.98",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "But some say two of each, which I do not wish.",
+   "unit_id": "K14.98",
+   "bead": 2,
+   "greek": "ἐπιτίθει Ἴσον θ' ἑνὶ τούτων, στῆσον ἀσφάλτου καλῆς."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "Τινὲς δ' ἀνὰ δύο φασὶν, ὅπερ οὐ βούλομαι. Πολλάκι γὰρ αὐτὴν, ὡς ἔγραψ', ἐσκεύασα Οἴνου Φαλερίνου τοῦ καλοῦ τὸ σύμμετρον, Μέλιτος δέκα λίτρας Ἀττικοῦ τοῦ προσφάτου.",
+   "unit_id": "K14.98",
+   "bead": 3,
+   "english": "For often, as I have written, I have prepared it [with] the due measure of good Falernian wine, [and] ten litrai of fresh Attic honey."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K14.98-99",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    7
+   ],
+   "unit_id": "K14.106-107",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    4
+   ],
+   "unit_id": "K14.106-107",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2,
+    7
+   ],
+   "unit_id": "K14.108",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    3,
+    4
+   ],
+   "unit_id": "K14.110-111",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    3,
+    3,
+    12
+   ],
+   "unit_id": "K14.111-112",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ζιγγιβέρεως, τριφύλλου σπέρματος, ἀμώμου, πηγάνου ἀγρίου σπέρματος, ἀρκευθίδων μὴ πεπείρων ξηρῶν ἀνὰ δραχ. ιε΄.",
+   "unit_id": "K14.111-112",
+   "bead": 12,
+   "english": "of ginger, of trefoil seed, of amomum, of wild rue seed, of dried unripe juniper berries, 15 drachmas each;"
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Kyphi is not any one thing, nor a simple mixture; no land bears it, nor is it gathered as a juice.",
+   "unit_id": "K14.116-117",
+   "bead": 3,
+   "greek": "S\". Ὁλκάδας, οἴνου τὸ μέτριον, καὶ μέλιτος Τὸ σύμμετρον, ὡς τάσδ᾿ ὁμοίως οὕτως σκεύασον."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K14.118",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    6
+   ],
+   "unit_id": "K14.119",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K14.123-124",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K14.124-125",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    12
+   ],
+   "unit_id": "K14.125-126",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K14.127",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4,
+    5,
+    100
+   ],
+   "unit_id": "K14.127-128",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.130-131",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4,
+    5
+   ],
+   "unit_id": "K14.131-132",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "They say that Tiberius Augustus used this one and never drank any other.",
+   "unit_id": "K14.131-132",
+   "bead": 1,
+   "greek": "Πρὸς πάνθ᾿ ἁπλῶς ἀλγήματα, κύτος Κεχρονισμένον τε καὶ κατασκευὴν ἔχον."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "Ταύτῃ Τιβέριον τὸν Σεβαστὸν χρώμενον Λέγουσιν, ἄλλην μὴ πεπωκέναι ποτέ.",
+   "unit_id": "K14.131-132",
+   "bead": 2,
+   "english": "It contains: of black pepper five ounces, of saffron-residue (krokomagma) 15, and of roses 10."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2,
+    10
+   ],
+   "unit_id": "K14.133",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4,
+    12
+   ],
+   "unit_id": "K14.133",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.135-136",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ὑστάτας μὲν οὖν ἔγραψεν ἀντιδότους ὁ Ἀσκληπιάδης ἐπὶ τῇ τελευτῇ τοῦ ἐν Ἄσωνος, τὰ πρὸς τοὺς τὰ θανάσιμα πεπωκότας, ἢ προφυλακτικὰ τοῦ μηδὲν παθεῖν ὧν πίωσιν.",
+   "unit_id": "K14.137",
+   "bead": 1,
+   "english": "Asclepiades, then, wrote last of all, at the close of the book in the Ason, the antidotes for those who have drunk deadly poisons, or the prophylactic ones against suffering anything from what they drink."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K14.139",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K14.143",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "χρήσιμον δ᾿ ἂν εἴη καὶ τοὺς ὕπνους περιγράφειν, οὐ μὴν ἀλλὰ καὶ εἰς τὴν τούτων φυλακὴν χρηστέον ταῖς ὑπογεγραμμέναις σκευασίαις.",
+   "unit_id": "K14.146",
+   "bead": 5,
+   "english": "It would also be useful to cut short sleep; moreover, for guarding against these one must also use the preparations written below."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K14.150",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    100
+   ],
+   "unit_id": "K14.151-152",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.152-153",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    4
+   ],
+   "unit_id": "K14.153-154",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "♃ Ἀρτίσκων σκιλλητικῶν δραχ. μη΄.",
+   "unit_id": "K14.153-154",
+   "bead": 12,
+   "english": "Take: squill pastilles 48 drachmas;"
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K14.154-155",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    100
+   ],
+   "unit_id": "K14.154-155",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.155-156",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.157",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.158",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K14.159-160",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.159-160",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.161",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K14.161-162",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Smooth Ariusian wine is poured over; form troches of four obols each; give one with Chian wine not treated with sea-water, undiluted, half a kotyle.",
+   "unit_id": "K14.161-162",
+   "bead": 8,
+   "greek": "λεῖος οἶνος παραχεῖται Ἀριούσιος, ἀνάπλασσε τροχίσκους, ἀνὰ τετρώβολον, ἕνα δίδου σὺν οἴνῳ Χίῳ ἀθαλάσσῳ ἀκράτῳ, κοτύλῃ ἡμισείᾳ."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3
+   ],
+   "unit_id": "K14.162-163",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K14.164-165",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.167",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "at the time of use give a spoonful to those bitten by mad dogs, with three cyathi of water and hydromel, from the first day: it is good if for forty days, but if not, then for the first seven days.",
+   "unit_id": "K14.168",
+   "bead": 5,
+   "greek": "Ἄλυσσον βοτάνην κόψας καὶ σήσας, ἀπόθου, ἐν τῇ χρήσει δίδου κοχλιάριον λυσσοδήκτοις, μεθ᾿ ὕδατος καὶ ὑδρομέλιτος κυάθων γ΄. ἀπὸ α΄. ἡμέρας, καλὸν μὲν εἰ ἐπὶ ἡμέρας μ΄."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "εἰ δὲ μή γε, ἐπὶ τὰς πρώτας ἡμέρας ζ΄. ἄλυσσος δέ ἐστι βοτάνη τῷ πρασίῳ παρεμφέρουσα, τραχυτέρα δὲ, καὶ μᾶλλον ἀκανθώδης περὶ τὰ σφαιρία, ἄνθος δὲ φέρει κυανίζον.",
+   "unit_id": "K14.168",
+   "bead": 6,
+   "english": "Alysson is a herb resembling horehound, but rougher, and more thorny around the little globes, and it bears a bluish flower."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "This must be gathered in the heats under the Dog-star, and, when one has dried it, [169] it must be pounded, sifted, and kept so that it cannot lose its vapour.",
+   "unit_id": "K14.168-169",
+   "bead": 0,
+   "greek": "ταύτην χρὴ συλλέγειν ἐν τοῖς ὑπὸ κύνα καύμασι, καὶ ξηράναντος [169] κόπτειν, καὶ σήθειν, καὶ φυλάττειν ἀδιάπνευστον."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K14.169-170",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "τὸ φάρμακον ποθὲν, ἱκανὴν ἀσφάλειαν ποιεῖ, ὥστε μὴ περιπεσεῖν τῷ ὑδροφόβῳ.",
+   "unit_id": "K14.169-170",
+   "bead": 3,
+   "english": "The drug, when drunk, produces adequate security against falling into the hydrophobia."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.170-171",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.172",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "of the juice of wild figs, congealed and dry, the same amount, or if not, double the amount of the liquid;",
+   "unit_id": "K14.174-175",
+   "bead": 5,
+   "greek": "σύκων ὀλύνθων ὀποῦ πεπηγότος ξηροῦ, τὸ ἴσον."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "εἰ δὲ μὴ, ὑγροῦ τὸ διπλοῦν· στέατος ὑαίνης δραχ. η΄.",
+   "unit_id": "K14.174-175",
+   "bead": 6,
+   "english": "of hyena fat, 8 drachms;"
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    4
+   ],
+   "unit_id": "K14.175-176",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "A scorpion-antidote, and one that never fails, given to us with great earnestness by one of the inhabitants of Libya who used it; it freed those bitten by scorpions from all danger.",
+   "unit_id": "K14.176-177",
+   "bead": 9,
+   "greek": "Ἀντίδοτος σκορπιακὴ, καὶ ἀδιάπτωτος, μετὰ σπουδῆς ἡμῖν δοθεῖσα, ὑπό τινος τῶν τὴν Λιβύην οἰκούντων ταύτῃ χρωμένου· ἀπήλλαττε παντὸς κινδύνου τοὺς σκορπιοδήκτους."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Each of the aforesaid ingredients is pounded and sifted through the finest sieve, then mixed together and kept so that it is not exposed to the air.",
+   "unit_id": "K14.177-178",
+   "bead": 3,
+   "greek": "ἕκαστον δὲ τῶν εἰρημένων κόπτεται καὶ σήθεται λεπτοτάτῳ κοσκίνῳ, εἶθ᾿ ὁμοῦ μίγνυται καὶ ἀδιάπνευστον φυλάττεται."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K14.185",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    9
+   ],
+   "unit_id": "K14.186",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.189-190",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    12
+   ],
+   "unit_id": "K14.192",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "Ἅπαντα ταῦτα ξηρὰ καὶ σεσησμένα, Ἀναλάμβαν᾿ οἴνῳ καὶ ποιήσας σφαιρία, Ἢ καὶ τροχίσκους, δὸς δραχμὴν πιεῖν μίαν, Τοῦ φαρμάκου κοτύλην τε μὴ κεκραμένην, Οἴνου λιπαροῦ, καλοῦ τε καὶ μὴ προσφάτου.",
+   "english": "All these, dry and sifted, take up in wine, and having made little globes, or else troches, give one drachm of the drug to drink, together with a kotyle, unmixed, of rich wine, good and not fresh.",
+   "unit_id": "K14.192",
+   "bead": 2
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "A very good composition, which I know that the so-called Psylli themselves used, drinking it when badly bitten [193] by freshly caught vipers; and they say that this people is held to be by nature not easily affected with respect to the fears caused by biting creatures.",
+   "unit_id": "K14.192-193",
+   "bead": 0,
+   "greek": "Σφόδρα ἀγαθὴ δύναμις, ᾗ καὶ χρωμένους Πίνοντας αὐτοὺς οἶδα, δηχθέντας κακῶς [193] Τοῖς ἀρτιθήροις ἔχεσι, τοῖς καλουμένοις Ψυλλίοις. ἔθνος δέ φασι τοῦτο δυσπαθὲς Φύσει νενομίσθαι πρὸς τῶν δακετῶν φόβους."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2,
+    20
+   ],
+   "unit_id": "K14.195-196",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    22
+   ],
+   "unit_id": "K14.195-196",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2,
+    20
+   ],
+   "unit_id": "K14.196-197",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    22
+   ],
+   "unit_id": "K14.196-197",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4,
+    4,
+    25
+   ],
+   "unit_id": "K14.197-198",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K14.198-199",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.200-201",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K14.202",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K14.202-203",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2,
+    3
+   ],
+   "unit_id": "K14.203-204",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2,
+    4,
+    5
+   ],
+   "unit_id": "K14.204-205",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    100
+   ],
+   "unit_id": "K14.204-205",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2,
+    2
+   ],
+   "unit_id": "K14.206",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K14.206",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "[Ἄλλη ἀντίδοτος· ποιεῖ καὶ πρὸς θανάσιμα, προδιδομένη καὶ ἐπιδιδομένη, καὶ οὐδὲν ἐμποδίζουσα πρὸς τὰ λοιπὰ διδόμενα φάρμακα· ὅταν δὲ δοθῇ, ναυτίαν κινεῖ, ὥστε ἀναβάλλεσθαι πᾶν τὸ φθαρτικόν.] ♃ Μίλτου σφραγῖδος Λημνίας δραχ. α΄. ὀβολοὺς β΄.",
+   "unit_id": "K14.206-207",
+   "bead": 23,
+   "english": "Take: red earth of the Lemnian seal, 1 drachma 2 obols;"
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K14.208-209",
+   "bead": null
+  }
+ ]
+}

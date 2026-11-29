@@ -1,0 +1,3395 @@
+{
+ "work": "comp-sec-locos",
+ "rendering": "B",
+ "units": 990,
+ "pairs": 7423,
+ "pairs_skipped_misaligned": 1259,
+ "flags": 381,
+ "by_check": {
+  "negation: added": 94,
+  "negation: fewer than the greek": 12,
+  "negation: missing": 73,
+  "negation: more than the greek": 9,
+  "numbers: added": 139,
+  "numbers: missing": 54
+ },
+ "items": [
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "But since thapsia is much hotter than the need of the affection requires, one should with good reason take care not to apply it on its own.",
+   "unit_id": "K12.386-12.387",
+   "bead": 2,
+   "greek": "πολλῷ δ’ οὔσης θερμοτέρας τῆς θαψίας ἢ κατὰ τὴν τοῦ πάθους χρείαν, εἰκότως ἄν τις αὐτὴν φυλαξάτω μόνην προσφέρειν."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.387-12.388",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "If you do not have good bay oil, mix in liquid pitch.",
+   "unit_id": "K12.392-12.393",
+   "bead": 4,
+   "greek": "α΄. ἄμεινον δ’ εἰς ταῦτα τὸ σκληρότερον καὶ τραχύτερον."
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "θαψίας δὲ μὴ παρούσης, ἀντ’ αὐτῆς τοσοῦτον σταθμὸν ἤτοι καρδάμου σπέρματος ἢ εὐζώμου μικτέον ἐστὶν ἢ τὸ κάρδαμον. εἰ δὲ δάφνινον οὐκ ἔχεις καλὸν, ὑγρὰν πίσσαν μίγνυε.",
+   "english": "Bay oil has no great superiority over liquid pitch, but the superiority of thapsia over the other ingredients is very great.",
+   "unit_id": "K12.392-12.393",
+   "bead": 5
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Some have bound needles together so as to have their points toward the skin, and pricked [12.398] it with them; and after the reddening produced by the rubbing and the scarification, one should use metasyncritic drugs. In all cases the common aim is to make the application of the drug in warm air, and if you have some sunny spot, above all in that, with no breeze blowing down upon it; in winter it is better to use the drugs at the bath.",
+   "unit_id": "K12.397-12.398",
+   "bead": 0,
+   "greek": "ἔνιοι δὲ βελόνας συνδήσαντες, ὥστε τὰς ἀκμὰς ἔχειν ἐπὶ τὸ δέρμα, κατεκέντησαν ταύταις [12.398] αὐτὸ, μετὰ δὲ τὸν διὰ τῆς ἀνατρίψεως φοινιγμὸν καὶ τὸν κατασχασμὸν φαρμάκοις χρῆσθαι μετασυγκριτικοῖς· ἐπὶ πάντων δὲ κοινὸς σκοπὸς ἐν τῷ ἀέρι θερμῷ τὴν προσφορὰν ποιεῖσθαι τοῦ φαρμάκου, καὶ εἴ γε ἡλιού μενον ἔχοις τι χωρίον, ἐν ἐκείνῳ μάλιστα χωρὶς αὔρας καταπνεούσης αὐτὸ, χειμῶνος δὲ κάλλιον ἐπὶ λουτρῷ χρῆσθαι τοῖς φαρμάκοις."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "And indeed the grime that forms on lamp-stands, which resembles wet mud, is known among the country folk in our region to heal the sores between the toes. These sores arise among them continually through their not bathing and their neglecting to wash the feet every day.",
+   "unit_id": "K12.398-12.399",
+   "bead": 7,
+   "greek": "καὶ γὰρ οὖν καὶ ὁ ῥύπος ὁ ἐπὶ ταῖς λυχνίαις γιγνόμενος ἐοικὼς ὑγρῷ πηλῷ τοῖς ἐπὶ τῆς ἀγροικίας παρ’ ἡμῖν, ἔγνωσται θεραπεύων τὰ ἐν τῷ μέσῳ τῶν ἐν τοῖς ποσὶ δακτύλων ἕλκη, συνεχῶς αὐτοῖς γιγνόμενα δι’ ἀλουσίαν τε καὶ ἀμέλειαν τοῦ διανίζειν αὐτὰ καθ’ ἑκάστην ἡμέραν."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἢ βατράχια τὰ μικτὰ ὁμοίως κατακαύσας τὴν τέφραν μετὰ πίσσης πολλάκις ἀνεξεσμένης, μέχρις ἂν παχεῖα γένηται, ἐπίχριε μήτε προξυρῶν μήτε προσμήχων.",
+   "unit_id": "K12.406-12.407",
+   "bead": 4,
+   "english": "At most it restores the part within ten days. Or, having burnt house mice in a pot, take them up ground smooth in axunge, and, first rubbing the alopeciae with garlic, apply on a pad (splenion); and do this daily until the hairs grow out."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Or, having likewise burnt up the small (? τὰ μικτά) frogs, spread on the ash with pitch that has been scraped up (? ἀνεξεσμένης) repeatedly until it becomes thick, neither shaving nor cleansing beforehand.",
+   "unit_id": "K12.406-12.407",
+   "bead": 5,
+   "greek": "ἢ μυόχοδα καὶ λίβανον ἴσα σὺν ὄξει μέλιτος πάχος κατάχριε προφοινίσσων, ἢ σῦκα ξηρὰ κεκαυμένα κατάχριε μετ’ ἐλαίου ὁμοίως λειώσας."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    5
+   ],
+   "unit_id": "K12.407-12.408",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    8
+   ],
+   "unit_id": "K12.416-12.417",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "βατράχους λεπτοὺς καύσας ἐπίπασον μετὰ πίσσης ὑγρᾶς χλιαρᾶς, εἶτα ἐπίχριε μήτε προξυρῶν μήτε προσμήχων.",
+   "unit_id": "K12.416-12.417",
+   "bead": 5,
+   "english": "[Rub] with fig leaves with vinegar until downy [hairs] come up, and then smear on the juice of the herb called stoibe."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Having first shaved the place and [12.418] first cleansed it with nitre, apply it, and do not remove it before two or three days.",
+   "unit_id": "K12.417-12.418",
+   "bead": 2,
+   "greek": "κατασχάσας κατάχριε σηπίας τῷ μέλανι ἢ πράσιον χλωρὸν τρίψας κατάχριε. ἄλλο."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.419-12.420",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K12.420-12.421",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "εὔδηλον δ’ ὅτι τὰ αὐτὰ φάρμακα καὶ πρὸς τὰς τῶν γενείων τρίχας μὴ φυομένας ἁρμόττει. ἄλλο.",
+   "unit_id": "K12.420-12.421",
+   "bead": 8,
+   "english": "I, having soaked the ladanum in a little wine, ground it smooth with the suet, having melted [the suet] over the steam of water; then scrape the ass's member, roasted, until it is used up."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "It is quite clear that the same drugs are also suitable for hairs of the beard that do not grow.",
+   "unit_id": "K12.420-12.421",
+   "bead": 11,
+   "greek": "φύλλου μαλαβάθρου γο στ΄. κηκίδας ἀριθμῷ κ΄."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.421-12.422",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Then add fragrant Italian wine so that it becomes quite liquid, set it on coals and stir with a small stick until it boils up once, taking care that it does not burn. Then smear it on, bidding the patient to sweat in the drug, and afterwards gently rub it off in the bath-tub, in the customary way.",
+   "unit_id": "K12.421-12.422",
+   "bead": 3,
+   "greek": "ἐπὶ δὲ τῆς χρείας, βάλῃς τοῦ φαρμάκου ὡς τὸ τρίτον ἢ τὸ ἀρκοῦν εἰς χαλκοῦν ἢ ὀστράκινον ἀγγεῖον, ἔπειτα προσμίξας οἴνου ἰταλικοῦ εὐώδους, ἵνα ἔξυγρον γένηται, εἶτα ἐπ’ ἄνθρακας ἐπιθεὶς κίνει ξυλαρίῳ, ἄχρις οὗ ζέσῃ ἅπαξ, προσέχων μήπως καυθῇ, εἶτα καταχρίσεις κελεύων ἐνιδροῦν τῷ φαρμάκῳ, ἔπειτα ἡσυχῇ ἀνατρίψεις ἐν τῇ ἐμβάσει καὶ ὡς ἔθος ἔχει."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "The potency does not deteriorate.",
+   "unit_id": "K12.421-12.422",
+   "bead": 6,
+   "greek": "ἀμετάπτωτος ἡ δύναμις."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.422-12.423",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "more than the greek",
+   "greek": "σκοπὸς οὖν ἐστι τοῖς φαρμάκοις τὸ μὲν ἐπιῤῥέον αἷμα μὴ ὅτι κωλύειν, ἀλλὰ καὶ προτρέπειν, συνάγειν δ’ ἀτρέμα καὶ σφίγγειν τὸ κεχαυνωμένον δέρμα.",
+   "english": "The aim of the drugs, then, is not merely not to hinder the blood that flows in, but even to encourage it, while gently drawing together and binding the slackened skin.",
+   "unit_id": "K12.427-12.428",
+   "bead": 1
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "[Αἱ ὑφ’ Ἥρα γεγραμμέναι συνθέσεις φαρμάκων πρὸς ῥεούσας τρίχας.] Ἥρας ἔγραψεν ἐν τῷ νάρθηκι δύο φάρμακα τὰ ὑπογεγραμμένα κατὰ τὴν ἐκείνου λέξιν αὐτοῦ, πρὸς τὸ μὴ ἀποῤῥεῖν τὰς ἐν τῇ κεφαλῇ τρίχας.",
+   "unit_id": "K12.429-12.430",
+   "bead": 3,
+   "english": "[The compositions of drugs written by Heras for falling hair.] Heras wrote in his Narthex the two drugs set down below, in his own words, to keep the hairs of the head from falling out."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἔνιοι δὲ ξυρήσαντες τὴν κεφαλὴν ἐπέχρισαν τῷ φαρμάκῳ, μηδέ τινι διαλύσαντες. ἄλλο.",
+   "unit_id": "K12.436-12.437",
+   "bead": 9,
+   "english": "Boil the ladanum and the sweet wine to a firm consistency, then add the rest, take it up into a lead vessel and keep it."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "πρὸς γὰρ τῷ μηδὲν βλάπτειν ἔτι καὶ προσωφελεῖ τὰς ἑτοίμως ὑπὸ ψύξεως βλαπτομένας, ἱκανῶς θερμαῖνον φάρμακον οὖσα ἡ κεδρία.",
+   "unit_id": "K12.439-12.440",
+   "bead": 1,
+   "english": "They anoint themselves with it three or four hours before the bath and wash it off afterwards, and do this every four or five days."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For besides doing no harm, it also gives additional benefit to those readily harmed by chilling, since kedria is a sufficiently heating drug. It should be applied unmixed with oil for heads that need to be strongly dried and heated, that is, those in which there is a moist and cold dyscrasia.",
+   "unit_id": "K12.439-12.440",
+   "bead": 2,
+   "greek": "χρὴ δ’ αὐτὴν ἄμικτον ἐλαίου παραλαμβάνειν ἐπὶ τῶν ξηρανθῆναί τε καὶ θερμανθῆναι σφοδρῶς δεομένων κεφαλῶν, αἷς ὑγρὰ δηλονότι καὶ ψυχρὰ δυσκρασία κατ’ αὐτάς ἐστιν."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "τὰ μὲν οὖν τοιαῦτα φάρμακα βραδέως ποιεῖ πολιοῦσθαι, μηδὲν βλάπτοντα τοὺς χρωμένους, τὰ δὲ διὰ τῶν αὐστηρῶν τε καὶ στρυφνῶν συγκείμενα βλάπτει μεγάλως.",
+   "unit_id": "K12.440-12.441",
+   "bead": 1,
+   "english": "It is different from what is called pissanthos ('flower of pitch'), which settles on the surface of liquid pitches and is finer-particled than they are, both in consistency and in power."
+  },
+  {
+   "check": "negation",
+   "kind": "more than the greek",
+   "greek": "τὴν δ’ ὕλην ἐξ ὧν σύγκειται ταῦτα, τῆς στυπτικῆς ὀνομαζομένης ποιότητός τε καὶ δυνάμεως οὖσαν, ἔχειν τι χρὴ καὶ λεπτομερὲς, ὡς μὴ μόνον ἐπιπολῆς, ἀλλὰ καὶ διὰ βάθους ἀλλοιοῦν τὸ δέρμα, μέχρι τοῦ κατὰ τὰς ῥίζας τῶν τριχῶν τόπου.",
+   "english": "Drugs of this kind, then, make people go grey slowly and do no harm to those who use them, whereas those composed of austere and acerbic substances do great harm. The material of which these are composed, being of the so-called astringent quality and power, must also have something fine-particled in it, so as to alter the skin not only on the surface but also in depth, as far as the region at the roots of the hairs.",
+   "unit_id": "K12.440-12.441",
+   "bead": 2
+  },
+  {
+   "check": "negation",
+   "kind": "more than the greek",
+   "greek": "αἱ δὲ θερμαὶ διότι δυσπαθεῖς εἰσιν τοῖς ψύχουσιν αἰτίοις, ὅταν ὑπὸ μεγάλων νικηθῶσι, μείζονα φέρουσι τὴν βλάβην ὑποπεπτωκυῖαν [12.443] τῷ κοινῷ καὶ καθόλου λόγῳ, τῷ κατὰ τοὺς ἀφορισμοὺς εἰρημένῳ. ἐν τῇσι νούσοισιν ἧσσον κινδυνεύουσιν οἷς ἂν οἰκείη τῆς φύσιος καὶ τῆς ἡλικίης καὶ τῆς ἕξιος καὶ τῆς ὥρης ἡ νοῦσος μᾶλλον ἢ οἷς ἂν μὴ οἰκείη κατά τι τουτέων.",
+   "english": "But the hot ones, because they are hard to affect by cooling causes, when they are overcome by great ones suffer the greater harm, which falls [12.443] under the common and universal principle stated in the Aphorisms: 'In diseases those are in less danger to whose nature, age, constitution and season the disease is more akin than those to whom it is not akin in some one of these.' [On the drugs of Archigenes that blacken the hair.] I said a little earlier that, in my judgement, a physician would not concern himself with such things.",
+   "unit_id": "K12.442-12.443",
+   "bead": 0
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.444-12.445",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "παμπόλλων ἐξ ὑγρῶν δηλονότι θερμῶν μὲν, οὐ μὴν εἰς τοσοῦτον ἡκόντων θερμότητος εἰς ὅσον ἥκουσιν οἱ δριμεῖς ἰχῶρες, ὥστε δῆλόν ἐστιν ἐν τῷ βάθει τοῦ δέρματος γίγνεσθαι τὴν διάθεσιν τῆς φθειριάσεως, ἔνθα καὶ γεννᾶσθαι τὰ ζῶα ταῦτα δυνατόν ἐστιν, οὐκ ἐπιπολῆς τοῦ δέρματος, ἐν ᾧ τὴν πιτυρίασιν ἐλέγομεν συνίστασθαι.",
+   "english": "So it is clear that the affection of phthiriasis arises in the depth of the skin, where it is also possible for these animals to be generated, and not on the surface of the skin, where we said that pityriasis is constituted.",
+   "unit_id": "K12.461-12.462",
+   "bead": 6
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For some of them cure achores at their beginning, when there is no cacochymia or plethora in the whole body, since they have an astringent and repellent faculty. Others, when the achores carry a great threat, resist their increase, at once repelling what flows in and at the same time concocting and dispersing what is contained; and it is quite clear that these must be of a mixed faculty.",
+   "unit_id": "K12.469-12.470",
+   "bead": 1,
+   "greek": "ἔνια μὲν γὰρ αὐτῶν ἀχῶρας ἀρχομένους ἄνευ τῆς ἐν ὅλῳ τῷ σώματι κακοχυμίας ἢ πλήθους ἰᾶται, στυπτικήν τε καὶ ἀποκρουστικὴν ἔχοντα δύναμιν, ἔνια δὲ ἀπειλὴν μεγάλην ἐχόντων τῶν ἀχώρων, ἐνίσταται ταῖς αὐξήσεσιν, ἅμα μὲν ἀποκρουόμενα τὸ ἐπιῤῥέον, ἅμα δὲ καὶ συμπέπτοντα καὶ διαφοροῦντα τὸ περιεχόμενον, εὔδηλον δ’ ὅτι μικτῆς εἶναι χρὴ δυνάμεως."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἡ μυρσίνη δὲ καὶ τά μύρτα τῆς στυπτικῆς οὐ μαλάττειν, ἀλλὰ συνάγειν καὶ σφίγγειν πεφυκυίας.",
+   "unit_id": "K12.471-12.472",
+   "bead": 2,
+   "english": "Of mixed power is myrtle oil, which is compounded from oil and the juice of myrtle berries or of myrtle sprigs."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Of these the oil is of a softening (emollient) power, whereas the myrtle and the myrtle berries are of the astringent power, which is naturally disposed not to soften but to draw together and constrict.",
+   "unit_id": "K12.471-12.472",
+   "bead": 3,
+   "greek": "ἔστι δὲ τὸ ῥόδινον ἀσθενεστέραν μὲν ἔχον τὴν στύψιν ἢ κατὰ τὸ μύρσινον, ὅμως γοῦν καὶ αὐτὸ μικτῆς δυνάμεώς ἐστιν."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "τούτῳ καὶ καταχρίειν δεῖ τῷ φαρμάκῳ, οὐ μόνον, ὡς εἶπεν, ἐν βαλανείῳ χρῆσθαι, πάσας γὰρ ἔχει τὰς δυνάμεις ὧν δεῖται τὸ πάθος, τοῦ μὲν ὄξους ἔχοντος αὐτὰς ὡς καὶ πρόσθεν εἴρηται, μόνου δὲ τοῦ θείου περαιτέρω τοῦ προσήκοντος ἐκθερμαίνειν τε καὶ διαφορεῖν δυναμένου, διὸ καλῶς αὐτῷ τὴν κιμωλίαν ἔμιξεν, εἰς συμμετρίαν κράσεως ἄγων τὸ ἐξ ἀμφοῖν συγκείμενον.",
+   "unit_id": "K12.477-12.478",
+   "bead": 2,
+   "english": "The vinegar has them, as was also said before, while the sulphur alone is capable of heating and dispersing beyond what is fitting; therefore he did well to mix the Cimolian earth with it, bringing what is compounded from both into a due proportion of temperament."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "As far as anointing in the bath goes, it cannot irritate the achor violently, especially if one washes it off afterwards as he directed, [12.479] that is, pours sweet water over the head; but to use such a drug as a liniment left on the part is hazardous.",
+   "unit_id": "K12.478-12.479",
+   "bead": 1,
+   "greek": "ἔστι γὰρ ἱκανῶς δριμὺ φάρμακον ἡ κεκαυμένη τρὺξ, ὡς ἐδείχθη ἐν τῷ περὶ τῆς τῶν ἁπλῶν φαρμάκων δυνάμεως."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἐναντίας δὲ τοῖς εἰρημένοις δυνάμεώς ἐστιν, ὧν ὁμοτίμως μέμνηται, μηδένα προσθεὶς διορισμὸν, τό τε διὰ τοῦ καρδάμου καὶ τὸ διὰ τῆς σκίλλης. γράφει δὲ περὶ μὲν τοῦ προτέρου κατὰ λέξιν οὕτως.",
+   "unit_id": "K12.479-12.480",
+   "bead": 2,
+   "english": "Of this kind too is the remedy of molybdaena with white lead, kneaded with wine to such a consistency that it becomes a spreading remedy."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "σκίλλαν εἰς κάμινον ἐγκρύψας, ὥσπερ κολοκύνθην, ὅταν μαλακὴ γένηται, ἐξίπωσον, εἶτα μίξας τῷ χυλῷ ἔλαιον μὴ πολὺ χρῖε. εὔδηλον δ’ ὅτι πολὺ τούτου σφοδρότερόν ἐστι τὸ διὰ τοῦ καρδάμου σκευαζόμενον.",
+   "unit_id": "K12.479-12.480",
+   "bead": 4,
+   "english": "About the former he writes, word for word, as follows: 'Mix cress and salt in equal amount with goose fat, grind them smooth, and use.' About the second, in these words: 'Bury a squill in a furnace, as you would a gourd; when it has become soft, squeeze it out, then mix a little oil with the juice and anoint.' It is quite clear that the remedy prepared with cress is much more vehement than this one."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "κοτύλην ἐλαίου χαριεστάτου ἐγχέας εἰς μολυβδίνην θυίαν καὶ δοίδυκα λαβὼν μολύβδινον τρῖβε οὗ παχὺ ποιήσεις καὶ ὑπομελαῖνον, εἶτα χωρὶς τρίψας λιθαργύρου λίτραν μίαν καὶ ψιμμυθίου τὸ ἴσον μῖξον εἰς τὸ ἔλαιον, μετὰ δὲ ταῦτα τὴν κεφαλὴν ἐκκλύσας καὶ ξηράνας ἔγχρισον τὸ φάρμακον οὐ δι’ ἐλαίου ψιλῶς, ἀλλὰ ποτὲ μὲν διὰ ῥοδίνου, ποτὲ δὲ διὰ μυρσίνου κατασκευάσας, ἐπί τε τῶν ἐν ἕδρᾳ στολίδων καὶ ῥήξεων καὶ τῶν ἑλκῶν τῶν ὀδυνωμένων ἕξεις ἄριστον, ὅσα τ’ ἄλλα παροξύνονται, τῶν ἰσχυροτέρων φαρμάκων προσφερομένων.",
+   "unit_id": "K12.480-12.481",
+   "bead": 1,
+   "english": "Apollonius wrote about it roughly as follows: 'Pour a kotyle of the finest oil into a lead mortar and, taking a lead pestle, triturate until you make it thick and blackish; then, having triturated separately one litra of litharge and an equal amount of white lead, mix them into the oil. After this, having washed out and dried the head, anoint it with the drug."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.481-12.482",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    5
+   ],
+   "unit_id": "K12.481-12.482",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.487",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "When it changes, add the wax and the resin and stir until it no longer stains; then lift it from the fire, let it cool somewhat, and add the dry ingredients; transfer it into a mortar, soften it carefully, and use it, spreading it on a linen cloth and undoing the dressing every other day.'",
+   "unit_id": "K12.487",
+   "bead": 16,
+   "greek": "ἔλαιον δὲ καὶ λιθάργυρον καὶ ψιμμύθιον εἰς καινὴν χύτραν ἐπ’ ἀνθράκων ἕψε. ὅταν δὲ μεταβάλλῃ, ἐπίβαλε κηρὸν καὶ ῥητίνην καὶ κίνει ἄχρις ἀμολύντου, εἶτα ἐπάρας ἀπὸ τοῦ πυρὸς καὶ ποσῶς ἐάσας ψυγῆναι ἐπίβαλε τὰ ξηρὰ καὶ εἰς θυίαν μετεράσας καὶ μαλάξας ἐπιμελῶς χρῶ ἐμπλάσσων εἰς ὀθόνιον καὶ λύων διὰ τρίτης."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Boil the oil, salt, white lead and litharge until the mixture no longer soils.",
+   "unit_id": "K12.487-12.488",
+   "bead": 27,
+   "greek": "α΄. ἕψε ἔλαιον, ἅλας, ψιμμύθιον, λιθάργυρον, μέχρις ἀμολύντου."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.490",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "μη΄. ἐλαίου Σαβίνου λίτρας δ΄.",
+   "unit_id": "K12.491-12.492",
+   "bead": 1,
+   "english": "Compound it as stated above."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "But those that moisten are entirely painless, as far as their quality is concerned; for it is through their abundance that they produce organic diseases, and not diseases of the homoeomerous parts, in which alone the conditions that consist in simple dyscrasia [12.500] arise.",
+   "unit_id": "K12.499-12.500",
+   "bead": 0,
+   "greek": "οἱ δὲ ὑγραίνοντες ἀνώδυνοι τελέως εἰσὶν, ὅσον ἐπὶ τῇ ποιότητι· διὰ γάρ τοι τὸ πλῆθος ὀργανικὰ νοσήματα ποιοῦσιν, οὔτι τῶν ὁμοιομερῶν, ἐφ’ ὧν μόνων αἱ κατὰ δυσκρασίαν [12.500] ἁπλῆν γίγνονται διαθέσεις."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "The conditions due to abundance make the head heavy when there is no obstruction. With obstruction, they turn out moderately painful with moderate obstructions, and severely painful with severe ones.",
+   "unit_id": "K12.499-12.500",
+   "bead": 1,
+   "greek": "αἱ δὲ διὰ πλῆθος ἄνευ μὲν ἐμφράξεως βαρύνουσι τὴν κεφαλὴν, σὺν ἐμφράξει δὲ μετρίως μὲν ὀδυνώδεις ἐπὶ ταῖς μετρίαις ἐμφράξεσιν, ἰσχυρῶς δὲ ἐπὶ ταῖς ἰσχυραῖς συμβαίνουσιν."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.526-12.527",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "more than the greek",
+   "greek": "τὸ δ’ ἐπὶ τῇ τελευτῇ τοῦ λόγου γεγραμμένον τὴν ἀρχὴν οὐδ’ ἐφ’ ἑνὸς χρήσασθαί ποτε πείρας ἕνεκα συμβουλεύσω, μήτοι γε πολλάκις· ὀλιγάκις μὲν ἀναγκαζόμεθα χρήσασθαι τοῖς δι’ ὀπίου φαρμάκοις, ﻿ [12.533] ὅταν ὑπὸ σφοδρότητος ὀδύνης ὁ ἄνθρωπος ἀποθανεῖν κινδυνεύῃ.",
+   "english": "The one written at the end of the account I would advise never to use at all, not even on a single patient for the sake of trial, let alone often. On rare occasions we are indeed compelled to use drugs made with opium, [12.533] when the person is in danger of dying from the violence of the pain.",
+   "unit_id": "K12.532-12.533",
+   "bead": 0
+  },
+  {
+   "check": "negation",
+   "kind": "more than the greek",
+   "greek": "ἐγένετο μὲν οὖν καὶ ὁ Ἀρχιγένης οὐ τῶν τυχόντων ἰατρῶν, ὥσπερ γε καὶ Μαντίας καὶ Ἡρακλείδης ὁ ἐμπειρικὸς, ἀλλὰ τῇ περὶ τὴν τέχνην Ἀρχιγένους ἐπιμελείᾳ πρόσκειται καὶ τὸ μετ’ ἐκείνου γεγονέναι.",
+   "english": "Now Archigenes too was not one of the ordinary physicians, just as Mantias and Heraclides the Empiric were not either; but to Archigenes' diligence concerning the art there is added also the fact of his having lived after them.",
+   "unit_id": "K12.533-12.534",
+   "bead": 3
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "So now too he seems to me to have erred in the distinction of those without fever from those who are feverish, by not adding all the distinctions among those without fever.",
+   "unit_id": "K12.534-12.535",
+   "bead": 2,
+   "greek": "[Περὶ τῶν ἀπὸ στομάχου κεφαλαλγούντων.] Εὐθέως οὖν ὁ πρῶτος ἐν αὐτοῖς ἐστιν τῆς ἀπὸ στομάχου κεφαλαλγίας."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    8,
+    8
+   ],
+   "unit_id": "K12.539-12.540",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.539-12.540",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "τὸ μὲν τοῦ ὠκίμου σπέρμα θερμαντικῆς τε καὶ λεπτυντικῆς ἐστι δυνάμεως, οὐ μὴν ἰσχυρῶς γε, δι’ ὕδατος δὲ μόνου, χρονιζούσης τῆς διαθέσεως, οὐκ ἄν τις εὐλόγως αὐτῷ χρῷτο, βέλτιον γὰρ ἦν ἔλαιόν τε καὶ ὄξος ὡς καὶ ἐπὶ τῶν ἄλλων εἶπε, μιγνύναι καὶ τούτῳ.",
+   "english": "But when the condition has become chronic, no one would reasonably use it with water alone. It would have been better to mix oil and vinegar with this one too, as he prescribed in the other cases.",
+   "unit_id": "K12.552-12.553",
+   "bead": 13
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "προσέχειν δὲ μὴ διὰ τὰς ἀπὸ τῆς γαστρὸς ἀναθυμιάσεις γινομένας ἢ δι’ ἐποχὴν κοιλίας συμβαίνει τὰ τῆς κεφαλαλγίας.",
+   "unit_id": "K12.559-12.560",
+   "bead": 4,
+   "english": "But one must take care in case the [symptoms] of the headache come about because of the exhalations arising from the belly, or because of retention of the bowel."
+  },
+  {
+   "check": "negation",
+   "kind": "more than the greek",
+   "greek": "συνέχεεν ἐνταῦθα πάντα τὸν λόγον ὁ Ἀρχιγένης πυρίας μνημονεύσας διὰ φαρμάκου ξηραίνοντος μὲν οὐ γενναίως, ἔχοντος δέ τι καὶ θερμαντικόν.",
+   "english": "[12.567] but when it has become chronic, not only are the poppy-heads of no benefit, they actually turn out to be rather harmful.",
+   "unit_id": "K12.566-12.567",
+   "bead": 3
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "'Good also is the fomentation by means of salts.' Here Archigenes has confounded the whole account by mentioning a fomentation made with a drug that dries, though not vigorously, but also has something heating about it. For, knowing that he had proposed to treat a hot condition, he ought either always to have kept to the indication taken from it, or to have said something about the change by which, in the course of time, once the heat had ceased, an obstruction or a distension or something of that kind came about, requiring the treatment opposite to the one laid down at the start.",
+   "unit_id": "K12.566-12.567",
+   "bead": 4,
+   "greek": "ἐχρῆν γὰρ αὐτὸν ἐπιστάμενον ὅτι διάθεσιν θερμὴν ὑπετίθετο θεραπεύειν, ἤτοι φυλάττειν ἀεὶ τὴν ἀπ’ αὐτῆς ἔνδειξιν ἢ περὶ τῆς μεταπτώσεως εἰρηκέναι τι καθ’ ἣν ἐν τῷ χρόνῳ τῆς θερμότητος παυσαμένης ἔμφραξις ἢ ἔντασις ἤ τι τοιοῦτον ἐγένετο, τῆς ἐναντίας θεραπείας δεόμενον τῆς καταρχὰς ὁρισθείσης."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "But [12.579] such drugs, we have learned, are accustomed to soothe pains not by benefiting the conditions but by numbing the sensory faculty.",
+   "unit_id": "K12.578-12.579",
+   "bead": 2,
+   "greek": "[Τὰ ὑπ’ Ἀσκληπιάδου γραφέντα πρὸς κεφαλαλγίαν ἐν τῷ πρώτῳ τῶν ἐκτός.] Πρὸς τὰς προσφάτους κεφαλαλγίας ἐμβροχὴ, ᾗ ἐχρήσατο Νικομήδης. ♃ πηγάνου τῶν φύλλων δραχ."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "μὴ ξενισθῇς δὲ ἐὰν ἀναθερμάνῃ ἢ τραχύνῃ τὴν ὑπερώαν· μετασυγκρίνει γάρ. ♃ σταφίδος ἀγρίας δραχ.",
+   "unit_id": "K12.587-12.588",
+   "bead": 5,
+   "english": "Having ground them smooth with vinegar, so that the mixture is more liquid than strigil-scrapings, pour it into the nostrils for 5 days, until a thorough cleansing has taken place."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    37
+   ],
+   "unit_id": "K12.593-12.594",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "One must therefore put into such drugs some that is not old.",
+   "unit_id": "K12.595",
+   "bead": 3,
+   "greek": "χρῶ. λέλεκται δὲ περὶ τῆς εὐφορβίου δυνάμεως ἤδη μοι, διότι ταχέως ἐκλύεται."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K12.595-12.596",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἕτερον φάρμακον οὐ μόνον ἡμικρανίας, ἀλλὰ καὶ πάσης κεφαλαλγίας κεχρονισμένης ἐπιχριόμενον, ἐν μὲν ταῖς κεφαλαλγίαις κατὰ τοῦ μετώπου παντὸς, ἐν δὲ ταῖς ἡμικρανίαις κατὰ τοῦ ἡμίσεως μέρους τῆς κεφαλῆς τοῦ πεπονθότος. ♃ κρόκου δραχμὰς ε΄.",
+   "unit_id": "K12.595-12.596",
+   "bead": 1,
+   "english": "Either, then, one must put in that very [12.596] ink from Pergamum, or one of those prepared in the best way; and having mixed all these, one must knead them and moisten them with the sharpest vinegar, and, having triturated them, smear them on the temporal muscle, the whole half of the forehead and the affected part of the head."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Another drug, applied as an ointment not only for hemicrania but also for every chronic headache: in headaches over the whole forehead, in hemicranias over the affected half of the head. ℞ Saffron, 5 drachms; chalcanthum, 10 dr.; split alum, 3 drachms; myrrh, 3 drachms; opium, 3 drachms; omphacium, 3 drachms; gum, 15 drachms.",
+   "unit_id": "K12.595-12.596",
+   "bead": 8,
+   "greek": "κόμμεως δραχμὰς ιε΄. λειώσας πάντα πρόσβαλλε οἴνου φαλερίνου καὶ λείου πάλιν ὡς κολλύριον, εἶτα ἀναπλάσας τροχίσκους ἐπὶ τῆς χρείας ἀνιεὶς ὀξυκράτῳ ἢ ὄξει κατάχριε."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2,
+    2,
+    4
+   ],
+   "unit_id": "K12.596-12.597",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἕτερον φάρμακον οὐ μόνον ἐπὶ τῶν αὐτῶν ἁρμόττον, ἀλλὰ καὶ τοὺς σκοτωματικοὺς ὠφελοῦν. ♃ πευκεδάνου ῥίζης δραχ.",
+   "unit_id": "K12.596-12.597",
+   "bead": 1,
+   "english": "This, dissolved in a larger quantity of rose oil, becomes an embrocation [12.597] for the head that benefits lethargics."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Another drug, not only suitable in the same cases but also beneficial to those suffering from skotōma.",
+   "unit_id": "K12.596-12.597",
+   "bead": 9,
+   "greek": "σφονδυλίου δραχμὰς δ΄. πεπέρεως μέλανος δραχ."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K12.597-12.598",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "If it is rather friable, so that it appears [not readily] to be moulded again, you will mix a little gum with it; and it is enough for this to be a twelfth or a fifteenth part of the glaucium itself.",
+   "unit_id": "K12.607-12.608",
+   "bead": 2,
+   "greek": "ἐὰν δὲ ψαθυρώτερον ᾖ, ὡς ἀναπλάττεσθαι φαίνηται, μίξεις αὐτῇ κόμμεως ὀλίγον. ἀρκεῖ δὲ δωδέκατον ἢ πεντεκαιδέκατον εἶναι μέρος αὐτοῦ τοῦ γλαυκίου."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "[On hardness of hearing and noises in the ears.] It would remain, then, still to go through hardness of hearing and noises in the ears, which have nothing in common with pains and ulcerations.",
+   "unit_id": "K12.609-12.610",
+   "bead": 1,
+   "greek": "ἄρξομαι δὲ ἀπὸ τῆς ὑφ’ Ἥρα γεγραμμένης. [Ὠτικὴ, ὡς Ἥρας·] Ἥρας μὲν οὖν οὕτως ἔγραψεν."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K12.612-12.613",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    14
+   ],
+   "unit_id": "K12.613-12.614",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K12.615-12.616",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "χολὴ δὲ οὐδέποτε μετὰ πράσου χυλοῦ δύναταί τι χρηστὸν ἐπὶ τῶν εἰρημένων διαθέσεων ἐργάζεσθαι, καθάπερ οὐδὲ πέπερι, καίτοι τοῦτό γε οἶδα τῶν ἰατρῶν τινα πράξαντα γυναικὸς ἀλγησάσης οὖς, ἐν χρήσει θερμῶν ὑδάτων αὐτοφυῶν.",
+   "english": "Gall with leek juice, however, can never do any good in the conditions mentioned, any more than pepper can; and yet I know of one of the physicians who did just this when a woman had pain in her ear while she was using natural hot waters.",
+   "unit_id": "K12.615-12.616",
+   "bead": 2
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    5,
+    7
+   ],
+   "unit_id": "K12.623-12.624",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    20
+   ],
+   "unit_id": "K12.624-12.625",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    24
+   ],
+   "unit_id": "K12.624-12.625",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3
+   ],
+   "unit_id": "K12.626-12.627",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "unit_id": "K12.627-12.628",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3
+   ],
+   "unit_id": "K12.628-12.629",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "This drug is not suited to the severe pains that occur in inflammation, but to those that arise from obstruction and from cold and vaporous pneuma, and likewise from humour.",
+   "unit_id": "K12.628-12.629",
+   "bead": 2,
+   "greek": "πρὸς ὦτα πυοῤῥοοῦντα παρὰ Ἁρποκρατίωνος. ♃ κυτίων, σιδίων, ἀριστολοχίας, χαλκίτεως, μίσους κυπρίου, κηκίδος, λεπίδος χαλκοῦ, ἀνὰ δραχ."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "σμύρνης, λιβάνου ἀνὰ τριώβολον, χαλκάνθης ὀπτῆς, στυπτηρίας σχιστῆς ἀνὰ τριώβολον, σὺν γλυκεῖ τροχίσκους ποιῶν χρῶ. εἰ δὲ καὶ μὴ προσέγραψεν αὐτὸς ἐν ἀρχῇ τὴν ἐπαγγελίαν τοῦ φαρμάκου, προχειρότατον ἦν ἡμῖν νοῆσαι, μεμνημένοις ὧν ἐν ἀρχῇ προεῖπον, ὅτι ξηραντικόν ἐστι τὸ φάρμακον ὤτων πυοῤῥοούντων.",
+   "unit_id": "K12.628-12.629",
+   "bead": 4,
+   "english": "[12.629] He wrote another, a tenth, roughly as follows: For ears discharging pus, from Harpocration. ℞ pomegranate flowers, pomegranate rinds, aristolochia, chalcitis, Cyprian misy, oak-gall, flakes of copper, 1 dr. of each; myrrh, frankincense, 3 obols of each; roasted chalcanthum, split alum, 3 obols of each; make into pastilles with sweet wine and use."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Even if he had not himself written the indication of the drug at the beginning, it would have been very easy for us to recognise, if we remembered what I said at the beginning, that the drug is drying for ears discharging pus.",
+   "unit_id": "K12.628-12.629",
+   "bead": 5,
+   "greek": "ὅπερ γίνεται καταφερομένου τινὸς ἐκ τῆς κεφαλῆς ῥεύματος, ἐφ’ ᾧ καὶ τὰς ἑλκώσεις χρονίζοντι συμβαινούσας ὁρῶμεν. ἑνδεκάτην ὠτικὴν ἔγραψεν οὕτως."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K12.629-12.630",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "And in the cases where he himself has made the written description with a distinction of uses, none of these any longer needs our explanation in any respect.",
+   "unit_id": "K12.629-12.630",
+   "bead": 14,
+   "greek": "Κρητικῷ ἢ οἰνομέλιτι πάχος μέλιτος. ὠτικὴ Ἀντιπάτρου πρὸς περιωδυνίας."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5,
+    0.5,
+    3,
+    3
+   ],
+   "unit_id": "K12.630-12.631",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5,
+    0.5,
+    0.5,
+    3,
+    12
+   ],
+   "unit_id": "K12.632",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4
+   ],
+   "unit_id": "K12.632-12.633",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5,
+    4
+   ],
+   "unit_id": "K12.633-12.634",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "The bile of a sow that has not farrowed also works, mixed with an equal weight of Attic honey.",
+   "unit_id": "K12.633-12.634",
+   "bead": 9,
+   "greek": "ποιεῖ δὲ καὶ ὑὸς ἀτόκου χολὴ, ἰσοστάθμῳ μέλιτι Ἀττικῷ μιγνυμένη."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.636-12.637",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For haemorrhages from the ears, of Heracleides of Tarentum, so that [the blood] does not form clots.",
+   "unit_id": "K12.638-12.639",
+   "bead": 15,
+   "greek": "β΄. ἀναλάμβανε ὄξει ἐναφεψημένων σιδίων, ὡς γλοιοῦ ἔχειν τὸ πάχος."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K12.639-12.640",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.651-12.652",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For if we bring the humours from the depth to the skin with either a cupping-glass or a drug that draws, violent pain seizes the person, so that because of it sleeplessness occurs, fevers supervene [12.666] and the strength is undone. At that time, therefore, it is fitting rather to soothe, not to assist the inclination of the humours, using the most soothing poultices.",
+   "unit_id": "K12.665-12.666",
+   "bead": 0,
+   "greek": "ἐὰν γὰρ ἤτοι σικύαν ἤτοι φάρμακον ἕλκον ἐκ τοῦ βάθους ἐπὶ, τὸ δέρμα τοὺς χυμοὺς ἐπενέγκωμεν, ὀδύνη σφοδρὰ καταλαμβάνει τὸν ἄνθρωπον, ὡς δι’ αὐτὴν ἀγρυπνίας τε γίνεσθαι καὶ τοὺς πυρετοὺς ἐπιγίγνεσθαι [12.666] καὶ τὴν δύναμιν καταλύεσθαι."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "παρηγορεῖν οὖν τηνικαῦτα μᾶλλον, οὐ συμπράττειν τῇ ῥοπῇ τῶν χυμῶν προσήκει, καταπλάσμασι χρωμένους παρηγορικωτάτοις· οἷόν ἐστι τὸ διὰ σιτίνου ἢ κριθίνου ἢ λινοσπέρματος ἀλεύρου σὺν μελικράτῳ ἢ τήλεως ἢ ἀλθαίας ἢ χαμαιμήλων ἀποζέματι ἑψόμενον καὶ ὅσα πρὸς τῷ συμμέτρῳ τῆς ὑγρᾶς θερμότητος, ἐξ ἧς τὸ παρηγορεῖν ἔχει τὰς ὀδύνας, ἔτι καὶ πέττειν δύναται τοὺς ἐπιῤῥέοντας χυμοὺς καὶ διαπυΐσκειν, ὡς ἐν τῇ περὶ τῶν καταπλασμάτων διδασκαλίᾳ τὸν λόγον ἐποιούμεθα.",
+   "unit_id": "K12.665-12.666",
+   "bead": 1,
+   "english": "Such is the poultice of wheat meal, barley meal or linseed meal boiled with honey-water, or with a decoction of fenugreek, marsh-mallow or chamomile. Such too are all those which, in addition to the due measure of moist heat (from which they have their power of soothing pains), are also able to concoct the inflowing humours and bring them to suppuration, as we explained in the teaching on poultices."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἐφεξῆς δὲ τούτων ἔγραψεν οὐ μικρὸν ἔμπροσθεν, ὑστάτου κατὰ τὴν ῥῆσιν οὕτως ἐμνημόνευσα, τοῦ βουτύρου καὶ μετ’ αὐτὸ πάλιν ἐπὶ γενναῖον φάρμακον κατέβη. πύρεθρον λεῖον ἀναλαμβάνεσθαι σύκῳ κελεύων, εἶθ’ ἑξῆς ἀσβέστῳ λείᾳ μετὰ μέλιτος χρῆσθαι προστάττει.",
+   "unit_id": "K12.672-12.673",
+   "bead": 6,
+   "english": "Next after these he wrote of the butter, which I mentioned a good way back (οὐ μικρὸν ἔμπροσθεν), thus, as the last item in the quoted passage; and after it he again came down to a powerful drug, bidding that pellitory, ground smooth, be taken up in fig; then next he prescribes the use of unslaked lime, ground smooth, with honey."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For it is not fitting in every one, but only in one that we wish to bring to suppuration as quickly as possible, as I set out in the preceding discussion.",
+   "unit_id": "K12.674-12.675",
+   "bead": 2,
+   "greek": "εἰ δέ γε περὶ τῶν παρωτίδων μόνον λέγοιτο ὁ διορισμὸς, λείψει τῇ λέξει, διδάσκων ἡμᾶς ἐπὶ τίνων καὶ ὁποίων παρωτίδων καταιόνησις ὕδατος θερμοῦ καὶ συνεχὴς ὠμηλύσεως ἐπίθεσις ἁρμόττει."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "οὐ γὰρ ἐπὶ πάσης γε, ἀλλ’ ἢν ἐθέλωμεν ἐκπυῆσαι τάχιστα, καθάπερ ἐν τῷ πρόσθεν λόγῳ διῆλθον.",
+   "unit_id": "K12.674-12.675",
+   "bead": 3,
+   "english": "This sentence, then, as I said, has been badly inserted. Passing on to what follows, Archigenes again writes down drugs."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K12.676-12.677",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K12.679-12.680",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "It is better also to put a finger up into the palate, so that the split tent may never slip out.",
+   "unit_id": "K12.691-12.692",
+   "bead": 4,
+   "greek": "βέλτιον δὲ καὶ εἰς τὴν ὑπερῴαν τὸν δάκτυλον καθεῖναι, ὅπως μήποτε ὁ σχιστὸς ἔκχηται."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    12
+   ],
+   "unit_id": "K12.694-12.695",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Nor when some say that there is a tension or wedging of thick, or viscous, or abundant humours in the depth of the eyes.",
+   "unit_id": "K12.697-12.698",
+   "bead": 3,
+   "greek": "τὸ δ’ ἀπὸ τῶν ἔνδον τοῦ κρανίου πρὸς ῥεῦμα τὸ ἀπὸ τῶν ἐκτὸς ἢ νὴ Δία τὸ ἀπὸ τῶν ἀρτηριῶν ἢ τῶν φλεβῶν χορηγούμενον."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "But in those who have an ulcer together with a biting flux it is not possible to use such a drug.",
+   "unit_id": "K12.709",
+   "bead": 2,
+   "greek": "κατὰ τῶν ὀφθαλμῶν ἀποῤῥύψαι τὰς τραχύτητας."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἐπὶ δὲ τῶν ἕλκους ἐχόντων μετὰ ῥεύματος δακνώδους οὐχ οἷόν τε τοιούτῳ χρήσασθαι φαρμάκῳ, διαβρωθήσεται γὰρ ἐπὶ πλέον ὁ κερατοειδὴς ἥ τε τοῦ ῥαγοειδοῦς πρόπτωσις ἔσται μείζων, ὀδύνη τε σφοδρὰ καταλήψεται τὸν ἄνθρωπον, ἐπιταθήσεται δὲ καὶ τὸ κακόηθες ῥεῦμα.",
+   "unit_id": "K12.709",
+   "bead": 3,
+   "english": "For the horn-like tunic will be eroded still further, the prolapse of the grape-like tunic will be greater, violent pain will seize the person, and the malignant flux will also be intensified."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "πειρᾶσθαι δὲ ἐπ’ αὐτῶν δεῖ ἐκλέγεσθαι τὰ μηδεμίαν ἐργαζόμενα τραχύτητα.",
+   "unit_id": "K12.715-12.716",
+   "bead": 2,
+   "english": "About drugs of this kind, then, I shall speak a little later."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "As for those ulcers that arise through erosion of the horn-like tunic, so that something of the grape-like tunic also protrudes, it is quite clear that these too, both on their own account and on account of what has prolapsed, require repellent and astringent drugs. In their case one must try to select those that produce no roughness.",
+   "unit_id": "K12.715-12.716",
+   "bead": 3,
+   "greek": "τῶν δ’ ἐναντίων τούτοις φαρμάκων, ὅπερ ἐστὶ τῶν διαφορητικῶν, αἱ φλύκταιναι χρῄζουσι καὶ τὸ γεννώμενόν ποτε πῦον ἔνδον τοῦ κερατοειδοῦς."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "τινὲς δὲ αὐτοῖς ἐπέβαλον καὶ κηκίδας, σφοδρῶς στῦφον φάρμακον, ὥσπερ ἔνιοι τὸ πάντων τούτων σφοδρότατον εἰς στύψιν ἅμα δριμύτητι, καλούμενον δὲ χάλκανθον οὐδετέρως ἢ, ὡς ἔνιοι, χάλκανθος ἀρσενικῶς ἢ θηλυκῶς.",
+   "unit_id": "K12.720-12.721",
+   "bead": 3,
+   "english": "Some people have also added oak-galls to them, a vehemently astringent drug, just as some people have added the most vehement of all of these in astringency together with pungency, which is called chalcanthum in the neuter or, as some say, chalcanthos in the masculine or feminine."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For this reason it is in use among many people in almost all the peoples over whom the Romans rule. I shall first write out its preparation, since I consider it better not to be caught by affections at all than to have those that have already arisen treated well.",
+   "unit_id": "K12.725-12.726",
+   "bead": 2,
+   "greek": "κάλλιστον δ’ αὐτῶν ἐφάνη τῇ πείρᾳ κριθὲν τὸ ὑπ’ ἐμοῦ συντεθὲν, καὶ διὰ τοῦτο παρὰ πολλοῖς ὂν ἐν χρήσει σχεδὸν ἐν ἅπασι τοῖς ἔθνεσιν, ὧν ἄρχουσι Ῥωμαῖοι."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "καὶ πρῶτόν γε αὐτοῦ τὴν κατασκευὴν γράψω, βέλτιον ἡγούμενος εἷναι τὸ μηδ’ ὅλως ἁλίσκεσθαι πάθεσι τοῦ θεραπεύεσθαι καλῶς τὰ γενέσθαι φθάσαντα.",
+   "unit_id": "K12.725-12.726",
+   "bead": 3,
+   "english": "Asclepiades too wrote out a very large and very fine stock of material, of dry drugs, of liquid drugs and of collyria, and he began from the dry ones."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Then put them into the little pot again and burn them a third time, and when the stone has become red-hot, quench it once more with Attic honey, not much of it; for the drug will turn out not dry, but having some viscidity.",
+   "unit_id": "K12.727-12.728",
+   "bead": 2,
+   "greek": "ἔστω δέ σοι προλελειωμένα πλείοσιν ἡμέραις ἀκριβῶς, ὡς χνοώδη γεγονέναι τὰ ὑπογεγραμμένα."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.729-12.730",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3
+   ],
+   "unit_id": "K12.735-12.736",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "κόμμεως δραχμὰς ιβ΄. ὕδωρ ὄμβριον ἔγχριε μέχρι μιᾶς καὶ δευτέρας ἡμέρας, μὴ λυομένης δὲ τῆς διαθέσεως καταβαίνομεν ἐπὶ τὰς τῶν ἀκολούθων ἐγχρίσεις.",
+   "unit_id": "K12.745-12.746",
+   "bead": 25,
+   "english": "[The collyrium] of Sergius the Babylonian, the eye-doctor. ℞ glaucium, 24 dr.; sarcocolla, 16 dr.; saffron, 12 dr.; opium, 4 dr.; haematite stone, 6 dr.; gum, 12 dr.; rainwater."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Anoint for up to one or a second day; if the condition does not resolve, we go on to anointing with the remedies that follow.",
+   "unit_id": "K12.745-12.746",
+   "bead": 27,
+   "greek": "διάσμυρνον γλαυκιδανὸν ἐπιγραφόμενον. ♃ γλαυκίου δραχ."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "τραγακάνθης δραχμὰς μη΄. κόμμεως δραχ.",
+   "unit_id": "K12.745-12.746",
+   "bead": 46,
+   "english": "(in another [copy], 48 dr.); with rainwater; it is used with egg."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἀνώδυνον διὰ χυλῶν πρὸς πᾶσαν περιωδυνίαν, ὕπνον ποιεῖ παραχρῆμα. ♃ γλαυκίου δραχμὰς μη΄.",
+   "unit_id": "K12.746-12.747",
+   "bead": 31,
+   "english": "Take: glaucium 48 dr., sarcocolla and tragacanth, of each 16 dr., saffron 8 dr., opium 4 dr., juice of roses 4 dr., Indian lycium 4 dr., henbane 4 dr., juice of mandrake 4 dr."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "μη΄. ἀναλάμβανε ὕδατι ὀμβρίῳ.",
+   "unit_id": "K12.747-12.748",
+   "bead": 14,
+   "english": "The application is with egg."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "κόμμεως δραχ. μη΄.",
+   "unit_id": "K12.751-12.752",
+   "bead": 13,
+   "english": "[Another, that of the Neapolitan."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2,
+    2
+   ],
+   "unit_id": "K12.757",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "μη΄. ὀπίου δραχμὰς στ΄.",
+   "unit_id": "K12.759",
+   "bead": 2,
+   "english": "The use has been stated."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "In other versions it does not contain spodium.",
+   "unit_id": "K12.764-12.765",
+   "bead": 17,
+   "greek": "η΄. χαλβάνης δραχμὰς η΄."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    48
+   ],
+   "unit_id": "K12.768",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "[Κολλύριον ᾧ ἐχρήσατο Φλῶρος ἐπὶ Ἀντωνίας τῆς Λρούσου μητρὸς, παρ’ ὀλίγον ὑπὸ τῶν ἄλλων ἰατρῶν πηρωθείσης.] ♃ Ἀκακίας δραχμὰς μη΄. ῥόδων ξηρῶν δραχ.",
+   "unit_id": "K12.768",
+   "bead": 43,
+   "english": "[Collyrium which Florus used in the case of Antonia, the mother of Drusus, when she had all but been blinded by the other physicians.] ℞ Of acacia 48 drachms; of dried roses 48 dr."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Having mixed the wine and the water and having put into them the roses, the melilot, the henbane seed and the apples of the mandrake (or, if not these, the bark), let them steep for 3 or 5 days.",
+   "unit_id": "K12.769",
+   "bead": 14,
+   "greek": "οἴνου Φαλερίνου, ὕδατος ὀμβρίου ἀνὰ κοτύλας γ΄. τὸν οἶνον καὶ τὸ ὕδωρ μίξας καὶ τούτοις ἐπιβαλὼν ῥόδα, μελίλωτον, ὑοσκυάμου σπέρμα, μανδραγόρου τὰ μῆλα."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "εἰ δὲ μή γε, τὸν φλοιὸν ἔα βρέχεσθαι ἐπὶ ἡμέρας γ΄, ἢ πέντε. ἔπειτα τὸ ὑγρὸν ἐκθλίψας χρῶ πρὸς τὴν τοῦ φαρμάκου σκευασίαν, καὶ ἀναπλάσας χρῶ ὡς δοκιμωτάτῳ.",
+   "unit_id": "K12.769",
+   "bead": 15,
+   "english": "Then, having pressed out the liquid, use it for the preparation of the drug, and having formed it [into collyria], use it as a most approved [remedy]."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    32
+   ],
+   "unit_id": "K12.770-12.771",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἔστι δὲ καὶ τοῖς τραχωματικοῖς ἀγαθὸν, οὐλὰς καὶ τύλους ἀποσμήχει, μάλιστα δὲ νηπίοις ἐστὶ χρήσιμον.] ♃ Σποδοῦ Κυπρίας δραχ. μη΄.",
+   "unit_id": "K12.772-12.773",
+   "bead": 20,
+   "english": "It is also good for trachōmatic patients; it scours away scars and calluses, and is especially useful for infants.] ℞ Cyprian spodos 48 dr.; saffron 24 dr.; myrrh 12 drachms; haematite stone 8 dr.; opium 12 drachms; white pepper 36 grains; gum 80 drachms; with Falernian wine."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "σμύρνης δραχμὰς μη΄. κρόκου δραχμὰς δ΄.",
+   "unit_id": "K12.774-12.775",
+   "bead": 2,
+   "english": "Spanish opium, 8 drachms; white pepper, 30 grains; gum, 6 drachms; with Italian wine."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ποιεῖ πρὸς τετυλωμένας διαθέσεις καὶ οὐλὰς ἀποσμήχει, ποιεῖ καὶ πρὸς ὑποχύματα.] ♃ Καδμείας δραχμὰς μη΄. ἀμμωνιακοῦ θυμιάματος δραχμὰς μη΄.",
+   "unit_id": "K12.777-12.778",
+   "bead": 43,
+   "english": "It acts against callused conditions and scours away scars; it acts also against hypochymata.] ℞ Of cadmia 48 drachms; of ammoniac incense 48 drachms."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "τὸ δὲ μέγιστον τοῦ φαρμάκου τοῦτό ἐστι τὸ μετὰ τὰς ἐγχρίσεις ἀταράχους τοὺς ὀφθαλμοὺς διαφυλάττειν.] ♃ Ψιμυθίου Ῥοδιακοῦ δραχμὰς μη΄. καδμείας Κυπρίας δραχ.",
+   "unit_id": "K12.780-12.781",
+   "bead": 1,
+   "english": "[A collyrium entitled 'the Indian sky-blue' (aerinon), preventive of [12.781] every ophthalmia; it is effective for amblyopia and psora-like conditions and for eroded canthi, and it cleans away scars."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.782-12.783",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    48
+   ],
+   "unit_id": "K12.784-12.785",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "[Ἡρακλείδου ἀρωματικὸν κροκῶδες δι’ αἱματίτου.] ♃ Χαλκοῦ κεκαυμένου καὶ πεπλυμένου δραχμὰς μη΄. καδμείας δραχμὰς κδ΄.",
+   "unit_id": "K12.784-12.785",
+   "bead": 10,
+   "english": "[Heraclides' aromatic saffron collyrium (krokōdes) with haematite.] ℞ Burnt and washed copper, 48 drachms; cadmia, 24 drachms; saffron, 24 drachms; haematite stone, 24 drachms; opium, 12 drachms; white pepper, 12 drachms; gum, 24 drachms; with Falernian wine."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.793-12.794",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "If they cannot sleep, take mandrake root and its juice, poppy leaves and barley-meal in equal amounts, make them like a barley-cake, give it to them to smell, and they will fall asleep.",
+   "unit_id": "K12.794-12.795",
+   "bead": 5,
+   "greek": "ἢ μήκωνος ἁπαλοῖς φύλλοις. εἰ δὲ ἀγρυπνοῖεν, μανδραγόρου ῥίζαν καὶ ὀπὸν, μήκωνος φύλλα καὶ ἀλφίτων ἴσα ὡς μᾶζαν ποιήσας ὄσφραινε καὶ ὑπνώσονται."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K12.799-12.800",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.801-12.802",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    5
+   ],
+   "unit_id": "K12.804",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "more than the greek",
+   "greek": "οὐ μὴν ἔκ γε τῶν τοιούτων φαρμάκων ἐστὶν ἡ μυρσίνη σφοδρῶς στύφουσα, διόπερ οὐκ ἄν ἔγωγέ ποτε χρησαίμην αὐτῇ, καὶ μάλιστα, ἐὰν ἤδη πελιδνὸν εἴη τὸ χρῶμα τῶν ὑπωπίων.",
+   "english": "Myrtle, however, is not one of such drugs, since it is strongly astringent; for this reason I would never use it myself, and especially not if the colour of the hypopia is already livid.",
+   "unit_id": "K12.810-12.811",
+   "bead": 5
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.813-12.814",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Since most people decline the powers of drugs that are smeared on [12.837], and choose rather the application of plasters, which neither run off when sweats come on nor, as they dry, draw the skin tight, it would be proper to append such preparations as well.",
+   "unit_id": "K12.836-12.837",
+   "bead": 1,
+   "greek": "[Ἔμπλαστρα λειχηνικὰ, ὥστε χωρὶς ἑλκώσεως ἀπαλλάττειν.] ♃ Κηροῦ, πίσσης ἑφθῆς, λιβανωτοῦ, τερμινθίνης, θείου ἀπύρου, ἑκάστου ἀνὰ λίτραν S\". τὰ τηκτὰ κατὰ τῶν ξηρῶν."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "In other copies it does not contain the meal, nor the galbanum.",
+   "unit_id": "K12.837-12.838",
+   "bead": 10,
+   "greek": "χαλκάνθου, λίθου Ἀσίου τὸ ἄνθος, χαλκοῦ κεκαυμένου ἀνὰ δραχ. στ΄."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K12.844-12.845",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5,
+    4
+   ],
+   "unit_id": "K12.846",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.846-12.847",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "μάλιστα μὲν οὖν ἁρμόττει τοῦτο τῇ φλεγμονῇ τῶν οὔλων, οὐ μὴν κᾂν κατὰ ἄλλο τι μέρος τοῦ τε τὴν γλῶτταν ἀμφιεννύντος ὑμένος ὑπεζωκότος τε σύμπαν τὸ στόμα γένηταί τις ὀδύνη διὰ φλεγμονὴν, ἀνωδυνίας ἐστὶ ποιητικὸν τὸ σχίνινον.",
+   "unit_id": "K12.852-12.853",
+   "bead": 5,
+   "english": "This is above all suited to inflammation of the gums; yet even if in some other part of the membrane that clothes the tongue and underlies the whole mouth some pain arises through inflammation, mastic oil produces freedom from pain."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ὄφεως γῆρας κατακαύσας καὶ μετ’ ἐλαίου, μέλιτος ποιῶν πάχος στερεοῦ, περικαθάρας περίπλασσε καὶ τὰ κύκλῳ πάντα περίχριε καὶ τοῖς βρώμασιν ἐντίθει, ἢ προσπίεζε τῷ γήρᾳ μὴ κεκαυμένῳ τοὺς ὀδόντας, καὶ ἐκπίπτουσιν.",
+   "unit_id": "K12.859-12.860",
+   "bead": 1,
+   "english": "For the most severe toothaches this works excellently: burn a snake's slough to ash and, with oil, bring it to the consistency of solid honey; having cleaned round the tooth, plaster it on, smear it over all the parts round about, and insert it into the carious parts. Or press the teeth against the unburnt slough, and they fall out."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4,
+    4,
+    4
+   ],
+   "unit_id": "K12.869-12.870",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4,
+    4
+   ],
+   "unit_id": "K12.876-12.877",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "[Μυλητικὴ Ἀντιφάνους, κᾂν μὴ περικαθάρῃς, ἐντίθει καὶ περίπασσε τὸν ὀδόντα.] ♃ Ὑοσκυάμου σπέρματος, ὀπίου, νίτρου, σμύρνης, πυρέθρου, πεπέρεως ἀνὰ δραχ. α΄.",
+   "unit_id": "K12.876-12.877",
+   "bead": 3,
+   "english": "[The remedies written by Andromachus for all pains of the teeth: a molar remedy stopping [the pain] on the spot.] ℞ Pepper, pellitory, spurge juice, galbanum, 1 dr. each."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    3
+   ],
+   "unit_id": "K12.877-12.878",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.878-12.879",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.879-12.880",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K12.881-12.882",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.885-12.886",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ὠπτημένῳ, ἕως οὗ μήτε καπνῶδες μήτε ἀτμῶδες ἀναφέρηται, εἶτα ἄρας ἀπὸ τοῦ πυρὸς καὶ ψύξας λάμβανε ἐπ’ αὐτοῦ δραχ. ιδ΄.",
+   "unit_id": "K12.887",
+   "bead": 4,
+   "english": "The lid [should be] fitted, having a hole in the middle, through which let it be stirred with a rod, from a charcoal fire."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "οἱ [12.889] ἅλες πεπλυμένοι μέλιτι καλῶς φυρῶνται, τριβέντες καὶ ἐντεθέντες εἰς χύτραν καινήν· ἔπειτα δεῖ τὸ περδίκιον ἐπιτιθέναι μεταξὺ τῶν ἁλῶν αὐτοῦ ἐνσπειρομένων, ἔπειτα δὲ ἐπιτιθέντος ἐπιτιθέντος περιπλάσσεται πηλῷ καὶ ἐν τῷ κλιβάνῳ ὀπτᾶται, ἐξαιρεθέντα δὲ τρίβεται συντριβομένων τῶν ἁλῶν, πάνυ δὲ λείοις χρῆσθαι. [Σμῆγμα ὀδόντων, ἵνα λευκοὶ ὦσι καὶ εὐώδεις καὶ ἵνα μὴ διαβιβρώσκωνται.] ♃ Νίτρου γο α΄.",
+   "unit_id": "K12.888-12.889",
+   "bead": 0,
+   "english": "The [12.889] salts, washed, are kneaded well with honey, having been ground and put into a new pot; then one must place the perdikion among the salts, it being strewn in among them; then, when it has been placed, placed [sic], it is coated all round with clay and baked in the oven; and when taken out it is ground, the salts being crushed along with it, and one should use them very fine."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5,
+    4
+   ],
+   "unit_id": "K12.889-12.890",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "φύλλου μαλαβάθρου γο β΄. Κόψας ἐν ὅλμῳ πάντα καὶ σήσας ἅμα Χρῆσθαι κελεύσεις, ὡς φράσω μετ’ οὐ πολύ.",
+   "unit_id": "K12.889-12.890",
+   "bead": 7,
+   "english": "Having pounded everything in a mortar and sifted it together, you will bid them use it, as I shall explain shortly.'"
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "Ἄνωθεν δὲ ἱκανὸν τῆς πόας τιθεὶς πάλιν, Εἰς ἴπνον ἔχοντα θερμασίαν ἢ κλιβάνῳ Θεῖναι κέλευσον νύκτα ὅλην ἵνα ἐκφρυγῇ, Μᾶλλον δ’ ἵνα ἐκκαῇ καὶ δυνηθῇ ῥᾳδίως [12.892] Λεῖον γενέσθαι καὶ διελθεῖν κοσκίνῳ. Εὐωδίας δὲ χάριν πρόσβαλλε βραχὺ Λευκοῦ πεπέρεως καὶ λιβάνου μὴ πολύ.",
+   "unit_id": "K12.891-12.892",
+   "bead": 0,
+   "english": "And again placing a sufficient quantity of the herb on top, order it to be put into a furnace that holds heat, or into a baking-oven, for a whole night, so that it may be roasted through, or rather so that it may be burnt through and may easily [12.892] become smooth and pass through a sieve."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For the sake of fragrance add a little white pepper, and of frankincense not much, but more of lentisk and of the fine cyperus.",
+   "unit_id": "K12.891-12.892",
+   "bead": 1,
+   "greek": "Σχίνου δὲ πλεῖον καὶ κυπείρου τῆς καλῆς. Ταῦτα ἀφαιρῶν πάντα καταμίσγεις μόνον, Χίας πολὺ πλέον, μαστίχης ξηρᾶς πάνυ Διδόναι χρὴ τοῖς θέλουσι εἰς ἑσπέραν."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "If you use this, the teeth will neither ache nor be cut, nor will the gum-swellings (parulides) bleed, nor will they grow excess flesh, nor will they be affected by flux, and you will have a fragrant mouth and bright teeth.",
+   "unit_id": "K12.893",
+   "bead": 2,
+   "greek": "περδικίου βοτάνης, τῆς τιβερίας ἀναδευθείσης μέλιτι καὶ ἅλατι λεπτῷ καὶ καυθείσης ἐν χύτρᾳ ὡς ἀνθρακωθῆναι γο γ΄. πεπέρεως δραχ."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For it perceives the unpleasantness of the drugs applied, and it has two passages lying beneath it, through which some of the drugs for the mouth can flow down into the stomach and the lung, such as is also the preparation with chalcanthum. And a certain physician, neither unintelligent nor inexperienced in the power of drugs, by mixing this into the remedy for the mouth made it much stronger.",
+   "unit_id": "K12.897-12.898",
+   "bead": 3,
+   "greek": "τῆς τε γὰρ ἀηδίας τῶν προσαγομένων αἰσθάνεται φαρμάκων, ὑποκειμένους τε δύο πόρους ἔχει, δι’ ὧν εἴς τε τὴν γαστέρα καὶ τὸν πνεύμονα καταῤῥυῆναί τι δύναται τῶν στοματικῶν φαρμάκων, ὁποῖόν ἐστι καὶ τὸ διὰ χαλκάνθου."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.907",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4,
+    4
+   ],
+   "unit_id": "K12.908-12.909",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    5,
+    5,
+    5
+   ],
+   "unit_id": "K12.910-12.911",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    5,
+    5,
+    5
+   ],
+   "unit_id": "K12.911-12.912",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For the gardeners throw away the husks of the green walnuts once they have peeled them, so that we fill very large baskets for nothing.",
+   "unit_id": "K12.915-12.916",
+   "bead": 5,
+   "greek": "ῥίπτουσι γὰρ οἱ κηπουροὶ τὰ λέμματα τῶν χλωρῶν καρύων, ὅταν ἐκλέψαντες αὐτὰ τύχωσιν, ὥστε κοφίνους μεγίστους πληροῦν ἡμᾶς προῖκα."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "And indeed, if the gardener himself or some other countryman is willing to prepare the drug for you, he could also put in, at no cost, the cytini, dried, pounded and sifted. This is the name given to the first-formed pomegranates: for at the time when the tree stops flowering, its fruit appears taking shape into the form of a pomegranate, and one can take this off, dry it, and keep it for the season of the fruit of the walnuts.",
+   "unit_id": "K12.916-12.917",
+   "bead": 3,
+   "greek": "καὶ μέντοι κᾂν ὁ κηπουρὸς αὐτὸς ἤ τις ἄγροικος ἄλλος, ἐθέλῃ σοι σκευάσαι τὸ φάρμακον, ἔχοι προῖκα καὶ τοὺς κυτίνους ἐμβάλλειν ξηροὺς κόψας τε καὶ διασήσας, ὀνομάζονται δ’ οὕτως αἱ πρωτόγονοι ῥοιαὶ, καθ’ ὃν γὰρ χρόνον ἀνθοῦν παύεται τὸ δένδρον, ὁ καρπὸς αὐτοῦ φαίνεται σχηματιζόμενος εἰς ἰδέαν ῥοιᾶς, ὃν ἔνεστιν ἀφελόντα καὶ ξηραίνοντα φυλάττειν εἰς τὸν καιρὸν τοῦ καρποῦ τῶν καρύων."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.923-12.924",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.928-12.929",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.932-12.933",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5,
+    3,
+    3,
+    3
+   ],
+   "unit_id": "K12.933-12.934",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    9
+   ],
+   "unit_id": "K12.936-12.937",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For he changed only the item of the roses, and not the roses themselves but rather their [12.939] flower, and he added at the end: 'some also add tawny cassia, 1 oz.' About the swallows, however, both have written unclearly, although others have written clearly, even if they disagree with one another.",
+   "unit_id": "K12.938-12.939",
+   "bead": 1,
+   "greek": "περὶ δὲ τῶν χελιδόνων ἀμφότεροι γεγράφασιν ἀσαφῶς, καίτοι σαφῶς ἄλλων γεγραφότων, εἰ καὶ διαφωνοῦσιν ἀλλήλοις. οἱ μὲν γὰρ τὴν νεοττιὰν κελεύουσι καίειν, ἐκ τῶν ἀποπατημάτων μάλιστα τῶν χελιδόνων συγκειμένην, οἱ δὲ αὐτὰς τὰς χελιδόνας, οἱ δὲ τοὺς νεοττοὺς αὐτῶν."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Perhaps, then, neither of them intends the dung of the swallows to be burnt, as others do.",
+   "unit_id": "K12.938-12.939",
+   "bead": 6,
+   "greek": "ἔν τισι μέντοι τῶν ἀντιγράφων οὕτω διαγέγραπται."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K12.944-12.945",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.944-12.945",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3
+   ],
+   "unit_id": "K12.945-12.946",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "κόστου, κρόκου ἀνὰ τριώβολον σὺν μέλιτι. ταύτην καὶ ἀναγαργαρίζεσθαι σὺν γλυκεῖ ἢ ὑδρομέλιτί φησιν, οὐκ οἶδ’ ὅπως τοῦτο προσγράψας.",
+   "unit_id": "K12.945-12.946",
+   "bead": 51,
+   "english": "Another, which he says is from the [remedies] of Melitus. ℞ Of red sumach 2 dr., of flower of roses 1 dr., of costus and of saffron three obols each; with honey."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "This one, he says, is also to be used as a gargle with sweet wine or hydromel, though I do not know why he added this, for all of them can be used as gargles.",
+   "unit_id": "K12.945-12.946",
+   "bead": 52,
+   "greek": "ἅπασαι γὰρ ἀναγαργαρίζεσθαι δύνανται. ἄλλη στοματικὴ, ἣν καὶ αὐτὸς ἐπαινεῖ."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "I do not know how he omitted to add to the word 'marrow' whether he wishes deer's or calf's to be put in.",
+   "unit_id": "K12.947",
+   "bead": 8,
+   "greek": "ἔστι δὲ ἰσχυρότερος ὁ ἐλάφειος μυελὸς τοῦ μοσχείου. ἄλλη."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἐλάμβανε δὲ οὐ τὴν ἐπιτυχοῦσαν, ἀλλὰ παιδίοις ἐδίδου τὸ πλεῖστον τῆς τροφῆς ἄρτον μετὰ τῶν ὀσπρίων, ἃ καλοῦνται θέρμοι, καὶ οὕτω ξη ραίνων εἶχεν ἀποκειμένην πρὸς ἅ ποτε βούλοιτο χρῆσθαι.",
+   "unit_id": "K12.954-12.955",
+   "bead": 7,
+   "english": "Rather, he gave children, for the greater part of their food, bread with the pulses that are called lupins. In this way, drying it, he kept it stored for whatever purposes he might wish to use it."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.958-12.959",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.964-12.965",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "But he does not seem to me right to rely on sweet wine with water, a drug weak for such conditions, just as also on the fig wine and the decoction of mallow, before the affection has reached suppuration; he ought to have made this very point clear.",
+   "unit_id": "K12.973-12.974",
+   "bead": 2,
+   "greek": "συνάπτων δὲ τοῖς προειρημένοις ὁ Ἀρχιγένης ὡδί πως ἔγραψεν. διάχριε δὲ καὶ τοῖς ἀνωτέρω πρὸς τὰ ἐν τοῖς ῥώθωσιν ἑλκύδρια μεταγραφεῖσιν."
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "ἐγὼ δ’ οὐδέποτε ἐπεχείρησα δοῦναι τῶν ἐν ταῖς τοιαύταις διαθέσεσιν οὐδενὶ τῶν πινομένων φαρμάκων, ὁποίων αὐτός τε καὶ ἄλλοι τινὲς μέμνηνται.",
+   "english": "But I have never attempted to give, in such conditions, any of the drugs that are drunk, of the kind that he himself and certain others have mentioned.",
+   "unit_id": "K12.977-12.978",
+   "bead": 7
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "This drug can be useful from after the beginning right through to the end, except in those that are intensely red; for in those one must take care not to mix in things that are sharp and intensely biting, such as pepper is here.",
+   "unit_id": "K12.985-12.986",
+   "bead": 7,
+   "greek": "λείοις παράπτου. τοῦτο τὸ φάρμακον μετὰ τὴν ἀρχὴν ἄχρι παντὸς δύναται χρήσιμον εἶναι χωρὶς τῶν σφοδρῶς ἐξερύθρων, ἐπ’ ἐκείνων γὰρ φυλάττεσθαι χρὴ μιγνύειν τὰ δριμέα καὶ δακνώδη σφοδρῶς, οἷόν πέρ ἐστιν ἐνταῦθα τὸ πέπερι."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "[Τὰ ὑπ’ Ἀνδρομάχου γεγραμμένα πρὸς ἄφθας.] Οὐ μόνον Ἀνδρόμαχος, ἀλλὰ καὶ ἄλλοι διττὰ γένη φαρμάκων ἔγραψαν πρὸς ἄφθας.",
+   "unit_id": "K12.989-12.990",
+   "bead": 2,
+   "english": "Instead I shall come to the account of the drugs already known, beginning from those written by Andromachus, as I am accustomed to write them word for word."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For those not yet having anything malignant they composed drugs moderate in their powers, and for those turning malignant, stronger ones.",
+   "unit_id": "K12.989-12.990",
+   "bead": 4,
+   "greek": "προσγράφουσι δ’ ἐν τούτοις αὐτοὶ, ποτὲ μὲν ὅτι πρὸς ἄφθας καὶ ἕλκη τόδε τὸ φάρμακον ἁρμόττει, ποτὲ δ’ ὅτι πρὸς ἄφθας τὰς σηπεδονώδεις."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ὅταν δὲ ἁπλῶς προσγράφωσι πρὸς ἄφθας, τὰς ἁπλᾶς δηλοῦσι καὶ μηδὲν ἐχούσας κακόηθες.",
+   "unit_id": "K12.989-12.990",
+   "bead": 5,
+   "english": "In these they themselves add a note, sometimes that this drug is suited to aphthae and ulcers, sometimes that it is for putrefactive aphthae."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "But when they add simply 'for aphthae', they indicate the simple ones, having nothing malignant.",
+   "unit_id": "K12.989-12.990",
+   "bead": 6,
+   "greek": "ὁ δ’ οὖν Ἀνδρόμαχος πρὸς τὰς κακοήθεις ἄφθας οὕτως ἔγραψεν. πρὸς ἄφθας τὰς ἐν τῷ στόματι καὶ ἕλκη."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.990-12.991",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.990-12.991",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.993-12.994",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.996-12.997",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.996-12.997",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K12.999-12.1000",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K12.999-12.1000",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "εἰ δὲ εἰς σηπεδονῶδες τραπῇ, ἑλκώσεις τε ποιήσει, οὔτε ἄφθαν ἔτι προσήκει τὸ πάθος ὀνομάζειν, οὔτε τὰς τοιαύτας διαθέσεις ἰώμενα φάρμακα τοῖς πρὸς τὰς ἄφθας χρησίμοις ἐγκαταριθμεῖν, ὥσπερ οὐδὲ τοῖς ἐρυσιπέλατα ἰωμένοις τὰ διαφοροῦντα γενναίως, ὅσα διὰ τῆς τῶν ψυχόντων φαρμάκων προσαγωγῆς ἐγένετο πελιδνὰ καὶ σκληρὰ μόρια, μεταπεσόντα πρὸς σκληρώδη διάθεσιν ἐκ τῆς ἐρυσιπελατώδους.",
+   "english": "But if the condition turns to something putrefactive and produces ulcerations, it is no longer proper either to call the affection aphtha, or to count the drugs that heal such conditions among those useful for aphthae, just as one should not count among the drugs that heal erysipelas those that vigorously disperse the parts which, through the application of cooling drugs, have become livid and hard, having changed over from the erysipelatous condition to an indurated condition.",
+   "unit_id": "K12.1006-12.1007",
+   "bead": 2
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Another, contrary to this, has no small acridity of a biting kind, such that, if it is applied to a part that is perfectly healthy, it roughens it.",
+   "unit_id": "K13.2-13.3",
+   "bead": 3,
+   "greek": "μέσον δὲ ἀμφοῖν τῶν εἰρημένων ἐστίν ἄλλο γένος φαρμάκων ἀρτηριακῶν, ἀδήκτου ῥυπτικῆς δυνάμεως."
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "τό τε γὰρ ἀποκεκόφθαι τὴν φωνὴν, ὅπερ ἐστὶ μὴ δύνασθαι φθέγγεσθαι, πλείοσιν αἰτίαις ἕπεται, τοῦτο μὲν τοῖς ἀπὸ κεφαλῆς χρονίσασι κατάῤῥοις, τοῦτο δ’ ἐμπύοις καὶ φθισικοῖς καὶ τοῖς ἐκ βοῆς μεγάλης καὶ πολλῆς παθοῦσιν, εἶτα μὴ καλῶς ἐκθεραπευθεῖσιν ἢ καὶ γεννωμένην ἔτι τὴν διάθεσιν ἔχουσιν.",
+   "english": "For the voice's being cut off, which is the inability to utter sound, follows upon several causes: on the one hand upon catarrhs from the head that have become chronic, on the other it occurs in empyematics and phthisics, and in those who have been affected by loud and prolonged shouting and then were not properly treated, or who still have the condition in the process of being generated.",
+   "unit_id": "K13.3-13.4",
+   "bead": 4
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    200
+   ],
+   "unit_id": "K13.15-13.16",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    100
+   ],
+   "unit_id": "K13.15-13.16",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "αὐτὴν οὖν τὴν δύναμιν οὐκ ἠξίουν ἀναμεμίχθαι ταῖς ἰδίως ὀνομαζομέναις ἀρτηριακαῖς. Τετάρτην ἐπὶ ταῖς προγεγραμμέναις ἔγραψε δύναμιν ὁ Ἀνδρόμαχος ὡδί πως, ἑτέρα τοῦ αὐτοῦ.",
+   "unit_id": "K13.18-13.19",
+   "bead": 1,
+   "english": "For when they take up residence in a dry place and persist in using a suitable regimen and drugs, [13.19] they hold out for a very long time, even working moderately at their accustomed activities."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "I therefore did not think it right that this compound itself should be mixed in among those properly called arterial remedies.",
+   "unit_id": "K13.18-13.19",
+   "bead": 2,
+   "greek": "λέγει δὲ δηλονότι τοῦ Βλάστου, περὶ οὗ κατὰ τὴν ἔμπροσθεν ἀρτηριακὴν ἐγεγράφει· ἀρτηριακὴ Βλάστου ᾗ χρῶμαι. τὴν σύνθεσιν δὲ αὐτῆς τοιαύτην ποιεῖται."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    6
+   ],
+   "unit_id": "K13.19-13.20",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.21-13.22",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.22-13.23",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.23-13.24",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "τῆς δ’ ἀνωδυνίας ἕνεκα καὶ τοῦ μὴ πάνυ τι βήττειν τραχυνθέντα τὰ μόρια προστίθενται τὰ ἐκλεαίνοντα.",
+   "unit_id": "K13.24-13.25",
+   "bead": 1,
+   "english": "For the aim in such cases is to thin, to wash off [13.25] and to make what is in the thorax fit for bringing up."
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "λύειν κελεύων ὕδατι τὸ κόμμι, μὴ προσθεὶς τὸ ποσόν. διὰ μὲν οὖν τὸ κόμμι καὶ τὸ γλυκὺ καὶ τὸ ὕδωρ ὅλως οὐδὲν ἔχει ῥυπτικὸν, διὰ δὲ τὸ μέλι τοῦ παρηγορικωτάτου καὶ ἐκλεαίνοντος ἀποκεχώρηκεν.",
+   "english": "Because of the gum, the sweet wine and the water, then, it has nothing at all detergent, but because of the honey it has departed from what is most soothing and smoothing.",
+   "unit_id": "K13.25-13.26",
+   "bead": 4
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "ἐγὼ γοῦν οὕτως αὐτὸ σκευάζω καὶ οὐδ’ ἐπ’ αὐτῶν ἀνθράκων ἔτι διακαιομένων ποιοῦμαι τὴν ἕψησιν, ἵνα μηδὲ τὸ ἀπὸ τούτων ἀναφερόμενον καπνῶδες καὶ δριμὺ προστρίψειε τῷ φαρμάκῳ δριμύτητας οὐκ ἀναγκαίας.",
+   "english": "I at any rate prepare it in this way, and I do not carry out the boiling even over coals that are still burning through, so that the smoky and acrid matter rising from them may not impart to the drug unnecessary acridities.",
+   "unit_id": "K13.25-13.26",
+   "bead": 8
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K13.27-13.28",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.28-13.29",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "When it begins to thicken, the galbanum is mixed in until it no longer soils; then, when it has cooled, mix in the remaining ingredients, pounded smooth, and use it thus.",
+   "unit_id": "K13.28-13.29",
+   "bead": 4,
+   "greek": "καλῶς ἐποίησε ἐπὶ τούτου τοῦ φαρμάκου καὶ πρὸς τίνας διαθέσεις ἁρμόττει γράψας καὶ πῶς αὐτὸ χρὴ σκευάζειν. ἡ δὲ μέθοδος τῆς συνθέσεως ἐκ τῶν ἔμπροσθεν δήλη ἐστίν."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "It is for this reason that I have written out all the arterial remedies recorded by him, so that no one may need another writer, for every kind is among them: the mild, the strong and the middling.",
+   "unit_id": "K13.29-13.30",
+   "bead": 2,
+   "greek": "Τεσσαρεσκαιδεκάτη τῶν ἀρτηριακῶν ἐστι, περὶ ἧς οὕτω γράφει. ἀρτηριακὴ ἡ ἐκ τῶν Ἀφρόδα, ἡ Μοσχίωνος."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4,
+    4
+   ],
+   "unit_id": "K13.30-13.31",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4,
+    4
+   ],
+   "unit_id": "K13.34",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K13.35-13.36",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "There is no further need for me to add the explanation of such drugs, since I have already spoken about them many times.",
+   "unit_id": "K13.35-13.36",
+   "bead": 6,
+   "greek": "καὶ γίνεται ὠτικὴ καλὴ καὶ πρὸς ὀφθαλμῶν φλεγμονάς. ταῦτα μὲν ὁ Κρίτων ἔγραψε καὶ σοφῶς καὶ καλῶς."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    800
+   ],
+   "unit_id": "K13.36-13.37",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "τινὲς δὲ οὐκ οἶδ’ ὅπως εἰς ὕδατος ξέστας γ΄.",
+   "unit_id": "K13.36-13.37",
+   "bead": 7,
+   "english": "Others proceed so that the xestēs receives eight poppy-heads."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    200
+   ],
+   "unit_id": "K13.38",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    8,
+    8,
+    100,
+    100,
+    100
+   ],
+   "unit_id": "K13.38",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.41-13.42",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    50
+   ],
+   "unit_id": "K13.50-13.51",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K13.51-13.52",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Boil the honey and the resin until it becomes firm and fibrous and does not smear when dropped into cold water, and pour it over the dry ingredients; pound it up carefully and take it up.",
+   "unit_id": "K13.51-13.52",
+   "bead": 6,
+   "greek": "μέλιτος Ἀττικοῦ κοτύλην α΄. ἕψε μέλι καὶ ῥητίνην, ὥστε ἄλκιμον γενέσθαι καὶ ἰνῶδες καὶ ἀμόλυντον ἐνσταζόμενον εἰς ὕδωρ ψυχρὸν καὶ κατέρα κατὰ τῶν ξηρῶν καὶ ἀνακόψας ἐπιμελῶς ἀνελοῦ, χρῶ καρύου Ποντικοῦ τὸ μέγεθος, δίδου ὑπὸ τὴν γλῶτταν κατέχειν, ὡς προείρηται."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.56-13.57",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "unit_id": "K13.63",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.65",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    4,
+    4,
+    4
+   ],
+   "unit_id": "K13.65-13.66",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.66-13.67",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.67-13.68",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K13.69",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    3,
+    3,
+    4
+   ],
+   "unit_id": "K13.69",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    7,
+    7
+   ],
+   "unit_id": "K13.70-13.71",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.70-13.71",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Use the drug when it is not fresh.",
+   "unit_id": "K13.70-13.71",
+   "bead": 35,
+   "greek": "ζ΄ S\". καρδαμώμου δραχ."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ζ΄. κόψας ἐν οἴνῳ εὐφόρβιον καὶ σμύρναν καὶ ὄπιον οἰνομέλιτι καὶ τὸν ὑοσκύαμον καὶ τὰ λοιπὰ κόψας ἰδίᾳ εἰς τὸ αὐτὸ μῖξον καὶ μέλιτι ἀφεψημένῳ, χρῷ μὴ προσφάτῳ τῷ φαρμάκῳ.",
+   "unit_id": "K13.70-13.71",
+   "bead": 36,
+   "english": "Andromachus rightly added about this drug that it is unsuitable for the bringing up of blood, because of the unfired sulphur and the euphorbium, and in some part also because of the laurel berries."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5,
+    3,
+    4
+   ],
+   "unit_id": "K13.71-13.72",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    5
+   ],
+   "unit_id": "K13.73",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "τούτοις δ’ οὖ πάλιν ἐναντιώτατόν ἐστι γένος φαρμάκων τῶν εἰς τοσοῦτον ψυχόντων, ὡς ναρκοῦν τὴν διάθεσιν καὶ αὐτὰ δὲ μίγνυται τοῖς πρὸς αἱμοπτυϊκοὺς ἁρμόττουσιν, ὕπνον τε καρώδη φέροντα χρησιμώτατα γενόμενα τοῖς ὑπὸ βηχὸς σπαραττομένοις, ἱστάντα τῇ ψύξει τὸ φερόμενον ἐπὶ τὸ πεπονθὸς ἀγγεῖον αἷμα.",
+   "unit_id": "K13.74-13.75",
+   "bead": 5,
+   "english": "Again, most contrary to these is the class of drugs that cool to such a degree as to numb the condition. These too are mixed into the drugs suitable for those who spit blood, and, since they bring on a stuporous sleep, they become most useful for those racked by cough, stopping by their cooling the blood that is carried towards the affected vessel."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3
+   ],
+   "unit_id": "K13.75-13.76",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Another, of Apollonius. ℞ Of henbane seed, 8 dr.; of apios, 4 dr.; of frankincense, 8 dr.; of Samian earth, 4 dr.; of starch, 2 dr.; of Lemnian ruddle, 2 dr., or if not, of Sinopic, 3 dr.; of coral, 4 dr.; of costus, 4 dr.; of balaustion flower, three obols (some, 2 dr.).",
+   "unit_id": "K13.75-13.76",
+   "bead": 33,
+   "greek": "πολυγόνου χυλῷ ἀναλάμβανε τροχίσκους τριωβολιαίους, δίδου μετὰ ψυχροῦ ὕδατος. τινὲς καὶ κωνείου σπέρματος δραχ."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5,
+    3,
+    3,
+    3
+   ],
+   "unit_id": "K13.78",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+   ],
+   "unit_id": "K13.78-13.79",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    4,
+    4,
+    4
+   ],
+   "unit_id": "K13.79-13.80",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Another. ℞ Of red mulberries not yet ripe 16 pounds, of rainwater 16 sextarii.",
+   "unit_id": "K13.82-13.83",
+   "bead": 4,
+   "greek": "ἕψε εἰς τὸ τρίτον καὶ τὸ ὑγρὸν ἐκθλίψας ἀπόθου. ἄλλο."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "♃ μόρων ἐρυθρῶν μηδέπω πεπείρων λίτρας ιστ΄. ὕδατος ὀμβρίου ξε.",
+   "unit_id": "K13.82-13.83",
+   "bead": 5,
+   "english": "Boil down to a third, and having pressed out the liquid, set it aside."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.85-13.86",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.87-13.88",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    3,
+    4
+   ],
+   "unit_id": "K13.89-13.90",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    4
+   ],
+   "unit_id": "K13.90-13.91",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    4,
+    4
+   ],
+   "unit_id": "K13.91-13.92",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    3
+   ],
+   "unit_id": "K13.92-13.93",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "καὶ ἀπόθου μὴ νοτίδα λάβῃ, δίδου σὺν ὕδατι θερμῷ κυάθοις δυσὶν, χολεριῶσιν ὕδατι ψυχρῷ. ἄλλη ἀνώδυνος πρὸς πάντα τὰ ἐντὸς, ᾗ χρῶμαι.",
+   "unit_id": "K13.92-13.93",
+   "bead": 5,
+   "english": "Rx of black cassia, myrrh, opium, storax and saffron, 1 dr. each (some, 1 drachma and 3 obols each)."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    12
+   ],
+   "unit_id": "K13.94",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5,
+    3
+   ],
+   "unit_id": "K13.94",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    4
+   ],
+   "unit_id": "K13.95",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.96-13.97",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "It works also for infants who are not nourished, given with their food.] Take: juice of horehound, 6 sextarii (one must gather this carefully and, chopping it fresh, squeeze it out);",
+   "unit_id": "K13.97-13.98",
+   "bead": 3,
+   "greek": "ποιεῖ καὶ νηπίοις ἀτροφοῦσι διδόμενον ταῖς τροφαῖς.] ♃ Πρασίου χυλοῦ ξε. στ΄."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K13.100-13.101",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.101-13.102",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Just as most [13.108] physicians err by not making distinctions in the case of other drugs, so too do they err in the case of those useful for both of these.",
+   "unit_id": "K13.107-13.108",
+   "bead": 0,
+   "greek": "καθάπερ δὲ ἐν τοῖς ἄλλοις φαρμάκοις ἀδιορίστως οἱ πλεῖστοι [13.108] τῶν ἰατρῶν, οὕτω κᾀν τοῖς πρὸς ταῦτα ἀμφότερα χρησίμοις ἁμαρτάνουσιν."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    12
+   ],
+   "unit_id": "K13.109-13.110",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3
+   ],
+   "unit_id": "K13.111-13.112",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5,
+    0.5,
+    3,
+    3,
+    3
+   ],
+   "unit_id": "K13.113",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "unit_id": "K13.113-13.114",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.115",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "more than the greek",
+   "greek": "αἱ γάρ τοι ψευδεῖς δόξαι, προκαταλαμβάνουσαι τὰς ψυχὰς τῶν ἀνθρώπων, οὐ μόνον κωφοὺς, ἀλλὰ καὶ τυφλοὺς ἐργάζονται τῶν τοῖς ἄλλοις ἐναργῶς ὁρωμένων.",
+   "english": "For false opinions, taking prior possession of men's souls, make them not only deaf but also blind to what is plainly seen by others. This is the case not least with the affections of the mouth of the stomach, and especially when it is inflamed.",
+   "unit_id": "K13.116-13.117",
+   "bead": 1
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ὅπερ οὐχ ἥκιστα καὶ περὶ τῶν κατὰ τὸ στόμα τῆς κοιλίας παθῶν ἐστι, καὶ μάλισθ’ ὅταν φλεγμαίνῃ.",
+   "unit_id": "K13.116-13.117",
+   "bead": 2,
+   "english": "For these inflammations, and those of the liver, need the admixture of astringents."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "As for the wax, if the bitter Pontic is not available to you, put in at any rate the other Pontic; and if that is not at hand, the so-called Tyrrhenian.",
+   "unit_id": "K13.118-13.119",
+   "bead": 3,
+   "greek": "κατὰ τὴν ἀναλογίαν τοῦ μύρου. κάλλιστον δὲ εἶναι χρὴ τὸ μύρον, ὁποῖον ἔμπροσθεν μὲν ἐν Λαοδικείᾳ τῆς Ἀσίας ἐσκευάζετο μόνῃ, νυνὶ δὲ καὶ κατὰ πολλὰς ἄλλας Ἀσιανὰς πόλεις ὁμοίως συντίθεται."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "εἰ δὲ μηδὲ τοιοῦτον ἔχοις, τὸν εὐπορηθέντα σοι κηρὸν πλύνας ἔμβαλλε· τηκέσθω δὲ ἐν ἀγγείῳ διπλῷ, κᾄπειτα ψυχθεῖσαν τὴν κηρωτὴν ξύων μίγνυε λελειωμένοις ἀκριβῶς τῇ τε ἀλόῃ καὶ τῇ μαστίχῃ. ἔστω δὲ ἑκατέρου δραχ.",
+   "unit_id": "K13.118-13.119",
+   "bead": 6,
+   "english": "Let it be melted in a double vessel, and then, once the cerate has cooled, scrape it and mix it with the aloe and the mastic, both ground very fine."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.119-13.120",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἢ θερμοῦ. ταῦτα μὲν οὖν ὁ Ἀνδρόμαχος ἔγραψεν, οὔτε τίνας ὀνομάζει στομαχικοὺς δηλώσας οὔτε εἰ πᾶσιν αὐτοῖς ἁρμόττει τὸ φάρμακον οὔτ’ εἰ πλείοσιν.",
+   "unit_id": "K13.126-13.127",
+   "bead": 4,
+   "english": "It is therefore necessary for me to speak, since of those who are called stomachics some are greatly benefited by the hiera just mentioned, while others are harmed."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    8
+   ],
+   "unit_id": "K13.128-13.129",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.134-13.135",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.135-13.136",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "ἐκ δὲ τοῦ προσκεῖσθαι τῇ συνθέσει τὸ ὀπίου ὁ συνθεὶς τὸν τροχίσκον εὔδηλός ἐστιν ἐστοχασμένος τοῦ ξηραντικόν τε ἅμα καὶ ἀνώδυνον ἐργάσασθαι τὸ φάρμακον, ὕπνον τέ τινα φέρον, οὐ μὴν πρὸς μίαν γε τῶν εἰρημένων διαθέσεων ἀγωνιστικῶς ἱστάμενος, ἐκκόψαι διὰ ταχέων αὐτήν. τέταρτον ἄλλο φάρμακον ὁ Ἀνδρόμαχος ἔγραψεν, οὐδὲ πρὸς μίαν διάθεσιν ἀγωνιστικῶς συγκείμενον οὔτε πρὸς πολλὰς μετρίως.",
+   "english": "But from the fact that opium is included in the composition, the one who composed the pastille is quite clear in having aimed at making the drug drying and at the same time anodyne, bringing on some sleep, yet not setting himself combatively against any one of the stated conditions so as to cut it out swiftly.",
+   "unit_id": "K13.135-13.136",
+   "bead": 2
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "A fourth, different drug Andromachus wrote down, composed neither combatively against any single condition nor moderately against many.",
+   "unit_id": "K13.135-13.136",
+   "bead": 3,
+   "greek": "ἔχει δὲ οὕτως ἡ γραφή. [Πρὸς στομαχικοὺς ἱερὰ Ἀντιπάτρου.] ♃ Ἀλόης καλῆς δραχ."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3
+   ],
+   "unit_id": "K13.136-13.137",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "This drug too, it is quite clear, is somewhat more astringent, and it requires a moister affection, with humours neither abundant nor very biting.",
+   "unit_id": "K13.138-13.139",
+   "bead": 4,
+   "greek": "μεθ’ ὕδατος γαλακτώδους, εὐθὺς γὰρ ἄπονον ποιεῖ, ἐν κερατίνῳ δὲ ἀποκείσθω."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "γλεύκους Ἀμιναίου ξε. μη΄.",
+   "unit_id": "K13.142-13.143",
+   "bead": 10,
+   "english": "The fifth Asclepiades wrote roughly as follows."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.147-13.148",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Hippocrates, then, said that convulsion arises from both repletion and evacuation, and in almost all the copies there is appended to the aphorism: 'and so too the hiccup.' I, for my part, have found no third cause to add, in the case of convulsion, besides that of evacuation and repletion.",
+   "unit_id": "K13.153-13.154",
+   "bead": 0,
+   "greek": "Ἱπποκράτης μὲν οὖν σπασμὸν ἔφησε γίνεσθαι ὑπό τε πληρώσεως καὶ κενώσεως, καὶ πρόσκειται τῷ ἀφορισμῷ σχεδὸν ἐν ἅπασι τοῖς ἀντιγράφοις, οὕτω δὲ [13.154] καὶ λυγμός."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἐγὼ δὲ ἐπὶ τοῦ σπασμοῦ τρίτον αἴτιον παρὰ τὸ τῆς κενώσεως καὶ πληρώσεως οὐδὲν προσθεῖναι εὗρον.",
+   "unit_id": "K13.153-13.154",
+   "bead": 1,
+   "english": "But I see the hiccup arising also apart from these: sometimes when sharp humours or drug-like ichors bite the stomach, and if they vomit these up, they at once stop hiccuping."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "In those, however, who have bile in the belly, especially those in whom it is contained deep within the coats themselves, you would not find a better drug. But I do not know how it is that Asclepiades gives little of it, when the dose in due measure amounts to six drachms.",
+   "unit_id": "K13.160-13.161",
+   "bead": 1,
+   "greek": "ποιήσει δ’ ἄν τινα ῥᾳστώνην καὶ τοῖς ἄνευ χυμῶν τὴν ὑγρὰν δυσκρασίαν ἔχουσιν, ἐπὶ τοσοῦτον διαβεβρωκυῖαν τὸ πεπονθὸς μόριον, ὡς ἐκλύεσθαι καὶ χαλᾶσθαι παραπλησίως τοῖς συνδετικοῖς καλουμένοις νεύροις ἐπὶ τῶν κεχαλασμένων ἄρθρων."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "But where it is proper either to evacuate cacochymias or to heat the affected part, the use of drugs that are astringent in this way not only gives no benefit but actually does harm.",
+   "unit_id": "K13.163-13.164",
+   "bead": 1,
+   "greek": "μετὰ γὰρ τὸ προγεγραμμένον φάρμακον ἑτέρων δυοῖν ὁ Ἀσκληπιάδης μέμνηται καλῶν ἑκατέρων αὐτῶν. σύγκειται δὲ ἐκ πολλῶν ἀμφότερα καὶ διὰ τοῦτό ἐστι πολύχρηστα, καὶ μᾶλλόν γε τὸ δεύτερον."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.168-13.169",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.171-13.172",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "But we, granting them this, even if they do not use the name properly, shall now set down the drugs they have written as useful for the affections of the stomach, drugs that have been judged by experience, not theirs alone [13.178] but ours as well.",
+   "unit_id": "K13.177-13.178",
+   "bead": 1,
+   "greek": "[Τὰ ὑπ’ Ἀσκληπιάδου γεγραμμένα φάρμακα πρὸς τὰς τοῦ στομάχου διαθέσεις ἐν τῷ τετάρτῳ τῶν ἐντὸς, ἃ Μαρκέλλας ἐπιγράφει.] Εὐηνοῦ πρὸς τὰς τοῦ στομάχου ἀνατροπὰς καὶ περιωδυνίας, ποιεῖ καὶ πρὸς τὰς κατὰ μέρος φλεγμονάς. ♃ οἰνάνθης δραχ."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "τὰ μὲν οὖν προγεγραμμένα φάρμακα στυπτικώτερά ἐστι δυνάμει, τὰ δ’ ἐφεξῆς ὑπὸ τοῦ Ἀσκληπιάδου γεγραμμένα μικτῆς, ὡς καὶ τὰς σκληρουμένας φλεγμονὰς ἐκθεραπεύειν καὶ διὰ τοῦτο καὶ τοῖς ἡπατικοῖς ἐστι χρήσιμα. δέονται γὰρ κᾀκεῖνοι μεμίχθαι τι τῶν στυπτικῶν τοῖς χαλαστικοῖς, οὐ μὴν ὁμοίως τοῖς στομαχικοῖς· ἐπικρατεῖ γὰρ ἡ στυπτικὴ ποιότης ἐν τοῖς στομαχικοῖς φαρμάκοις.",
+   "unit_id": "K13.181",
+   "bead": 2,
+   "english": "The drugs written above are more astringent in faculty, whereas those written next by Asclepiades are of a mixed faculty, so that they also thoroughly cure inflammations that are becoming hard, and for this reason they are useful for those with liver complaints as well."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For these too need something of the astringents to be mixed with the relaxing agents, though not in the same way as those with stomach complaints, for the astringent quality predominates in stomachic drugs.",
+   "unit_id": "K13.181",
+   "bead": 3,
+   "greek": "[Μάλαγμα Νείλου ἐπιγραφόμενον, ποιεῖ πρὸς τὰς τῶν ὑποχονδρίων διατάσεις καὶ πρὸς τὰς τῶν ἄρθρων ὀδύνας. ἔστι δὲ καὶ διαλυτικὸν πάσης σκληρίας."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "σχεδὸν δὲ καὶ πάντα τὰ ἐναντία τὰ αὐτὰ τῷ γένει λέγων ἄν τις οὐκ ἂν ἁμάρτοι, καὶ γὰρ ἡ ἔννοια [13.191] τῶν ἐναντίων ἐστὶν, ἐπειδὰν πλεῖστον ἀλλήλων ἀφέστηκε.",
+   "unit_id": "K13.190-13.191",
+   "bead": 1,
+   "english": "In any genus whatever, the things at its limits stand furthest apart from the intermediates. Hence contraries often prove to be the very things at the limits of the common genus."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.192-13.193",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K13.194-13.195",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "But in the stomach the differences of the foods themselves appear clearly, whereas in the liver they do not, because the nourishment that has been distributed is mixed with the blood already present in the viscus.",
+   "unit_id": "K13.195-13.196",
+   "bead": 1,
+   "greek": "ἀλλ’ ἐν μὲν τῇ γαστρὶ τῶν σιτίων αὐτῶν αἱ διαφοραὶ σαφῶς φαίνονται, κατὰ δὲ τὸ ἧπαρ τῆς ἀναδοθείσης τροφῆς μιγνυμένης τῷ προϋπάρχοντι κατὰ τὸ σπλάγχνον αἵματι."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Sometimes [13.197] the evacuated matter might appear to you to be like black blood, but to one who examines it exactly it is neither black blood nor a clot, but like a kind of sediment of thick blood, close to black bile. Indeed, in such a condition more numerous and hard-to-discern colours show themselves in the evacuations.",
+   "unit_id": "K13.196-13.197",
+   "bead": 1,
+   "greek": "ἐν ἀμφοτέραις δὲ ταῖς δυσκρασίαις τῇ τε κατὰ θερμότητα καὶ τῇ κατὰ ψυχρότητα, μιχθείσης τῆς καθ’ ὑγρότητα καὶ ξηρότητα δυσκρασίας, ὑγρότερα μὲν ἐπὶ τῆς καθ’ ὑγρότητα, ξηρότερα δὲ ἐπὶ τῆς κατὰ ξηρότητα τὰ διαχωρήματα γίνεται."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2,
+    2,
+    2
+   ],
+   "unit_id": "K13.197-13.198",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3
+   ],
+   "unit_id": "K13.197-13.198",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For physicians say that the liver is inflamed, or forms an abscess, or becomes scirrhous, or suffers some other such thing, but they do not call the person himself to whom any of these things happens hepatic.",
+   "unit_id": "K13.197-13.198",
+   "bead": 1,
+   "greek": "οὗτος γὰρ ἀνὴρ ἐν τῇ τῶν ἐντὸς παθῶν ἰάσεις ἐχούσῃ βίβλῳ πολλὰς ἔγραψε δυνάμεις ἡπατικὰς, ὧν ἁπασῶν μνημονεύσω, κᾀνταῦθα κατὰ τὴν ἐκείνου λέξιν αὐτοῦ γεγράψεται τὰ φάρμακα, καὶ πρῶτόν γε αἱ ἀντίδοτοι. τὸ πρῶτον γεγραμμένον αὐτοῖς ὀνόμασιν ὡδί πως."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.201-13.202",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "But among the hepatic drugs written down by Andromachus there is none of this kind; and indeed none ought to be strongly cooling either, but of the sort that have been written down by certain others and in particular by Asclepiades.",
+   "unit_id": "K13.201-13.202",
+   "bead": 2,
+   "greek": "[Ἄλλη κυφοειδὴς πρὸς ἡπατικοὺς ἐκ τῶν Γάλλου καὶ βῆχας καὶ ἀναγωγάς.] ♃ Κρόκου, κινναμώμου ἀνὰ δραχ. α΄."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3
+   ],
+   "unit_id": "K13.203",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.205",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "καὶ ἄλλα δέ τινα φάρμακα γέγραπται τῷ Ἀσκληπιάδῃ τὸ μὲν διαῤῥύπτειν καὶ ἐκφράττειν καὶ τέμνειν ἔχοντα, βραχεῖ δέ τινι τῶν μέσων ἕτερα θερμότερα. μέσα δὲ λέγω τὰ μήτε θερμαίνοντα μήτε ψύχοντα σαφῶς.",
+   "unit_id": "K13.210",
+   "bead": 4,
+   "english": "And some other drugs have also been written down by Asclepiades which have the property of cleansing, clearing obstruction and cutting, but are, in other respects, hotter by some small degree than the intermediate ones."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.210-13.211",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.212-13.213",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "In those, however, who are feverish with a distinct fever, or not faintly so, as is wont [13.213] to befall some of those with liver complaints, it is better to give the drug with hot water, or with one of the juices mentioned before, such as that of seris.",
+   "unit_id": "K13.212-13.213",
+   "bead": 2,
+   "greek": "καὶ πρὸς ταῦτα ἔγραψεν ὁ Ἀσκληπιάδης τέσσαρα φάρμακα τῇ λέξει τῇδε. [Οὐρητικὴ, ποιεῖ πρὸς πὰς σκιῤῥώδεις τοῦ ἥπατος διαθέσεις καὶ σπληνικοῖς καὶ τοῖς δυσαναλήπτοις καὶ ὑδρωπικοῖς καὶ καθόλου εὔχροιαν ἐμποιεῖ.] ♃ Κρόκου, νάρδου, κασσίας ἀνὰ δραχ."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    14
+   ],
+   "unit_id": "K13.215-13.216",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.218",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    6
+   ],
+   "unit_id": "K13.220-13.221",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "[13.224] Apply it also to cachectics who have become so through long diseases and are rather pale, dropsical, who do not digest even a little and are without appetite.",
+   "unit_id": "K13.224",
+   "bead": 1,
+   "greek": "Ἔστιν δ’ ἀμώμου Σκυθικοῦ, ξυλοβαλσάμου, Βδέλλης διαυγοῦς, καρδαμώμου σπέρματος, Ξηρᾶς κυπέρου καὶ λιβάνου, πάντων ἴσα. Τούτων ἀνὰ λίτραν καὶ κασσίας δαφνίτιδος, Σμύρνης τε χρηστῆς καὶ κρόκου."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.226",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.233-13.234",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.240",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2,
+    3,
+    4,
+    4
+   ],
+   "unit_id": "K13.240-13.241",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K13.246",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "πρὸς δὲ τὸ μὴ λειποθυμεῖν ὄξος καὶ γλήχωνα ὀσφραινέσθω καὶ τὰς ταινίας κατὰ μικρὸν ἐπιλυέσθω.",
+   "unit_id": "K13.247",
+   "bead": 6,
+   "english": "To prevent fainting let him smell vinegar and pennyroyal, and let him loosen the bands little by little."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K13.256-13.257",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2,
+    2
+   ],
+   "unit_id": "K13.257-13.258",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.257-13.258",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K13.260",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "In another copy, anise ground very fine, ½ sextarius; but it does not have the fine meal.",
+   "unit_id": "K13.260",
+   "bead": 22,
+   "greek": "μυελοῦ ἐλαφείου λίτραν α΄. στέατος ταυρείου κατειργασμένου λίτραν α΄."
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4,
+    4,
+    12,
+    12,
+    12
+   ],
+   "unit_id": "K13.261",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4,
+    4,
+    4,
+    12,
+    12,
+    12,
+    12
+   ],
+   "unit_id": "K13.261-13.262",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K13.262-13.263",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "Ξανθὴν μὲν τρίχα βάλλε μυρίπνοον ἰσοθέοιο, Οὗ λύθρος Ἑρμείας λάμπεται ἐν βοτάναις.",
+   "unit_id": "K13.268",
+   "bead": 2,
+   "english": "Put in the sweet-breathing yellow hair of the godlike one, whose gore shines in the herbs of Hermes."
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "τούτοις ἅπασι μίγνυσθαι κελεύει τὸν τοῦ μήκωνος ὀπὸν, εἰθισμένον ὑπὸ τῶν ἰατρῶν ὄπιον ἰδίως ὀνομάζεσθαι, μηδενὸς τῶν ἄλλων ὀπῶν, καίτοι παμπόλλων ὄντων κατὰ τὸ καλούμενον οὐδέτερον γένος ὀνομαζομένων.",
+   "english": "With all these he bids that the juice of the poppy be mixed, which physicians are accustomed to call specifically 'opium', none of the other juices, although they are very numerous, being named in the so-called neuter gender.",
+   "unit_id": "K13.271-13.272",
+   "bead": 2
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "The things mixed in must be among those able either to concoct or to soothe a painful condition, or to disperse the humours that produce it, or to cut and attenuate them, or to alter them in their whole substance. Nor, I think, are you unaware that the best aim of the composition is when one aims at three things: to numb sensation, that no harm should remain afterwards in the part as a result of this, and further that the condition should be benefited as much as possible.",
+   "unit_id": "K13.273-13.274",
+   "bead": 1,
+   "greek": "χρὴ δὲ εἶναι τὰ μιγνύμενα τῶν ἤτοι πέττειν ἢ πραῢνειν δυναμένων ὀδυνηρὰν διάθεσιν ἢ τοὺς ἐργαζομένους αὐτὴν χυμοὺς διαφορεῖν ἢ τέμνειν τε καὶ λεπτύνειν ἢ κατὰ τὴν ὅλην οὐσίαν ἀλλοιοῦν."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "οὐ μὴν οὐδὲ ἀγνοεῖν ὑμᾶς οἶμαι τὸν ἄριστον εἶναι σκοπὸν τῆς συνθέσεως, ὅταν τριῶν τις στοχάζηται, τοῦ τε ναρκῶσαι τὴν αἴσθησιν καὶ τοῦ μηδὲν ἐφ’ ὕστερον ἐκ τούτου διαμεῖναι παρὰ τῷ μορίῳ βλάβος, ἔτι τε τοῦ μέγιστον ὠφεληθῆναι τὴν διάθεσιν.",
+   "unit_id": "K13.273-13.274",
+   "bead": 2,
+   "english": "It is with a view to these things, then, it seems to me, that Philo too composed the drug set out in this discussion. From the mixture of henbane and opium he wished to produce stuporous sleep and the numbing of the sensory faculty."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.277-13.278",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.279-13.280",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K13.281",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἅπαντα μίξαντες εἰς ἀγγεῖον κεραμοῦν, θερμαίνομεν ἐπ’ ἀνθρακιᾶς, κινοῦντες ἐπιμελῶς, ἵνα μηδὲν ὑποκαθίσῃ τοῦ φαρμάκου.",
+   "unit_id": "K13.284-13.285",
+   "bead": 1,
+   "english": "A Libyan snail, variegated in colour, together with its [13.285] shell, is also ground smooth while unstrained Falernian wine is poured on; let the quantity be 3 cyathi."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Having mixed everything in an earthenware vessel, we warm it over live coals, stirring carefully so that none of the drug settles to the bottom.",
+   "unit_id": "K13.284-13.285",
+   "bead": 2,
+   "greek": "ὅταν δὲ θερμανθῇ, δίδου πίνειν ἐν αὐτοῖς τοῖς παροξυσμοῖς καὶ ταῖς ἑξῆς δυσὶν ἡμέραις πίνειν, καὶ χρὴ πρὸ μιᾶς ἡμέρας ἀνατιθέντας καὶ ταῖς ἄλλαις δυσὶν, ἀρίστῳ μόνῳ χρησαμένους, εὐδιοίκητον τροφήν."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "It remains, then, to go through those who are truly dysenteric, in whom neither the liver is affected nor any other condition besides the ulceration of the intestines, whether simple or arising together with some putrefaction, which physicians customarily call nomē.",
+   "unit_id": "K13.287-13.288",
+   "bead": 4,
+   "greek": "μέλιτι ἀναλάμβανε. [Περὶ δυσεντιρικῶν.] Περὶ τῶν δυσεντερικῶν ὅσα ἐγνῶσθαι δεῖ καθόλου, λέλεκται μὲν ἤδη δηλονότι κᾀν τοῖς τῆς θεραπευτικῆς μεθόδου γράμμασιν, εἴρηται δὲ καὶ νῦν ἐν τῷ περὶ τῶν ἡπατικῶν λόγῳ."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    48
+   ],
+   "unit_id": "K13.288-13.289",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.292",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "unit_id": "K13.294-13.295",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "If it does not delay, first inject juice of knotgrass (polygonon) or brine.",
+   "unit_id": "K13.297-13.298",
+   "bead": 8,
+   "greek": "μαινίδων τεταριχευμένων ὄξει ἐπὶ ἡμέρας κα΄. καὶ κεκαυμένων δραχ."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "καίονται δὲ μαινίδες ἐν χύτρᾳ ὠμῇ, καὶ οἱ μὲν ξηρῷ χρῶνται, οἱ δὲ τροχίσκους μετὰ μύρτου ἀφεψήματος. ἐὰν δὲ μὴ βραδύνῃ, προένιε πολυγόνου χυλῷ ἢ ἅλμῃ.",
+   "unit_id": "K13.297-13.298",
+   "bead": 12,
+   "english": "An enema which I use, named 'aphtha'. ♃ Syrian sumach, pounded oak-galls, 15 dr., burnt papyrus the same amount, burnt cork 15 dr., dry Alexandrian bread, burnt, 15 dr., orpiment 10 dr., sandarach 10 dr., acacia 5 dr., white lead 20 dr., quicklime 10 dr., litharge 3 dr."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "If none of these is at hand, with water.",
+   "unit_id": "K13.298-13.299",
+   "bead": 3,
+   "greek": "ἔνεμα ᾧ χρῶμαι τὸ Γεμέλλου. ♃ ἀρσενικοῦ δραχ."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "If you do not have lentil, boil down bramble with dry roses, and separately boil myrtle-berries.",
+   "unit_id": "K13.299-13.300",
+   "bead": 12,
+   "greek": "λειοτριβῶν δὲ τὸν τροχίσκον ἔνιε κοχλιάρια β΄. τοῖς δὲ λοιποῖς πρὸς δύναμιν μετὰ φακοῦ ἀφεψήματος."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἐὰν δὲ μὴ ἔχῃς φακὸν, βάτον καθέψησον σὺν ῥόδοις ξηροῖς καὶ χωρὶς μύρτα ἀφέψει. μετὰ οἴνου αὐστηροῦ, μίσγε ἑκάστου κύαθον α΄.",
+   "unit_id": "K13.299-13.300",
+   "bead": 13,
+   "english": "With austere wine, mix 1 cyathus of each; and sometimes with 4 cyathi of wine and 2 cyathi of the decoction of the bramble."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3,
+    3
+   ],
+   "unit_id": "K13.302-13.303",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.304",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.307-13.308",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K13.309-13.310",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    9
+   ],
+   "unit_id": "K13.309-13.310",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2,
+    4
+   ],
+   "unit_id": "K13.310-13.311",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K13.314-13.315",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Of all of them, however, the most anodyne and no less efficacious than any is pompholyx.",
+   "unit_id": "K13.315-13.316",
+   "bead": 2,
+   "greek": "εἰ δὲ ὑγρότερα τύχοι τὰ ἕλκη, πίτυος φλοιὸς καθ’ ἑαυτὸν καὶ λίθος αἱματίτης."
+  },
+  {
+   "check": "negation",
+   "kind": "more than the greek",
+   "greek": "πρόδηλον οὖν ὡς οὐ δεῖ τὰ μόρια θερμαίνειν, ἀλλὰ ψύχειν ἐπιεικῶς, τῇ ῥοδίνῃ κηρωτῇ μεθ’ ὕδατος ἀνακοπτομένῃ καὶ διὰ τοῦ χαμαιμήλου τῷ τε αἰδοίῳ καὶ ταῖς ψόαις ἐπιτεθέντα.",
+   "english": "It is therefore plain that one must not heat the parts but cool them moderately, by applying to the penis and to the loins the rose cerate beaten up with water and the preparation made with chamomile. In regimen and in drugs one should administer things of thinning power that do not perceptibly heat.",
+   "unit_id": "K13.317-13.318",
+   "bead": 3
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    10
+   ],
+   "unit_id": "K13.321",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.323",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.324",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.325-13.326",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.326-13.327",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.328-13.329",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    3
+   ],
+   "unit_id": "K13.328-13.329",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἀναλάμβανε προτρόπῳ καὶ ποίει καταπότια ἐρεβίνθου τὸ μέγεθος καὶ δίδου τρία καὶ οἴνου γλυκέος ἐπιῤῥοφείτω τεταρτημόριον, δίδου δὲ ἐπὶ ἡμέρας μη΄. προλούων.",
+   "unit_id": "K13.328-13.329",
+   "bead": 6,
+   "english": "Take them up with protropum, make pills the size of a chickpea, and give three, and let the patient sip a quarter-measure of sweet wine afterwards; give for 48 days, bathing beforehand."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    48
+   ],
+   "unit_id": "K13.330-13.331",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "ἄγνου καρποῦ, σμύρνης, σφονδύλου, ἑκάστου τοσόνδε, καρδαμώμου ﻿ [13.331] δραχ. μή.",
+   "unit_id": "K13.330-13.331",
+   "bead": 0,
+   "english": "of chaste-tree fruit, of myrrh, of sphondylium, the same amount of each; of cardamom [13.331] 48 drachms."
+  },
+  {
+   "check": "negation",
+   "kind": "missing",
+   "greek": "πότιζε ῥόδων φύλλων, ἀμυγδάλων λελεπισμένων, λιβάνου ἴσα, μήκωνος κωδυῶν τὸ διπλοῦν, προτρόπῳ ἀναλάμβανε καὶ εἰς κεραμεοῦν ἀγγεῖον ἀπόθου μὴ ἐν νοτίδι, δίδου δύο ὀβολοὺς μετὰ προτρόπου.",
+   "unit_id": "K13.330-13.331",
+   "bead": 6,
+   "english": "Give to drink: of rose leaves, of peeled almonds, of frankincense, equal amounts; of poppy heads double. Take up with protropum and store in an earthenware vessel, away from moisture; give two obols with protropum."
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "If the body is plethoric, phlebotomy is employed first of all, [13.334] then purgation, and after it the use of the drugs about to be described, at the fitting time and in the fitting order. On the hands and feet we use drugs that repel the flux, but at the hip articulation we take care not to do this.",
+   "unit_id": "K13.333-13.334",
+   "bead": 0,
+   "greek": "εἰ μὲν πληθωρικὸν εἴη τὸ σῶμα, φλεβοτομίας πρῶτον ἁπάντων [13.334] παραλαμβανομένης, εἶτα καθάρσεως ἐφ’ ᾗ ἡ τῶν ῥηθησομένων φαρμάκων ἐν καιρῷ καὶ τάξει προσήκουσα χρῆσις, ἐπὶ μὲν τῶν χειρῶν καὶ ποδῶν ἀποκρουστικοῖς τοῦ ῥεύματος χρωμένων ἡμῶν φαρμάκοις, ἐπὶ δὲ τῆς κατ’ ἰσχίον διαρθρώσεως φυλαττομένων τοῦτο δρᾷν."
+  },
+  {
+   "check": "negation",
+   "kind": "fewer than the greek",
+   "greek": "ἐπεὶ δὲ οὐ πρόκειται κατὰ τὴν ἐνεστῶσαν ἡμῖν πραγματείαν οὔτε περὶ καταπλασμάτων οὔτε περὶ ἐπιβροχῶν τι λέγειν, ἀλλὰ περὶ τῆς μεθόδου τῶν συνθέτων φαρμάκων, ἐπὶ ταύτην ἀφίξομαι μόνην, ἀπὸ τῆς ἰσχιάδος ἀρξάμενος, ὀλιγάκις ὑπὸ πλήθους αἵματος γινομένης καὶ θεραπευομένης γε τάχιστα τῶν κατὰ τὴν ἰγνύαν ἢ κατὰ τὰ σφυρὰ φλεβῶν τεμνομένων.",
+   "english": "But since in the present treatise it is not my purpose to say anything about poultices or about embrocations, but about the method of compound drugs, I shall proceed to this alone. I begin from ischias, which seldom arises from plethos of blood, and which is cured very quickly when the veins at the hollow of the knee or at the ankles are cut.",
+   "unit_id": "K13.333-13.334",
+   "bead": 4
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.335-13.336",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    2
+   ],
+   "unit_id": "K13.337-13.338",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K13.339",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "'2½') is not added there; rather, '3 kotylai' is written without qualification.",
+   "unit_id": "K13.339",
+   "bead": 1,
+   "greek": "γ΄. προέγραψε δὲ αὐτῆς κατὰ λέξιν οὕτως."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    0.5
+   ],
+   "unit_id": "K13.345-13.346",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.351-13.352",
+   "bead": null
+  },
+  {
+   "check": "numbers",
+   "kind": "missing",
+   "values": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "unit_id": "K13.355-13.356",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "For use, take a quarter of a choenix, grind it with sweet wine, put it into an earthenware vessel not coated with lime, add a quarter of a cotyle of dry wine-lees, set it on coals and boil it, stirring carefully, until it has boiled up twice or three times.",
+   "unit_id": "K13.355-13.356",
+   "bead": 7,
+   "greek": "στρύχνου, οἱ δὲ δορυκνίου ῥίζης χοίνικος τέταρτον. ἅπαντα μίξας κεκομμένα καὶ σεσησμένα ἀπόθου εἰς ἄγγος κεραμεοῦν καὶ φιμώσας ἐπιμελῶς φύλαττε."
+  },
+  {
+   "check": "numbers",
+   "kind": "added",
+   "values": [
+    4
+   ],
+   "unit_id": "K13.359",
+   "bead": null
+  },
+  {
+   "check": "negation",
+   "kind": "added",
+   "english": "Boil the meltable ingredients, stirring with sticks of oily pine torchwood; and when all their fatty matter has run off, take it from the fire, strain the liquid, and add to it the frankincense ground very fine, stirring continuously until it no longer stains, and having poured it out into a mortar, take it up and use.",
+   "unit_id": "K13.360",
+   "bead": 3,
+   "greek": "πιτυΐνης λίτραν α΄. ἕψε τὰ τηκτὰ κινῶν δᾳδίοις λιπαροῖς· καὶ ὅταν ἀποῤῥεύσῃ πᾶν τούτων τὸ λίπασμα, καθελὼν ἀπὸ τοῦ πυρὸς, ὕλιζε τὸ ὑγρὸν καὶ τούτῳ βάλλε τὸν λίβανον λειότατον, κινῶν συνεχῶς ἕως ἀμολύντου, καὶ εἰς θυείαν ἐξεράσας ἀνελόμενος χρῶ."
+  }
+ ]
+}

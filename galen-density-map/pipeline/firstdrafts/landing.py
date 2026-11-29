@@ -56,25 +56,42 @@ def unit_text(slug: str, uid: str) -> tuple[str, str]:
     return PB.sub(" ", a[uid]).replace("  ", " "), verdict
 
 
-APART = ["simpl-med"]   # works published in parts (configs/<slug>.json "parts"); listed on the drafts index, not counted among the works above (2026-11-28)
+APART = ["simpl-med", "comp-sec-locos", "de-antidotis", "theriac-pisonem"]   # works published in parts or outside the series
+# (configs/pages/<slug>.json, else configs/<slug>.json, with "parts"); listed on the drafts index, not counted among the works above
+# (simpl-med 2026-11-28; Composition by Place, On Antidotes, On Theriac to Piso 2026-11-29)
+
+
+def apart_config(slug: str) -> dict | None:
+    here = Path(__file__).resolve().parent / "configs"
+    for p in (here / "pages" / f"{slug}.json", here / f"{slug}.json"):
+        if p.exists():
+            c = json.loads(p.read_text(encoding="utf-8"))
+            if c.get("parts"):
+                return c
+    return None
 
 
 def apart_html() -> str:
     out = []
     for slug in APART:
-        p = Path(__file__).resolve().parent / "configs" / f"{slug}.json"
-        if not (FD / slug / "index.html").exists() or not p.exists():
+        c = apart_config(slug)
+        if not (FD / slug / "index.html").exists() or not c:
             continue
-        c = json.loads(p.read_text(encoding="utf-8"))
         n_u = n_w = n_f = 0
         for ps in c["parts"]:
             o = GDM_OUT / ps["slug"]
             n_u += json.loads((o / "units_meta.json").read_text(encoding="utf-8"))["n_units"]
             n_w += sum(int(json.loads(l).get("n_tokens", 0)) for l in (o / "units.jsonl").open(encoding="utf-8") if l.strip())
             n_f += ((json.loads((o / "checks.json").read_text(encoding="utf-8")).get("summary") or {}).get("unit_verdicts") or {}).get("fail", 0)
-        out.append(f'<p class=warn><a href="{slug}/">{esc(c["title_eng"])}</a> (<em>{esc(c["title_lat"])}</em>), books 1–11, Kühn {esc(c["kuhn_pages"])}: '
-                   f'{n_u} passages, {n_w:,} Greek words, {n_f} failing two or more checks, with a flags line on each passage. Drafted in two halves, books 1–5 and 6–11, '
-                   f'each checked as its own run; books 6–11 were drafted with a glossary of Galen\'s own terms from books 1–5. It is listed here apart and is not counted in the numbers above.</p>')
+        if slug == "simpl-med":
+            out.append(f'<p class=warn><a href="{slug}/">{esc(c["title_eng"])}</a> (<em>{esc(c["title_lat"])}</em>), books 1–11, Kühn {esc(c["kuhn_pages"])}: '
+                       f'{n_u} passages, {n_w:,} Greek words, {n_f} failing two or more checks, with a flags line on each passage. Drafted in two halves, books 1–5 and 6–11, '
+                       f'each checked as its own run; books 6–11 were drafted with a glossary of Galen\'s own terms from books 1–5. It is listed here apart and is not counted in the numbers above.</p>')
+            continue
+        cite = (c.get("page_text") or {}).get("cite_tail") or f'Kühn {c["kuhn_vol"]} {c["kuhn_pages"]}'
+        out.append(f'<p class=warn><a href="{slug}/">{esc(c["title_eng"])}</a> (<em>{esc(c["title_lat"])}</em>), {esc(cite.replace("-", "–"))}: '
+                   f'{n_u} passages, {n_w:,} Greek words, {n_f} failing two or more checks, with a flags line on each passage. {esc(c.get("apart_note", ""))}'
+                   f'{" " if c.get("apart_note") else ""}It is listed here apart and is not counted in the numbers above.</p>')
     return "".join(out)
 
 
@@ -340,7 +357,7 @@ def main() -> None:
 <li><a class=t href="lsj-gold/">LSJ-Gold leaderboard</a> — lemmatizer accuracy on the dictionary-cited stratum of Ancient Greek (LSJ-Gold {F['lsjgold.version']}: {F['lsjgold.loci']:,} relocated loci over {F['lsjgold.authors']} authors, CC BY 4.0). <a href="lsj-gold/leaderboard.json">JSON</a>.</li>
 <li><a class=t href="ls-gold/">LS-Gold leaderboard</a> — the Latin twin: lemmatizer accuracy on the words Lewis &amp; Short cites ({F['lsgold.loci']:,} relocated loci over {F['lsgold.authors']} authors, validated by Collatinus and Whitaker's Words, {F['lsgold.quoted']:,} of them by the form Lewis &amp; Short quotes, CC BY-SA 4.0). <a href="ls-gold/leaderboard.json">JSON</a>.</li>
 <li><a class=t href="tools/autocorrect/">Ancient Greek autocorrect</a> — paste a papyrus reading as letters in a row; it proposes word breaks and points out letters that look misread. Runs in your browser; a plausibility check from word counts, not an edition.</li>
-<li><a class=t href="first-drafts/terms/">Term index of the drafts</a> — every key term across the thirteen drafts and how each rendering gave it.</li>
+<li><a class=t href="first-drafts/terms/">Term index of the drafts</a> — every key term across the drafts and how each rendering gave it.</li>
 <li><a class=t href="galen-terms/">Galen Term Explorer</a> — any Galenic word: keyness, LSJ tier, Dilemma headword, punch-list label, contexts, Kühn loci.</li>
 <li><a class=t href="terms/">Term Explorer for further authors</a> — Diophantus, John Philoponus, Philodemus.</li>
 <li><a class=t href="first-drafts/">The drafts index</a> — all {N_W} works with unit counts and check failures.</li>
@@ -375,7 +392,7 @@ def main() -> None:
 <ul class=tools>{"".join(rows)}</ul>
 {apart_html()}<p class=warn>A sample read (2026-11-11): 39 passages, three from each work chosen at random, were read against the Greek by a model reader, not a scholar. 35 were faithful, 4 had minor slips (in the two Hippocratic commentaries, e.g. the midday meal given as "the morning meal"), none was seriously wrong. The check marks did not predict the slips. The full record, with the corrections it led to: <a href="https://github.com/Montblanctech/Galen/blob/master/firstdrafts_sample_read_2026-11-11.md">firstdrafts_sample_read_2026-11-11.md</a>.</p>
 <p class=warn>The same method on a Latin text, scored against an existing English translation: <a href="../method/">the method on other texts</a>.</p>
-<p class=warn>Every key term across the {N_W} works, with how each draft rendered it and where the renderings differ between works: <a href="terms/">the term index</a>.</p>
+<p class=warn>Every key term across the {N_W} works and three of the works listed apart above (all but Simple Drugs), with how each draft rendered it and where the renderings differ between works: <a href="terms/">the term index</a>.</p>
 <p class=warn>Author of the drafts series: William Pepperman (Galen Density Project). How the drafts were made and checked: <a href="https://doi.org/10.5281/zenodo.24146103">the methods note</a> (doi:10.5281/zenodo.24146103). Each work carries its own citation line and version. Translation status and sources per work: <code>phase1/README_translation_status.md</code>. Spec: <code>firstdrafts_v0_spec.md</code> (cycle 1), <code>firstdrafts_v02_spec.md</code> (cycles 2 and 3). <a href="https://github.com/Montblanctech/Galen/issues/new?template=first-draft-correction.yml">Report a correction</a>.</p>
 </div></section>
 <footer><div class=wrap><a href="../">All project pages</a></div></footer>

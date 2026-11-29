@@ -1,0 +1,37 @@
+{
+ "units": 85,
+ "per_rendering": {
+  "A": {
+   "units_with_translation": 85,
+   "anchored": 78,
+   "markers_match": 84,
+   "bead_1:1": 375,
+   "bead_2:1": 55,
+   "bead_1:2": 15,
+   "recipe_units": 8,
+   "bead_3:1": 2,
+   "bead_1:3": 1
+  },
+  "B": {
+   "units_with_translation": 85,
+   "anchored": 71,
+   "markers_match": 84,
+   "bead_1:1": 341,
+   "bead_1:2": 78,
+   "bead_2:1": 39,
+   "bead_0:1": 9,
+   "recipe_units": 8,
+   "bead_3:1": 2,
+   "bead_1:3": 4
+  }
+ },
+ "term_table": {
+  "rows": 646,
+  "with_lsj_entry": 625,
+  "both_rendered": 646,
+  "agree": 528,
+  "disagree": 118,
+  "uncertain_A": 16,
+  "uncertain_B": 38
+ }
+}

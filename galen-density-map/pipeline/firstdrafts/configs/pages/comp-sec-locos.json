@@ -1,0 +1,29 @@
+{
+ "slug": "comp-sec-locos",
+ "_note": "Page config (2026-11-29): page.py builds docs/first-drafts/comp-sec-locos/ from outputs/firstdrafts/comp-sec-locos/ as a Galen work page with a flags line per passage. Not a stage config: every stage ran on configs/comp-sec-locos.json.",
+ "parts": [
+  {
+   "slug": "comp-sec-locos",
+   "books": "1-10",
+   "label": "Kühn page",
+   "prompt": "same neutral prompt as the other works, no glossary, fresh context; books 1-4 through the batch API, books 5-10 and all the checks through the Claude Code CLI, which adds a fixed preamble of its own to every prompt",
+   "gate": "judge gate 20/20 on the first draw (seed 20261130)",
+   "notes": [
+    "JUDGE_SEED_NOTE.md"
+   ]
+  }
+ ],
+ "title_lat": "De compositione medicamentorum secundum locos",
+ "title_eng": "On the Composition of Drugs by Place",
+ "kuhn_vol": "XII-XIII",
+ "kuhn_pages": "XII 378-1007, XIII 1-361",
+ "page_text": {
+  "lat_line": "De compositione medicamentorum secundum locos · Kühn XII 378-1007 and XIII 1-361 · books 1-10",
+  "cite_tail": "Kühn XII 378-1007 and XIII 1-361, books 1-10",
+  "markers": "The small grey numbers are the pages of Kühn's Greek edition, given as volume.page (12.378 is vol. XII p. 378)."
+ },
+ "source_note": "First1KGreek tlg0057.tlg076.1st1K-grc1 (Kühn 1826-27, vols. 12-13; books 1-10), CC BY-SA 4.0",
+ "description": "Galen, On the Composition of Drugs by Place (De compositione medicamentorum secundum locos), books 1-10: a machine first draft in English with the Greek beside it, two independent renderings, the machine checks and the passages the checks flag. Unverified; for reading and correcting.",
+ "apart_note": "Books 1–4 were rendered through the batch API, books 5–10 and all the checks through the Claude Code command-line tool.",
+ "prior_translations": "No complete published translation into English by a scholar that we know of. Book 2: a Spanish translation by G. Santana Henríquez. A French edition by A. Guardasole for the Collection des Universités de France has been reported as in preparation. An unreviewed machine translation into English of Kühn XII and XIII, the volumes containing this work, was posted at Source Library (sourcelibrary.org) during 2026."
+}

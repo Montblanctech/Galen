@@ -1,0 +1,25 @@
+{
+ "slug": "theriac-pisonem",
+ "_note": "Page config (2026-11-29): page.py builds docs/first-drafts/theriac-pisonem/ from outputs/firstdrafts/theriac-pisonem/ as a Galen work page with a flags line per passage. Not a stage config: every stage ran on configs/theriac-pisonem.json.",
+ "parts": [
+  {
+   "slug": "theriac-pisonem",
+   "books": "1",
+   "label": "Kühn page",
+   "prompt": "same neutral prompt as the other works, no glossary, fresh context; renderings through the batch API, checks through the Claude Code CLI, which adds a fixed preamble of its own to every prompt",
+   "gate": "judge gate 20/20 on the repair draw (seed 20261212); first draw 19/20, failed, kept on record",
+   "notes": [
+    "JUDGE_SEED_NOTE.md"
+   ]
+  }
+ ],
+ "title_lat": "De theriaca ad Pisonem",
+ "title_eng": "On Theriac to Piso",
+ "kuhn_vol": "XIV",
+ "kuhn_pages": "210-294",
+ "claim": "The work comes down under Galen's name; whether he wrote it is disputed.",
+ "source_note": "First1KGreek tlg0057.tlg079.1st1K-grc1 (Kühn 1827, vol. 14 pp. 210-294), CC BY-SA 4.0",
+ "description": "On Theriac to Piso (De theriaca ad Pisonem), attributed to Galen: a machine first draft in English with the Greek beside it, two independent renderings, the machine checks and the passages the checks flag. Unverified; for reading and correcting.",
+ "apart_note": "The work comes down under Galen's name and its authorship is disputed; it has a scholar's English translation, by R. Leigh (2015 [2016]).",
+ "prior_translations": "A scholar's English translation exists: R. Leigh, On Theriac to Piso, Attributed to Galen: A Critical Edition with Translation and Commentary (Brill, 2015 [2016]). A critical edition with a French translation: V. Boudon-Millot (2016). An unreviewed machine translation into English of Kühn XIV, the volume containing this work, was posted at Source Library (sourcelibrary.org) during 2026. This draft was made from Kühn's Greek alone."
+}

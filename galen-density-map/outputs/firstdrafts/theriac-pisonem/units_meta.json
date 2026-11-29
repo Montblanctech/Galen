@@ -1,0 +1,47 @@
+{
+ "work": "theriac-pisonem",
+ "urn": "urn:cts:greekLit:tlg0057.tlg079.1st1K-grc1",
+ "source": "First1KGreek tlg0057.tlg079.1st1K-grc1 (Kühn vol. 14 pp. 210-294), CC BY-SA 4.0",
+ "n_units": 85,
+ "n_tei_words": 13038,
+ "n_odycy_tokens": 13014,
+ "alignment_loss": {
+  "n_a": 13038,
+  "n_b": 13014,
+  "n_aligned": 12999,
+  "skipped_a": 39,
+  "skipped_b": 15,
+  "alignment_loss_a": 0.002991256327657616,
+  "flag_alignment_loss": false
+ },
+ "n_targets": 646,
+ "targets_by_class": {
+  "punch:absent+fourway:genuinely_hard": 92,
+  "fourway:genuinely_hard": 452,
+  "punch:thin": 25,
+  "punch:thin+fourway:genuinely_hard": 72,
+  "punch:absent": 5
+ },
+ "density_terciles": [
+  0.86,
+  1.74
+ ],
+ "units_per_tier": {
+  "mid": 28,
+  "low": 29,
+  "high": 28
+ },
+ "n_books": 0,
+ "n_chapters": 18,
+ "pages_per_unit": {
+  "1": 6,
+  "2": 79
+ },
+ "lang": "grc",
+ "tagger": "odycy_precomputed",
+ "tagger_stream": "data/lemmatized/galen/urn_cts_greekLit_tlg0057.tlg079.1st1K-grc1.jsonl",
+ "lexicon": "",
+ "lexicon_version": "1.3.15",
+ "target_rule": "galen",
+ "n_drafted_words": 13038
+}

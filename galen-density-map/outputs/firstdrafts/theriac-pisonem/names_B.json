@@ -1,0 +1,215 @@
+{
+ "work": "theriac-pisonem",
+ "rendering": "B",
+ "units": 85,
+ "pairs": 464,
+ "flags": 18,
+ "per_1000_pairs": 38.8,
+ "by_check": {
+  "body parts: intruder": 6,
+  "drug names: intruder": 4,
+  "drug names: missing": 8
+ },
+ "items": [
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "wine"
+   ],
+   "unit_id": "K14.218-219",
+   "bead": 0,
+   "greek": "τὴν δὲ πάντα μοι φιλτάτην Ἀῤῥίαν, καὶ αὐτὴν ὑπ᾿ αὐτῶν ἐξόχως ἐπαινουμένην, διὰ τὸ φιλοσοφεῖν ἀκριβῶς, καὶ τοῖς Πλάτωνος μάλιστα χαίρειν λόγοις, ἀνέσωσάν [219] ποτε νοσήσασαν οὐ παρέργως καὶ τὸν στόμαχον ἐκλελυμένον ἔχουσαν, καὶ κειμένην οὕτως ὑπτίαν, ὡς μηδὲ τὰς τροφὰς δύνασθαι λαμβάνειν, καὶ διὰ τοῦτο εἰς τὸν τῆς ἀτροφίας κίνδυνον ἐλθεῖν· ὅτε δὴ καὶ ὡς οἱ ἐμπειρότατοι τῶν ἰατρῶν ἐθεράπευσαν τὴν γυναῖκα, ὑποδείξαντος ἐμοῦ, τὸν ἀψινθίτην οἷον παρασχόντες αὐτῇ πιεῖν· πιοῦσα γὰρ εὐθέως ἀνεῤῥώσθη τε τὸν στόμαχον, καὶ ταχέως ἀπείληφε τῆς ὀρέξεως τὸ ἔργον.",
+   "english": "And Arria, dearest to me in every respect, who was herself also exceptionally praised by them because she practised philosophy rigorously and took particular delight in the discourses of Plato, they once restored to health [219] when she had fallen ill in no trivial way and had her stomach enfeebled, and was lying so supine that she could not even take her food, and for this reason had come into danger of atrophy. It was then that they treated the woman just as the most experienced of physicians would, at my suggestion, giving her the wormwood wine to drink; for once she had drunk it she was at once strengthened in her stomach and quickly recovered the function of appetite."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.19.13"
+   ],
+   "unit_id": "K14.226-227",
+   "bead": 0,
+   "greek": "τὸ γοῦν τρίφυλλον ἡ βοτάνη, ἥτις ὑακίνθῳ ὡμοίωται, [227] ὁπόταν τοῦ ἔαρος ἐγκύμων γένηται, καὶ τὸ σπέρμα ὅμοιον ἔχῃ τῇ ἀγρίᾳ κνίκῳ, ὅταν τις ἀφεψήσῃ πάνυ, εἶτα τῷ δήγματι τοῦ φαλαγγίου ἢ καὶ τοῦ ἔχεως τῷ ὕδατι ἐπαντλήσει, ἰᾶται αὐτὸ καὶ εὐθέως ἀνώδυνον ἐργάζεται.",
+   "english": "The herb trefoil, at any rate, which resembles the hyacinth, [227] when in spring it becomes pregnant and has its seed like that of the wild knēkos (safflower), if someone boils it down thoroughly and then pours the water over the bite of the phalangium or even of the viper, heals the bite and at once makes it painless."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "castoreum"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.240-241",
+   "bead": 1,
+   "greek": "οἱ δὲ τοῦ κάστορος ὄρχεις ὁμοίως πινόμενοι σπασμοὺς ἰῶνται.",
+   "english": "Drunk with honey it also expels the round worm, and with oxymel it melts the spleen; it also removes leukai when smeared on, and it is moderately aphrodisiac."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "eye"
+   ],
+   "unit_id": "K14.240-241",
+   "bead": 7,
+   "greek": "τῆς δὲ ὑαίνης ἡ χολὴ μετὰ μέλιτος πρὸς ὀξυδερκίαν ποιεῖ, καὶ τὰς ὑποχύσεις διαφορεῖ ἐγχριομένη.",
+   "english": "The bile of the hyena with honey works for sharpness of sight, and, applied as an eye-salve, disperses suffusions."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "eyelids"
+   ],
+   "unit_id": "K14.241-242",
+   "bead": 1,
+   "greek": "τὸ δὲ τῆς ἀσπίδος γῆρας τριφθὲν μετὰ μέλιτος καὶ ὑπαλειφόμενον ὀξυδερκέστατόν ἐστιν.",
+   "english": "The slough of the asp, triturated with honey and smeared on beneath the eyelids, is most effective for sharpness of sight."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.5.7"
+   ],
+   "unit_id": "K14.244",
+   "bead": 3,
+   "greek": "ὥσπερ καὶ ἐπὶ τοῦ ἑλενίου μὲν ὑπὸ τῶν Ἑλλήνων, ὑπὸ δὲ τῶν ἐπιχωρίων νίκου ἢ νίνου καλουμένου, τὸ αὐτὸ ἱστορεῖσθαι λέγουσι.",
+   "english": "Just as they say the same thing is recorded also of the helenion, so called by the Greeks, but by the natives called nikos or ninos."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:11.1.22"
+   ],
+   "unit_id": "K14.253-254",
+   "bead": 3,
+   "greek": "τίς γὰρ τὰς ὑπὸ τοῦ ζώου τῆς ἀράχνης γιγνομένας τέχνας βλέπων ἀπιστεῖ καὶ τὴν διὰ τῶν οὕτω διαφανῶν τε καὶ λεπτῶν νημάτων γιγνομένην ὑπ᾿ αὐτῆς ὑφὴν, ὡς καὶ τινας λέγειν τὴν ὑφαντικὴν τοὺς ἀνθρώπους λαβόντας τὸ πρῶτον παρ᾿ αὐτῆς ἔχειν;",
+   "english": "For who, seeing the arts that are produced by the animal the spider, disbelieves also the weaving that it produces by means of such transparent and fine threads, so that some even say that human beings possess the art of weaving by having first taken it from her?"
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "barley"
+   ],
+   "scope": "passage",
+   "unit_id": "K14.256-257",
+   "bead": 0,
+   "greek": "λαβόντες δὲ αὐτὰ καὶ προεθίζουσιν ἑαυτοῖς πολλάκις καὶ τρέφουσιν οὐ ταῖς εἰθισμέναις τροφαῖς, ἀλλὰ σάρκας αὐτοῖς ἐπιδιδόντες καὶ συνεχῶς ἐνδάκνειν ἀναγκάζοντες, οὕτως ἐκ τοῦ στόματος αὐτῶν κενοῦσθαι ποιοῦσι τὸν ἰὸν καὶ δὴ καὶ μάζας τινὰς ἐπιδιδόντες ἐμφραττούσας τῶν ὀδόντων τὰ τρήματα καὶ οὕτω τούτων ἀσθενῆ γίνεται τὰ δήγματα, ὡς θαυμάζειν πάνυ τοὺς ὁρῶντας τὴν τοιαύτην αὐτῶν εἰς τὸ πανουργεῖν τέχνην οὐκ εἰδότας· ὁμοίως δ᾿ αὖ καὶ ἡ περὶ τὰ φάρμακα τῶν μιγνυμένων, ὡς ἔφην, ἀπειρία οὐκ ἔστιν ὀλίγη [257] αὐτίκα γέ τοι περὶ τὰ κάλλιστα τῶν ἐμβαλλομένων, κασσίαν λέγω καὶ τὸ κιννάμωμον αὐτὸ, οὐκ ὀλίγη τίς ἐστι διαφορὰ, καὶ πολλοὺς τῶν σκευαζόντων εἴωθε πλανᾷν.",
+   "english": "And having caught them, they also often accustom them beforehand to themselves, and they feed them not on their customary foods but by offering them flesh and forcing them to bite into it continually; in this way they cause the venom to be emptied out of their mouth. Moreover, they offer them certain barley-cakes that block up the perforations of the teeth, and so the bites of these creatures become weak, with the result that the onlookers, not knowing this art of theirs directed to knavery, are utterly amazed."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.6.4"
+   ],
+   "unit_id": "K14.262-263",
+   "bead": 10,
+   "greek": "λαβόντα χρὴ σκίλλαν νεαρὰν καὶ μὴ πάνυ μεγάλην περιπλάττειν, μὴ ὥς τινες πηλῷ, ῥυ- παρὸν γὰρ εἶναί μοι δοκεῖ, ἀλλὰ ζύμῃ, ὀπτᾶται γὰρ ῥᾳδίως τῇ ἁπαλωτάτῃ, ἵνα ἐν τῇ ὀπτήσει καὶ αὐτοῦ τι μεταλαμβάνῃ.",
+   "english": "One must take a squill that is fresh and not very large and coat it all round, not with clay as some do, for that seems to me dirty, but with dough, the softest dough, for it bakes easily, so that in the baking the squill may also take up something of it."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "skin"
+   ],
+   "unit_id": "K14.264-265",
+   "bead": 1,
+   "greek": "τούτῳ γὰρ τοῦ ἄῤῥενος ἡ ἔχιδνα διήνεγκε καὶ τῷ πλέονας τῶν δύο κυνοδόντων ἔχειν, ὥσπερ δὴ καὶ Νίκανδρος διὰ τῶν ἐπῶν τούτων λέγει Τοῦ μὲν ὑπὲρ κυνόδοντε δύο χροῒ τεκμαίρονται, ἰὸν ἐρευγόμενοι, πλέονες δέ τοι αἰὲν ἐχίδνης. καὶ δὴ λαβόντα αὐτὰ τῷ καιρῷ τούτῳ πρῶτον μὲν αὐτῶν χρὴ ἀποκόπτειν τὰς κεφαλάς τε καὶ τὰς οὐρὰς, τοσοῦτον ἀποκόπτοντας, ὡς εἶναι τὸ μέτρον τῆς ἀποκοπῆς τεσσάρων δακτύλων.",
+   "english": "For it is in this that the female viper differs from the male, and also in having more than the two canine teeth, as indeed Nicander says in these verses: 'Of the male, two canine teeth leave their mark above upon the skin, disgorging venom; but those of the female viper are always more.' And so, having taken them at this season, one must first cut off their heads and their tails, cutting off so much that the measure of the cutting-off is four finger-breadths."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "entrails"
+   ],
+   "unit_id": "K14.265-266",
+   "bead": 2,
+   "greek": "εἶτα μετὰ τοῦτο ἀποδέρειν αὐτῶν ὅλον ἀκριβῶς τὸ δέρμα, ἐξαίρειν δὲ καὶ τὸ στέαρ ὡς ἄχρηστον καὶ τὰ ἐντόσθια ἅπαντα, ἔστι γὰρ τῶν περιττωμάτων δοχεῖα.",
+   "english": "Then after this flay off carefully their whole skin, and take out also the fat, as useless, and all the entrails, for these are receptacles of the residues."
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:6.1.14"
+   ],
+   "unit_id": "K14.266-267",
+   "bead": 0,
+   "greek": "εἶθ᾿ ὅταν ἑψηθῶσιν αἱ σάρκες καλῶς, τὸ μέτρον δὲ τῆς ἑψήσεως ἔστω σοι, ὅταν αἱ ἄκανθαι χωρισθῶσι τῆς σαρκὸς τῶν θηρίων, τότε ἀνελόμενος τὸν λέβητα ἀπὸ τοῦ πυρὸς ἀκριβῶς χώριζε τὰς [267] σάρκας τῶν ἀκανθῶν, καὶ λειώσας αὐτὰς, ἄρτου ὡς μάλιστα τοῦ καθαρωτάτου καὶ ἀπὸ σεμιδάλεως τῆς καθαρωτάτης γενομένου μίσγε τὸ σύμμετρον πρὸς τὴν ἀνάπλασιν, ὥσπερ καὶ ὁ Ἀνδρόμαχος βούλεται.",
+   "english": "Then, when the flesh has been well boiled (let the measure of the boiling be, for you, the point at which the spines separate from the flesh of the beasts), then, taking the cauldron off the fire, carefully separate the [267] flesh from the spines. Having ground it, mix in bread, as far as possible of the purest kind and made from the purest semidalis, in the amount appropriate for the moulding, just as Andromachus also prescribes."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "hands"
+   ],
+   "unit_id": "K14.266-267",
+   "bead": 1,
+   "greek": "ὁ γὰρ Μάγνος, καὶ ὁ Δαμοκράτης καὶ μέτρον τὶ ὡρισμένον αὐτοῖς μίγνυσθαι θέλουσιν· ἴσον γὰρ τοῦ ἄρτου πρὸς ἴσον τῶν σαρκῶν ἀποστήσαντες, οὕτως αὐτὰς συλλειοῦσι τῷ ἄρτῳ· εἶτα παραχέας τὸ αὔταρκες τοῦ ζωμοῦ, οὕτως ἀνάπλασσε συμμέτρους τροχίσκους, παραπτόμενος ἐν τῇ ἀναπλάσει, ὀποβαλσάμου ὀλίγου, καὶ ἐν σκιᾷ ἀποτιθέμενος εἰς τὴν τοῦ ὅλου φαρμάκου σκευασίαν φύλαττε.",
+   "english": "For Magnus and Damocrates also want a definite measure of bread to be mixed with it: they weigh out equal bread to equal flesh, and so grind the flesh together with the bread. Then, having poured in a sufficient quantity of the broth, mould pastilles of moderate size, smearing your hands with a little opobalsam during the moulding, and, setting them aside in the shade, keep them for the preparation of the whole drug."
+  },
+  {
+   "check": "body parts",
+   "kind": "intruder",
+   "values": [
+    "throat"
+   ],
+   "unit_id": "K14.283-284",
+   "bead": 1,
+   "greek": "ὁπότε γὰρ πολεμῶν πρὸς τοὺς Ῥωμαίους ὑπὸ τοῦ Πομπηΐου νικώμενος καὶ ἐν τοῖς ἐσχάτοις ὢν ὑπὸ τοῦ φαρμάκου τοῦ ἰοῦ ἄνοσος ἀποθανεῖν ἠπείγετο, πιὼν τὸ φάρμακον καὶ πολύ γε αὐτοῦ λαβὼν αὐτὸς μὲν οὐκ ἀπέθνησκε, τὰς δὲ θυγατέρας πάνυ βουληθείσας αὐτῷ διὰ τὴν φιλοστοργίαν συναποθανεῖν πιούσας τὸ αὐτὸ φάρμακον ταχέως ἀποκτανῆναι, εἶθ᾿ ὡς ἐβράδυνε μὴ ἀποθνήσκων, τοῦ φαρμάκου δι᾿ ἣν προέπινεν ἀντίδοτον μηδὲν ἰσχῦσαι δυναμένου, καλέσας Βιστόκον τοὔνομα τῶν φίλων αὐτοῦ τινα, ἐκέλευσεν αὐτὸν ἀποσφάξαι, καὶ οὕτω ποιήσας τῷ σιδήρῳ τοῦ φαρμάκου γενέσθαι τὸ ἔργον, ἀποθανεῖν αὐτὸν βιαίως ἠνάγκασεν.",
+   "english": "For when, warring against the Romans, he was being defeated by Pompey and was in extremity, he was eager to die, free of disease, by the drug of venom; and having drunk the poison, and having taken a great deal of it, he himself did not die, but his daughters, who out of their affection very much wished to die together with him, drank the same poison and were quickly killed. Then, as he was slow and did not die, the poison being able to do nothing because of the antidote he had been drinking beforehand, he called one of his friends, Bistocus by name, and ordered him to cut his throat; and thus, making the iron do the work of the poison, he compelled himself to die by violence."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "grapes"
+   ],
+   "unit_id": "K14.288-289",
+   "bead": 1,
+   "greek": "ὁ δὲ οἶνος καὶ αὐτὸς εὐθέως μὲν καὶ ἀπὸ τῶν βοτρύων ἐκθλιβεὶς ὠμὸς καὶ ἄπεπτός ἐστι, πεφθεὶς δὲ τῷ τοῦ ἡλίου πυρὶ τότε καὶ ἥδιστος καὶ ποτιμώτατος γίγνεται.",
+   "english": "Wine likewise, immediately after it has been pressed out of the grapes, is raw and unconcocted, but once concocted by the fire of the sun it then becomes both most pleasant and most drinkable."
+  },
+  {
+   "check": "drug names",
+   "kind": "intruder",
+   "values": [
+    "ammoniac"
+   ],
+   "unit_id": "K14.290-291",
+   "bead": 1,
+   "greek": "εἶτα τῶν ἁλῶν καλὸν μέν εἰ τῶν ἀμμιωνιακῶν, εἰ δὲ μή γε, τῶν κοινῶν καὶ τῇ χρόᾳ λευκῶν καὶ ἐξῃθριασμένων ἠρέμα μόδιον Ἰταλικὸν, εἶτα καὶ σὺν αὐτοῖς κόψας ἁδρομερῶς γεντιανῆς Κρητικῆς λίτραν α΄ (S\").",
+   "english": "rather, if possible, on the very day on which they were taken. Then, of salts, it is best if they are of the Ammoniac kind, but if not, of the common ones, white in colour and gently exposed to the open air, an Italian modius. Then also, having pounded coarsely together with them: of Cretan gentian, 1½ litrai;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.18.37"
+   ],
+   "unit_id": "K14.291-292",
+   "bead": 4,
+   "greek": "νάρδου Κελτικῆς, στάχυος Σκυθικοῦ, ἀνὰ γο. στ΄.",
+   "english": "Celtic nard and Scythian spike, 6 ounces of each;"
+  },
+  {
+   "check": "drug names",
+   "kind": "missing",
+   "values": [
+    "sd:8.21.7"
+   ],
+   "unit_id": "K14.291-292",
+   "bead": 8,
+   "greek": "ὁρμίνου σπέρματος πεφρυγμένου γο. γ΄.",
+   "english": "seed of horminum, roasted, 3 ounces;"
+  }
+ ]
+}

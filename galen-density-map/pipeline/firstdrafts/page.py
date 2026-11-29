@@ -115,8 +115,13 @@ def page_text(w: dict, galen: bool) -> dict:
 
 def parts_config(slug: str) -> dict | None:
     """A Galen work published in parts (2026-11-28, Simple Drugs 1-5 and 6-11): configs/<slug>.json with a "parts" list.
-    Each part keeps its own output folder, checks and judge run; the page puts them together. None for any other work."""
-    p = Path(__file__).resolve().parent / "configs" / f"{slug}.json"
+    Each part keeps its own output folder, checks and judge run; the page puts them together. None for any other work.
+    2026-11-29: a Galen work outside the series with its own stage config of the same slug (Composition by Place, On Antidotes,
+    On Theriac to Piso) has a one-part page config in configs/pages/<slug>.json, so it gets the Galen page and the flags line."""
+    here = Path(__file__).resolve().parent / "configs"
+    p = here / "pages" / f"{slug}.json"
+    if not p.exists():
+        p = here / f"{slug}.json"
     if slug in WORKS or not p.exists():
         return None
     d = json.loads(p.read_text(encoding="utf-8"))
@@ -135,11 +140,14 @@ def meth_html(w: dict, T: dict, slug: str, built, P: dict | None) -> str:
                 f"same neutral prompt, no glossary, fresh context, built {built.isoformat()}. Method, numbers and what the checks cannot catch: "
                 f"<a href=\"{DATA_URL}{slug}\">README and data</a>; pre-registered thresholds: <code>{esc(w.get('spec', 'firstdrafts_v0_spec.md'))}</code>. "
                 f"{terms}Unit difficulty = {T['difficulty']} (tercile within this work).</p>")
-    runs = " ".join(f"Books {esc(ps['books'])}: {esc(ps['prompt'])}; README and data: <a href=\"{DATA_URL}{esc(ps['slug'])}\">{esc(ps['slug'])}</a>." for ps in P["parts"])
+    one = len(P["parts"]) == 1
+    runs = " ".join(f"{'' if one else 'Books ' + esc(ps['books']) + ': '}{esc(ps['prompt'][0].upper() + ps['prompt'][1:] if one else ps['prompt'])}; "
+                    f"README and data: <a href=\"{DATA_URL}{esc(ps['slug'])}\">{esc(ps['slug'])}</a>." for ps in P["parts"])
+    split = "" if one else "The two halves were drafted and checked as separate runs, each with its own judge draw and its own numbers. "
     return (f"<p class=\"small meth\">{T['adj']}: {esc(w['source_note'])}. Rendering A: <code>claude-fable-5-1</code>; rendering B: <code>claude-opus-5-5</code>, "
-            f"built {built.isoformat()}. The two halves were drafted and checked as separate runs, each with its own judge draw and its own numbers. {runs} "
+            f"built {built.isoformat()}. {split}{runs} "
             f"Pre-registered thresholds: <code>{esc(w.get('spec', 'firstdrafts_v02_spec.md'))}</code> with the judge of <code>firstdrafts_v03_judge_note.md</code>. "
-            f"{terms}Unit difficulty = {T['difficulty']} (tercile within each half).</p>")
+            f"{terms}Unit difficulty = {T['difficulty']} (tercile within {'this work' if one else 'each half'}).</p>")
 
 
 FLAG_NOTE = "places for a reader to look, not confirmed errors"
