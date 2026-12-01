@@ -75,6 +75,21 @@ def _rows(p: Path) -> list[dict]:
         return list(csv.DictReader(fh))
 
 
+def compute_site() -> dict[str, dict]:
+    """Galen Reader (galenreader.com, 2026-12-01): every work with a page, the series and the works listed apart alike.
+    Needs only the published pages, so a public checkout can refresh these when it lacks the private outputs."""
+    fd = REPO / "docs" / "first-drafts"
+    allu = [u for p in sorted(fd.glob("*/data.json")) for u in _json(p)["units"]]
+    return {
+        "site.works": {"value": len(list(fd.glob("*/data.json"))), "kind": "count", "label": "works with a page on the site",
+                       "source": "docs/first-drafts/*/data.json", "noun": "works"},
+        "site.greek_words": {"value": sum(int(u.get("n_tokens", 0)) for u in allu), "kind": "int", "label": "Greek words on the site",
+                             "source": "docs/first-drafts/*/data.json (units n_tokens)"},
+        "site.passages": {"value": len(allu), "kind": "int", "label": "passages on the site",
+                          "source": "docs/first-drafts/*/data.json", "noun": "passages"},
+    }
+
+
 def compute() -> dict[str, dict]:
     """Every fact from its source file. kind: int (thousands-separated), count (small, with a noun), pct, text."""
     F: dict[str, dict] = {}
@@ -93,6 +108,7 @@ def compute() -> dict[str, dict]:
     put("first_drafts.works", len(slugs), "docs/first-drafts/*/data.json", "count", "works with a First Drafts page", "works")
     put("first_drafts.greek_words", words, "outputs/firstdrafts/*/units.jsonl (n_tokens)", "int", "Greek words drafted")
     put("first_drafts.passages", units, "outputs/firstdrafts/*/units_meta.json", "int", "passages drafted", "passages")
+    F.update(compute_site())
     ff = REPO / "docs" / "findings" / "findings.json"
     put("findings.items", len(_json(ff)), "docs/findings/findings.json", "int", "findings catalogue items", "items")
 
@@ -181,7 +197,13 @@ def build() -> None:
     hist: dict[str, list] = old.get("history") or {k: list(v) for k, v in SEED_HISTORY.items()}
     for k, v in SEED_HISTORY.items():
         hist.setdefault(k, list(v))
-    new = compute()
+    try:
+        new = compute()
+    except FileNotFoundError as e:
+        # a public checkout without the private outputs: keep every other fact as it stands, refresh the site's own
+        print(f"facts.json: {e.filename} is not here; keeping the other facts and refreshing the site.* facts only")
+        new = {k: {kk: vv for kk, vv in f.items() if kk != "display"} for k, f in old.get("facts", {}).items()}
+        new.update(compute_site())
     today = date.today().isoformat()
     changed = []
     for k, f in new.items():
@@ -238,8 +260,8 @@ def stale_displays(data: dict) -> dict[str, list[tuple[str, str]]]:
 # Phrases that always name a headline figure: every match must equal the current value (catches a number typed wrong
 # from the start, which the history cannot). Each alternative is a tuple of fact keys, one per group; one must fit.
 ANCHORS = [
-    ("words of Greek", re.compile(r"(\d[\d,]{4,}) words of Greek"), [("first_drafts.greek_words",)]),
-    ("works of Galen", re.compile(r"\b([A-Za-z]+|\d+) works of Galen\b"), [("first_drafts.works",)]),
+    ("words of Greek", re.compile(r"(\d[\d,]{4,}) words of Greek"), [("first_drafts.greek_words",), ("site.greek_words",)]),
+    ("works of Galen", re.compile(r"\b([A-Za-z]+|\d+) works of Galen\b"), [("first_drafts.works",), ("site.works",)]),
     ("works with no complete English", re.compile(r"\b([A-Za-z]+|\d+) (?:Galenic )?works (?:of Galen )?with no complete (?:published )?English"), [("first_drafts.works",)]),
     ("loci over N authors", re.compile(r"(\d[\d,]{4,}) (?:relocated )?loci over (\d+) authors"),
      [("lsjgold.loci", "lsjgold.authors"), ("lsgold.loci", "lsgold.authors")]),

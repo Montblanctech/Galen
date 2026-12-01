@@ -23,9 +23,9 @@ from urllib.parse import unquote, urlsplit
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
-SITE = "https://montblanctech.github.io/Galen/"
+SITE = "https://galenreader.com/"
 GH = re.compile(r"^https://github\.com/Montblanctech/Galen/(?:blob|tree)/master/([^#?]+)")
-NOT_PUBLIC = {"mw-gold"}
+NOT_PUBLIC = {"mw-gold", "_mock"}
 SKIP = ("google",)  # Search Console verification file
 
 

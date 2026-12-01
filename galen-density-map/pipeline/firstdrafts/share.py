@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
 DOCS = REPO / "docs"
-SITE = "https://montblanctech.github.io/Galen/"
+SITE = "https://galenreader.com/"
 CARD = "og-card.png"
 MARK = "<!-- share tags -->"
 # the block head_tags() writes, with the JSON-LD that may follow it
@@ -25,30 +25,44 @@ BLOCK = re.compile(re.escape(MARK) + r'.*?<link rel="canonical" href="[^"]*">(?:
 
 
 def draw_card(n_works: int, n_words: int, n_findings: int) -> None:
-    from PIL import Image, ImageDraw, ImageFont
+    """The share card in the site's own look (2026-12-01): leather ground, gold rule, the four covers on the right."""
+    from PIL import Image, ImageDraw, ImageFilter, ImageFont
     W, H = 1200, 630
-    img = Image.new("RGB", (W, H), (250, 247, 240))
+    img = Image.new("RGB", (W, H), (34, 20, 12))
+    bg = DOCS / "assets" / "img" / "leather.webp"
+    if bg.exists():
+        lb = Image.open(bg).convert("RGB").resize((W, H))
+        img = Image.blend(img, lb, .55)
     d = ImageDraw.Draw(img)
     fonts = Path("C:/Windows/Fonts")
     serif = lambda s: ImageFont.truetype(str(fonts / "georgia.ttf"), s)
-    serif_b = lambda s: ImageFont.truetype(str(fonts / "georgiab.ttf"), s)
-    sans = lambda s: ImageFont.truetype(str(fonts / "segoeui.ttf"), s)
-    accent = (122, 31, 31)
-    d.rectangle([0, 0, W, 14], fill=accent)
-    d.text((80, 80), "GALEN DENSITY PROJECT", font=sans(26), fill=accent)
-    d.text((80, 130), "Galen in English:", font=serif_b(84), fill=(31, 27, 22))
-    d.text((80, 230), "machine first drafts", font=serif_b(84), fill=(31, 27, 22))
-    d.text((80, 360), f"{n_works} works with no complete English translation by a scholar,", font=serif(34), fill=(60, 54, 46))
-    d.text((80, 408), f"{n_words:,} words of Greek, unverified, with the Greek beside them.", font=serif(34), fill=(60, 54, 46))
-    d.text((80, 470), f"Plus {n_findings} things the drafts say: people, lost books, recipes, cases.", font=serif(34), fill=(60, 54, 46))
-    d.text((80, 548), "montblanctech.github.io/Galen", font=sans(30), fill=accent)
+    serif_i = lambda s: ImageFont.truetype(str(fonts / "georgiai.ttf"), s)
+    gold, cream = (201, 162, 74), (243, 234, 216)
+    d.text((72, 92), "G A L E N   R E A D E R", font=serif(26), fill=gold)
+    d.line([(72, 140), (232, 140)], fill=gold, width=2)
+    d.text((72, 178), "The physician of Rome,", font=serif(62), fill=cream)
+    d.text((72, 254), "in plain English.", font=serif_i(62), fill=gold)
+    d.text((72, 368), f"{n_works} works of Galen, {n_words:,} words of Greek,", font=serif(30), fill=cream)
+    d.text((72, 410), "free to read beside the Greek, and in four volumes.", font=serif(30), fill=cream)
+    d.text((72, 528), SITE.split("//")[1].rstrip("/"), font=serif(28), fill=gold)
+    for i, v in enumerate((1, 2, 3, 4)):   # the four volumes, two by two
+        f = DOCS / "assets" / "img" / f"cover-{v}-sm.webp"
+        if not f.exists():
+            continue
+        c = Image.open(f).convert("RGB").resize((150, 225))
+        px, py = 800 + (i % 2) * 178, 78 + (i // 2) * 253
+        sh = Image.new("RGBA", (190, 265), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rectangle([20, 24, 170, 249], fill=(0, 0, 0, 170))
+        sh = sh.filter(ImageFilter.GaussianBlur(10))
+        img.paste(sh, (px - 20, py - 16), sh)
+        img.paste(c, (px, py))
     img.save(DOCS / CARD, optimize=True)
 
 
 def head_tags(rel: str, title: str, desc: str) -> str:
     url = SITE + (rel[: -len("index.html")] if rel.endswith("index.html") else rel)
     e = lambda s: html.escape(s, quote=True)
-    return (f'{MARK}<meta property="og:type" content="website"><meta property="og:site_name" content="Galen in English">'
+    return (f'{MARK}<meta property="og:type" content="website"><meta property="og:site_name" content="Galen Reader">'
             f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
             f'<meta property="og:url" content="{e(url)}"><meta property="og:image" content="{SITE}{CARD}">'
             f'<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
@@ -87,13 +101,13 @@ def apply(n_works: int, n_words: int, n_findings: int, not_public: set[str], fac
     author = {"@type": "Person", "name": "William Pepperman"}
     ld = {
         "index.html": jsonld({"@context": "https://schema.org", "@graph": [
-            {"@type": "WebSite", "name": "Galen in English", "url": SITE},
+            {"@type": "WebSite", "name": "Galen Reader", "url": SITE},
             {"@type": "Dataset", "name": "Galen First Drafts", "url": SITE + "first-drafts/", "creator": author,
-             "description": f"Machine first-draft English translations of {n_works} works of Galen with no complete published English translation by a scholar that we know of, "
-                            f"{n_words:,} words of Greek, each with two independent renderings, the Greek, and machine checks.",
+             "description": f"Machine translations into English of {n_works} works of Galen, {n_words:,} words of Greek, "
+                            "each with two independent renderings, the Greek, and machine checks; not yet reviewed by a scholar.",
              "license": "https://creativecommons.org/licenses/by-sa/4.0/", "inLanguage": ["en", "grc"],
              "isAccessibleForFree": True, "keywords": ["Galen", "ancient medicine", "Ancient Greek", "translation", "history of medicine"]}]}),
-        "findings/index.html": jsonld({"@context": "https://schema.org", "@type": "Dataset", "name": "What the drafts say: findings from Galen First Drafts",
+        "findings/index.html": jsonld({"@context": "https://schema.org", "@type": "Dataset", "name": "What the texts say: findings from the Galen Reader translations",
                                        "url": SITE + "findings/", "creator": author, "isAccessibleForFree": True,
                                        "description": f"{n_findings} items catalogued from the drafts: people, lost authors and books, recipes, cases, "
                                                       "prices and measures, each linked to its passage, with an attestation check of every lost work.",
@@ -109,7 +123,7 @@ def apply(n_works: int, n_words: int, n_findings: int, not_public: set[str], fac
             continue
         t = BLOCK.sub("", t)
         m = re.search(r"<title>(.*?)</title>", t, re.S)
-        title = html.unescape(m.group(1)).strip() if m else "Galen in English"
+        title = html.unescape(m.group(1)).strip() if m else "Galen Reader"
         m = re.search(r'<meta name=["\']?description["\']? content="([^"]*)"', t)
         own = ""
         if m:
@@ -117,7 +131,7 @@ def apply(n_works: int, n_words: int, n_findings: int, not_public: set[str], fac
         else:
             # the page's generator wrote no description: supply one inside the share block, so a rerun replaces it
             # (search engines read the meta description, not og:description)
-            desc = known.get(rel) or f"{title}. Galen Density Project: Galen in English, with data and tools for Ancient Greek."
+            desc = known.get(rel) or f"{title}. Galen Reader: Galen of Pergamon in English, with data and tools for Ancient Greek."
             own = f'<meta name=description content="{html.escape(desc, quote=True)}">'
         add = head_tags(rel, title, desc).replace(MARK, MARK + own, 1) + ld.get(rel, "")
         f.write_text(t.replace("</head>", add + "</head>", 1), encoding="utf-8")
