@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <title>Galen Reader: gold rod and serpent on leather</title>
+  <defs>
+    <radialGradient id="a-lea" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#5b3622"/><stop offset="1" stop-color="#2b190f"/></radialGradient>
+    <linearGradient id="a-gold" gradientUnits="userSpaceOnUse" x1="14" y1="8" x2="50" y2="58"><stop offset="0" stop-color="#f6dc9c"/><stop offset=".5" stop-color="#dcb062"/><stop offset="1" stop-color="#b3843a"/></linearGradient>
+    <clipPath id="a-x0"><rect x="27" y="14.10" width="10" height="8.4"/></clipPath><clipPath id="a-x1"><rect x="27" y="33.85" width="10" height="8.4"/></clipPath>
+  </defs>
+  <circle cx="32" cy="32" r="31.5" fill="url(#a-lea)"/>
+  <circle cx="32" cy="32" r="28.7" fill="none" stroke="url(#a-gold)" stroke-width="1.6"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M37.60 17.20C31.00 18.40 23.60 19.60 23.80 24.20C24.00 28.80 40.20 28.20 40.20 33.20C40.20 38.20 24.40 37.80 24.40 42.40C24.40 46.20 30.80 47.20 35.00 49.40" stroke="#2c190f" stroke-width="7.2"/><path d="M37.60 17.20C31.00 18.40 23.60 19.60 23.80 24.20C24.00 28.80 40.20 28.20 40.20 33.20C40.20 38.20 24.40 37.80 24.40 42.40C24.40 46.20 30.80 47.20 35.00 49.40" stroke="url(#a-gold)" stroke-width="3.8"/>
+    <line x1="32" y1="11.5" x2="32" y2="56" stroke="#2c190f" stroke-width="7.6"/>
+    <line x1="32" y1="11.5" x2="32" y2="56" stroke="url(#a-gold)" stroke-width="4.4"/>
+    <g clip-path="url(#a-x0)"><path d="M37.60 17.20C31.00 18.40 23.60 19.60 23.80 24.20C24.00 28.80 40.20 28.20 40.20 33.20C40.20 38.20 24.40 37.80 24.40 42.40C24.40 46.20 30.80 47.20 35.00 49.40" stroke="#2c190f" stroke-width="7.2"/><path d="M37.60 17.20C31.00 18.40 23.60 19.60 23.80 24.20C24.00 28.80 40.20 28.20 40.20 33.20C40.20 38.20 24.40 37.80 24.40 42.40C24.40 46.20 30.80 47.20 35.00 49.40" stroke="url(#a-gold)" stroke-width="3.8"/></g><g clip-path="url(#a-x1)"><path d="M37.60 17.20C31.00 18.40 23.60 19.60 23.80 24.20C24.00 28.80 40.20 28.20 40.20 33.20C40.20 38.20 24.40 37.80 24.40 42.40C24.40 46.20 30.80 47.20 35.00 49.40" stroke="#2c190f" stroke-width="7.2"/><path d="M37.60 17.20C31.00 18.40 23.60 19.60 23.80 24.20C24.00 28.80 40.20 28.20 40.20 33.20C40.20 38.20 24.40 37.80 24.40 42.40C24.40 46.20 30.80 47.20 35.00 49.40" stroke="url(#a-gold)" stroke-width="3.8"/></g>
+  </g>
+  <circle cx="32" cy="9.6" r="3" fill="url(#a-gold)"/>
+  <ellipse cx="40.60" cy="15.90" rx="4.3" ry="2.8" transform="rotate(-22 40.60 15.90)" fill="url(#a-gold)" stroke="#2c190f" stroke-width="1"/>
+  <circle cx="41.80" cy="15.20" r=".75" fill="#2c190f"/>
+</svg>
