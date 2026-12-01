@@ -134,14 +134,14 @@ def home(cat: dict, F: dict) -> str:
                 f"{n} works of Galen in English, free to read beside the Greek, and in four printed volumes.", ""),
          C.mast("", "")]
     o.append(f"""<main id=main>
-<section class=hero><div class=bg><img src="assets/img/scene-1.webp" srcset="assets/img/scene-1-sm.webp 800w, assets/img/scene-1.webp 1600w" sizes=100vw alt=""></div>
-<div class="wrap stagger">
+<section class=hero><div class=bg><img src="assets/img/leather.webp" alt=""></div>
+<div class="wrap hero-grid"><div class=stagger>
 <div class=cap>Galen of Pergamon · AD 129 – c. 216</div>
 <h1>The physician of Rome, <em>in plain English.</em></h1>
 <p class=lede>{C.NUM_WORDS.get(n, str(n))} of Galen's works on drugs, breathing, fevers, the shoulder, leeches and theriac. Read them here free, beside the Greek, or in four printed volumes.</p>
 <div class=btns><a class="btn light" href="first-drafts/">Start reading <span class=arr>→</span></a><a class="btn outline-light" href="#books">The printed volumes</a></div>
 <p class=note>These are machine translations, tested by automated checks but not yet reviewed by a scholar.</p>
-</div></section>
+</div><a class=hero-book href="first-drafts/simpl-med/"><img src="assets/img/cover-1-hero.webp" srcset="assets/img/cover-1-hero-sm.webp 600w, assets/img/cover-1-hero.webp 1200w" sizes="(max-width:700px) 11rem, 22rem" alt="Cover of Volume I: On the Mixtures and Powers of Simple Drugs" width=1200 height=1800 fetchpriority=high></a></div></section>
 <div class=figs data-reveal><div><b>{n}</b><span>works</span></div><div><b>{grc:,}</b><span>words of Greek</span></div><div><b>{units:,}</b><span>passages</span></div><div><b>4</b><span>printed volumes</span></div></div>
 
 <section class=sec id=books><div class=wrap>
@@ -164,9 +164,8 @@ def home(cat: dict, F: dict) -> str:
 {library(cat, "", "first-drafts/")}
 </div></section>
 
-<section class=sec id=galen><div class="wrap about">
-<figure data-reveal><img src="assets/img/scene-3.webp" alt="A Greek physician's room with scrolls and instruments, from the cover art of the printed volumes" loading=lazy><figcaption>From the art of the printed volumes.</figcaption></figure>
-<div data-reveal style="--d:.1s"><div class=cap>About Galen</div><h2 class=h-about>Gladiators' doctor, emperors' physician</h2>
+<section class="band about-band" id=galen><div class=bg><img src="assets/img/scene-3.webp" alt="" loading=lazy></div><div class="wrap about">
+<div data-reveal><div class=cap>About Galen</div><h2 class=h-about>Gladiators' doctor, emperors' physician</h2>
 <p>Galen was born in 129 at Pergamum, a Greek city in what is now Turkey. He studied medicine there and at Smyrna, Corinth and Alexandria, then came home as physician to the gladiators.</p>
 <p>In 162 he went to Rome, where his public dissections and his rivalries made him famous. From 169 he served the imperial household of Marcus Aurelius, Commodus and Septimius Severus, and prepared their theriac himself.</p>
 <p>He wrote more than any other ancient author whose work survives, and for fifteen hundred years doctors from Baghdad to Padua learned medicine from him.</p>
