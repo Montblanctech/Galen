@@ -103,7 +103,7 @@ def counts(slug: str) -> tuple[int, int, int]:
 
 def meta_line(w: dict) -> str:
     nb = len(w["books"])
-    return f'{C.kuhn_label(w)}{f" · {nb} books" if nb > 1 else ""} · {C.rtime(w["eng"])}'
+    return f'{C.kuhn_label(w)}{f" · {nb} books" if nb > 1 else ""}'
 
 
 def library(cat: dict, p: str, lib: str) -> str:

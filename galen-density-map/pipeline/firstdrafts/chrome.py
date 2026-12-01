@@ -60,14 +60,6 @@ def prefix_for(path: Path) -> str:
     return "../" * up
 
 
-def rtime(eng_words: int) -> str:
-    m = max(1, round(eng_words / 230))
-    if m < 60:
-        return f"{m} min"
-    h = m / 60
-    return "1 hour" if h < 1.5 else f"{round(h)} hours"
-
-
 def kuhn_label(w: dict) -> str:
     p = str(w.get("kuhn_pages", "")).replace("-", "–")
     return f"Kühn {p}" if re.match(r"[IVX]", p) else f"Kühn {w.get('kuhn_vol', '')} {p}".strip()
