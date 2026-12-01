@@ -24,6 +24,7 @@ from collections import Counter
 from pathlib import Path
 from datetime import date
 
+import chrome as C
 from common import LANG, LEXICA, REPO, WORKS, draft_words, marker_re, out_dir, read_jsonl, work_config
 
 RENDERINGS = {"A": "fable-5-1", "B": "opus-5-5"}
@@ -265,67 +266,15 @@ def main() -> None:
     # link previews fell back to a generic line); a work config may give its own
     desc = w.get("description") or (f"{T['author']}, {w['title_eng']} ({w['title_lat']}): a machine first draft in English with the {T['adj']} beside it, "
                                      f"two independent renderings and the machine checks. Unverified; for reading and correcting.")
-    title_html = f"<title>{esc(T['author'])}, {esc(w['title_eng'])} — machine first draft v0.1</title>"
-    desc_html = '<meta name=description content="' + esc(desc) + '">'
-    parts.append(f"""<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>
-{title_html}{desc_html}
-<style>
-body{{font:15px/1.5 Georgia,serif;max-width:1400px;margin:0 auto;padding:0 1rem 3rem;color:#222;background:#fff}}
-.banner{{background:#7a1f1f;color:#fff;padding:.6rem 1rem;font-size:.95em;position:sticky;top:0;z-index:5}}
-.banner a{{color:#ffd}}
-h1{{font-size:1.5rem;margin:.8rem 0 .2rem}} h2{{font-size:1.1rem;margin:1.6rem 0 .3rem;border-top:1px solid #ddd;padding-top:.8rem}}
-.small{{color:#555;font-size:.88em}} code{{background:#f3f1ec;padding:0 .25em}}
-table.sum{{border-collapse:collapse;margin:.5rem 0}} table.sum td,table.sum th{{border-bottom:1px solid #ddd;padding:.2rem .6rem;text-align:left;font-size:.9em}}
-.unit{{margin:1.2rem 0;padding:.4rem 0}} .unit.fail{{border-left:6px solid #a33;padding-left:.6rem}}
-.uh{{display:flex;flex-wrap:wrap;gap:.8rem;align-items:baseline}} .uh .id{{font-weight:bold}}
-.cols{{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem}} @media(max-width:900px){{.cols{{grid-template-columns:1fr}}}}
-.grc{{font-size:1.02em}} .eng{{}} .col .ch{{margin:.3rem 0;font-size:.85em;color:#555;font-weight:normal}}
-.pb{{display:inline-block;background:#eee;border:1px solid #bbb;border-radius:.3em;padding:0 .3em;font-size:.75em;color:#333;vertical-align:super;margin:0 .15em}}
-mark.agree{{background:#dff3df}} mark.differ{{background:#f9d6d6}} mark.one{{background:#eee}}
-.chk{{display:inline-block;border-radius:.4em;padding:0 .45em;font-size:.8em;border:1px solid #999}} .chk.ok{{background:#dff3df;border-color:#7a7}} .chk.bad{{background:#f9d6d6;border-color:#a33}} .chk.na{{background:#eee}} .chk.mixed{{background:#fbefc9;border-color:#c90}}
-.tier-low{{color:#363}} .tier-mid{{color:#975200}} .tier-high{{color:#a33}}
-details{{margin:.4rem 0}} summary{{cursor:pointer;color:#444;font-size:.9em}}
-table.tt{{border-collapse:collapse;width:100%;font-size:.86em}} table.tt th,table.tt td{{border-bottom:1px solid #e5e5e5;padding:.15rem .4rem;text-align:left;vertical-align:top}}
-.unc{{color:#a33;font-size:.8em}} .lsj{{color:#555;font-size:.85em}}
-.verdict{{font-weight:bold}}
-{FLAG_CSS if P else ''}/* reading view (2026-11-10): the English of rendering A as a book page; the scholar view is the full apparatus */
-.modebar{{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.8rem 0 .2rem;font:14px/1.4 system-ui,"Segoe UI",sans-serif;color:#555}}
-.modebar button{{font:inherit;border:1px solid #bbb;background:#fff;border-radius:999px;padding:.3rem .9rem;cursor:pointer;color:#333}}
-.modebar button[aria-pressed=true]{{background:#7a1f1f;border-color:#7a1f1f;color:#fff}}
-.rhead{{display:none}} .unit{{scroll-margin-top:5.5rem}}
-body.read{{background:#faf7f0;color:#1f1b16}}
-body.read .rhead{{display:block;max-width:38rem;margin:2.2rem auto 1.4rem;text-align:center}}
-.rhead .kicker{{font:600 13px/1 system-ui,"Segoe UI",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7a1f1f}}
-.rhead .rt{{font-size:2.1rem;line-height:1.2;margin:.5rem 0}}
-.rhead .lat{{font-style:italic;color:#6b6257}}
-.rhead .note{{font:14px/1.5 system-ui,"Segoe UI",sans-serif;color:#6b6257;margin-top:.9rem}}
-body.read h1.st,body.read .meth,body.read table.sum,body.read details{{display:none}}
-body.read .modebar{{max-width:38rem;margin:.8rem auto 0}}
-body.read .unit{{max-width:38rem;margin:0 auto;padding:0}}
-body.read .unit.fail{{border-left:3px solid #c98a8a;padding-left:.9rem;margin-left:auto}}
-body.read .cols{{display:block}}
-body.read .col.grc,body.read .col.b,body.read .col .ch{{display:none}}
-body.read .col.a{{font-size:19px;line-height:1.75;margin:0 0 1.1rem}}
-body.read mark{{background:none;color:inherit}}
-body.read .uh{{font:12px/1.4 system-ui,"Segoe UI",sans-serif;color:#766d62;gap:.5rem}}
-body.read .uh .id a{{color:#766d62;font-weight:normal;text-decoration:none}}
-body.read .uh>span:nth-child(n+3){{display:none}}
-body.read .unit.fail .uh::after{{content:"the machine checks flag this passage";color:#a33}}
-body.read .pb{{background:none;border:none;color:#766d62;font-family:system-ui,sans-serif}}
-body.read h2,body.read .nav,body.read .lic,body.read ul{{max-width:38rem;margin-left:auto;margin-right:auto}}
-@media(prefers-color-scheme:dark){{body.read{{background:#16130f;color:#e9e2d6}} body.read .rhead .lat,body.read .rhead .note{{color:#a39a8e}} body.read a{{color:#e2b0a0}} body.read .rhead .kicker{{color:#e2b0a0}} body.read .uh,body.read .uh .id a,body.read .pb,body.read .modebar,body.read .small{{color:#a39a8e}} body.read .unit.fail .uh::after{{color:#e2867a}}}}
-</style></head><body class=read>
-<script>try{{if(localStorage.getItem('gfd-view')==='scholar')document.body.className='scholar'}}catch(e){{}}</script>
-<div class=banner><strong>Machine first draft, unverified, v0.1.</strong> Two language models translated this text independently; no scholar has checked it. Red marks show where the machine checks fail. The apparatus says where to look, not that the text is right. <a href="{ISSUE_URL}">Report a correction</a> · <a href="../../">project pages</a></div>
-<div class=modebar><button type=button data-v=read>Read</button><button type=button data-v=scholar>Scholar view</button><span>Read shows one English rendering. Scholar view adds the {T['adj']}, the second rendering, the term marks and the checks.</span></div>
-<script>(function(){{var bs=document.querySelectorAll('.modebar button');function set(v){{document.body.className=v;bs.forEach(function(b){{b.setAttribute('aria-pressed',b.dataset.v===v)}});try{{localStorage.setItem('gfd-view',v)}}catch(e){{}}}}bs.forEach(function(b){{b.onclick=function(){{set(b.dataset.v)}}}});set(document.body.className==='scholar'?'scholar':'read')}})()</script>
-<header class=rhead><div class=kicker>{esc(T['author'])} · machine first draft</div><h1 class=rt>{esc(w['title_eng'])}</h1><div class=lat>{esc(T['lat_line'])}</div>
-<p class=note>{''.join(esc(x) + ' ' for x in (w.get('claim'), w.get('prior_translations')) if x)}This is rendering A, made by a language model and not yet checked by a scholar. {esc(T['markers'])} Passages with a red rule failed the machine checks; those checks are automated agreement tests, not a reading of the {T['adj']}, so a passage without the rule is not checked either. Words in square brackets were supplied by the model for the sense; {T['adj']} in parentheses gives the original word; any remark about a doubtful or corrupt reading is the model's, not a scholar's.</p></header>
-<h1 class=st>{esc(T['author'])}, <em>{esc(w['title_lat'])}</em> ({esc(w['title_eng'])}), {esc(T['cite_tail'])}</h1>
+    # the page frame is chrome.py's (Galen Reader, 2026-12-01): reader view by default, Scholarly view for the apparatus
+    pre = C.prefix_for(root / slug / "index.html")
+    vol = C.IN_VOL.get(slug) if galen else None
+    app = [f"""<p>{''.join(esc(x) + ' ' for x in (w.get('claim'), w.get('prior_translations')) if x)}The reading text is rendering A, made by a language model and not yet checked by a scholar. {esc(T['markers'])} In Scholarly view each passage shows the {T['adj']}, both renderings, the term marks and the checks; passages with a red rule failed the machine checks. Those checks are automated agreement tests, not a reading of the {T['adj']}, so a passage without the rule is not checked either. Words in square brackets were supplied by the model for the sense; {T['adj']} in parentheses gives the original word; any remark about a doubtful or corrupt reading is the model's, not a scholar's.</p>
+<p class=st><b>{esc(T['author'])}, <em>{esc(w['title_lat'])}</em> ({esc(w['title_eng'])}), {esc(T['cite_tail'])}</b></p>
 {meth_html(w, T, slug, built, P)}
-""")
+"""]
     # summary table
-    parts.append(f"<table class=sum><tr>{'<th>books</th>' if P else ''}<th>units</th><th>{T['adj']} words</th><th>targets</th><th>(a) back-translation pass</th><th>(b) A/B agreement pass</th><th>(c) {T['lex']['short']} judge pass</th><th>units failing ≥2 checks</th>{'<th>flags A / B</th>' if P else ''}</tr>")
+    app.append(f"<table class=sum><tr>{'<th>books</th>' if P else ''}<th>units</th><th>{T['adj']} words</th><th>targets</th><th>(a) back-translation pass</th><th>(b) A/B agreement pass</th><th>(c) {T['lex']['short']} judge pass</th><th>units failing ≥2 checks</th>{'<th>flags A / B</th>' if P else ''}</tr>")
     def rs(k, s=s):
         v = s.get(k) or {}
         return f"{v.get('pass', '–')}/{(v.get('pass') or 0) + (v.get('fail') or 0)}" if v else "not run"
@@ -337,18 +286,17 @@ body.read h2,body.read .nav,body.read .lic,body.read ul{{max-width:38rem;margin-
         for ps, ss, pm, us in psum:
             ids = {u["unit_id"] for u in us}
             nf = {t: sum(1 for k, v in flags.items() if k in ids for tt_, _ in v if tt_ == t) for t in ("A", "B")}
-            parts.append(sum_row(ss, us, pm.get("n_targets", ""), f"<td>{esc(ps['books'])}</td>", f" · {esc(ps['gate'])}", f"<td>{nf['A']} / {nf['B']}</td>"))
-        parts.append("</table>")
+            app.append(sum_row(ss, us, pm.get("n_targets", ""), f"<td>{esc(ps['books'])}</td>", f" · {esc(ps['gate'])}", f"<td>{nf['A']} / {nf['B']}</td>"))
+        app.append("</table>")
     else:
-        parts.append(sum_row(s, units, meta.get('n_targets', '')) + "</table>")
-    parts.append(f"<p class=\"small meth\">Check (a): the English back-translated into {T['adj']} by a third model shares at least half of the unit's term lemmas with the source. Check (b): the two renderings agree on at least 70% of the unit's target terms. Check (c): a model judge, salted with 10 planted errors and 10 anchors it had to get right, finds at least 80% of the term renderings within the {T['lex']['short']} entry's senses, with at most 2 outside. A unit fails when it fails two of three.</p>")
+        app.append(sum_row(s, units, meta.get('n_targets', '')) + "</table>")
+    app.append(f"<p class=\"small meth\">Check (a): the English back-translated into {T['adj']} by a third model shares at least half of the unit's term lemmas with the source. Check (b): the two renderings agree on at least 70% of the unit's target terms. Check (c): a model judge, salted with 10 planted errors and 10 anchors it had to get right, finds at least 80% of the term renderings within the {T['lex']['short']} entry's senses, with at most 2 outside. A unit fails when it fails two of three.</p>")
     if P:
-        parts.append(f"<p class=\"small meth\">Flags, under each passage: {FLAG_NOTE}. Sentence by sentence, each rendering is compared with the Greek for numbers, negations and words of more or less, "
+        app.append(f"<p class=\"small meth\">Flags, under each passage: {FLAG_NOTE}. Sentence by sentence, each rendering is compared with the Greek for numbers, negations and words of more or less, "
                      "and for the names of drugs and parts of the body (a name in the English with none in the Greek, or a name in the Greek with none in the English). "
                      "These are word-matching tests: a flag often comes from a sentence pair that is aligned a little off, a paraphrase or a name the model kept in Greek, "
                      "and a passage with no flag is not checked by them either. The flags play no part in the unit verdicts.</p>")
 
-    head_len = len(parts)
     unit_starts = []  # (parts index, book) per unit, for the split by book (v0.2.1)
     for u in units:
         unit_starts.append((len(parts), (u.get('books') or ['1'])[0]))
@@ -396,56 +344,143 @@ body.read h2,body.read .nav,body.read .lic,body.read ul{{max-width:38rem;margin-
                              f"<td>{esc(r['agree'])}</td><td class=small>{esc(r.get('judge_A', ''))} / {esc(r.get('judge_B', ''))}</td></tr>")
             parts.append("</table></details>")
         parts.append("</div>")
-    parts.append(f"<h2>Licence and citation</h2><p class=\"small lic\">{esc(T['credit'])} The renderings and apparatus are machine output published as a draft under CC BY-SA 4.0 (a translation of a CC BY-SA text) by William Pepperman (Galen Density Project, Montblanc Tech LLC); cite as: Pepperman, W. ({built.year}). <i>{T['series']}</i>: {esc(T['author'])}, <i>{esc(w['title_lat'])}</i> ({esc(w['title_eng'])}), machine first draft v0.1, github.com/Montblanctech/Galen, {T['doi']}; and say that it is an unverified machine draft. Corrections: <a href=\"{ISSUE_URL}\">issue template</a>.</p></body></html>")
+    app.append(f"<p class=lic>{esc(T['credit'])} The renderings and apparatus are machine output published as a draft under CC BY-SA 4.0 (a translation of a CC BY-SA text) by William Pepperman (Galen Density Project, Montblanc Tech LLC); cite as: Pepperman, W. ({built.year}). <i>{T['series']}</i>: {esc(T['author'])}, <i>{esc(w['title_lat'])}</i> ({esc(w['title_eng'])}), machine first draft v0.1, github.com/Montblanctech/Galen, {T['doi']}; and say that it is an unverified machine draft. Corrections: <a href=\"{ISSUE_URL}\">issue template</a>.</p>")
     dest = root / slug
     dest.mkdir(parents=True, exist_ok=True)
     # Long works are split into one page per book so a phone can open them (v0.2.1, 2026-11-09: the 697-unit
-    # Composition of Drugs by Kind made a 7 MB page). The work's index then carries the header, the summary and a book list.
-    foot_start = len(parts) - 1
+    # Composition of Drugs by Kind made a 7 MB page). The work's index then carries the header, the apparatus and the contents.
     books = []
     for i, (start, bk) in enumerate(unit_starts):
-        end = unit_starts[i + 1][0] if i + 1 < len(unit_starts) else foot_start
+        end = unit_starts[i + 1][0] if i + 1 < len(unit_starts) else len(parts)
         if not books or books[-1][0] != bk:
             books.append([bk, start, end, 0])
         books[-1][2] = end
         books[-1][3] += 1
     for f in dest.glob("book-*.html"):
         f.unlink()
-    if len(units) > SPLIT_OVER and len(books) > 1:
-        nav = "<p class=\"small nav\">" + " · ".join(f'<a href="book-{bk}.html">Book {bk}</a>' for bk, *_ in books) + ' · <a href="./">contents</a></p>'
-        for bk, a, b, n in books:
+    split = len(units) > SPLIT_OVER and len(books) > 1
+    eng_of = {k: len((((v or {}).get("response") or {}).get("translation") or "").split()) for k, v in rend["A"].items()}
+    units_of: dict[str, list[dict]] = {}
+    for u in units:
+        units_of.setdefault((u.get("books") or ["1"])[0], []).append(u)
+
+    def kuhn_range(us: list[dict]) -> str:
+        """Kühn pages of a run of passages ("Kühn XI 379–458"); empty where the markers are entries, not pages."""
+        if not galen or not us or not all(str(u.get("locus", "")).startswith("K. ") for u in us):
+            return ""
+        vol_ = us[0]["locus"].split()[1]
+        pg = [int(x) for u in us for x in re.findall(r"\d+", " ".join(map(str, u.get("pages") or [])))]
+        return f"Kühn {vol_} {min(pg)}–{max(pg)}" if pg else ""
+
+    def facts(us: list[dict]) -> str:
+        kr = kuhn_range(us) if len(us) < len(units) else (C.kuhn_label(w) if galen and w.get("kuhn_pages") else esc(T["cite_tail"]))
+        bits = [kr, f"{len(us)} passages", C.rtime(sum(eng_of.get(u["unit_id"], 0) for u in us))]
+        return "".join(f"<span>{b}</span>" for b in bits if b)
+
+    def book_name(bk: str) -> str:
+        return f"Book {C.NUM_WORDS.get(int(bk), bk)}" if str(bk).isdigit() else f"Book {bk}"
+
+    lib = (pre + "first-drafts/") if galen else (pre + "method/")
+    lib_name = "Library" if galen else "The method on other texts"
+    short = w.get("short_eng") or w["title_eng"]
+    end_name = "library" if galen else "method on other texts"
+
+    def whead(bk: str | None, us: list[dict]) -> str:
+        crumbs = f'<a href="{lib}">{lib_name}</a> › ' + (f'<a href="./">{esc(short)}</a> › Book {esc(bk)}' if bk else esc(short))
+        cap = (f"Volume {C.ROMAN[vol]}" if vol else ("Galen of Pergamon" if galen else esc(T["author"]))) + (
+            f" · Book {bk} of {len(books)}" if bk else (f" · {len(books)} books" if len(books) > 1 else ""))
+        if vol:
+            bg = (f'<div class=bg><img src="{pre}assets/img/scene-{vol}.webp" srcset="{pre}assets/img/scene-{vol}-sm.webp 800w, '
+                  f'{pre}assets/img/scene-{vol}.webp 1600w" sizes="62vw" alt=""></div>')
+            side = (f'<a class=incover href="{pre}#books"><img src="{pre}assets/img/cover-{vol}-sm.webp" alt="Cover of Volume {C.ROMAN[vol]}" '
+                    f'width=300 height=450><div>Also in print<br><span>Volume {C.ROMAN[vol]} →</span></div></a>')
+            cls = "whead"
+        else:
+            bg = f'<div class=bg><img src="{pre}assets/img/leather.webp" alt=""></div>'
+            side = f'<div class=emb aria-hidden=true><img src="{pre}assets/img/emblem.webp" alt="" width=256 height=256></div>' if galen else ""
+            cls = "whead lea"
+        return (f'<header class="{cls}">{bg}<div class=wrap><div><nav class=crumbs aria-label=Breadcrumb>{crumbs}</nav><div class=cap>{cap}</div>'
+                f'<h1>{esc(w["title_eng"])}</h1><div class=lat>{esc(w["title_lat"])}</div><div class=facts>{facts(us)}</div></div>{side}</div></header>')
+
+    def tools(bk: str | None, reading: bool = True) -> str:
+        if split:
+            i = [b[0] for b in books].index(bk) if bk else -1
+            if i > 0:
+                prev_ = f'<a href="book-{books[i - 1][0]}.html" aria-label="Previous book">‹</a>'
+            elif i == 0:
+                prev_ = '<a href="./" aria-label="Contents">‹</a>'
+            else:
+                prev_ = '<a href="./" aria-disabled=true aria-label="Previous book">‹</a>'
+            nb = books[i + 1][0] if i + 1 < len(books) else None
+            next_ = f'<a href="book-{nb}.html" aria-label="Next book">›</a>' if nb else '<a href="./" aria-disabled=true aria-label="Next book">›</a>'
+            opts = f'<option value="./"{" selected" if not bk else ""}>Contents</option>' + "".join(
+                f'<option value="book-{b}.html"{" selected" if b == bk else ""}>Book {b}</option>' for b, *_ in books)
+            nav_ = f'<div class=bk>{prev_}<select data-go aria-label="Book">{opts}</select>{next_}</div>'
+        else:
+            nav_ = f'<div class=bk><a href="{lib}" aria-label="{lib_name}">‹</a><span class=muted>{esc(lib_name)}</span></div>'
+        btns = (f'<button class=tbtn type=button data-toggle=greek aria-pressed=false>{T["adj"]}<span class=opt> beside</span></button>'
+                '<button class="tbtn sz opt" type=button data-size=-1 aria-label="Smaller text">A−</button>'
+                '<button class="tbtn sz opt" type=button data-size=1 aria-label="Larger text">A+</button>') if reading else ""
+        return f"<div class=tools><div class=wrap>{nav_}{btns}</div></div>"
+
+    apparatus = ('<section class=sch id=scholarly><div class=wrap style="padding-top:2.5rem;padding-bottom:1rem"><div class=apparatus>'
+                 '<span class=sch-tag>Scholarly view</span><h2>About this translation</h2>' + "\n".join(app) + "</div></div></section>")
+    rule_note = " A faint rule in the margin marks a passage the machine checks flagged."
+    notice = (f'<p class="notice rd">A machine translation from {esc(T["author"])}\'s {T["adj"]}, not yet checked by a scholar.{rule_note} '
+              f'<a href="#scholarly" data-show-sch>How it was made</a></p>')
+
+    def text(chunks: list[tuple[str, list[str]]], heads: bool) -> str:
+        out = ["<article class=text lang=en>"]
+        for j, (bk, ps) in enumerate(chunks):
+            if heads:
+                out.append(f'<h2 class=bookh><span class=cap>{book_name(bk)}</span><span class=orn><i></i></span></h2>')
+            elif j == 0:
+                out.append('<h2 class=bookh><span class=vh>The text</span><span class=orn><i></i></span></h2>')
+            if ps and (j == 0 or heads):
+                # the opening passage of a book gets a drop cap; not where the English opens on a bracket or a numeral
+                first = ps[0]
+                m = re.search(r'class="col eng a"[^>]*>(?:<div class="?ch"?>.*?</div>)?\s*(?:<span class="?pb"?[^>]*>[^<]*</span>)?\s*(?:<mark[^>]*>)?\s*(.)', first, re.S)
+                extra = ("bookstart " if j else "") + ("" if m and m.group(1).isalpha() else "nocap ")
+                if extra:
+                    first = re.sub(r'<div class="unit', '<div class="' + extra + 'unit', first, count=1)
+                ps = [first] + ps[1:]
+            out += ps
+        return "\n".join(out + ["</article>"])
+
+    def page(title: str, desc_: str, body: list[str]) -> str:
+        return "\n".join([C.head(title, desc_, pre), C.mast(pre, "lib" if galen else "", progress=True), "<main id=main>"]
+                         + body + ["</main>", C.foot(pre), "</body></html>"])
+
+    title0 = f"{w['title_eng']} · {T['author']} in English · Galen Reader"
+    if split:
+        for i, (bk, a_, b_, n) in enumerate(books):
             # each book page gets its own title and description (they all carried the work's, 2026-11-13 audit)
-            head0 = parts[0].replace(title_html, title_html.replace("<title>", f"<title>Book {bk} · ", 1), 1)
-            head0 = head0.replace(desc_html, '<meta name=description content="' + esc(f"Book {bk} of {desc}") + '">', 1)
-            (dest / f"book-{bk}.html").write_text("\n".join([head0] + parts[1:head_len] +[f"<h2>Book {bk} ({n} units)</h2>", nav] + parts[a:b] + [nav, parts[foot_start]]), encoding="utf-8")
-        toc = ["<h2>Books</h2><ul>"] + [f'<li><a href="book-{bk}.html">Book {bk}</a>: {n} units</li>' for bk, a, b, n in books] + ["</ul>"]
-        (dest / "index.html").write_text("\n".join(parts[:head_len] + toc + [parts[foot_start]]), encoding="utf-8")
+            if i:
+                prev_ = f'<a href="book-{books[i - 1][0]}.html"><small>Previous</small><b>‹ Book {books[i - 1][0]}</b></a>'
+            else:
+                prev_ = '<a href="./"><small>Back to</small><b>‹ Contents</b></a>'
+            if i + 1 < len(books):
+                next_ = f'<a class=n href="book-{books[i + 1][0]}.html"><small>Next</small><b>Book {books[i + 1][0]} →</b></a>'
+            else:
+                next_ = f'<a class=n href="{lib}"><small>The end · back to</small><b>The {end_name} →</b></a>'
+            body = [whead(bk, units_of[bk]), tools(bk), apparatus, notice, text([(bk, parts[a_:b_])], True),
+                    f"<nav class=next aria-label=Books>{prev_}{next_}</nav>"]
+            (dest / f"book-{bk}.html").write_text(page(f"Book {bk} · " + title0, f"Book {bk} of {desc}", body), encoding="utf-8")
+        toc = "".join(
+            f'<li><a href="book-{bk}.html"><span class=no>{bk}</span><span class=t>{book_name(bk)}</span><span class=r>'
+            + " · ".join(x for x in (kuhn_range(units_of[bk]), f"{n} passages", C.rtime(sum(eng_of.get(u["unit_id"], 0) for u in units_of[bk]))) if x)
+            + "</span></a></li>" for bk, a_, b_, n in books)
+        body = [whead(None, units), tools(None, reading=False), apparatus, notice.replace(rule_note, ""),
+                f'<section class=wrap><h2 class="bookh contents"><span class=cap>Contents</span><span class=orn><i></i></span></h2><ol class=toc>{toc}</ol></section>']
+        (dest / "index.html").write_text(page(title0, desc, body), encoding="utf-8")
     else:
-        (dest / "index.html").write_text("\n".join(parts), encoding="utf-8")
+        chunks = [(bk, parts[a_:b_]) for bk, a_, b_, n in books]
+        nxt = f'<nav class=next aria-label="Back to the {end_name}"><a class=n href="{lib}"><small>The end · back to</small><b>The {end_name} →</b></a></nav>'
+        body = [whead(None, units), tools(None), apparatus, notice, text(chunks, len(books) > 1), nxt]
+        (dest / "index.html").write_text(page(title0, desc, body), encoding="utf-8")
     (dest / "data.json").write_text(json.dumps({"work": w, "units": units, "term_table": tt, "checks": checks, "renderings": {t: [{"unit_id": k, "model": v["model"], "backend": v["backend"], "translation": ((v.get("response") or {}).get("translation", ""))} for k, v in rend[t].items()] for t in RENDERINGS}}, ensure_ascii=False), encoding="utf-8")
     print(f"wrote {dest / 'index.html'} ({(dest / 'index.html').stat().st_size:,} bytes), {len(units)} units, verdicts {dict(Counter(checks['units'].get(u['unit_id'], {}).get('verdict', 'none') for u in units))}")
-    if not galen:   # the drafts index lists the Galen series only
-        return
-    # index of drafts: every work in WORKS whose page exists, in WORKS order (cycle 3 added eight works)
-    items = []
-    for sl, ww in WORKS.items():
-        pdir = root / sl
-        odir = out_dir(sl)
-        if not (pdir / "index.html").exists() or not (odir / "units_meta.json").exists():
-            continue
-        mm = json.loads((odir / "units_meta.json").read_text(encoding="utf-8"))
-        ss = (json.loads((odir / "checks.json").read_text(encoding="utf-8")).get("summary", {}) if (odir / "checks.json").exists() else {})
-        items.append(f'<li><a href="{sl}/">{esc(ww["title_lat"])} ({esc(ww["title_eng"])})</a>, Kühn {esc(ww["kuhn_vol"])} {esc(ww["kuhn_pages"])}: '
-                     f'{mm.get("n_units")} units, {draft_words(sl):,} Greek words, {(ss.get("unit_verdicts") or {}).get("fail", 0) if ss else "–"} units failing two or more checks.</li>')
-    idx = root / "index.html"
-    idx.write_text(f"""<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Galen First Drafts</title>
-<style>body{{font:16px/1.5 Georgia,serif;max-width:760px;margin:2rem auto;padding:0 1rem;color:#222}}.small{{color:#555;font-size:.9em}}</style></head><body>
-<h1>Galen First Drafts — machine first drafts in English, unverified (v0.1)</h1>
-<p class=small>Author of the drafts series: William Pepperman (Galen Density Project). Each work carries its own citation line and version.</p>
-<p class=small>Works of Galen with no complete published English translation by a scholar that we know of; each work's page names the earlier partial and other-language translations, and the unreviewed machine translations into English that Source Library (sourcelibrary.org) posted during 2026 (status and sources per work: <code>phase1/README_translation_status.md</code>), rendered twice by two language-model families with the same neutral prompt, aligned to the Greek, every technical term tied to its LSJ entry, three machine checks per unit, failures marked and kept. These are drafts for scholars to correct, not translations to quote. Spec: <code>firstdrafts_v0_spec.md</code> (cycle 1), <code>firstdrafts_v02_spec.md</code> (cycles 2 and 3).</p>
-<ul>{"".join(items)}</ul>
-<p class=small><a href="../">All project pages</a> · <a href="{ISSUE_URL}">Report a correction</a></p></body></html>""", encoding="utf-8")
-
+    # the library page (docs/first-drafts/index.html) is landing.py's, rebuilt from every work's data after this
 
 if __name__ == "__main__":
     main()
