@@ -72,7 +72,7 @@ code{font-family:ui-monospace,Consolas,monospace;font-size:.84em;background:var(
 .mast.scrolled{border-bottom-color:var(--rule)}
 .mast .wrap{display:flex;align-items:center;gap:1.2rem;min-height:4.25rem}
 .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--ink);margin-right:auto}
-.brand img{width:2.5rem;height:2.5rem;border-radius:50%;box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 2px 6px rgba(40,20,10,.25)}
+.brand img{width:2.5rem;height:2.5rem}
 .brand b{font:700 1.05rem/1 var(--f-cap);letter-spacing:.16em}
 .brand span{display:block;font:400 var(--t-sm)/1.1 var(--f-text);font-style:italic;color:var(--ink-2);letter-spacing:0;margin-top:.2rem}
 .nav{display:flex;gap:1.4rem;align-items:center}

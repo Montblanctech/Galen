@@ -94,7 +94,7 @@ def head(title: str, desc: str, p: str, extra: str = "") -> str:
 
 
 def brand(p: str) -> str:
-    return (f'<a class=brand href="{p or "./"}"><img src="{p}assets/img/emblem.webp" alt="" width=40 height=40>'
+    return (f'<a class=brand href="{p or "./"}"><img src="{p}assets/img/logo.svg" alt="" width=40 height=40>'
             f'<div><b>GALEN READER</b><span>Galen of Pergamon in English</span></div></a>')
 
 
