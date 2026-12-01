@@ -396,7 +396,7 @@ def main() -> None:
             cls = "whead"
         else:
             bg = f'<div class=bg><img src="{pre}assets/img/leather.webp" alt=""></div>'
-            side = f'<div class=emb aria-hidden=true><img src="{pre}assets/img/emblem.webp" alt="" width=256 height=256></div>' if galen else ""
+            side = f'<div class=emb aria-hidden=true><img src="{pre}assets/img/logo.svg" alt="" width=256 height=256></div>' if galen else ""
             cls = "whead lea"
         return (f'<header class="{cls}">{bg}<div class=wrap><div><nav class=crumbs aria-label=Breadcrumb>{crumbs}</nav><div class=cap>{cap}</div>'
                 f'<h1>{esc(w["title_eng"])}</h1><div class=lat>{esc(w["title_lat"])}</div><div class=facts>{facts(us)}</div></div>{side}</div></header>')
