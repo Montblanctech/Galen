@@ -359,7 +359,6 @@ def main() -> None:
     for f in dest.glob("book-*.html"):
         f.unlink()
     split = len(units) > SPLIT_OVER and len(books) > 1
-    eng_of = {k: len((((v or {}).get("response") or {}).get("translation") or "").split()) for k, v in rend["A"].items()}
     units_of: dict[str, list[dict]] = {}
     for u in units:
         units_of.setdefault((u.get("books") or ["1"])[0], []).append(u)
@@ -374,7 +373,7 @@ def main() -> None:
 
     def facts(us: list[dict]) -> str:
         kr = kuhn_range(us) if len(us) < len(units) else (C.kuhn_label(w) if galen and w.get("kuhn_pages") else esc(T["cite_tail"]))
-        bits = [kr, f"{len(us)} passages", C.rtime(sum(eng_of.get(u["unit_id"], 0) for u in us))]
+        bits = [kr, f"{len(us)} passages"]
         return "".join(f"<span>{b}</span>" for b in bits if b)
 
     def book_name(bk: str) -> str:
@@ -468,7 +467,7 @@ def main() -> None:
             (dest / f"book-{bk}.html").write_text(page(f"Book {bk} · " + title0, f"Book {bk} of {desc}", body), encoding="utf-8")
         toc = "".join(
             f'<li><a href="book-{bk}.html"><span class=no>{bk}</span><span class=t>{book_name(bk)}</span><span class=r>'
-            + " · ".join(x for x in (kuhn_range(units_of[bk]), f"{n} passages", C.rtime(sum(eng_of.get(u["unit_id"], 0) for u in units_of[bk]))) if x)
+            + " · ".join(x for x in (kuhn_range(units_of[bk]), f"{n} passages") if x)
             + "</span></a></li>" for bk, a_, b_, n in books)
         body = [whead(None, units), tools(None, reading=False), apparatus, notice.replace(rule_note, ""),
                 f'<section class=wrap><h2 class="bookh contents"><span class=cap>Contents</span><span class=orn><i></i></span></h2><ol class=toc>{toc}</ol></section>']
