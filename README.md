@@ -1,20 +1,20 @@
-# Galen Corpus Infrastructure — Census + Terminology Density Map
+# Galen Corpus Infrastructure: Galen First Drafts, Census, Terminology Density Map and Lemmatizer Benchmarks
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21561962.svg)](https://doi.org/10.5281/zenodo.21561962)
 
-**Galen in English: machine first drafts.** Thirteen works of Galen with no complete published English translation by a scholar that we know of, published as machine first drafts by William Pepperman: unverified, with the Greek, two renderings, a term table and the failed units marked on every page. Several of them also have an unreviewed machine translation into English at Source Library (sourcelibrary.org), posted during 2026; each work's page says which. [Read them on the project site](https://montblanctech.github.io/Galen/first-drafts/), and see [what the drafts say](https://montblanctech.github.io/Galen/findings/): 678 items (people, lost books, recipes, cases) found in them, each linked to its passage.
+**Galen in English: machine first drafts.** Thirteen works of Galen with no complete published English translation by a scholar that we know of, published as machine first drafts by William Pepperman: unverified, with the Greek, two renderings, a term table and the failed units marked on every page. Several of them also have an unreviewed machine translation into English at Source Library (sourcelibrary.org), posted during 2026; each work's page says which. [Read them on the project site](https://galenreader.com/first-drafts/), and see [what the drafts say](https://galenreader.com/findings/): 678 items (people, lost books, recipes, cases) found in them, each linked to its passage.
 
-- [*Against Lycus*](https://montblanctech.github.io/Galen/first-drafts/adversus-lycum/) (Adversus Lycum)
-- [*On the Composition of Drugs by Kind*](https://montblanctech.github.io/Galen/first-drafts/comp-per-genera/) (De compositione medicamentorum per genera)
-- [*On Leeches, Revulsion, Cupping, Incision and Scarification*](https://montblanctech.github.io/Galen/first-drafts/hirudinibus/) (De hirudinibus, revulsione, cucurbitula, incisione et scarificatione)
-- [*Whom to Purge, with Which Cathartic Drugs, and When*](https://montblanctech.github.io/Galen/first-drafts/quos-quibus/) (Quos quibus catharticis medicamentis et quando purgare oporteat)
-- [*On the Power of Purgative Drugs*](https://montblanctech.github.io/Galen/first-drafts/purgantium-facultate/) (De purgantium medicamentorum facultate)
-- [*On the Periods of the Whole Disease*](https://montblanctech.github.io/Galen/first-drafts/morbi-temporibus/) (De totius morbi temporibus)
-- [*Commentary on Hippocrates' (or Polybus') Regimen in Health for Private Persons*](https://montblanctech.github.io/Galen/first-drafts/in-hipp-salubri/) (In Hippocratis vel Polybi opus De salubri victus ratione privatorum commentarius)
-- [*On the Shoulder Dislocated in Ways Hippocrates Did Not See*](https://montblanctech.github.io/Galen/first-drafts/de-humero/) (De humero iis modis prolapso quos Hippocrates non vidit)
-- [*On Difficulty of Breathing*](https://montblanctech.github.io/Galen/first-drafts/difficultate-respirationis/) (De difficultate respirationis)
+- [*Against Lycus*](https://galenreader.com/first-drafts/adversus-lycum/) (Adversus Lycum)
+- [*On the Composition of Drugs by Kind*](https://galenreader.com/first-drafts/comp-per-genera/) (De compositione medicamentorum per genera)
+- [*On Leeches, Revulsion, Cupping, Incision and Scarification*](https://galenreader.com/first-drafts/hirudinibus/) (De hirudinibus, revulsione, cucurbitula, incisione et scarificatione)
+- [*Whom to Purge, with Which Cathartic Drugs, and When*](https://galenreader.com/first-drafts/quos-quibus/) (Quos quibus catharticis medicamentis et quando purgare oporteat)
+- [*On the Power of Purgative Drugs*](https://galenreader.com/first-drafts/purgantium-facultate/) (De purgantium medicamentorum facultate)
+- [*On the Periods of the Whole Disease*](https://galenreader.com/first-drafts/morbi-temporibus/) (De totius morbi temporibus)
+- [*Commentary on Hippocrates' (or Polybus') Regimen in Health for Private Persons*](https://galenreader.com/first-drafts/in-hipp-salubri/) (In Hippocratis vel Polybi opus De salubri victus ratione privatorum commentarius)
+- [*On the Shoulder Dislocated in Ways Hippocrates Did Not See*](https://galenreader.com/first-drafts/de-humero/) (De humero iis modis prolapso quos Hippocrates non vidit)
+- [*On Difficulty of Breathing*](https://galenreader.com/first-drafts/difficultate-respirationis/) (De difficultate respirationis)
 
-Listed apart on the site, made the same way but not counted among the thirteen: [*On the Mixtures and Powers of Simple Drugs*](https://montblanctech.github.io/Galen/first-drafts/simpl-med/), [*On the Composition of Drugs by Place*](https://montblanctech.github.io/Galen/first-drafts/comp-sec-locos/), [*On Antidotes*](https://montblanctech.github.io/Galen/first-drafts/de-antidotis/) and [*On Theriac to Piso*](https://montblanctech.github.io/Galen/first-drafts/theriac-pisonem/) (attributed to Galen; authorship disputed).
+Listed apart on the site, made the same way but not counted among the thirteen: [*On the Mixtures and Powers of Simple Drugs*](https://galenreader.com/first-drafts/simpl-med/), [*On the Composition of Drugs by Place*](https://galenreader.com/first-drafts/comp-sec-locos/), [*On Antidotes*](https://galenreader.com/first-drafts/de-antidotis/) and [*On Theriac to Piso*](https://galenreader.com/first-drafts/theriac-pisonem/) (attributed to Galen; authorship disputed). The site, [galenreader.com](https://galenreader.com/), counts all seventeen together: 561,867 words of Greek in 3,924 passages. Its home page also announces *The Galen Reader*, the five drug works set as four printed volumes (paperback, hardcover and Kindle), forthcoming: the same drafts, credited "translated with machine assistance; edited by William Pepperman" and marked on the title page as unchecked machine translations.
 
 Reproducible infrastructure for making the Galenic corpus without scholarly English translation legible as a problem for
 translators and machine-translation research. Two phases, released together as of v2.0:
@@ -119,7 +119,7 @@ fields left blank for a future community-compiled Phase 3.
 ## Citing
 
 Cite the concept DOI (always resolves to the latest version):
-[doi:10.5281/zenodo.21561962](https://doi.org/10.5281/zenodo.21561962); this version (3.0.0) is [doi:10.5281/zenodo.24046260](https://doi.org/10.5281/zenodo.24046260).
+[doi:10.5281/zenodo.21561962](https://doi.org/10.5281/zenodo.21561962); this version (3.5.0, 2026-11-14) is [doi:10.5281/zenodo.24217217](https://doi.org/10.5281/zenodo.24217217).
 See also [`CITATION.cff`](CITATION.cff) — GitHub shows a "Cite this repository" button.
 
 ## License
