@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: If you use this dataset or pipeline, please cite it.
-title: "Galen Corpus Terminology Density Map"
+title: "Galen Corpus Infrastructure: Galen First Drafts, Census, Terminology Density Map and Lemmatizer Benchmarks"
 type: dataset
 version: "3.5.0"
 date-released: "2026-11-14"
@@ -10,6 +10,7 @@ authors:
     given-names: William
 license: CC-BY-4.0
 repository-code: "https://github.com/Montblanctech/Galen"
+url: "https://galenreader.com/"
 abstract: >
   Galen Corpus Infrastructure. A digital-availability census of the Galenic
   Greek corpus in First1KGreek (103 editions / 97 works) and a terminology
@@ -20,8 +21,11 @@ abstract: >
   also in Source Library's unreviewed machine English, posted 2026), each with two independent
   renderings, the Greek, and pre-registered machine checks, plus a catalogue
   of 678 items found in the drafts with an attestation check against
-  Fichtner's Corpus Galenicum and the fragment collections. The drafts are
-  unverified. Data products are CC-BY-4.0 (the drafts and Greek-derived
+  Fichtner's Corpus Galenicum and the fragment collections. Four more drug
+  works made the same way (Simple Drugs, Composition of Drugs by Place, On
+  Antidotes, On Theriac to Piso) are listed apart on the site and not counted
+  among the thirteen: seventeen works and 561,867 words of Greek in all. The
+  drafts are unverified; the site is https://galenreader.com/. Data products are CC-BY-4.0 (the drafts and Greek-derived
   files CC-BY-SA-4.0, following First1KGreek); the pipeline code is MIT.
 keywords:
   - Galen First Drafts

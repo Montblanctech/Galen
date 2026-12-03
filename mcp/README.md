@@ -1,8 +1,8 @@
 # galen-mcp: the Galen First Drafts for your AI assistant
 
 An [MCP](https://modelcontextprotocol.io) server that lets an AI assistant (Claude Desktop, Claude Code, Cursor or any other MCP client) look things up in the
-[Galen First Drafts](https://montblanctech.github.io/Galen/first-drafts/). These are machine first-draft English translations of 13 Galen works that have never
-been translated into English, keyed by Kühn citation. Each unit has two independent renderings (A and B) and automatic checks.
+[Galen First Drafts](https://galenreader.com/first-drafts/). These are machine first-draft English translations of 13 Galen works with no complete published English translation by a scholar that we know of
+(several also have an unreviewed machine translation into English at Source Library, sourcelibrary.org, posted 2026), keyed by Kühn citation. Each unit has two independent renderings (A and B) and automatic checks.
 
 **They are machine first drafts. No scholar has reviewed them.** Every answer says so and gives the public page URL to cite.
 
@@ -69,8 +69,8 @@ The server uses only public files from the [Galen repository](https://github.com
 
 | data | public URL | size |
 |---|---|---|
-| a work's units, renderings A/B, checks, term table | `https://montblanctech.github.io/Galen/first-drafts/<slug>/data.json` | 0.15–18 MB each |
-| the Latin method test (Vitruvius, *De architectura* III) | `https://montblanctech.github.io/Galen/method/vitruvius-3/data.json` | 0.6 MB |
+| a work's units, renderings A/B, checks, term table | `https://galenreader.com/first-drafts/<slug>/data.json` | 0.15–18 MB each |
+| the Latin method test (Vitruvius, *De architectura* III) | `https://galenreader.com/method/vitruvius-3/data.json` | 0.6 MB |
 | cross-work term index | `https://raw.githubusercontent.com/Montblanctech/Galen/master/galen-density-map/outputs/firstdrafts/_index/term_index.json` | 4 MB |
 | LSJ-Gold 1.0, LS-Gold 1.0 | `https://raw.githubusercontent.com/Montblanctech/Galen/master/release/{lsj,ls}-gold-1.0/` | 11 MB, 24 MB |
 
