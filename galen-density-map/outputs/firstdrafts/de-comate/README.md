@@ -50,3 +50,6 @@ A rendering that both models get wrong in the same way passes (b): the two model
 
 ## The judge gate failed by one control, and the control was at fault
 Check (c) under judge v0.3 got 19 of 20 controls. The miss is a plant: the rendering *sleepy*, taken from another target, was shown for νωθρά in ἡ πρὸς Ἱπποκράτους λεγομένη νωθρὰ καταφορά, and the judge said in_range. LSJ glosses καταφορὴ νωθρά as 'falling into a heavy sleep', so the judge was right and the plant was not a wrong rendering. By the rule fixed before the run, the gate counts as failed and check (c) is reported unused for this work; the unit verdicts above use (a) and (b) only. Plants that share a stem with the target's LSJ glosses (here *sleepy* and *sleep*) will be excluded in the next version of the judge; that change is not applied here after the fact.
+
+## Shared doubts counted in the verdict (2026-12-13)
+A new check (e) marks a passage "in doubt" when both translators listed the same Greek word as unsure (`firstdrafts_v04_doubt_note.md`). 17 of 23 passages have a shared doubt. Of the 14 passages that passed (a)–(c), 2 now pass and 12 are in doubt; the earlier verdicts are kept in `checks.json` (`verdict_without_e`).

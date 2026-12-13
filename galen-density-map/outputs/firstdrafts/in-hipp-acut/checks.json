@@ -53,7 +53,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "τῷ καθ᾿ Ἱπποκράτην στοιχείων περὶ τῶν"
+    ],
+    "B": [
+     "κᾀν τῷ καθ᾿ Ἱπποκράτην στοιχείων περὶ τῶν (word order apparently disturbed; taken as the title Περὶ τῶν καθ᾿ Ἱπποκράτην στοιχείων)",
+     "συναγορεύειν οἷς οὐκ ἀρέσκομαι",
+     "ἀθρόαν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.515-516": {
    "locus": "K. XV 515–516",
@@ -94,7 +107,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀνιώσης",
+     "πρὸς τοῦ λοιποῦ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.516-517": {
    "locus": "K. XV 516–517",
@@ -135,7 +158,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "δηγήσομαι (apparently corrupt; read as διηγήσομαι/ὑφηγήσομαι, 'I shall explain')",
+     "ὧν τὴν ἑτέραν (taken as 'one or the other of which')",
+     "θερμάσματα (rendered 'warm applications')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.518": {
    "locus": "K. XV 518",
@@ -176,7 +210,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ξηροῦ τε καὶ ὑγροῦ δακνώδους τε καὶ ἀδήκτου (the syntax of this description of the second kind is unclear and the text may be corrupt)",
+     "κᾀνταῦθα σύμμικτα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.518-519": {
    "locus": "K. XV 518–519",
@@ -217,7 +261,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "καθ᾿ ὅντινα λόγον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.519-520": {
    "locus": "K. XV 519–520",
@@ -258,7 +311,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀνύσῃ (subject unexpressed; taken as the fomentation first applied)",
+     "φαινομένης δέ σοι τῆς φλεγμονῆς (taken as 'when the inflammation is visible', i.e. superficial, contrasted with ἐν τῷ βάθει)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.520-521": {
    "locus": "K. XV 520–521",
@@ -299,7 +362,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐπιβάλλοντας"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.521-522": {
    "locus": "K. XV 521–522",
@@ -340,7 +412,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.522-523": {
    "locus": "K. XV 522–523",
@@ -381,7 +460,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπιγέγραπται"
+    ],
+    "A": [
+     "ἐπιγέγραπται"
+    ],
+    "B": [
+     "διέντα",
+     "ἐπιγέγραπται",
+     "κατεργάζεσθαι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.523-524": {
    "locus": "K. XV 523–524",
@@ -422,7 +516,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀνύει (indicative after ὅταν in Kühn; ἀνύῃ expected, translated as if subjunctive)",
+     "πλήθους (rendered 'plethora', the technical sense of bodily fullness)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.524-525": {
    "locus": "K. XV 524–525",
@@ -463,7 +567,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐρινέοισι",
+     "μάλθαξις"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.526": {
    "locus": "K. XV 526",
@@ -504,7 +618,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐμπυητικόν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.526-527": {
    "locus": "K. XV 526–527",
@@ -545,7 +668,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.527-528": {
    "locus": "K. XV 527–528",
@@ -586,7 +716,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "τὸ γὰρ ἀκτέα ᾗ ῥέπει τῶν συμφερόντων χωρίων"
+    ],
+    "B": [
+     "ἀκτέα ᾗ ῥέπει τῶν συμφερόντων χωρίων",
+     "ἐπὶ πλήθει"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.528-529": {
    "locus": "K. XV 528–529",
@@ -627,7 +769,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.529-530": {
    "locus": "K. XV 529–530",
@@ -668,7 +817,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διὰ τῆς καρδίας"
+    ],
+    "A": [
+     "διὰ τῆς καρδίας"
+    ],
+    "B": [
+     "διὰ τῆς καρδίας",
+     "σμικρῶν δὲ εἰς τὸ τοῦ θώρακος αὐτοῦ κάτω μέρος",
+     "κατὰ τὸ τοῦ θώρακος μέρος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.530-531": {
    "locus": "K. XV 530–531",
@@ -709,7 +873,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "κατωτέρω τῆς καρδίας",
+     "διεκπίπτει"
+    ],
+    "B": [
+     "τοῖς πρώτοις μετ᾿ αὐτὸ διανεμόμενον σώμασιν",
+     "κατωτέρω τῆς καρδίας ἀποφυομένη"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.531-532": {
    "locus": "K. XV 531–532",
@@ -750,7 +927,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πήχεος"
+    ],
+    "A": [
+     "πήχεος"
+    ],
+    "B": [
+     "τὰς ἔνδον τοῦ βραχίονος φλέβας",
+     "αὐτοῦ τοῦ πήχεος ὀστοῦ",
+     "καθάπερ ἤδη",
+     "ἐσχηματισμένης δηλονότι τῆς χειρὸς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.532-533": {
    "locus": "K. XV 532–533",
@@ -791,7 +984,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὑψηλὸν μέρος",
+     "τῆς ἔνδον τῆς μεγάλης",
+     "εἰς ταὐτὸν ἀφικέσθαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.533-534": {
    "locus": "K. XV 533–534",
@@ -832,7 +1036,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "οὐ, μὴν"
+    ],
+    "B": [
+     "ὅλον οὐ, μὴν οὔτε (punctuation apparently corrupt; read as ὅλον, οὐ μὴν οὔτε)",
+     "κατ᾿ ἴξιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.534-535": {
    "locus": "K. XV 534–535",
@@ -873,7 +1089,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μεταλήψεως",
+     "κατοπτώμενον"
+    ],
+    "A": [
+     "μεταλήψεως",
+     "κατοπτώμενον"
+    ],
+    "B": [
+     "μεταλήψεως",
+     "κατοπτώμενον",
+     "τὴν· δύναμιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.535-536": {
    "locus": "K. XV 535–536",
@@ -914,7 +1147,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "λύειν",
+     "ὑπεροψίην"
+    ],
+    "A": [
+     "λύειν",
+     "ὑπεροψίην"
+    ],
+    "B": [
+     "ὑπεροψίην",
+     "σημαίνῃ",
+     "λύειν",
+     "πεπλίῳ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.536-537": {
    "locus": "K. XV 536–537",
@@ -955,7 +1206,18 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "καταῤῥηκτικώτερον",
+     "ὁμοιότροπά",
+     "νευρωδέστατόν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.537-538": {
    "locus": "K. XV 537–538",
@@ -996,7 +1258,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "προθεσμίᾳ",
+     "φαρμακείαις",
+     "συνεκκενοῖ τι καὶ ἐκ θατέρου"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.538-539": {
    "locus": "K. XV 538–539",
@@ -1037,7 +1310,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὦν (read as ὧν)",
+     "κεκενῶσθαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.540": {
    "locus": "K. XV 540",
@@ -1078,7 +1361,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὑπήλατον",
+     "ἀξίως λόγου"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.540-541": {
    "locus": "K. XV 540–541",
@@ -1119,7 +1412,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ὀλίγων (probably corrupt for ὀλίγον, construed with τι ... μέρος)"
+    ],
+    "B": [
+     "ὀλίγων (probably to be read ὀλίγον; rendered 'some small part')",
+     "ἀναστομοῦν (rendered 'their mouths unstopped')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.541-542": {
    "locus": "K. XV 541–542",
@@ -1160,7 +1465,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "στόμαχος"
+    ],
+    "A": [
+     "στόμαχος"
+    ],
+    "B": [
+     "στόμαχος",
+     "ὅσον τε ὑψηλότερον τῆς γαστρὸς",
+     "ῥοφήν",
+     "ἀναγέτω"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.543": {
    "locus": "K. XV 543",
@@ -1201,7 +1522,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "προκριθήσεσθαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.544": {
    "locus": "K. XV 544",
@@ -1242,7 +1572,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "προκενεαγγήσαντα",
+     "τὸ ἐπίπαν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.544-545": {
    "locus": "K. XV 544–545",
@@ -1283,7 +1623,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "προσάρσιος"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.545-546": {
    "locus": "K. XV 545–546",
@@ -1324,7 +1673,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "προταριχεύσαντες"
+    ],
+    "A": [
+     "προταριχεύσαντες"
+    ],
+    "B": [
+     "προταριχεύσαντες",
+     "ὁκοῖον ἄν τις μέλλῃ πίνειν τῶν γραφησομένων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.546-547": {
    "locus": "K. XV 546–547",
@@ -1365,7 +1728,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "γευμάτων",
+     "πρόσαρσις"
+    ],
+    "A": [
+     "ἐξ ὧν τὰ μικρότερα διέβαλλε καὶ τὴν ἀπ᾿ ἐκείνων ἐνδεικνύμενος βλάβην",
+     "γευμάτων",
+     "πρόσαρσις"
+    ],
+    "B": [
+     "πρόσαρσις",
+     "γευμάτων",
+     "μεταβιβαστέη",
+     "ἐξ ὧν τὰ μικρότερα διέβαλλε"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.547-548": {
    "locus": "K. XV 547–548",
@@ -1406,7 +1788,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "κατασκευάζων τῷ λόγῳ",
+     "παραγινομένους"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.549": {
    "locus": "K. XV 549",
@@ -1447,7 +1839,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἐν ἄλλῳ τινί που"
+    ],
+    "B": [
+     "ἐν ἄλλῳ τινί που καὶ ἐν τῇσι μεταβολῇσι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.549-550": {
    "locus": "K. XV 549–550",
@@ -1488,7 +1891,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἤτοι τὸ καθ᾿ αὑτὸ καὶ πρώτως χρήσιμον εἰς τὸ ἀποδεικνύμενον"
+    ],
+    "B": [
+     "ἤτοι τὸ καθ᾿ αὑτὸ καὶ πρώτως χρήσιμον εἰς τὸ ἀποδεικνύμενον ἢ διά τινος τῶν περιεχόντων ἀξιωμάτων ἢ λημμάτων αὐτό",
+     "ἀθρόαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.550-551": {
    "locus": "K. XV 550–551",
@@ -1529,7 +1944,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "πρότερον πιστότερον"
+    ],
+    "B": [
+     "ἐξ ἑαυτοῦ πρότερον πιστότερον ὂν (πρότερον may go with λαμβάνει, 'takes first', or with πιστότερον; possibly corrupt)",
+     "κατασκευῆς",
+     "κεφάλαιον",
+     "ἀκολουθίαν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.551-552": {
    "locus": "K. XV 551–552",
@@ -1570,7 +1999,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σπατίλη"
+    ],
+    "A": [
+     "σπατίλη",
+     "ἕψειν"
+    ],
+    "B": [
+     "ἄπειρός. ἐστι (stray full stop in Kühn; read as ἄπειρός ἐστι)",
+     "σπατίλη",
+     "ἐπιξηραίνεσθαι",
+     "ὀξυρεγμιώδεας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.552-553": {
    "locus": "K. XV 552–553",
@@ -1611,7 +2057,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀριστᾷν"
+    ],
+    "A": [
+     "ἀριστᾷν"
+    ],
+    "B": [
+     "τοῦ ἔθους ἐπὶ τῶν ἀηθῶν μὲν ἀριστᾷν",
+     "κατά γε τὸν ἴδιον λόγον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.553-554": {
    "locus": "K. XV 553–554",
@@ -1652,7 +2112,26 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "χλωρόν"
+    ],
+    "A": [
+     "χλωρόν",
+     "Ἀσίας· Ἑλλήνων"
+    ],
+    "B": [
+     "αἰσθανομένων. τῆς (Kühn's full stop splits a single genitive absolute; I have read it as continuous)",
+     "τῶν ἐπὶ τῆς Ἀσίας· Ἑλλήνων (the colon is intrusive; I read it as 'of the Greeks in Asia')",
+     "χλωρόν / χλωροὶ (the colour term, here rendered 'green' and glossed, given Galen's distinction from ὠχρός)",
+     "ὠχροὺς / ὠχρότερον (rendered 'pale yellow', 'paler yellow')",
+     "ἑαυτοῦ (rendered 'than he himself used to be')",
+     "ἐκκρεμᾶσθαι (rendered 'hang down')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.554-555": {
    "locus": "K. XV 554–555",
@@ -1693,7 +2172,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὀξυνομένης κατὰ τὴν προσηγορίαν τῆς πρώτης συλλαβῆς"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.555-556": {
    "locus": "K. XV 555–556",
@@ -1734,7 +2222,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σπατίλην",
+     "ἀνασηκῶσαι"
+    ],
+    "A": [
+     "σπατίλην",
+     "ἀνασηκῶσαι"
+    ],
+    "B": [
+     "ἄσην",
+     "σπατίλην",
+     "ἀνασηκῶσαι",
+     "μὴ στασίμως",
+     "τελευταίας ῥήσεως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.556-557": {
    "locus": "K. XV 556–557",
@@ -1775,7 +2282,18 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "μὴ στασίμως",
+     "εἰς πλῆθος",
+     "ὥσπερ νύκτα ἀγαγόντα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.557-558": {
    "locus": "K. XV 557–558",
@@ -1816,7 +2334,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κλύδωνα"
+    ],
+    "A": [
+     "κλύδωνα",
+     "ἀριγέως",
+     "ἀθαλπέως"
+    ],
+    "B": [
+     "ὡς ἡμαρτημένην μὲν τοιαύτην γραφὴν (μὲν without answering δέ; the anacoluthon is kept as it stands)",
+     "κλύδωνα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.559": {
    "locus": "K. XV 559",
@@ -1857,7 +2391,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "καρδιαλγέες",
+     "κρεμᾶσθαι",
+     "χλωρὸν",
+     "ξυγκαίεται",
+     "ἑαυτοῦ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.559-560": {
    "locus": "K. XV 559–560",
@@ -1898,7 +2445,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "δυσκοιτέουσι",
+     "ἐκτροπὴν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.561": {
    "locus": "K. XV 561",
@@ -1939,7 +2496,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "πῶς οὐχ ἥδε πολλή γε"
+    ],
+    "B": [
+     "πῶς οὐχ ἥδε πολλή γε (syntax odd, possibly corrupt; perhaps for πῶς οὐχὶ πολλῷ γε μᾶλλον 'how not much more so')",
+     "οὔτι προσθεῖναι λυσιτελέειν φαίνεται οὔτε ἀφελέειν (lemma construction loose)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.561-562": {
    "locus": "K. XV 561–562",
@@ -1980,7 +2549,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "mixed"
+   "verdict": "mixed",
+   "e": {
+    "shared": [
+     "κενεαγγήσας",
+     "μεταδειπνήσειεν"
+    ],
+    "A": [
+     "κενεαγγήσας",
+     "μεταδειπνήσειεν"
+    ],
+    "B": [
+     "κενεαγγήσας",
+     "μεταδειπνήσειεν",
+     "ἐλάττω (Galen's paraphrase has 'less than accustomed' where the lemma reads ὁκόσον εἴθιστο, 'as much as accustomed'; possible corruption)",
+     "εἰκὸς αὐτὸν ... βαρύνεσθαι (construction across the page break)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "mixed"
   },
   "K15.562-563": {
    "locus": "K. XV 562–563",
@@ -2021,7 +2608,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀντισηκῶσαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.563-564": {
    "locus": "K. XV 563–564",
@@ -2062,7 +2658,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "σφῶν αὐτῶν"
+    ],
+    "B": [
+     "σφῶν αὐτῶν (construed as partitive 'among these themselves'; could instead be a comparative genitive 'than themselves', possibly corrupt)",
+     "κατεξηρασμένοις"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.564-565": {
    "locus": "K. XV 564–565",
@@ -2103,7 +2711,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐκχολοῦται",
+     "πρώτην αὐτὴν ἤμει",
+     "ἐπιπολαζούσης"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.565-566": {
    "locus": "K. XV 565–566",
@@ -2144,7 +2763,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "χλωρὸν"
+    ],
+    "B": [
+     "συγκαίεσθαι",
+     "καρδιαλγέας",
+     "διὰ τοῦτο"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.566-567": {
    "locus": "K. XV 566–567",
@@ -2185,7 +2817,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τὸ ἐπιπολάζον ἔσχηκεν",
+     "στόμαχον"
+    ],
+    "A": [
+     "τὸ ἐπιπολάζον ἔσχηκεν",
+     "στόμαχον",
+     "ἐπὶ τὸ στόμα ἐνηνεγμένης",
+     "τοῖς τὸ πᾶν σῶμα πικροχόλοις"
+    ],
+    "B": [
+     "χυμῶν",
+     "τὸ ἐπιπολάζον ἔσχηκεν",
+     "στόμαχον",
+     "ἐπὶ τὸ στόμα",
+     "συγκαίεται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.567-568": {
    "locus": "K. XV 567–568",
@@ -2226,7 +2879,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.568-569": {
    "locus": "K. XV 568–569",
@@ -2267,7 +2927,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἐν αὐτῷ",
+     "εἰς αἵματος. οὐσίαν"
+    ],
+    "B": [
+     "αἵματος. οὐσίαν (stray stop in Kühn; read as one phrase)",
+     "ἐν αὐτῷ θερμανθέντος",
+     "τούτου δ᾿ αὐτοῦ κατοπτηθέντος (referent of τούτου taken as yellow bile)",
+     "ἐναντίως μὲν καὶ ἀλλήλοις, ἑτέρως δὲ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.570": {
    "locus": "K. XV 570",
@@ -2303,7 +2978,14 @@
     "n": 0
    },
    "d": null,
-   "verdict": "insufficient"
+   "verdict": "insufficient",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "insufficient"
   },
   "K15.570-571": {
    "locus": "K. XV 570–571",
@@ -2344,7 +3026,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἔκφυσιν",
+     "κενεαγγείας"
+    ],
+    "A": [
+     "ἔκφυσιν",
+     "κενεαγγείας"
+    ],
+    "B": [
+     "ἔκφυσιν",
+     "κενεαγγείας",
+     "προσφέρειν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.571-572": {
    "locus": "K. XV 571–572",
@@ -2385,7 +3084,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὅτε",
+     "σφῶν αὐτῶν"
+    ],
+    "A": [
+     "ὅτε",
+     "σφῶν αὐτῶν"
+    ],
+    "B": [
+     "σφῶν αὐτῶν",
+     "ὅτε (apparently for ὅτι, 'that')",
+     "κενεαγγείας",
+     "μονοσιτίην"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.572-573": {
    "locus": "K. XV 572–573",
@@ -2426,7 +3143,17 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "λιμαγχονεῖν",
+     "ἠδελφισμένα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.573-574": {
    "locus": "K. XV 573–574",
@@ -2467,7 +3194,16 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "μέντοι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.574-575": {
    "locus": "K. XV 574–575",
@@ -2508,7 +3244,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πλάδον",
+     "ποταίνια",
+     "ξυγκομιστοὶ"
+    ],
+    "A": [
+     "πλάδον",
+     "ποταίνια",
+     "ξυγκομιστοὶ"
+    ],
+    "B": [
+     "ξυγκομιστοὶ",
+     "ποταίνια",
+     "ἑτεροῖα",
+     "πλάδον",
+     "οἰνώδεες",
+     "οἰνώδεα",
+     "καυλὸς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.576": {
    "locus": "K. XV 576",
@@ -2549,7 +3308,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.576-577": {
    "locus": "K. XV 576–577",
@@ -2590,7 +3356,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συγκομιστόν",
+     "ποταίνια"
+    ],
+    "A": [
+     "συγκομιστόν",
+     "ποταίνια",
+     "πλάδον"
+    ],
+    "B": [
+     "συγκομιστόν",
+     "αὐτόπυρον",
+     "ποταίνια",
+     "οἰνοποσίας τε καὶ ὑδροποσίας ... ὑπαλλαττομένων (construction of the genitive)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.578": {
    "locus": "K. XV 578",
@@ -2631,7 +3416,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τοιόνδε τι μέρος",
+     "οἷς γε πρόσθεν μὲν ὑγίαινε (singular verb with plural relative; possibly corrupt for ὑγίαινον)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.578-579": {
    "locus": "K. XV 578–579",
@@ -2672,7 +3467,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "κενεαγγείας"
+    ],
+    "A": [
+     "ἀμφιβολίαν",
+     "κενεαγγείας"
+    ],
+    "B": [
+     "μεταβιβαστέη καὶ μεταβολή",
+     "εὖ ἔχει μὴ ὀλίγον",
+     "προστεκμαρτέα",
+     "κενεαγγείας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.580": {
    "locus": "K. XV 580",
@@ -2713,7 +3525,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐξελέγξω"
+    ],
+    "A": [
+     "ἐξελέγξω"
+    ],
+    "B": [
+     "ἣν ἐξελέγξω (possibly corrupt for ἣν ἐξελέξω, 'which you have chosen')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.580-581": {
    "locus": "K. XV 580–581",
@@ -2754,7 +3579,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "αὐτῇ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.581-582": {
    "locus": "K. XV 581–582",
@@ -2795,7 +3629,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀνομοιοτρόποις ἀναγωγαῖς",
+     "ὑπεροχῶν",
+     "σχῆμα"
+    ],
+    "A": [
+     "ἀνομοιοτρόποις ἀναγωγαῖς",
+     "ὑπεροχῶν",
+     "σχῆμα"
+    ],
+    "B": [
+     "ἀνομοιοτρόποις ἀναγωγαῖς",
+     "κατὰ δύναμιν ὑπεροχῶν",
+     "σχῆμα",
+     "τριβακώτεροι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.582-583": {
    "locus": "K. XV 582–583",
@@ -2836,7 +3690,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀνάλογον ἑαυτῷ",
+     "ῥώμη τῆς δυνάμεως"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.583-584": {
    "locus": "K. XV 583–584",
@@ -2877,7 +3741,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διδαχθεῖσαν",
+     "ἀφελεῖν",
+     "σκοπῶν"
+    ],
+    "A": [
+     "πρὸς τὴν ἐξ ἔργων ἄσκησιν διδαχθεῖσαν",
+     "τήν γε ἀφαίρεσιν ὅλως ἀφελεῖν",
+     "σκοπῶν"
+    ],
+    "B": [
+     "διδαχθεῖσαν",
+     "συγχεῖται",
+     "ἀφελεῖν",
+     "σκοπῶν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.585": {
    "locus": "K. XV 585",
@@ -2918,7 +3802,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "προστεκμαίρεσθαι"
+    ],
+    "A": [
+     "προστεκμαίρεσθαι"
+    ],
+    "B": [
+     "τήν γε ἀφαίρεσιν ὅλως ἀφελεῖν",
+     "παραγίγνεσθαι",
+     "διὰ τῆς νῦν προκειμένης λέξεως (construction of the sentence is anacoluthic)",
+     "προστεκμαίρεσθαι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.585-586": {
    "locus": "K. XV 585–586",
@@ -2959,7 +3859,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "τροφῆς ὀλίγου",
+     "τήν γε ἀφαίρεσιν ὅλως ἀφελεῖν"
+    ],
+    "B": [
+     "ἀφαίρεσιν ὅλως ἀφελεῖν",
+     "πεπανθῇ",
+     "τὸν ποτὸν",
+     "ἐν ὁκοίοισιν δὲ τὸ τοιόνδε ποιητέον γεγράψεται"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.586-587": {
    "locus": "K. XV 586–587",
@@ -3000,7 +3915,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "εἰ μὲν ὡς ἐν τύπῳ τις ὑπ᾿ αὐτοῦ γεγραμμένα, ταῦτα παρασκευάσαντος",
+     "ἠδελφισμένα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.587-588": {
    "locus": "K. XV 587–588",
@@ -3041,7 +3966,17 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐπικαιρότατόν",
+     "διδακτήριον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.588-589": {
    "locus": "K. XV 588–589",
@@ -3082,7 +4017,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "προταριχεύσαντα"
+    ],
+    "A": [
+     "προταριχεύσαντα",
+     "εὐήθης"
+    ],
+    "B": [
+     "κενεαγγήσειε",
+     "προκενεαγγήσας",
+     "προταριχεύσαντα",
+     "κυκεῶνα",
+     "ἠργμένοι ἤδη"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.589-590": {
    "locus": "K. XV 589–590",
@@ -3123,7 +4076,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "εὐτρέπτους"
+    ],
+    "A": [
+     "οὐ τὰς κακοήθεις",
+     "εὐτρέπτους"
+    ],
+    "B": [
+     "οὐ τὰς κακοήθεις (the sense seems to require 'not [as the opposite of] the malignant', perhaps a lost μὴ or similar)",
+     "εὐτρέπτους",
+     "διδακτήριον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.591": {
    "locus": "K. XV 591",
@@ -3164,7 +4133,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Πυθμενόθεν"
+    ],
+    "A": [
+     "Πυθμενόθεν"
+    ],
+    "B": [
+     "ἄνευ τοῦ λαβεῖν τῆς πτισάνης",
+     "πυθμενόθεν",
+     "κριθώδεσι",
+     "προκενεαγγήσωσι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.591-592": {
    "locus": "K. XV 591–592",
@@ -3205,7 +4190,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "πυθμενόθεν"
+    ],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.592-593": {
    "locus": "K. XV 592–593",
@@ -3246,7 +4240,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀπάρτι"
+    ],
+    "A": [
+     "ἀπάρτι",
+     "ἀπηρτισμένως"
+    ],
+    "B": [
+     "ἀπάρτι",
+     "ὡς ἐπιτοπολὺ ἀπάρτι, ἐνίοτε δὲ",
+     "ἐκ τῶν ῥοφημάτων πλησιάζειν τῇ κενεαγγείῃ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.593-594": {
    "locus": "K. XV 593–594",
@@ -3287,7 +4297,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διαπορήματα",
+     "δεινώσιος"
+    ],
+    "A": [
+     "διαπορήματα",
+     "δεινώσιος μετέχουσαι",
+     "προταριχεύσαντες"
+    ],
+    "B": [
+     "ὠμὰ ἐπισπῶνται ... χολώδεα",
+     "μαρμαρυγώδεα",
+     "διαπορήματα",
+     "προσπταῖον",
+     "δεινώσιος",
+     "ὑπηλλαχέναι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.594-595": {
    "locus": "K. XV 594–595",
@@ -3328,7 +4359,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "αὐνὴν",
+     "προταριχεύσαντες"
+    ],
+    "A": [
+     "αὐνὴν",
+     "προταριχεύσαντες",
+     "ταριχεύεσθαι"
+    ],
+    "B": [
+     "αὐνὴν (read as αὐτὴν)",
+     "·μεγάλας (stray punctuation mark in Kühn)",
+     "προταριχεύσαντες (literally 'having pickled beforehand')",
+     "ἀναλήψεως (recovery / convalescence)",
+     "καθ᾿ ἕξιν ὑγείας (health in its settled state)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.595-596": {
    "locus": "K. XV 595–596",
@@ -3369,7 +4420,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "χολωδῶν ὠμῶν (substantive sense: 'raw bilious matters', supplied from the Hippocratic lemma)",
+     "ἐκπέπτωκε τοῦ πέττεσθαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.596-597": {
    "locus": "K. XV 596–597",
@@ -3410,7 +4471,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἢ ὠμὴν ἢ ἄπεπτον ἢ πεπεμμένην (the threefold division is odd, since 'raw' and 'unconcocted' seem to be synonyms here; perhaps ἤτοι should be read)",
+     "λιμαγχονοῦσιν (subject understood as the physicians starving the patients)",
+     "ὠχροτέρα (rendered 'paler'; possibly 'more pale-yellow')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.597-598": {
    "locus": "K. XV 597–598",
@@ -3451,7 +4523,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "στόμαχον"
+    ],
+    "A": [
+     "στόμαχον"
+    ],
+    "B": [
+     "μαρμαρυγώδη",
+     "στόμαχον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.598-599": {
    "locus": "K. XV 598–599",
@@ -3492,7 +4578,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐφεδρεύουσαν",
+     "προταριχεύσαντες"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.599-600": {
    "locus": "K. XV 599–600",
@@ -3533,7 +4629,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "προταριχεύειν",
+     "ἀπορίαν",
+     "ἀπορία"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.600-601": {
    "locus": "K. XV 600–601",
@@ -3574,7 +4681,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπανάκλησιν",
+     "ἐπεισπνέουσιν"
+    ],
+    "A": [
+     "ἐπανάκλησιν",
+     "ἐπεισπνέουσιν",
+     "ἡ ἄνω φορὰ τὴν ἐκπνοὴν ποιεῖται"
+    ],
+    "B": [
+     "ἐπανάκλησιν",
+     "ἐπεισπνέουσιν",
+     "διά τε τὴν στενοχωρίαν (τε without a following καί; possibly a lacuna)",
+     "διαστολὴν διαστελλομένου τοῦ θώρακος ᾗ πρόσθεν διεστέλλετο (ᾗ: the construction is doubtful)",
+     "ἐνδεῆ τὴν χρείαν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.601-602": {
    "locus": "K. XV 601–602",
@@ -3615,7 +4742,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "δεινώσιος",
+     "λειποψυχώδεα"
+    ],
+    "A": [
+     "δεινώσιος",
+     "λειποψυχώδεα"
+    ],
+    "B": [
+     "δεινώσιος",
+     "λειποψυχώδεα",
+     "διακαιομένων",
+     "ἱματίων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.603": {
    "locus": "K. XV 603",
@@ -3656,7 +4801,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "περιεστηκόσι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.603-604": {
    "locus": "K. XV 603–604",
@@ -3697,7 +4851,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἣ ὡς (read as ἢ ὡς, 'too long to')",
+     "ἐν οἷς ἔσται καὶ τὰ τῆς πέψεως σημεῖα (antecedent of οἷς unclear: the commentaries or the symptoms)",
+     "ἐπιφαινομένων καλουμένων"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.605": {
    "locus": "K. XV 605",
@@ -3738,7 +4903,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "πλῆθος"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.605-606": {
    "locus": "K. XV 605–606",
@@ -3779,7 +4953,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐκτεκνοῖ"
+    ],
+    "A": [
+     "ἐκτεκνοῖ",
+     "ἀσθενέονται"
+    ],
+    "B": [
+     "ἐκτεκνοῖ",
+     "τῶν ἐκ τῆς διαίτης σκοπῶν",
+     "κακοπάθειαν",
+     "πόνον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.606-607": {
    "locus": "K. XV 606–607",
@@ -3820,7 +5011,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "αὐτή τε κάμνει"
+    ],
+    "A": [
+     "αὐτή τε κάμνει"
+    ],
+    "B": [
+     "ἐναπειλεῖν",
+     "τοῦτο μέν γε",
+     "ἤ τινα τῶν ἀνιαρῶν αὐτῆς ποιοτήτων",
+     "αὐτή τε κάμνει"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.607-608": {
    "locus": "K. XV 607–608",
@@ -3861,7 +5068,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τῆς κατὰ τὸ στόμα κοιλίας αἰσθήσεως",
+     "ὑποσύρωνται",
+     "κάμνει"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.608-609": {
    "locus": "K. XV 608–609",
@@ -3902,7 +5120,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "συντάσεις νεύρων",
+     "κατὰ γένος κοινωνίαν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.609-610": {
    "locus": "K. XV 609–610",
@@ -3943,7 +5171,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "διαφοροῦνται"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.610-611": {
    "locus": "K. XV 610–611",
@@ -3984,7 +5221,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "τῶν χειρωνακτέων",
+     "ἂν (in τοὐναντίον δὲ ἂν οἱ)"
+    ],
+    "B": [
+     "τοὐναντίον δὲ ἂν οἱ (the particle ἂν is anomalous here, perhaps corrupt, e.g. for αὖ)",
+     "καθυβρίζεται τῶν χειρωνακτέων (construction of the genitive unclear)",
+     "κάμνουσι τὴν δύναμιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.611-612": {
    "locus": "K. XV 611–612",
@@ -4025,7 +5276,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀεικές"
+    ],
+    "A": [
+     "ἀεικές"
+    ],
+    "B": [
+     "ἀεικές γε μήν ἐστιν ἀγνοῆσαι τοὺς διὰ κένωσιν ἀσθενοῦντας μᾶλλον ἢ τοὺς δι᾿ ὀδύνην",
+     "κενεαγγείην",
+     "πιέζει",
+     "φλαῦρόν τι πρήξειεν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.613": {
    "locus": "K. XV 613",
@@ -4066,7 +5333,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "καὶ τὰ ἄλλα ἄρθρα μὴ εἰθισμένα πονέειν (elliptical, no main verb; 'so too' supplied)",
+     "τῆς κατὰ τὴν δύναμιν ἀσθενείας (δύναμις taken as the patient's 'strength')",
+     "ἀθρόας"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.613-614": {
    "locus": "K. XV 613–614",
@@ -4107,7 +5385,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.614-615": {
    "locus": "K. XV 614–615",
@@ -4148,7 +5433,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ἀνωτέρω"
+    ],
+    "A": [
+     "ἔξ ἅπαντος",
+     "ἀνωτέρω"
+    ],
+    "B": [
+     "ἐπίκαιρον",
+     "ἀνωτέρω",
+     "ἔτι ἀνωτέρω τοῦ περὶ γ΄ ἢ δ΄",
+     "ἢ εἰ ἐκεῖνος ἰητρευόμενος ταῦτα ταλαιπωρήσειεν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.615-616": {
    "locus": "K. XV 615–616",
@@ -4189,7 +5491,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπίκαιρον",
+     "εὔηθες",
+     "δυσελκής"
+    ],
+    "A": [
+     "ἐπίκαιρον",
+     "εὔηθες",
+     "δυσελκής"
+    ],
+    "B": [
+     "ἐπίκαιρον",
+     "εὔηθες",
+     "δυσελκής",
+     "βαδίζειν τὰ μέτρια"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.616-617": {
    "locus": "K. XV 616–617",
@@ -4230,7 +5552,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ἐπίκαιρον",
+     "χρωτὸς",
+     "εὔηθες"
+    ],
+    "A": [
+     "ἐπίκαιρον",
+     "χρωτὸς",
+     "ἄκυρον",
+     "εὔηθες"
+    ],
+    "B": [
+     "ἐπίκαιρον",
+     "εὔηθες",
+     "δυσελκὴς",
+     "εὐελκὴς",
+     "χρωτὸς",
+     "κατὰ δύναμιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.617-618": {
    "locus": "K. XV 617–618",
@@ -4271,7 +5616,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "προσαίρηται"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.618-619": {
    "locus": "K. XV 618–619",
@@ -4312,7 +5666,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "κἢν (read as καὶ ἤν, beginning a new conditional clause attached to the second ἐλινύειν; the sentence division of the lemma is uncertain)",
+     "ἐλινύειν (rest / keep idle; applied here both to the body and to the belly)",
+     "συμμέτρων (the moderate / commensurate amounts)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.619-620": {
    "locus": "K. XV 619–620",
@@ -4353,7 +5718,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πονήσειε"
+    ],
+    "A": [
+     "πολλαῖς ταῖς κατ᾿ εἶδος βλάβαις",
+     "πονήσειε"
+    ],
+    "B": [
+     "πονήσειε",
+     "γενικῶς νοούμενος πολλαῖς ταῖς κατ᾿ εἶδος βλάβαις",
+     "ὑποθρέψει"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.620-621": {
    "locus": "K. XV 620–621",
@@ -4394,7 +5775,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "κενεαγγικὸν"
+    ],
+    "A": [
+     "κενεαγγικὸν",
+     "ἐρεθιστικὸν"
+    ],
+    "B": [
+     "κενεαγγικὸν",
+     "κελεύω ἤδη"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.621-622": {
    "locus": "K. XV 621–622",
@@ -4435,7 +5831,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "προερεθισμοῦ"
+    ],
+    "A": [
+     "προερεθισμοῦ",
+     "ὑπακούειν"
+    ],
+    "B": [
+     "προερεθισμοῦ",
+     "ὡς μὴ μόνον αὐτῷ τὸ ἐρεθίζειν",
+     "ἐπιθεμένη",
+     "μᾶλλον μέντοι τὸ ἕτερόν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.622-623": {
    "locus": "K. XV 622–623",
@@ -4476,7 +5889,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "εἴ γε μὴν"
+    ],
+    "A": [
+     "εἴ γε μὴν"
+    ],
+    "B": [
+     "κενεαγγικὸν",
+     "εἴ γε μὴν",
+     "ἐργαζομένη ἐστὶ",
+     "τὸ τοιοῦτον αὐτὸ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.624": {
    "locus": "K. XV 624",
@@ -4517,7 +5946,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ἑφθότητα",
+     "μετώπου"
+    ],
+    "A": [
+     "ἑφθότητα",
+     "τύποις",
+     "μετώπου"
+    ],
+    "B": [
+     "ἑφθότητα",
+     "ἐγγραφομένου",
+     "μετώπου",
+     "νώτου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.624-625": {
    "locus": "K. XV 624–625",
@@ -4558,7 +6006,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μὴ πέπτειν δὲ κατὰ τὸ βάθος"
+    ],
+    "A": [
+     "μὴ πέπτειν δὲ κατὰ τὸ βάθος",
+     "ἑφθότητος"
+    ],
+    "B": [
+     "ἣν γὰρ εἶπεν ἑφθότητά τε καὶ διάλυσιν καὶ καρηβαρίαν, ἑνὶ ῥήματι περιληφθεῖσαν",
+     "δι᾿ ὑγρότητα θερμὴν γιγνομένης",
+     "μὴ πέπτειν δὲ κατὰ τὸ βάθος",
+     "διαφορεῖν",
+     "γίγνεσθαι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.626": {
    "locus": "K. XV 626",
@@ -4599,7 +6065,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σημαινόμενον"
+    ],
+    "A": [
+     "τοῖσιδε σημαινόμενον"
+    ],
+    "B": [
+     "σημαινόμενον",
+     "οἰνώδεα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.626-627": {
    "locus": "K. XV 626–627",
@@ -4640,7 +6120,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "έ"
+    ],
+    "A": [
+     "έ"
+    ],
+    "B": [
+     "κιῤῥὸν",
+     "πληκτικήν",
+     "αὐστηρὸν",
+     "δριμὺν",
+     "έ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.627-628": {
    "locus": "K. XV 627–628",
@@ -4681,7 +6178,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀφωρισμένοι",
+     "ᾧ γὰρ ὕδατος οἶνος πλεονεκτεῖ μᾶλλον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.628-629": {
    "locus": "K. XV 628–629",
@@ -4722,7 +6229,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τούτων᾿"
+    ],
+    "A": [
+     "τούτων᾿"
+    ],
+    "B": [
+     "τούτων᾿",
+     "δεόμενοι",
+     "τῶν ἔξωθέν εἰσι συμβεβηκότων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.629-630": {
    "locus": "K. XV 629–630",
@@ -4763,7 +6285,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὥρωμα",
+     "ὅσπερ"
+    ],
+    "A": [
+     "ὑδατώδεις (first occurrence, in the list of colours)",
+     "ὥρωμα",
+     "ὅσπερ",
+     "ἧσσόν ἐστι καρηβαρικώτερος"
+    ],
+    "B": [
+     "ὥρωμα (presumably for ἄρωμα, 'spice')",
+     "ὅσπερ (presumably for ὥσπερ)",
+     "καρηβαρικώτερος (comparative with ἧσσον, redundant; perhaps for καρηβαρικός)",
+     "φρενῶν ἁπτόμενος ('affect the mind' vs. 'diaphragm')",
+     "μεγαλόσπλαγχνος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.630-631": {
    "locus": "K. XV 630–631",
@@ -4804,7 +6347,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὡς κατὰ λόγον τῆς φύσης",
+     "τὴν γεῦσιν τῶν τοιούτων οἴνων γεγονέναι βραχεῖαν στύψιν εἰληφότων"
+    ],
+    "A": [
+     "ὡς κατὰ λόγον τῆς φύσης",
+     "τὴν γεῦσιν τῶν τοιούτων οἴνων γεγονέναι βραχεῖαν στύψιν εἰληφότων"
+    ],
+    "B": [
+     "ὡς κατὰ λόγον τῆς φύσης",
+     "πορίμη",
+     "τὴν γεῦσιν τῶν τοιούτων οἴνων γεγονέναι βραχεῖαν στύψιν εἰληφότων",
+     "νεύρων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.631-632": {
    "locus": "K. XV 631–632",
@@ -4845,7 +6406,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Θήρινός",
+     "Καρυΐνος",
+     "Σκυβελίτης"
+    ],
+    "A": [
+     "Θήρινός",
+     "Καρυΐνος",
+     "Σκυβελίτης"
+    ],
+    "B": [
+     "Θήρινός",
+     "Καρυΐνος",
+     "Σκυβελίτης",
+     "ὥσπερ ὁ δριμὺς ἐν τοῖς σφοδρῶς θερμαίνουσιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.632-633": {
    "locus": "K. XV 632–633",
@@ -4886,7 +6467,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὑπεροπτηθὲν"
+    ],
+    "A": [
+     "ὑπεροπτηθὲν"
+    ],
+    "B": [
+     "ὑπεροπτηθὲν",
+     "κατὰ τὸν ἑαυτῆς λόγον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.633-634": {
    "locus": "K. XV 633–634",
@@ -4927,7 +6522,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "μετάληψις",
+     "καθ᾿ ἃ",
+     "παραγίνεται",
+     "πύλαις"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.634-635": {
    "locus": "K. XV 634–635",
@@ -4968,7 +6575,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ῥύψεως"
+    ],
+    "A": [
+     "ῥύψεως"
+    ],
+    "B": [
+     "περιῤῥέουσι",
+     "ῥύψεως",
+     "ὀξέων χυμῶν",
+     "διψώδης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.635-636": {
    "locus": "K. XV 635–636",
@@ -5009,7 +6632,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "φρενῶν"
+    ],
+    "A": [
+     "φρενῶν"
+    ],
+    "B": [
+     "ταῖς. ποιότησι (stray punctuation in Kühn's text)",
+     "οἰνώδους (the 'vinous' type of wine)",
+     "ἅπτεσθαι φρενῶν",
+     "ἐκ τοῦ ῥωννύναι τὴν δύναμιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.636-637": {
    "locus": "K. XV 636–637",
@@ -5050,7 +6689,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὅλον τοῦτο λέγειν",
+     "μεγαλοσπλάγχνους",
+     "ὠχράν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.637-638": {
    "locus": "K. XV 637–638",
@@ -5091,7 +6741,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὅμοτον",
+     "πνευματώσεις"
+    ],
+    "A": [
+     "ὅμοτον",
+     "αὐτοῖς τούτοις μόνοις",
+     "πνευματώσεις"
+    ],
+    "B": [
+     "ὅμοτον (read as ὅμοιον, 'like')",
+     "χυμοί (juices vs. humours/flavours)",
+     "συνάγουσιν",
+     "πνευματώσεις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.638-639": {
    "locus": "K. XV 638–639",
@@ -5132,7 +6801,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ποριμωτέραν"
+    ],
+    "A": [
+     "ποριμωτέραν"
+    ],
+    "B": [
+     "τὴν φύσιν (possibly a corruption of τὴν φῦσαν, 'the flatus', given φύσης earlier; translated literally as 'nature')",
+     "ποριμωτέραν",
+     "ὑπὸ τούτων (taken as 'by these [lower] parts')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.639-640": {
    "locus": "K. XV 639–640",
@@ -5173,7 +6857,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "μέλανα (in the final sentence, where the lemma concerns the sweet wine)"
+    ],
+    "B": [
+     "τὸν μέλανά (last sentence: the lemma compares the sweet wine, so μέλανα may be corrupt for γλυκὺν; translated as transmitted)",
+     "ὡς ἐν οἴνοις (rendered 'as wines go')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.641": {
    "locus": "K. XV 641",
@@ -5214,7 +6910,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "καθάπερ γε κᾀπειδὰν μὴ πολὺ ᾖ πρὸς τὸν κιῤῥὸν ἀποκεχωρηκὼς, ὡς ἐκλελύσθαι"
+    ],
+    "B": [
+     "καθάπερ γε κᾀπειδὰν μὴ πολὺ ᾖ πρὸς τὸν κιῤῥὸν ἀποκεχωρηκὼς, ὡς ἐκλελύσθαι (whether ὡς gives the degree excluded, 'not so far that...', or the result, 'so that...')",
+     "στρυφνὸν",
+     "αὐστηρόν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.642": {
    "locus": "K. XV 642",
@@ -5255,7 +6964,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τέγγων",
+     "πάντῃ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.642-643": {
    "locus": "K. XV 642–643",
@@ -5296,7 +7015,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "καταῤῥηκτικὸς"
+    ],
+    "A": [
+     "καταῤῥηκτικὸς"
+    ],
+    "B": [
+     "καταῤῥηκτικὸς",
+     "ῥύεται",
+     "προτρέπηται",
+     "ἀκαταμάθητα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.643-644": {
    "locus": "K. XV 643–644",
@@ -5337,7 +7072,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διαστήματα"
+    ],
+    "A": [
+     "διαστήματα"
+    ],
+    "B": [
+     "κιῤῥὸς",
+     "ξανθός",
+     "διαστήματα",
+     "ὡς ἐν λευκοῖς οἴνοις",
+     "εὐθὺς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.644-645": {
    "locus": "K. XV 644–645",
@@ -5378,7 +7130,27 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "φρενῶν ἅψις",
+     "Ἀναβάτης"
+    ],
+    "A": [
+     "φρενῶν ἅψις",
+     "Ἀναβάτης"
+    ],
+    "B": [
+     "φρενῶν ἅψις",
+     "ξυσματωδέστερα",
+     "πλαδαρώτερα",
+     "Περπερίναν",
+     "Ἀναβάτης",
+     "ἐκ τοῦ λευκοῦ καὶ ὁκόσα τουτέοισιν ἐμφερέα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.645-646": {
    "locus": "K. XV 645–646",
@@ -5419,7 +7191,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διττὸς μὲν ἑκατέρᾳ χρόᾳ"
+    ],
+    "A": [
+     "διττὸς μὲν ἑκατέρᾳ χρόᾳ"
+    ],
+    "B": [
+     "ξυσματώδη",
+     "γνώμης",
+     "διττὸς μὲν ἑκατέρᾳ χρόᾳ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.646-647": {
    "locus": "K. XV 646–647",
@@ -5460,7 +7247,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "φρενῶν"
+    ],
+    "A": [
+     "φρενῶν"
+    ],
+    "B": [
+     "ἐν δὲ ταῖς καρηβαρίαις (the δὲ is awkward after the preceding clause; possibly carried over from the Hippocratic lemma)",
+     "φρενῶν (rendered 'mind'; could also be 'wits' or 'senses')",
+     "κᾀκεῖνα (construction loose: accusative of respect / 'in those diseases')",
+     "ἀκρητέστερος / ἀκρατέστερος ('more unmixed', i.e. less diluted, stronger)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.647-648": {
    "locus": "K. XV 647–648",
@@ -5501,7 +7304,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἄτονος",
+     "Τιτακαζηνὸς",
+     "Τιβῖνος"
+    ],
+    "A": [
+     "ἄτονος",
+     "Τιτακαζηνὸς",
+     "Τιβῖνος"
+    ],
+    "B": [
+     "στρυφνότητα",
+     "ἄτονος",
+     "Τιτακαζηνὸς",
+     "Τιβῖνος",
+     "κατὰ τὸ πάρεργον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.648-649": {
    "locus": "K. XV 648–649",
@@ -5542,7 +7366,28 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "οἷον εἴρηκα",
+     "ἐνίῃ",
+     "φρενῶν"
+    ],
+    "A": [
+     "οἷον εἴρηκα",
+     "ἐνίῃ",
+     "φρενῶν"
+    ],
+    "B": [
+     "ὀλιγοφόρου",
+     "ἐνίῃ μὲν ἰσχυρότερον, ἐνίῃ δὲ καὶ ἀσθενέστερον",
+     "οἷον εἴρηκα",
+     "ἐν οἷς χωρίοις",
+     "φρενῶν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.650": {
    "locus": "K. XV 650",
@@ -5583,7 +7428,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἐξαρκέσαι ποιῆσαι τὸν κάμνοντα"
+    ],
+    "B": [
+     "ἐξαρκέσαι ποιῆσαι",
+     "παραιτέρω",
+     "χυλῷ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.650-651": {
    "locus": "K. XV 650–651",
@@ -5624,7 +7482,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "αὑτοῦ ὑδαρέστερον"
+    ],
+    "B": [
+     "αὑτοῦ (in συμφέρει γὰρ αὑτοῦ ὑδαρέστερον: taken as 'than it usually is', i.e. comparative genitive 'than itself'; possibly corrupt for αὐτοῦ)",
+     "οἰδισκόμενα (rare form; rendered 'oedematous')",
+     "κράσεως (rendered 'mixing', i.e. the proportion of the mixture)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.651-652": {
    "locus": "K. XV 651–652",
@@ -5665,7 +7536,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "καταγλισχραίνει",
+     "σμηγματῶδές",
+     "ποριμώτερον"
+    ],
+    "A": [
+     "καταγλισχραίνει",
+     "σμηγματῶδές",
+     "ποριμώτερον"
+    ],
+    "B": [
+     "καταγλισχραίνει",
+     "σμηγματῶδές",
+     "μᾶλλον τοῦ μετρίου",
+     "ποριμώτερον",
+     "αὐτοῦ τὰς ὁδούς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.652-653": {
    "locus": "K. XV 652–653",
@@ -5706,7 +7598,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἄκρατον"
+    ],
+    "A": [
+     "ἄκρατον"
+    ],
+    "B": [
+     "ἄκρατον (literally 'unmixed'; makes poor sense here, possibly corrupt, e.g. for ἄπρακτον 'ineffective'; rendered by sense)",
+     "σμηγματῶδες (rendered 'soap-like')",
+     "σμηκτική (rendered 'abstersive')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.653-654": {
    "locus": "K. XV 653–654",
@@ -5747,7 +7654,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὑπεζωκότος"
+    ],
+    "A": [
+     "ὑπεζωκότος"
+    ],
+    "B": [
+     "ὑπεζωκότος",
+     "μεταληφθῆναι",
+     "σμηγματῶδές",
+     "καταγλισχραίνει"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.655": {
    "locus": "K. XV 655",
@@ -5788,7 +7711,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πεπονθέναι"
+    ],
+    "A": [
+     "πεπονθέναι"
+    ],
+    "B": [
+     "ἀθροώτερον",
+     "ταὐτὸν ἔχειν τούτῳ",
+     "πεπονθέναι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.655-656": {
    "locus": "K. XV 655–656",
@@ -5829,7 +7767,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐνεργεστάτην",
+     "λαιμὸν"
+    ],
+    "A": [
+     "ἐνεργεστάτην",
+     "λαιμὸν"
+    ],
+    "B": [
+     "λαιμὸν",
+     "λαιμῷ",
+     "χυμῷ",
+     "ἐνεργεστάτην",
+     "πώς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.656-657": {
    "locus": "K. XV 656–657",
@@ -5870,7 +7827,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συκωτὰ"
+    ],
+    "A": [
+     "μεταβάλλειν ἐστὶ τὸ χολῶδες αὐτό",
+     "συκωτὰ"
+    ],
+    "B": [
+     "μεταβάλλειν ἐστὶ τὸ χολῶδες αὐτό (ἐστὶ probably corrupt for εἰς; translated as 'change it into what is bilious')",
+     "κατακορεστέρων",
+     "συκωτὰ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.657-658": {
    "locus": "K. XV 657–658",
@@ -5911,7 +7884,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "τὸ τοῖς κοπτομένοις ὑγροῖς ὑπὸ πνεύματος"
+    ],
+    "B": [
+     "τὸ τοῖς κοπτομένοις ὑγροῖς (τὸ is probably a corruption of τὸν [sc. λόγον]; rendered so)",
+     "πυῤῥὰν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.658-659": {
    "locus": "K. XV 658–659",
@@ -5952,7 +7937,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κατακορέως"
+    ],
+    "A": [
+     "κατακορέως"
+    ],
+    "B": [
+     "τὸ γάρ τοι κοινὸν ὄνομα νῦν ἴδιον ἐγένετο τῶν φλεγμαινόντων",
+     "μᾶλλον τοῦ καιροῦ κατακορέως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.659-660": {
    "locus": "K. XV 659–660",
@@ -5993,7 +7992,17 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὁδοποιεῖν",
+     "ποριμώτερα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.660-661": {
    "locus": "K. XV 660–661",
@@ -6034,7 +8043,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "κατακορέως",
+     "μᾶλλον τοῦ καιροῦ",
+     "συντηκτικὸν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.661-662": {
    "locus": "K. XV 661–662",
@@ -6075,7 +8095,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὁρμᾷ",
+     "σινόμορα",
+     "ἑλκῶδες"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.662-663": {
    "locus": "K. XV 662–663",
@@ -6116,7 +8147,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ξυσματώδη"
+    ],
+    "A": [
+     "ξυσματώδη"
+    ],
+    "B": [
+     "ξυσματώδη",
+     "κατακορῆ",
+     "ὁρμᾷ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.663-664": {
    "locus": "K. XV 663–664",
@@ -6157,7 +8203,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τὰ μετὰ τὸ λουτρὸν",
+     "συντηκτικοῖς",
+     "χυλὸν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.665": {
    "locus": "K. XV 665",
@@ -6198,7 +8255,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀλλ᾿ ἐπεὶ",
+     "ἐκλήθη"
+    ],
+    "A": [
+     "ἀλλ᾿ ἐπεὶ",
+     "ἐκλήθη δὲ τοῦτο"
+    ],
+    "B": [
+     "ἀλλ᾿ ἐπεὶ",
+     "ἐκλήθη",
+     "ταχυθάνατον",
+     "κατά τι συμβεβηκὸς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.666": {
    "locus": "K. XV 666",
@@ -6239,7 +8314,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "καθαιροῦσι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.666-667": {
    "locus": "K. XV 666–667",
@@ -6280,7 +8364,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "χυλῷ πτισάνης ... μόνης (the dative χυλῷ and the genitive μόνης agreeing with πτισάνης are awkward; perhaps read μόνῳ)",
+     "τὴν ξηρότητα τοῦ σώματος τῆς γαστρὸς (either 'the dryness of the body of the stomach' or 'of the body and of the stomach')",
+     "ἀποκαρτεροῦντας (rendered 'those who starve themselves')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.667-668": {
    "locus": "K. XV 667–668",
@@ -6321,7 +8416,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "οἶς (read as οἷς)",
+     "δεόντως",
+     "ὑπακτικώτερον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.668-669": {
    "locus": "K. XV 668–669",
@@ -6362,7 +8468,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.669-670": {
    "locus": "K. XV 669–670",
@@ -6403,7 +8516,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὥστε ὕδωρ εἶναι",
+     "προσειληφὸς, ἢ μετειληφὸς",
+     "πολυφόρος",
+     "ἐς ἰσχὺν ἀμφοῖν",
+     "ὅμως τοίνυν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.670-671": {
    "locus": "K. XV 670–671",
@@ -6444,7 +8570,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀκρατεστέρων"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.671-672": {
    "locus": "K. XV 671–672",
@@ -6485,7 +8620,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διαφέρει οὐδὲν ἧττον"
+    ],
+    "A": [
+     "διαφέρει οὐδὲν ἧττον"
+    ],
+    "B": [
+     "διαφέρει οὐδὲν ἧττον",
+     "λογίσασθαι δεῖν ἀνάλογον τὸ μελίκρατον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.672-673": {
    "locus": "K. XV 672–673",
@@ -6526,7 +8675,19 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὀλιγοφόρου",
+     "ἐπὶ πλέον τῶν ἀνθρώπων",
+     "οὐ κατὰ τὸν αὐτὸν χρόνον",
+     "ἐξαρκέσουσιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.673-674": {
    "locus": "K. XV 673–674",
@@ -6567,7 +8728,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "κόπρου πολλαπλασίου διεξιόντος (sits awkwardly with the preceding κόπριον ... σύμμετρον; translated as transmitted)",
+     "διαφθειρόμενα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.674-675": {
    "locus": "K. XV 674–675",
@@ -6608,7 +8779,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐς τιμωρίην",
+     "ἄγχιστα"
+    ],
+    "A": [
+     "ἀκοπρωδέστερον",
+     "ἐς τιμωρίην",
+     "ἄγχιστα"
+    ],
+    "B": [
+     "ὑφήγησίς",
+     "ἄγχιστα",
+     "τὰ πλέονα τοῦ αἴσχεος",
+     "ἐς τιμωρίην"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.676": {
    "locus": "K. XV 676",
@@ -6649,7 +8839,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "καιροὺς"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.676-677": {
    "locus": "K. XV 676–677",
@@ -6690,7 +8889,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "καθαιρεῖται",
+     "εὔπνοον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.677-678": {
    "locus": "K. XV 677–678",
@@ -6731,7 +8940,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μέσον",
+     "ἐγκέρχνοντα",
+     "διαπτερώσειε"
+    ],
+    "A": [
+     "μέσον",
+     "ἐγκέρχνοντα",
+     "διαπτερώσειε"
+    ],
+    "B": [
+     "ἐγκέρχνοντα",
+     "διαπτερώσειε",
+     "μέσον",
+     "προσεγλίσχρηνε",
+     "βρόγχον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.678-679": {
    "locus": "K. XV 678–679",
@@ -6772,7 +9002,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἔχομεν"
+    ],
+    "A": [
+     "ἔχομεν",
+     "διὰ τὸ σ",
+     "μόνῳ"
+    ],
+    "B": [
+     "ἔχομεν (rendered 'we employ'; possibly corrupt for a form of χρώμεθα)",
+     "ἀποῤῥύψαν (rendered 'cleansed away')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.679-680": {
    "locus": "K. XV 679–680",
@@ -6813,7 +9059,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "καταγλισχραίνεσθαι",
+     "προστεκμαίρεσθαι",
+     "κᾒν ἐλπίδα ἔχῃ",
+     "ἐνεχόμενα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.681": {
    "locus": "K. XV 681",
@@ -6854,7 +9112,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀκροχλίαρον"
+    ],
+    "A": [
+     "ἀκροχλίαρον"
+    ],
+    "B": [
+     "ἀποῤῥύψαν",
+     "ἀκολουθήσει πνιγῆναι",
+     "ἀκροχλίαρον",
+     "λάβρως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.681-682": {
    "locus": "K. XV 681–682",
@@ -6895,7 +9169,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἀκροχλίαρον"
+    ],
+    "B": [
+     "μηδὲν ἀναπτύῃ τι",
+     "μή πως εὐθέως",
+     "ἄκρως χλιαρόν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.683": {
    "locus": "K. XV 683",
@@ -6936,7 +9223,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "χυμὸς"
+    ],
+    "B": [
+     "ἔποξυ",
+     "ἄδιψον",
+     "κράσεως"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.683-684": {
    "locus": "K. XV 683–684",
@@ -6977,7 +9277,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "αὐταῖς (feminine plural, it does not agree with neuter νοσήματα; taken as referring to the diseases, cf. αἱ τοιαῦται νόσοι in the preceding context)",
+     "ἐκχολωθῇ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.684-685": {
    "locus": "K. XV 684–685",
@@ -7018,7 +9328,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὠφέλειον"
+    ],
+    "A": [
+     "ὠφέλειον"
+    ],
+    "B": [
+     "ὠφέλειον (apparently for ὠφέλειαν)",
+     "πλαδαρώτερον",
+     "ποδηγεῖ τοῖς ὀῤῥώδεσί τε καὶ χολώδεσι περιττώμασιν (dative construction)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.685-686": {
    "locus": "K. XV 685–686",
@@ -7059,7 +9384,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπαγωγὰς",
+     "πλάδον"
+    ],
+    "A": [
+     "ἐπαγωγὰς",
+     "πλάδον"
+    ],
+    "B": [
+     "ἐπαγωγὰς",
+     "πλάδον",
+     "γυιοῖ",
+     "ξυσματώδης διάθεσις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.686-687": {
    "locus": "K. XV 686–687",
@@ -7100,7 +9443,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ταχύτητος"
+    ],
+    "A": [
+     "ταχύτητος",
+     "τούτου φύσαις"
+    ],
+    "B": [
+     "ταχύτητος (possibly corrupt; ταύτης 'its work' would give better sense)",
+     "ἀπωθεῖσθαι ... πρὸς τῶν μερῶν (passive 'thrust away by the parts' vs. 'away from the parts')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.687-688": {
    "locus": "K. XV 687–688",
@@ -7141,7 +9499,25 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ξυσματώδης",
+     "στόμαχον"
+    ],
+    "A": [
+     "ξυσματώδης",
+     "στόμαχον"
+    ],
+    "B": [
+     "ξυσματώδης",
+     "στόμαχον",
+     "συμπληροῦνται",
+     "ποιήσηται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.689": {
    "locus": "K. XV 689",
@@ -7182,7 +9558,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "πολὺ μετὰ ῥοφήματος ᾖ"
+    ],
+    "B": [
+     "ὁκόταν πολὺ μετὰ ῥοφήματος ᾖ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.689-690": {
    "locus": "K. XV 689–690",
@@ -7223,7 +9610,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἀρκεῖ δὲ τὸν μεταξὺ χρόνον"
+    ],
+    "B": [
+     "προδιασμήχεσθαι",
+     "χά ριν",
+     "ἀρκεῖ δὲ τὸν μεταξὺ χρόνον ... ὥστε ... ἐμπεσεῖν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.690-691": {
    "locus": "K. XV 690–691",
@@ -7264,7 +9664,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ὅταν τῆς ἐκ μελικράτου ὠφελείας",
+     "τῆς ἰσχύος ἀφαιρέοιτο"
+    ],
+    "B": [
+     "ἀφαιρέοιτο (middle/passive sense: 'would take away from the melicrat its strength' vs. 'the melicrat would be deprived of its strength')",
+     "ὅταν (in 'καὶ ὅταν τῆς ἐκ μελικράτου ὠφελείας', apparently for ὅτι, 'and because'; possibly corrupt)",
+     "Ἢν. (stray punctuation in Kühn)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.691-692": {
    "locus": "K. XV 691–692",
@@ -7305,7 +9719,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὀξέος (accented as if from ὀξύς, but the sense requires ὄξεος, genitive of ὄξος, 'vinegar')",
+     "συνεψεῖν δὲ δηλονότι προσήκει μιγνύμενον τῷ μελικράτῳ τὸ ὄξος (construction of μιγνύμενον)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.692-693": {
    "locus": "K. XV 692–693",
@@ -7346,7 +9770,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "πλεῖον μέν ἐστι τῆς εἰρημένης ποιότητος"
+    ],
+    "B": [
+     "μετεωριζόμενα",
+     "ἀναγωγὸν",
+     "κατάκορος",
+     "πολεμιώτατον ἢ",
+     "ἀκριβῆ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.694": {
    "locus": "K. XV 694",
@@ -7387,7 +9826,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "φαρμάκου βλάπτεται (Kühn lacks punctuation between the two clauses; a stop is assumed after φαρμάκου)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.694-695": {
    "locus": "K. XV 694–695",
@@ -7428,7 +9876,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "φιλαδυναμιώτατον"
+    ],
+    "A": [
+     "φιλαδυναμιώτατον",
+     "ἔργον ὅ τι προσθέω"
+    ],
+    "B": [
+     "φιλαδυναμιώτατον",
+     "πλημμυρίδα",
+     "κάκιστον ἑωυτοῦ",
+     "ἀλλ᾿ ἧσσον τῶν ἄλλων εἴ τις διὰ παντὸς ὕδατι ποτῷ χρέοιτο",
+     "ἐπιπικραίνει"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.695-696": {
    "locus": "K. XV 695–696",
@@ -7469,7 +9935,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "πεπυρωμένον",
+     "ἐγκλυδαστικόν",
+     "ἐπιπολαστικόν"
+    ],
+    "A": [
+     "πεπυρωμένον",
+     "ἐγκλυδαστικόν",
+     "ἐπιπολαστικόν",
+     "δυσυποβίβαστον"
+    ],
+    "B": [
+     "πεπυρωμένον (subject unclear: the liver, or the patient/body; 'fiery-hot' or 'inflamed')",
+     "ἐγκλυδαστικόν",
+     "ἐπιπολαστικόν",
+     "ἄκοπρον",
+     "ἐς ὅ τι ἂν αὐτέων ὁρμήσῃ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.696-697": {
    "locus": "K. XV 696–697",
@@ -7510,7 +9998,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "κλύδωνας",
+     "ὡς ὅταν γε ᾖ χολώδης ἐκείνη",
+     "τοῦ λόγου τοίνυν ὄντος ἐφ᾿ ἑκάστου τῶν κρινομένων ὑπ᾿ αὐτοῦ περὶ τῶν ἀρίστων"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.697-698": {
    "locus": "K. XV 697–698",
@@ -7551,7 +10050,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μίξιν ἄκρατον"
+    ],
+    "A": [
+     "μίξιν ἄκρατον"
+    ],
+    "B": [
+     "μίξιν ἄκρατον",
+     "ὅτι μηδὲ τὴν δύναμιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.698-699": {
    "locus": "K. XV 698–699",
@@ -7592,7 +10105,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἐπὶ δὲ τῶν νοσούντων ἔτι καὶ μᾶλλον"
+    ],
+    "B": [
+     "ἔτι καὶ μᾶλλον",
+     "ἐφελκομένην",
+     "αὐτὸ τοῦτο μόνον εἰλικρινὲς",
+     "ἔμφασιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.699-700": {
    "locus": "K. XV 699–700",
@@ -7633,7 +10160,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἄκοπρον",
+     "πλημμυρίδα"
+    ],
+    "A": [
+     "ἄκοπρον",
+     "πλημμυρίδα"
+    ],
+    "B": [
+     "ἄκοπρον",
+     "μεγαλοσπλάγχνοις",
+     "ἐκχολωθῇ",
+     "πλημμυρίδα",
+     "συντελές"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.700-701": {
    "locus": "K. XV 700–701",
@@ -7674,7 +10220,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "φρενῶν ἅψιν",
+     "μένος",
+     "γνώμης",
+     "ἄοσμον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.701-702": {
    "locus": "K. XV 701–702",
@@ -7715,7 +10273,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "συνεθηστέρου"
+    ],
+    "A": [
+     "συνεθηστέρου"
+    ],
+    "B": [
+     "συνεθηστέρου (read as συνηθεστέρου, 'more familiar')",
+     "ἅψις / ἅπτοιτο (rendered 'laying hold' / 'lay hold of'; 'touching' / 'touch' is also possible)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.702-703": {
    "locus": "K. XV 702–703",
@@ -7756,7 +10328,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἑκτημορίτην"
+    ],
+    "A": [
+     "ἑκτημορίτην",
+     "κηρίνους κυάθους δώδεκα ποιήσαντας εἰς τὸν ... κύαθον"
+    ],
+    "B": [
+     "ἑκτημορίτην"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.703-704": {
    "locus": "K. XV 703–704",
@@ -7797,7 +10383,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "πλημμυρίδα",
+     "ἀναχθῆναι (subject unexpressed; supplied as '[matter]' brought up from the lung)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.704-705": {
    "locus": "K. XV 704–705",
@@ -7838,7 +10434,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "χλοίης"
+    ],
+    "A": [
+     "χλοίης"
+    ],
+    "B": [
+     "χλοίης",
+     "στεμφύλων",
+     "ὅταν οὖν ἄν",
+     "τὰ μετὰ τὸ λουτρόν",
+     "ἀπαρασκευασίην"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.705-706": {
    "locus": "K. XV 705–706",
@@ -7879,7 +10492,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συχνοῦ",
+     "ἐμβατῶν",
+     "πυέλοις"
+    ],
+    "A": [
+     "συχνοῦ",
+     "ἐμβατῶν",
+     "πυέλοις"
+    ],
+    "B": [
+     "συχνοῦ",
+     "λάβρου",
+     "ἐμβατῶν ταῖς πυέλοις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.706-707": {
    "locus": "K. XV 706–707",
@@ -7920,7 +10552,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "σμήγματι",
+     "ῥυμμάτων"
+    ],
+    "A": [
+     "σμήχεσθαι",
+     "σμήγματι",
+     "ῥυμμάτων"
+    ],
+    "B": [
+     "συχνοῦ",
+     "λάβρου",
+     "ἤν γε μὴ οὕτω δέῃ",
+     "πολλαπλασίῳ ἢ ὡς νομίζεται σμήγματι",
+     "προσκαταχεῖσθαι",
+     "μετακαταχεῖσθαι",
+     "ῥυμμάτων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.707-708": {
    "locus": "K. XV 707–708",
@@ -7961,7 +10615,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "σμηχᾶσθαι",
+     "σμᾶσθαι",
+     "ὅλου σμήγματος",
+     "ἐπεμβάλλοντας"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.709": {
    "locus": "K. XV 709",
@@ -8002,7 +10668,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἐς εὐέμβατον"
+    ],
+    "B": [
+     "στενοῦ",
+     "Τοῦτο τὸ κοινόν ἐστιν",
+     "αὐτοφυέσιν ὕδασιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.710": {
    "locus": "K. XV 710",
@@ -8043,7 +10722,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μετακέρασμα"
+    ],
+    "A": [
+     "μετακέρασμα"
+    ],
+    "B": [
+     "μετακέρασμα",
+     "σμήχειν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.710-711": {
    "locus": "K. XV 710–711",
@@ -8084,7 +10777,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὑφ᾿ ἓν",
+     "μετακέρασμα",
+     "δεξαμενὴν",
+     "τῇ μετὰ προθέσει"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.711-712": {
    "locus": "K. XV 711–712",
@@ -8125,7 +10830,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τοῖ"
+    ],
+    "A": [
+     "τοῖ"
+    ],
+    "B": [
+     "τοῖ (printed thus in Kühn; taken as τοῦ)",
+     "ἱκανῶς (taken as 'decidedly, quite')",
+     "μετακέρασμα (rendered 'after-mixture')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.713": {
    "locus": "K. XV 713",
@@ -8166,7 +10886,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.713-714": {
    "locus": "K. XV 713–714",
@@ -8207,7 +10934,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἄγναπτα",
+     "λίπους",
+     "ἐμβαλεῖν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.714-715": {
    "locus": "K. XV 714–715",
@@ -8248,7 +10986,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πω"
+    ],
+    "A": [
+     "ἄδηλον μὲν εἰ καὶ ἔχρισέ πω"
+    ],
+    "B": [
+     "πω",
+     "περὶ τῆς κατὰ τὸ λουτρὸν χρήσεως … τὸ περὶ τοῦ κατὰ τὸ λουτρὸν (the two phrases are identical as transmitted; one probably stood for use 'after' (ἐπὶ) the bath, the other for use 'during' it)",
+     "πρόδηλον δὲ καὶ καθύγρου τοῦ σώματος ὄντος ἀλείφειν",
+     "τοῦ ψυχροῦ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.716": {
    "locus": "K. XV 716",
@@ -8289,7 +11043,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "μετακεράσματι",
+     "οὐ μὴν ὑπὸ σπόγγου τοῦτο ποιεῖν ἔτι δυνατὸν, ὅτι μὴ κατ᾿ ἀρχὰς"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.716-717": {
    "locus": "K. XV 716–717",
@@ -8330,7 +11094,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μικρὸν ἢ καθ᾿ ἑαυτὸν"
+    ],
+    "A": [
+     "μικρὸν ἢ καθ᾿ ἑαυτὸν"
+    ],
+    "B": [
+     "μικρὸν ἢ καθ᾿ ἑαυτὸν",
+     "νεοῤῥόφητον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.717-718": {
    "locus": "K. XV 717–718",
@@ -8371,7 +11149,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.718-719": {
    "locus": "K. XV 718–719",
@@ -8412,7 +11197,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.719-720": {
    "locus": "K. XV 719–720",
@@ -8453,7 +11245,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "οὐχ ἡ περιπνευμονία φέρει",
+     "οὔθ᾿ ὅλως",
+     "ἑστήκει",
+     "προεληλύθει"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.720-721": {
    "locus": "K. XV 720–721",
@@ -8494,7 +11298,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "γεγυωμένους",
+     "πρὸς τὰ ἄλλα ἀρήγῃ"
+    ],
+    "A": [
+     "γεγυωμένους",
+     "πρὸς τὰ ἄλλα ἀρήγῃ"
+    ],
+    "B": [
+     "γεγυωμένους",
+     "πρὸς τὰ ἄλλα ἀρήγῃ",
+     "τοῦ καιροῦ",
+     "ἀντισπῶν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.721-722": {
    "locus": "K. XV 721–722",
@@ -8535,7 +11357,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "λαύρου"
+    ],
+    "A": [
+     "λαύρου"
+    ],
+    "B": [
+     "ἐκκεχολωμένοι",
+     "λαύρου",
+     "ἀρήγῃ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.722-723": {
    "locus": "K. XV 722–723",
@@ -8576,7 +11413,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐν ᾧ (antecedent unclear: the masculine relative should refer to καιρόν, but the sense seems to require 'in this passage', i.e. the feminine ῥῆσις; possibly corrupt)",
+     "ἐξ ἡμισείας ἐνέγραψε (rendered 'wrote in by half', i.e. only half of each passage)",
+     "προσλαμβάνουσι τὸν ἐκ τοῦ ἔθους σκοπόν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.724": {
    "locus": "K. XV 724",
@@ -8617,7 +11465,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μέρεσι"
+    ],
+    "A": [
+     "μέρεσι"
+    ],
+    "B": [
+     "ἐν τοῖσδε τοῖς μέρεσι τῶν νοσημάτων (whether μέρεσι means 'divisions/classes' of diseases or bodily 'parts', i.e. diseases of these parts)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.724-725": {
    "locus": "K. XV 724–725",
@@ -8658,7 +11519,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "οἷσι μὲν γὰρ προσδέεταί τινος κάρτα τουτέων, ὁκόσα λουτρὸν ἀγαθὸν ποιέει, οὐ λούειν, καὶ ὅσα ἂν λουτρῷ ὠφελέηται"
+    ],
+    "B": [
+     "οὐ λούειν",
+     "καὶ ὅσα ἂν λουτρῷ ὠφελέηται",
+     "ἐφ᾿ οἷσι λούεσθαι ξυμφέρει"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.725-726": {
    "locus": "K. XV 725–726",
@@ -8699,7 +11573,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.726-727": {
    "locus": "K. XV 726–727",
@@ -8740,7 +11621,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἁλικὸν"
+    ],
+    "B": [
+     "ἐν τῷ καθόλου περὶ λουτρῶν δυνάμεων",
+     "καθάπερ ὁ πικρόχολος χυμὸς, οὕτω καὶ ὁ φλεγματικὸς",
+     "καυσωδῶς"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.727-728": {
    "locus": "K. XV 727–728",
@@ -8781,7 +11675,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διατήματα"
+    ],
+    "A": [
+     "διατήματα"
+    ],
+    "B": [
+     "διατήματα (apparently a corruption of διαιτήματα, 'regimens')",
+     "σκοποὺς (rendered 'aims'; could be rendered 'indications')",
+     "περὶ ὦν (read as περὶ ὧν)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.728-729": {
    "locus": "K. XV 728–729",
@@ -8822,7 +11731,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "καταγλιχρομένου"
+    ],
+    "A": [
+     "τοῦτο δ᾿ ἢν",
+     "καταγλιχρομένου"
+    ],
+    "B": [
+     "καταγλιχρομένου",
+     "ἀσαπέως",
+     "ὑποκενώσας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.729-730": {
    "locus": "K. XV 729–730",
@@ -8863,7 +11788,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "περαιουμένην"
+    ],
+    "A": [
+     "σημαίνῃ",
+     "περαιουμένην"
+    ],
+    "B": [
+     "ὁ παλαιότερος",
+     "περαιουμένην",
+     "τῶν τοιῶνδε φαρμάκων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.730-731": {
    "locus": "K. XV 730–731",
@@ -8904,7 +11845,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τρέφει"
+    ],
+    "A": [
+     "τρέφει"
+    ],
+    "B": [
+     "τρέφει οὐχ ὡς πρὸς τὸν φαυλότατον σκοπὸν",
+     "καὶ περὶ τῆς τῶν καμνόντων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.732": {
    "locus": "K. XV 732",
@@ -8945,7 +11900,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.732-733": {
    "locus": "K. XV 732–733",
@@ -8986,7 +11948,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "προαίρεσιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.733-734": {
    "locus": "K. XV 733–734",
@@ -9027,7 +11998,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τεσσάρων (four kinds are announced but only three are explicitly listed; the 'one of the two' class presumably counts as two, diction-only and thought-only, or the text is defective)",
+     "τοῦ δὲ καθ᾿ ἕτερον μόνον (the same reading: the class may be meant as two separate kinds)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.734-735": {
    "locus": "K. XV 734–735",
@@ -9068,7 +12049,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἑαυτῇ συμμεταβάλλουσα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.735-736": {
    "locus": "K. XV 735–736",
@@ -9109,7 +12099,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀκρατεστέρου βραχὺ"
+    ],
+    "A": [
+     "ἀκρατεστέρου βραχὺ"
+    ],
+    "B": [
+     "τεθαλασσωμένον",
+     "ἐκπυροῦται",
+     "ἀκρατεστέρου βραχὺ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.736-737": {
    "locus": "K. XV 736–737",
@@ -9150,7 +12155,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "στόμαχος"
+    ],
+    "A": [
+     "στόμαχος"
+    ],
+    "B": [
+     "καυσώδης",
+     "οὐκ ἐξ ἀνάγκης εἰ μὴ αὐτὸ τὸ μέρος τὴν δίψαν ἐργάζεται",
+     "στόμαχος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.737-738": {
    "locus": "K. XV 737–738",
@@ -9191,7 +12211,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὀστεοκόπου"
+    ],
+    "A": [
+     "ὀστεοκόπου"
+    ],
+    "B": [
+     "ὀστεοκόπου",
+     "ἐπιχυθῆναι τῶν εἰρημένων μορίων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.738-739": {
    "locus": "K. XV 738–739",
@@ -9232,7 +12266,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "Καὶ κατὰ τὴν ἀρχὴν εἴρητο καὶ νυνὶ δ᾿ αὖ τὸ ἀναξηρανθῆναι προσέθηκε",
+     "ἑλκώδη κόπον",
+     "τεθαλασσωμένου"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.739-740": {
    "locus": "K. XV 739–740",
@@ -9273,7 +12318,19 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [
+     "κατὰ τὴν κρᾶσιν ἔχοντος τὸ πλεῖον"
+    ],
+    "B": [
+     "οἴνου κατὰ τὴν κρᾶσιν ἔχοντος τὸ πλεῖον",
+     "συνεδρεύοντα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.740-741": {
    "locus": "K. XV 740–741",
@@ -9314,7 +12371,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "καταφορὰς",
+     "ὅτι γε μὴ καὶ κατὰ τὴν ἐπιῤῥοὴν τῶν ἰχώρων αὐτῶν, οὐ μόνον διὰ τὴν ὁλκὴν γίγνεσθαι"
+    ],
+    "A": [
+     "καταφορὰς",
+     "ὅτι γε μὴ καὶ κατὰ τὴν ἐπιῤῥοὴν τῶν ἰχώρων αὐτῶν, οὐ μόνον διὰ τὴν ὁλκὴν γίγνεσθαι"
+    ],
+    "B": [
+     "ὅτι γε μὴ καὶ κατὰ τὴν ἐπιῤῥοὴν τῶν ἰχώρων αὐτῶν, οὐ μόνον διὰ τὴν ὁλκὴν γίγνεσθαι",
+     "ὥσπερ οὖν ... οὕτως ἀτάκτως γέγραπταί τινα",
+     "τὰ δὲ διαχωρούμενα κατὰ τὸν πλεονάζοντα χυμόν",
+     "καταφορὰς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.741-742": {
    "locus": "K. XV 741–742",
@@ -9355,7 +12430,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "πάντων γοῦν ὧν εἶπον προηγουμένων συμπτωμάτων (the sense expected is 'of all the things I mentioned'; 'antecedent symptoms' sits oddly beside the distinction just drawn and may be corrupt)",
+     "καύσων / καύσοις (kept as the technical term kausoi, 'ardent fevers')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.742-743": {
    "locus": "K. XV 742–743",
@@ -9396,7 +12481,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἡλιθεροῦσι",
+     "ἐδείκνυμεν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.744": {
    "locus": "K. XV 744",
@@ -9437,7 +12532,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀποσκῶψαι τὰ περὶ τῶν κηρίνων κυλίκων",
+     "ἐκχολοῦσθαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.744-745": {
    "locus": "K. XV 744–745",
@@ -9478,7 +12583,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ποδηγούμενον",
+     "καθότι τὸ δριμὺ καὶ φυσῶδές ἐστιν ἐν τῇ τοῦ μέλιτος οὐσίᾳ",
+     "γράμματος"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.746": {
    "locus": "K. XV 746",
@@ -9519,7 +12635,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὑπαλείφων",
+     "πρὸς ταῦτα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.746-747": {
    "locus": "K. XV 746–747",
@@ -9560,7 +12686,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ὥσπερ οὐδ᾿ ἄλλο οὐδὲν"
+    ],
+    "B": [
+     "προεφθὼς (nominative perfect participle, 'having boiled beforehand'; the construction is anomalous and probably corrupt)",
+     "ὑποίσει (rendered 'will be borne'; it may instead mean 'will pass downward')",
+     "καυσωδῶν (unclear whether it refers to the patients or to the diseases)",
+     "προαφεψήσῃς διὰ ὀξυμέλιτος"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.748": {
    "locus": "K. XV 748",
@@ -9601,7 +12741,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπισκοπούμενον"
+    ],
+    "A": [
+     "ὑπαγορευόμενα",
+     "ἐπισκοπούμενον"
+    ],
+    "B": [
+     "ἔξω τῶν κρίσεων γένηται",
+     "ἅπαξ",
+     "ἐπισκοπούμενον",
+     "λευκῶν καὶ παχέων καὶ λείων ὑφισταμένων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.748-749": {
    "locus": "K. XV 748–749",
@@ -9642,7 +12799,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐναιώρημα"
+    ],
+    "A": [
+     "ἐναιώρημα"
+    ],
+    "B": [
+     "ἑτοιμότερον κρατεῖν τῶν λοιπῶν",
+     "ἐναιώρημα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.749-750": {
    "locus": "K. XV 749–750",
@@ -9683,7 +12854,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀπόφασίν",
+     "πεπλεόνασται κατὰ τὴν ἑρμηνείαν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.750-751": {
    "locus": "K. XV 750–751",
@@ -9724,7 +12905,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἐάν τε"
+    ],
+    "B": [
+     "δύναιτ᾿ ἄν τις εἰρῆσθαι δοκεῖν ὑγιῶς",
+     "τὴν κοιλίαν ὑπάγειν",
+     "ἐπιεικῆ",
+     "τοῦ πρόσθεν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.751-752": {
    "locus": "K. XV 751–752",
@@ -9765,7 +12960,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "τοὺς τελέως χολώδεις χυμοὺς"
+    ],
+    "B": [
+     "τελέως χολώδεις",
+     "θάτερον",
+     "σωτηρία"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.753": {
    "locus": "K. XV 753",
@@ -9806,7 +13014,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ὑπάγουσα",
+     "ἁλικώδης"
+    ],
+    "A": [
+     "ὑπάγουσα",
+     "ἁλικώδης"
+    ],
+    "B": [
+     "ἁλικώδης",
+     "ὑπάγουσα",
+     "ἀσώστως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.753-754": {
    "locus": "K. XV 753–754",
@@ -9847,7 +13072,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπίπεδον"
+    ],
+    "A": [
+     "ἐπίπεδον",
+     "τοῦ κατὰ τοὔνομα λόγου, τῆς οὐσίας ἑκατέρου δηλωθείσης"
+    ],
+    "B": [
+     "τῶν μὲν ἕν ἐχόντων τὸ σημαινόμενον (construction of the μέν/δέ clause relative to ὁμωνύμως λεγομένων unclear; possibly corrupt)",
+     "ἐφ᾿ ᾧ",
+     "ἐπίπεδον (for the land dog; one expects χερσαῖον)",
+     "ποῦ ποτ᾿ ἀναφέρωνται ... τὰ δύο γένη (syntax loose)",
+     "τοῦ κατὰ τοὔνομα λόγου (genitive construction unclear; possibly corrupt)",
+     "σύμφωνον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.754-755": {
    "locus": "K. XV 754–755",
@@ -9888,7 +13132,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἁλικώδης",
+     "δίψης μεστὴ"
+    ],
+    "A": [
+     "ἁλικώδης",
+     "δίψης μεστὴ",
+     "ὑπ᾿ αὐτοῦ συγγραφέως εἰρημένοις συμπτώμασιν ὑπ᾿ αὐτοῦ γίνεσθαι"
+    ],
+    "B": [
+     "ὑπ᾿ αὐτοῦ συγγραφέως (article apparently missing; taken as 'by the author himself')",
+     "δίψης μεστὴ",
+     "ἁλικώδης",
+     "διηκριβωμένος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.755-756": {
    "locus": "K. XV 755–756",
@@ -9929,7 +13192,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "εὔκριτος",
+     "ὣν"
+    ],
+    "A": [
+     "εὔκριτος ὣν"
+    ],
+    "B": [
+     "εὔκριτος",
+     "ὣν",
+     "γοῦν",
+     "λεπτὸς",
+     "προσεγγενομένης",
+     "ἐμπνευματοῦται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.756-757": {
    "locus": "K. XV 756–757",
@@ -9970,7 +13252,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀπόληψις",
+     "ἐκπυροῦται"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.757-758": {
    "locus": "K. XV 757–758",
@@ -10011,7 +13303,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.758-759": {
    "locus": "K. XV 758–759",
@@ -10052,7 +13351,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἁλικοῦ"
+    ],
+    "A": [
+     "ἁλικοῦ",
+     "ἡ καπνώδης τῆς θερμασίας οὐσία",
+     "δι᾿ ἐκείνην"
+    ],
+    "B": [
+     "ἁλικοῦ (read as ἁλυκοῦ, 'salty')",
+     "ἡ καπνώδης τῆς θερμασίας οὐσία (syntax incomplete; construed as 'there is the smoky substance of the heat')",
+     "καὶ τὸ μέγεθος τῆς φλεγμονῆς ἐφ᾿ ἑαυτὴν ἑλκούσης (accusative construed as a second cause with διά)",
+     "ξυστάσης τῆς κοιλίης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.759-760": {
    "locus": "K. XV 759–760",
@@ -10093,7 +13410,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ἀλλ᾿ ἢ κατὰ τὸ οἰκεῖον προκείμενον νόσημα ποιεῖν"
+    ],
+    "A": [
+     "ἀλλ᾿ ἢ κατὰ τὸ οἰκεῖον προκείμενον νόσημα ποιεῖν",
+     "ὑποτυπώσει ἕνεκα συγγραμμάτων γιγνομένῃ"
+    ],
+    "B": [
+     "ἀλλ᾿ ἢ κατὰ τὸ οἰκεῖον προκείμενον νόσημα ποιεῖν",
+     "ὑποτυπώσει μὲν ἕνεκα συγγραμμάτων γιγνομένῃ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.760-761": {
    "locus": "K. XV 760–761",
@@ -10134,7 +13466,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπισπαστικὰ",
+     "κεχυλῶσθαι",
+     "σπυραθώδη"
+    ],
+    "A": [
+     "ἐπισπαστικὰ",
+     "κεχυλῶσθαι",
+     "σπυραθώδη"
+    ],
+    "B": [
+     "ποτὲ μὲν ἔκκρισις ὑγρὰ, ποτὲ δὲ ξηρὰ τὰ διαχωρήματα αὐτῶν ἐκκρίνεται",
+     "σπυραθώδη",
+     "κεχυλῶσθαι",
+     "ἐπισπαστικὰ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.761-762": {
    "locus": "K. XV 761–762",
@@ -10175,7 +13527,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "φαυλότητα φλέγματος",
+     "παρ᾿ ἑτέρου μαθὼν οὐδενὸς",
+     "ἐπισπαστικὰ",
+     "ῥυπτικὸν",
+     "ὑπάγειν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.762-763": {
    "locus": "K. XV 762–763",
@@ -10216,7 +13581,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "οὕτω καὶ τὸ χαίρειν (articular infinitive loosely construed with ἁμαρτάνουσιν)",
+     "ὧν τὰ δοκοῦντα πιθανώτατα περὶ φλεβοτομίας ἀσφαλῶς εἴρηται",
+     "γέγραπται, ὡς ἔφην, τοῖς ἰατροῖς (whether 'for' or 'against' the physicians; 'as I said' has no evident antecedent)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.763-764": {
    "locus": "K. XV 763–764",
@@ -10257,7 +13633,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐμφανεῖται"
+    ],
+    "A": [
+     "νοουμένου πηλίκου",
+     "ἐμφανεῖται"
+    ],
+    "B": [
+     "ἀπὸ τοῦ νοουμένου πηλίκου",
+     "ἐμφανεῖται",
+     "ἱστορίαν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.764-765": {
    "locus": "K. XV 764–765",
@@ -10298,7 +13690,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἄμεινον εἶναι"
+    ],
+    "B": [
+     "ἄμεινον εἶναι προστιθέναι (infinitive εἶναι without an expressed governing verb; rendered as 'it is better')",
+     "πῶς οὐκ ἐμνημόνευσεν (syntax loose; rendered as an indirect question dependent on ἐπισκέψασθαι)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.765-766": {
    "locus": "K. XV 765–766",
@@ -10339,7 +13743,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συναρθῇ"
+    ],
+    "A": [
+     "συναρθῇ"
+    ],
+    "B": [
+     "συναρθῇ",
+     "θλασθῇ",
+     "τετηρῆσθαι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.766-767": {
    "locus": "K. XV 766–767",
@@ -10380,7 +13799,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "αὐτοῦ πάσχοντος σώματος",
+     "τῶν πλευριτικῶν",
+     "ἤν τ᾿ ἄλλο τι"
+    ],
+    "B": [
+     "τὴν ἕξιν αὐτοῦ πάσχοντος σώματος (article apparently missing before πάσχοντος; the clause also seems to clash with the following ἀλλ᾿ ... καὶ τῆς ἕξεως ἐμνημόνευσε, so the text may be corrupt)",
+     "λιμοῦ χρῄζοι",
+     "διὰ τρίτης ἡμέρας (every third day by inclusive counting, i.e. every other day)",
+     "ὡς ἐν ὑπομνήματι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.767-768": {
    "locus": "K. XV 767–768",
@@ -10421,7 +13856,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τοῦ πλευρίτου",
+     "διὰ τρίτης ἡμέρας",
+     "λιμοῦ χρῄζοι",
+     "περιττωματικὸν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.768-769": {
    "locus": "K. XV 768–769",
@@ -10462,7 +13909,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "προτάσιες",
+     "ξυστροφαὶ"
+    ],
+    "A": [
+     "προτάσιες",
+     "ξυστροφαὶ",
+     "οὐ κατὰ τὸ τοῦ Ἱπποκράτους ἔθος"
+    ],
+    "B": [
+     "μὴ πνευμάτων ἀπολήψει",
+     "πνευμάτων προτάσιες",
+     "ὀρθοπνοίης ξηρῆς (genitive with no governing word; the syntax of the lemma is broken here)",
+     "ξυστροφαὶ νοσημάτων",
+     "ἡγεμονικόν",
+     "ἐπὶ κλυσμῶν",
+     "εἰ δὲ μὴ",
+     "οὐ κατὰ τὸ τοῦ Ἱπποκράτους ἔθος (the negative οὐ seems at odds with the following context, which explains Hippocrates' broad usage of the word; possibly corrupt)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.769-770": {
    "locus": "K. XV 769–770",
@@ -10503,7 +13973,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "εἴρηται (second occurrence; perhaps for εἰρήσεται, 'will be stated')",
+     "ἐμπνευματώσεως",
+     "λόγῳ θεωρητάς"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.770-771": {
    "locus": "K. XV 770–771",
@@ -10544,7 +14025,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "προτάσεως"
+    ],
+    "A": [
+     "προτάσεως"
+    ],
+    "B": [
+     "κατὰ τὸν θρόμβον ἢ τὴν μύξαν ἦν",
+     "ὡσαύτως φαινομένης διακεῖσθαι",
+     "ἀπολήψει",
+     "φλογώσεως",
+     "προτάσεως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.771-772": {
    "locus": "K. XV 771–772",
@@ -10585,7 +14083,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "προστεταμένα",
+     "ἐγκοπτόμενα",
+     "βρόγχων"
+    ],
+    "A": [
+     "προστεταμένα",
+     "ἐγκοπτόμενα",
+     "βρόγχων",
+     "ἀνακαθημένων γε δηλονότι πάντων ὀρθῶς τῶν κατὰ τὸν θώρακα"
+    ],
+    "B": [
+     "προστεταμένα (the context has προτάσεως; the sense 'stretched forward' is uncertain)",
+     "ὀρθόπνοια (nominative after ξηρὰν; probably read ὀρθόπνοιαν)",
+     "ἀνακαθημένων γε δηλονότι πάντων ὀρθῶς (the degree of the comparison for sitting up is unclear)",
+     "βρόγχων (plural; 'bronchi' rather than the earlier 'windpipe')",
+     "ἐγκοπτόμενα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.772-773": {
    "locus": "K. XV 772–773",
@@ -10626,7 +14146,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διαδιδοῖ",
+     "συστροφὰς"
+    ],
+    "A": [
+     "διαδιδοῖ",
+     "συστροφὰς"
+    ],
+    "B": [
+     "συστροφὰς",
+     "διαδιδοῖ",
+     "καίτοι",
+     "ἀπαγορεύεσθαι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.774": {
    "locus": "K. XV 774",
@@ -10667,7 +14205,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "μετὰ τὴν τελευτὴν",
+     "ἀδιάγνωστον",
+     "μετὰ φαρμακείαν"
+    ],
+    "B": [
+     "ἐν τοῖς αὐτοῖς συμπτώμασιν οἷσπερ καὶ νῦν (sense unclear; possibly corrupt, e.g. for ῥήμασιν/γράμμασιν)",
+     "μετὰ τὴν τελευτὴν (whether 'after the ending' means the case-ending of the word or its position at the end of the sentence)",
+     "μετὰ φαρμακείαν (the quoted reading is taken as the accusative 'after purging' that Galen rejects; the genitive 'with purging' he prefers is inferred from the next clause, not quoted)",
+     "τουτέστιν (read as τοῦτ᾿ ἐστὶν)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.775": {
    "locus": "K. XV 775",
@@ -10708,7 +14262,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀπολήψιες"
+    ],
+    "A": [
+     "ἀπολήψιες"
+    ],
+    "B": [
+     "ἀπολήψιες",
+     "προφάσιος",
+     "ἐπιληψίαι τε γὰρ καὶ ἀποπληξίαι καὶ καρδιακαὶ συγκοπαὶ γίγνονται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.775-776": {
    "locus": "K. XV 775–776",
@@ -10749,7 +14318,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἔκλυσίν"
+    ],
+    "B": [
+     "ἐκ περιθέσεως τῶν πήχεων",
+     "περιαχθείη",
+     "ἀφικνεῖται"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.776-777": {
    "locus": "K. XV 776–777",
@@ -10790,7 +14372,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐκ τοῦ κοινῇ ὄντος"
+    ],
+    "A": [
+     "ἐκ τοῦ κοινῇ ὄντος"
+    ],
+    "B": [
+     "ἐκ τοῦ κοινῇ ὄντος",
+     "ὥσπερ γε καὶ ἀπὸ τῆς ἡλικίας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.778": {
    "locus": "K. XV 778",
@@ -10831,7 +14427,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "διαστάσιες",
+     "σφυγμοὶ",
+     "ἀπολήψιες"
+    ],
+    "A": [
+     "διαστάσιες",
+     "σφυγμοὶ",
+     "ἀπολήψιες"
+    ],
+    "B": [
+     "Τῶν ἐφεξῆς συμπιπτόντων τὰ προγεγραμμένα προσώπου μόνου ἐρυθήματα",
+     "μόνου",
+     "διαστάσιες",
+     "πνευμάτων ἀπολήψιες",
+     "σφυγμοὶ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.778-779": {
    "locus": "K. XV 778–779",
@@ -10872,7 +14489,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "κατακλίσεις"
+    ],
+    "A": [
+     "κατακλίσεις",
+     "ἀπολήψιες"
+    ],
+    "B": [
+     "ἀπολήψεις",
+     "κατακλίσεις",
+     "ἀσφυξίας",
+     "προγένηται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.779-780": {
    "locus": "K. XV 779–780",
@@ -10913,7 +14547,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "καταξηρανθῇ"
+    ],
+    "A": [
+     "ἐπὶ τὴν φλέβα",
+     "καταξηρανθῇ"
+    ],
+    "B": [
+     "ἐπὶ τὴν φλέβα (which vein is meant is unclear)",
+     "διέλθῃ (unexpressed subject: the corrupted blood or the flux)",
+     "καταξηρανθῇ (unexpressed subject; construction with ὑπὸ τῶν πνευμάτων οὐ δυναμένων διεξιέναι is loose)",
+     "παραπλῆγες"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.780-781": {
    "locus": "K. XV 780–781",
@@ -10954,7 +14605,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ἐναντίον"
+    ],
+    "A": [
+     "ἐναντίον"
+    ],
+    "B": [
+     "ἑτέρου γίγνεται αἴτιον ἐναντίον",
+     "ἀπόληψιν",
+     "κακοχυμότερον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.781-782": {
    "locus": "K. XV 781–782",
@@ -10995,7 +14661,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὑποπηχθῇ",
+     "ἐξερχομένων"
+    ],
+    "A": [
+     "ὑποπηχθῇ",
+     "ἐξερχομένων"
+    ],
+    "B": [
+     "ἐξερχομένων (perhaps corrupt for διεξερχομένων 'passing through'; the subject αὐτῶν is probably the pneumata)",
+     "ἐν τῷ κατὰ φύσιν ἔχειν",
+     "ὑποπηχθῇ",
+     "σκοτώσεις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.782-783": {
    "locus": "K. XV 782–783",
@@ -11036,7 +14720,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μετεώρων"
+    ],
+    "A": [
+     "μετεώρων"
+    ],
+    "B": [
+     "μετεώρων",
+     "δυσλύτως σφηνωθῇ",
+     "προπυριῶντας",
+     "πνευμάτων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.784": {
    "locus": "K. XV 784",
@@ -11077,7 +14777,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τριβὴ",
+     "κενωθῆναι μὴ δυσλύτων"
+    ],
+    "A": [
+     "τριβὴ",
+     "ἡμᾶς ἐγράψαμεν",
+     "κενωθῆναι μὴ δυσλύτων"
+    ],
+    "B": [
+     "τριβὴ (here taken as 'delay', not 'rubbing')",
+     "ὅπερ ἡμᾶς ἐγράψαμεν (ἡμᾶς apparently for ἡμεῖς)",
+     "ἄχρις ἂν ῥεῖ (irregular form, taken as 'until it flows')",
+     "μέχρις ἂν τάχιστα παυθῇ ταῦτα",
+     "μετεώρων",
+     "κενωθῆναι μὴ δυσλύτων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.784-785": {
    "locus": "K. XV 784–785",
@@ -11118,7 +14839,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "οὐδ᾿ ἐνέφηνε μὴν, ποιησάμενος αὐτοῦ τὴν ἔκλεξιν"
+    ],
+    "A": [
+     "οὐδ᾿ ἐνέφηνε μὴν, ποιησάμενος αὐτοῦ τὴν ἔκλεξιν",
+     "ῥώμη περιέχῃ"
+    ],
+    "B": [
+     "ἄνω· τὴν δὲ κάτω κοιλίην ἢν μὴ ὑποχωρέῃ κλυσμῷ (punctuation/construction of κλυσμῷ unclear)",
+     "πλεῖον ἑξκαίδεκα",
+     "οὐδ᾿ ἐνέφηνε μὴν, ποιησάμενος αὐτοῦ τὴν ἔκλεξιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.785-786": {
    "locus": "K. XV 785–786",
@@ -11159,7 +14896,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὑποτεμνομένης"
+    ],
+    "A": [
+     "ὑποτεμνομένης"
+    ],
+    "B": [
+     "ὑποτεμνομένης",
+     "πήγνυσι τὰ ξύνεγγυς τοῦ αἵματος",
+     "ἐπισπάσωνται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.786-787": {
    "locus": "K. XV 786–787",
@@ -11200,7 +14952,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐναποστηρίζονται",
+     "χυλὸν"
+    ],
+    "A": [
+     "ἐναποστηρίζονται",
+     "χυλὸν"
+    ],
+    "B": [
+     "ἐναποστηρίζονται",
+     "διά γε τὴν ξηρασίην",
+     "ὑποξυρῶν",
+     "χυλὸν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.787-788": {
    "locus": "K. XV 787–788",
@@ -11241,7 +15011,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἰδίαν"
+    ],
+    "A": [
+     "εἴωθε γὰρ διδάσκειν αὐτὴν",
+     "ἰδίαν",
+     "πρὸς τοῦ κενοῦν"
+    ],
+    "B": [
+     "εἴωθε γὰρ διδάσκειν αὐτὴν (subject unclear: Hippocrates, the therapy, or the matter itself)",
+     "ἰδίαν (perhaps for ἰδέαν, 'form/outline')",
+     "παμπόλλῳ στενῶν (comparative sense required; perhaps στενωτέρων)",
+     "πρὸς τοῦ κενοῦν (perhaps πρὸς τὸ κενοῦν or διὰ τοῦ κενοῦν)",
+     "εἴτε διαφορεῖν (εἴτε without a correlative)",
+     "ἐπὶ τοῖς ἑτέροις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.788-789": {
    "locus": "K. XV 788–789",
@@ -11282,7 +15072,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "παραῤῥέοντας",
+     "τῶν ἐστηριγμένων ὅσοι γε μὴ",
+     "τὰ κατὰ τὸ δέρμα μᾶλλον ἢ τὸ βάθος πάσχειν τοῦ τραχήλου"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.789-790": {
    "locus": "K. XV 789–790",
@@ -11323,7 +15124,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κοινὸν δ᾿ ἐπ᾿ ἀμφοτέρων βοήθημα, τῶν τε κατὰ τοῦ τραχήλου καὶ τῆς κεφαλῆς",
+     "ἠνέχθη"
+    ],
+    "A": [
+     "κοινὸν δ᾿ ἐπ᾿ ἀμφοτέρων βοήθημα, τῶν τε κατὰ τοῦ τραχήλου καὶ τῆς κεφαλῆς",
+     "ἠνέχθη"
+    ],
+    "B": [
+     "ἠνέχθη",
+     "κοινὸν δ᾿ ἐπ᾿ ἀμφοτέρων βοήθημα, τῶν τε κατὰ τοῦ τραχήλου καὶ τῆς κεφαλῆς",
+     "ἀποτριβομένης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.790-791": {
    "locus": "K. XV 790–791",
@@ -11364,7 +15182,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀντίσπασις",
+     "νιτρῶδες"
+    ],
+    "A": [
+     "ἀντίσπασις",
+     "νιτρῶδες",
+     "τὰ θεωρεύμενα"
+    ],
+    "B": [
+     "καθ᾿ ἕτερον",
+     "τὴν πρώτην",
+     "τὰ θεωρεύμενα ἰσχνὰ φαίνεται",
+     "ἀντίσπασις",
+     "ἐντετάσθαι",
+     "νιτρῶδες"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.791-792": {
    "locus": "K. XV 791–792",
@@ -11405,7 +15244,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πίμπρανται"
+    ],
+    "A": [
+     "πίμπρανται",
+     "ἰσχνὰ",
+     "Πῶς καὶ διὰ τί; ὅτι ἀπὸ θερμῶν καὶ δριμέων"
+    ],
+    "B": [
+     "Πῶς καὶ διὰ τί; ὅτι ἀπὸ θερμῶν καὶ δριμέων (apparently a corrupt or duplicated transition from lemma to commentary)",
+     "ἑκουσίη ἀποφέρηται (subject not expressed; taken as the disease/flux)",
+     "πίμπρανται (rendered 'become inflamed'; could be 'swell')",
+     "τὰ ὁρώμενα (the lemma reads τὰ θεωρεύμενα)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.792-793": {
    "locus": "K. XV 792–793",
@@ -11446,7 +15303,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κατασκευάζουσιν"
+    ],
+    "A": [
+     "κατασκευάζουσιν",
+     "ἐντετάσθαι"
+    ],
+    "B": [
+     "κατασκευάζουσιν",
+     "στόμαχος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.793-794": {
    "locus": "K. XV 793–794",
@@ -11487,7 +15359,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀντίσπασις",
+     "πίμπρανται"
+    ],
+    "A": [
+     "ἀντίσπασις",
+     "πίμπρανται"
+    ],
+    "B": [
+     "μακροτέρα τῷ χρόνῳ (sense doubtful: one might expect 'shorter'; possibly corrupt)",
+     "πνεῦμα καὶ τὴν μετὰ τὴν εἰσπνοὴν (the explanandum is perhaps elliptical for ἀντίσπασιν πνεύματος)",
+     "ἀντίσπασις",
+     "πίμπρανται",
+     "ἀρτηρίαν",
+     "ἑκουσίη ἀποφέρηται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.794-795": {
    "locus": "K. XV 794–795",
@@ -11528,7 +15420,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀμετρίας ἐχόμενον",
+     "πίμπρασθαι"
+    ],
+    "A": [
+     "ἀμετρίας ἐχόμενον",
+     "πίμπρασθαι"
+    ],
+    "B": [
+     "ἀμετρίας ἐχόμενον",
+     "στερούμενον",
+     "συνεμφαίνει δ᾿ ἐπὶ τοῖς προειρημένοις τὸ καὶ",
+     "πίμπρασθαι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.795-796": {
    "locus": "K. XV 795–796",
@@ -11569,7 +15479,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὑπεούσης",
+     "προσυπακούειν αὐτὸν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.796-797": {
    "locus": "K. XV 796–797",
@@ -11610,7 +15530,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "οὕτως ἢ βαλάνῳ ἢ κλυσμῷ",
+     "ἐπειδὴ ἔτι περὶ τῶν νοσούντων ὁ λόγος αὐτῷ κατὰ τὸ βιβλίον ἦν"
+    ],
+    "B": [
+     "οὕτως ἢ βαλάνῳ ἢ κλυσμῷ (elliptical; no verb expressed, possibly corrupt)",
+     "ἐπισχεῖν",
+     "ἐπειδὴ ἔτι περὶ τῶν νοσούντων ὁ λόγος αὐτῷ κατὰ τὸ βιβλίον ἦν (the logical connection of the clause is unclear)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.797-798": {
    "locus": "K. XV 797–798",
@@ -11651,7 +15585,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "προσῆκεν οὖν οὐχ ὡς πάντα μετὰ τὰς τρεῖς",
+     "ὀργᾷ"
+    ],
+    "A": [
+     "προσῆκεν οὖν οὐχ ὡς πάντα μετὰ τὰς τρεῖς",
+     "ὀργᾷ"
+    ],
+    "B": [
+     "λαπαρῷ",
+     "ἀλλ᾿ ἢ τεταρταῖον",
+     "προσῆκεν οὖν οὐχ ὡς πάντα μετὰ τὰς τρεῖς",
+     "ἢ μὴ διορισάμενος ἑκάτερον",
+     "ὀργᾷ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.799": {
    "locus": "K. XV 799",
@@ -11692,7 +15645,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἅπαντα τὰ μέγιστα ἐξαμαρτήσεις",
+     "φαρμακεύσῃς"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.799-800": {
    "locus": "K. XV 799–800",
@@ -11733,7 +15696,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἅλεος",
+     "προσαρτέον",
+     "ἄσης",
+     "ἕλκεται"
+    ],
+    "A": [
+     "ἅλεος",
+     "προσαρτέον",
+     "ἄσης",
+     "ἕλκεται"
+    ],
+    "B": [
+     "ἅλεος",
+     "τουτέου προσαρτέον",
+     "ἕλκεται",
+     "μετεωρισμὸν γνώμης",
+     "ἄσης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.800-801": {
    "locus": "K. XV 800–801",
@@ -11774,7 +15760,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "θέρμασμα",
+     "ταινιδίοισι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.801-802": {
    "locus": "K. XV 801–802",
@@ -11815,7 +15811,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "κατηρτημένον",
+     "σκάλλουσι"
+    ],
+    "A": [
+     "κατηρτημένον",
+     "σκάλλουσι"
+    ],
+    "B": [
+     "κατηρτημένον",
+     "σκάλλουσι",
+     "κροκίδας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.802-803": {
    "locus": "K. XV 802–803",
@@ -11856,7 +15869,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπεχομένης"
+    ],
+    "A": [
+     "ἐπεχομένης"
+    ],
+    "B": [
+     "συντήκῃ",
+     "ἐκ μὲν τοῦ κατὰ κοιλίην ὁρμωμένην",
+     "ἐπεχομένης",
+     "γίγνονται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.803-804": {
    "locus": "K. XV 803–804",
@@ -11897,7 +15926,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "μετὰ τὴν κεφαλὴν"
+    ],
+    "B": [
+     "μετὰ τὴν κεφαλὴν (probably corrupt for κατὰ τὴν κεφαλὴν; rendered 'in the head')",
+     "χεῖν (rendered 'diffuse'; could mean 'liquefy')",
+     "κατὰ τὸ ἄδηλον αἰσθήσει (rendered 'in a manner imperceptible to sense')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.804-805": {
    "locus": "K. XV 804–805",
@@ -11938,7 +15980,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "οὐκ ἀῤῥωστούσης ἐσχάτως"
+    ],
+    "A": [
+     "τὸ μὲν οὖν ἀῤῥωστεῖν ἀκινδυνότατόν ἐστιν",
+     "οὐκ ἀῤῥωστούσης ἐσχάτως"
+    ],
+    "B": [
+     "οὐκ ἀῤῥωστούσης ἐσχάτως",
+     "τὸ μὲν οὖν ἀῤῥωστεῖν ἀκινδυνότατόν (the sense seems to require μὴ ἀῤῥωστεῖν, 'not to be enfeebled')",
+     "ὑπερέχεται",
+     "μετὰ τὸ νοσῆσαι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.805-806": {
    "locus": "K. XV 805–806",
@@ -11979,7 +16038,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κατὰ τὸ σῶμα τῆς κοιλίας",
+     "τὴν οὖν ἄλλως ὁπωσοῦν ἐχομένης αὐτῆς τῆς κεφαλῆς μόνης θερμότητα"
+    ],
+    "A": [
+     "ἔγκαυσιν",
+     "κατὰ τὸ σῶμα τῆς κοιλίας",
+     "τὴν οὖν ἄλλως ὁπωσοῦν ἐχομένης αὐτῆς τῆς κεφαλῆς μόνης θερμότητα"
+    ],
+    "B": [
+     "τὴν οὖν ἄλλως ὁπωσοῦν ἐχομένης αὐτῆς τῆς κεφαλῆς μόνης θερμότητα",
+     "κατὰ τὸ σῶμα τῆς κοιλίας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.806-807": {
    "locus": "K. XV 806–807",
@@ -12020,7 +16096,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἤδη τοῦτ᾿ αὐτὸ τὴν σύστασιν",
+     "προσετίθη"
+    ],
+    "A": [
+     "πέψεως ἔχοιεν",
+     "ἤδη τοῦτ᾿ αὐτὸ τὴν σύστασιν",
+     "προσετίθη"
+    ],
+    "B": [
+     "τοὺς a",
+     "τὸ ὅπερ",
+     "ἤδη τοῦτ᾿ αὐτὸ τὴν σύστασιν",
+     "προσετίθη",
+     "ἐπ᾿ αὐτῶν τῶν πραγμάτων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.807-808": {
    "locus": "K. XV 807–808",
@@ -12061,7 +16157,18 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "φαρμακεύει",
+     "οὕτως θεραπεύεσθαι",
+     "ἀλείφοντά τε καὶ περιστέλλοντα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.808-809": {
    "locus": "K. XV 808–809",
@@ -12102,7 +16209,16 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἤπερ τὸ μελίκρατον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.809-810": {
    "locus": "K. XV 809–810",
@@ -12143,7 +16259,18 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐπιλογιστικὴν",
+     "ἀναλογιστικήν",
+     "αὕτη πέψις ὀνομάζεται"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.810-811": {
    "locus": "K. XV 810–811",
@@ -12184,7 +16311,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πρὸ τῆς δευτέρας θερμασίας",
+     "ἐκ τοῦ θερμανθῆναι καὶ ψυχθῆναι ἢ ξηρανθῆναι καὶ ὑγρανθῆναι",
+     "ῥήσσουσι"
+    ],
+    "A": [
+     "πρὸ τῆς δευτέρας θερμασίας",
+     "ἐκ τοῦ θερμανθῆναι καὶ ψυχθῆναι ἢ ξηρανθῆναι καὶ ὑγρανθῆναι",
+     "ῥήσσουσι"
+    ],
+    "B": [
+     "πρὸ τῆς δευτέρας θερμασίας",
+     "ἐκ τοῦ θερμανθῆναι καὶ ψυχθῆναι ἢ ξηρανθῆναι καὶ ὑγρανθῆναι",
+     "κατ᾿ ἄλλον καὶ ἄλλον δηλονότι χρόνον",
+     "ῥήσσουσι",
+     "λεαίνειν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.811-812": {
    "locus": "K. XV 811–812",
@@ -12225,7 +16373,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Μεμαθήκασι"
+    ],
+    "A": [
+     "Μεμαθήκασι"
+    ],
+    "B": [
+     "Μεμαθήκασι",
+     "ὁκόταν δ᾿ ἀνῇ καὶ ἐπιδιδῷ ἐπὶ τὸ βέλτιον",
+     "θορυβῆται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.813": {
    "locus": "K. XV 813",
@@ -12266,7 +16429,24 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀποσκήμμασιν"
+    ],
+    "A": [
+     "ἀποσκήμμασιν",
+     "ἀσώδεές"
+    ],
+    "B": [
+     "ἀποσκήμμασιν",
+     "λήξῃ",
+     "πεπανθῇ",
+     "διάγειν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.813-814": {
    "locus": "K. XV 813–814",
@@ -12307,7 +16487,14 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.814-815": {
    "locus": "K. XV 814–815",
@@ -12348,7 +16535,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "φυλαττόντων γε ἡμῶν ὃ ἐδίδαξεν ὁ Ἱπποκράτης",
+     "ὡς πρὸς τὸ διδόμενον",
+     "ἀρκέῃ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.815-816": {
    "locus": "K. XV 815–816",
@@ -12389,7 +16587,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐγχρίων",
+     "φρίξῃ",
+     "ἀκροχλίαρον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.816-817": {
    "locus": "K. XV 816–817",
@@ -12430,7 +16639,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὑπάρχον"
+    ],
+    "A": [
+     "ὑπάρχον"
+    ],
+    "B": [
+     "ὑπάρχον (neuter participle; agreement with ἡ μίξις unclear, perhaps refers to the remedy as a whole)",
+     "ὠχρότερα (rendered 'more pale-yellow')",
+     "πρὸς γὰρ τῶν λεπτῶν μόνον γινομένων (sense of πρὸς taken as 'even when ... alone occur')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.817-818": {
    "locus": "K. XV 817–818",
@@ -12471,7 +16695,21 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τὴν ἀνωμαλίην"
+    ],
+    "A": [
+     "τὴν ἀνωμαλίην"
+    ],
+    "B": [
+     "τὴν ἀνωμαλίην",
+     "χρόνον τε σημαίνει"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.818-819": {
    "locus": "K. XV 818–819",
@@ -12512,7 +16750,21 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "τὰ δὲ ἐπιγίνεται ἄλλοτε ἄλλα",
+     "διά γε"
+    ],
+    "B": [
+     "τὰ δὲ ἐπιγίνεται ἄλλοτε ἄλλα καὶ πολλάκις τρὶς καὶ τετράκις οὐρεῖν, διά γε τῆς ἡμέρας καὶ τῆς νυκτὸς συμβαίνει",
+     "κατὰ φύσιν θεωρέων",
+     "ἠκριβωμέναις"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.820": {
    "locus": "K. XV 820",
@@ -12553,7 +16805,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "προφασίων"
+    ],
+    "A": [
+     "προφασίων"
+    ],
+    "B": [
+     "προφασίων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.821": {
    "locus": "K. XV 821",
@@ -12594,7 +16859,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τῶν κατὰ λογισμὸν",
+     "ἑτεροῤῥεπέας",
+     "ἐπὶ τούτου"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.822": {
    "locus": "K. XV 822",
@@ -12635,7 +16911,32 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "περιτταὶ δὲ καὶ αὗται",
+     "ἡγέεται",
+     "κόρον"
+    ],
+    "A": [
+     "περιτταὶ δὲ καὶ αὗται",
+     "ἡγέεται",
+     "κόρον",
+     "στρόφος"
+    ],
+    "B": [
+     "ιδ΄",
+     "κ΄ καὶ λδ΄ καὶ μ΄",
+     "ξ΄ καὶ π΄",
+     "περιτταὶ δὲ καὶ αὗται",
+     "ἡγέεται γὰρ τοῦτο τὸ πρῶτον εἰδῆσαι",
+     "ἔρῃ",
+     "σκολιότητα",
+     "κόρον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.822-823": {
    "locus": "K. XV 822–823",
@@ -12676,7 +16977,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "εὐφορίη"
+    ],
+    "B": [
+     "ἐξαναστάσεσιν",
+     "τριταίους",
+     "μή τι μέλαν ἰσχυρῶς διεχώρησεν χρῶμα ἢ καθαρὸν",
+     "καὶ ὁ πυρετὸς εἰς τὴν τρίτην ἐπιπαροξυνόμενος"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.823-824": {
    "locus": "K. XV 823–824",
@@ -12717,7 +17032,25 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ἐξήρτηται"
+    ],
+    "A": [
+     "ἐξήρτηται",
+     "σκολιότητα"
+    ],
+    "B": [
+     "ἐξήρτηται",
+     "ἐξαναστάσεσιν",
+     "εὐφορίη",
+     "περὶ τὴν ἑξῆς λέξιν",
+     "ἀδιορίστως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.825": {
    "locus": "K. XV 825",
@@ -12758,7 +17091,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "νεώτερον μὲν",
+     "νεωτερίσαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.825-826": {
    "locus": "K. XV 825–826",
@@ -12799,7 +17142,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀψυχίη",
+     "εὐφορίη"
+    ],
+    "A": [
+     "ἀψυχίη",
+     "εὐφορίη"
+    ],
+    "B": [
+     "θρόνον",
+     "ἀψυχίη",
+     "εὐφορίη",
+     "αὐτοῦ ἐν τῇ κλίνῃ",
+     "εὐφόρως ἔχειν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.827": {
    "locus": "K. XV 827",
@@ -12840,7 +17202,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "πολὺ φέρηται (subject unexpressed; taken, following Galen's paraphrase, as the breath)",
+     "οὕτω γὰρ προσῆκον εἰπεῖν (Galen's parenthetical construal of the lemma)",
+     "κατὰ τῶν ... μυῶν (rendered 'in the muscles')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.827-828": {
    "locus": "K. XV 827–828",
@@ -12881,7 +17254,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀψυχίαι"
+    ],
+    "A": [
+     "ἀψυχίαι"
+    ],
+    "B": [
+     "παραφυλάσσειν (repeated twice in the lemma; the doubling looks corrupt or redundant)",
+     "ἀψυχίαι",
+     "συγγινώσκειν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.828-829": {
    "locus": "K. XV 828–829",
@@ -12922,7 +17310,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "χρονίζουσι",
+     "ὡς ἐξαπατηθέντας τινὰς",
+     "οὕτως δὲ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.829-830": {
    "locus": "K. XV 829–830",
@@ -12963,7 +17362,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πνευματωθέντες",
+     "ὑπορίνιον"
+    ],
+    "A": [
+     "πνευματωθέντες",
+     "ὑπορίνιον"
+    ],
+    "B": [
+     "πνευματωθέντες",
+     "ἀπόφασιν ἔχει καθόλου τρόπου",
+     "ὑπορίνιον",
+     "ἀψυχίη",
+     "θλιβομένης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.830-831": {
    "locus": "K. XV 830–831",
@@ -13004,7 +17422,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ποικίλος",
+     "τοὺ (read τοῦ)",
+     "ἐπιγινόμενα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.831-832": {
    "locus": "K. XV 831–832",
@@ -13045,7 +17474,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.832-833": {
    "locus": "K. XV 832–833",
@@ -13086,7 +17522,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "αἷς ἔσεσθαι διαθέσεσιν οὐκ ἀγαθὸν",
+     "πνευματωθήσεται"
+    ],
+    "A": [
+     "αἷς ἔσεσθαι διαθέσεσιν οὐκ ἀγαθὸν",
+     "πνευματωθήσεται"
+    ],
+    "B": [
+     "πνευματωθήσεται",
+     "αἷς ἔσεσθαι διαθέσεσιν οὐκ ἀγαθὸν",
+     "προσέῤῥιπται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.833-834": {
    "locus": "K. XV 833–834",
@@ -13127,7 +17580,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "οὐκέτι",
+     "πυριφλεγὴς"
+    ],
+    "A": [
+     "οὐκέτι",
+     "ἀσφαλής τις",
+     "ἐπ᾿ ἐνίοις τοῖς κατὰ τύχην γενομένοις",
+     "πυριφλεγὴς",
+     "σβεσθῇ"
+    ],
+    "B": [
+     "οὐκέτι, ὡς ἐπ᾿ ἐνίοις τοῖς κατὰ τύχην γενομένοις (the sense of the contrast is unclear; the text may be corrupt)",
+     "φυματώδεα",
+     "μηδὲ πεπαίνηται (subject unclear)",
+     "τοσῷδε χεῖρον καὶ μῆκος",
+     "πυριφλεγὴς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.834-835": {
    "locus": "K. XV 834–835",
@@ -13168,7 +17643,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐφέλκωνται",
+     "παραβλαστάνει"
+    ],
+    "A": [
+     "ἐφέλκωνται",
+     "παραβλαστάνει"
+    ],
+    "B": [
+     "ἐφέλκωνται",
+     "παραβλαστάνει",
+     "φλυζάκια",
+     "μάλιστα γίνεται πολλὰ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.835-836": {
    "locus": "K. XV 835–836",
@@ -13209,7 +17702,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "παρόδοις",
+     "πυριφλεγῆ",
+     "περιεστηκὼς"
+    ],
+    "A": [
+     "παρόδοις",
+     "πυριφλεγῆ",
+     "περιεστηκὼς"
+    ],
+    "B": [
+     "παρόδοις",
+     "πυριφλεγῆ",
+     "ἐὰν οὖν ὁ τοιοῦτος ... ἐστὶ περιεστηκὼς",
+     "πνιγώδης γενόμενος παυσάσθω"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.836-837": {
    "locus": "K. XV 836–837",
@@ -13250,7 +17763,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐκ μέρους"
+    ],
+    "A": [
+     "παραβλαστάνειν",
+     "ἐκ μέρους"
+    ],
+    "B": [
+     "εἴτε δυοῖν (text appears corrupt; rendered as 'or to two', as if ἢ δυοῖν)",
+     "ἀλόγως",
+     "ἐκ μέρους",
+     "ἀποσκήψαντος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.838": {
    "locus": "K. XV 838",
@@ -13291,7 +17821,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κοινὸν",
+     "ἐπανέντες"
+    ],
+    "A": [
+     "κοινὸν",
+     "ἢν μὴ ὑπερβῶσι τὴν τεσσαρεσκαιδεκάτην ἐπανέντες"
+    ],
+    "B": [
+     "ἐπανέντες",
+     "ὀνομάζειν δ᾿ αὐτὴν ἐμοὶ μὲν, ὡς εἴρηκα, οὐδὲ τοῦτο δοκεῖ",
+     "κοινὸν (perhaps corrupt for καινὸν, 'new')",
+     "προσεπισκεψάμενον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.838-839": {
    "locus": "K. XV 838–839",
@@ -13332,7 +17880,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπανιῶσιν"
+    ],
+    "A": [
+     "ἐπανιῶσιν"
+    ],
+    "B": [
+     "ἐπανιῶσιν",
+     "ὑπερβαίνοντες",
+     "ξυμπίπτει"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.839-840": {
    "locus": "K. XV 839–840",
@@ -13373,7 +17936,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐκτεταραγμένα"
+    ],
+    "A": [
+     "ἐκτεταραγμένα"
+    ],
+    "B": [
+     "πλειόνως",
+     "παρεπόμενον τοῖσιν ἀποβαίνουσι",
+     "ἐκτεταραγμένα διαλέγεται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.840-841": {
    "locus": "K. XV 840–841",
@@ -13414,7 +17992,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "εὐσαρκώσιος"
+    ],
+    "A": [
+     "εὐσαρκώσιος ἔχῃ"
+    ],
+    "B": [
+     "ἐπιφάσιας",
+     "εὐσαρκώσιος",
+     "συντονίην",
+     "καὶ τὸ σῶμα ἐκ γυμνασίων ἢ εὐσαρκώσιος ἔχῃ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.841-842": {
    "locus": "K. XV 841–842",
@@ -13455,7 +18049,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συντονίην",
+     "εὐσαρκώσιος",
+     "ἐπιφάσιας"
+    ],
+    "A": [
+     "συντονίην",
+     "φλεγμασίην",
+     "εὐσαρκώσιος",
+     "ἐπιφάσιας"
+    ],
+    "B": [
+     "συντονίην",
+     "ἐπιφάσιας",
+     "τὸ σῶμα ἐκ γυμνασίων ἢ εὐσαρκώσιος ἔχῃ",
+     "βέλτιον οὖν ἦν εἰπεῖν τὴν συντονίαν ἐνδείκνυσθαι, θεραπείας χρῄζειν τὰς φλέβας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.842-843": {
    "locus": "K. XV 842–843",
@@ -13496,7 +18111,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συντονίαν",
+     "οὕτως"
+    ],
+    "A": [
+     "συντονίαν",
+     "οὕτως"
+    ],
+    "B": [
+     "μᾶλλον δὲ τι",
+     "τὰ πρῶτα",
+     "συντονίαν",
+     "ἐπιφάσιας",
+     "ἀκμάζοντος κατὰ τὴν ἡλικίαν οὕτως",
+     "γυμναστικοῦ",
+     "οἱ γὰρ μελαγχολικοὶ κράσεως ὄνομα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.843-844": {
    "locus": "K. XV 843–844",
@@ -13537,7 +18173,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀποσσυθὲν"
+    ],
+    "A": [
+     "ἅλις ἀποσσυθὲν"
+    ],
+    "B": [
+     "ἀποσσυθὲν",
+     "πολὺ ἅλις",
+     "καθ᾿ ἕδρην ἐμπυήσεις",
+     "ἐς ὄρχιας ἢ ἐς σκέλεα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.844-845": {
    "locus": "K. XV 844–845",
@@ -13578,7 +18230,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπιτείνεσθαι"
+    ],
+    "A": [
+     "ἐπιτείνεσθαι"
+    ],
+    "B": [
+     "ἐπιτείνεσθαι",
+     "ἑξῆς ὀλίγον ἔμπροσθεν",
+     "διέξοδοι",
+     "ἴσχειν ἀρχὴν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.846": {
    "locus": "K. XV 846",
@@ -13619,7 +18287,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐκλεικτικὸν"
+    ],
+    "A": [
+     "ἐκλεικτικὸν"
+    ],
+    "B": [
+     "τρίψας",
+     "ἐκλεικτικὸν",
+     "στηρίζῃ",
+     "ἐμπεπλασμένα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.846-847": {
    "locus": "K. XV 846–847",
@@ -13660,7 +18344,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Κόκκαλος"
+    ],
+    "A": [
+     "Κόκκαλος"
+    ],
+    "B": [
+     "δῆξις (one would expect a word for the hiccup itself; possibly corrupt)",
+     "κόκκαλος (rendered 'pine kernel', following Galen's own identification with κῶνος in the next section)",
+     "ἐκλικτόν (rendered 'linctus')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.847-848": {
    "locus": "K. XV 847–848",
@@ -13701,7 +18400,24 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κόκκαλος"
+    ],
+    "A": [
+     "κόκκαλος",
+     "εἴωθε"
+    ],
+    "B": [
+     "ὑπακουσάντων",
+     "πρόσφατον",
+     "κόκκαλος",
+     "δύναται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.848-849": {
    "locus": "K. XV 848–849",
@@ -13742,7 +18458,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κόκκαλος",
+     "στηρίζῃ"
+    ],
+    "A": [
+     "κόκκαλος",
+     "στηρίζῃ"
+    ],
+    "B": [
+     "διαζευγνούουσι",
+     "κόκκαλος",
+     "ἀποστήματα στηρίζῃ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.849-850": {
    "locus": "K. XV 849–850",
@@ -13783,7 +18516,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀνθηρὰ",
+     "μεμαθηκότα"
+    ],
+    "A": [
+     "ἀνθηρὰ",
+     "μεμαθηκότα"
+    ],
+    "B": [
+     "τοῦ πνεύματος ἄνω φερομένου, ἢν πονέῃ",
+     "παρὰ τὰ μεμαθηκότα τούτοισιν",
+     "ἀνθηρὰ",
+     "πυῤῥὰ",
+     "ζυθὸν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.850-851": {
    "locus": "K. XV 850–851",
@@ -13824,7 +18576,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "παλαιῶν ἐμπειρικῶν",
+     "συνεδρεύοντα",
+     "ἀνθηρὰ"
+    ],
+    "B": [
+     "εὐήθη (taken as 'customary', as if συνήθη; εὐήθης normally means 'simple')",
+     "οἱ παλαιοὶ δὲ (the contrast with 'the old Empiricists' is odd; possibly corrupt)",
+     "ἐμφαίνεσθαί"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.851-852": {
    "locus": "K. XV 851–852",
@@ -13865,7 +18632,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "κατὰ τόδε",
+     "συνεπινοούμενον",
+     "ἀφαιρέειν ... πλέον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.853": {
    "locus": "K. XV 853",
@@ -13906,7 +18684,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "δυσδιαφορητοτέρα"
+    ],
+    "A": [
+     "δυσδιαφορητοτέρα",
+     "πλῆθος"
+    ],
+    "B": [
+     "μεταβολῆς τοῦ αἵματος",
+     "οὕτω γὰρ καὶ ἡ χώρα",
+     "δυσδιαφορητοτέρα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.854": {
    "locus": "K. XV 854",
@@ -13947,7 +18741,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συντείνῃ",
+     "φυλακὴ"
+    ],
+    "A": [
+     "συντείνῃ",
+     "φυλακὴ"
+    ],
+    "B": [
+     "τῷ πλευριτικῷ",
+     "Πλευριτικὸν",
+     "συντείνῃ λίην",
+     "φυλακὴ δὲ ἔστω ἕως ἀπυρέτου καὶ ἑβδόμης",
+     "ἐν ὧ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.854-855": {
    "locus": "K. XV 854–855",
@@ -13988,7 +18801,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τὴν γὰρ ἀρχὴν",
+     "κέλευε",
+     "ἀπαλλαγῇ",
+     "τοῖσιν ἐκ τῶν νοσημάτων",
+     "χυλὸν λεπτὸν καὶ ἅπαξ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.855-856": {
    "locus": "K. XV 855–856",
@@ -14029,7 +18855,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "τὰ ἀντέχοντα ἀποβάλλῃ",
+     "καὶ αὐτὸς δὲ οὗτος ὁ ταῦτα γράψας"
+    ],
+    "B": [
+     "ξυντήξιες",
+     "ἀνθέξει οὐδέν",
+     "τοῦ μερικοῦ μέρους τῆς τροφῆς",
+     "ἀποθέσθαι ταῦτα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.857": {
    "locus": "K. XV 857",
@@ -14070,7 +18911,25 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ῥωγμῆς",
+     "ἀνακαθαιρομένου"
+    ],
+    "A": [
+     "ῥωγμῆς",
+     "ἀνακαθαιρομένου"
+    ],
+    "B": [
+     "ῥωγμῆς",
+     "θερμῷ",
+     "ἀνακαθαιρομένου",
+     "ὁκοῖον ὀρόβων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.857-858": {
    "locus": "K. XV 857–858",
@@ -14111,7 +18970,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κόκκαλον",
+     "οὕτω γράψαντος"
+    ],
+    "A": [
+     "κόκκαλον",
+     "οὕτω γράψαντος"
+    ],
+    "B": [
+     "κόκκαλον",
+     "οὕτω γράψαντος",
+     "ὅπῃ μάλιστα πάντῃ ἢ ἐκ μέρους γέ τινος ἕπεται",
+     "ἀποζέσας",
+     "ἐς κοιλίην ἢ ἐς οὔρησιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.859": {
    "locus": "K. XV 859",
@@ -14152,7 +19030,22 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "οὔτε πᾶσα ἐπαύσατο ταῦτ᾿ ἐπιφέρουσα"
+    ],
+    "A": [
+     "οὔτε πᾶσα ἐπαύσατο ταῦτ᾿ ἐπιφέρουσα"
+    ],
+    "B": [
+     "λίαν ἐπιφανῆ",
+     "ἀναγωγὰ πτυέλων",
+     "οὔτε πᾶσα ἐπαύσατο ταῦτ᾿ ἐπιφέρουσα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.859-860": {
    "locus": "K. XV 859–860",
@@ -14193,7 +19086,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πνευμάτων ἀπολήψιες"
+    ],
+    "A": [
+     "ἐπὶ μελαγχολικῶν",
+     "πνευμάτων ἀπολήψιες"
+    ],
+    "B": [
+     "ἔξω τῶν καιρῶν",
+     "εἶτα μὴ δυνηθείσης αὐτὸ",
+     "πνευμάτων ἀπολήψιες"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.860-861": {
    "locus": "K. XV 860–861",
@@ -14234,7 +19143,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πνευματῶσαί"
+    ],
+    "A": [
+     "πνευματῶσαί"
+    ],
+    "B": [
+     "πνευματῶσαι",
+     "διέξοδον οὐκ ἔχειν",
+     "ἀπολήψιες / ἀπόληψιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.861-862": {
    "locus": "K. XV 861–862",
@@ -14275,7 +19199,36 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "οὐρωδέων",
+     "σίαλον",
+     "μόδου",
+     "ἐγκηρώσας",
+     "ἀντισπῶνται",
+     "ἀσκίοισι"
+    ],
+    "A": [
+     "οὐρωδέων",
+     "σίαλον",
+     "μόδου",
+     "ἐγκηρώσας",
+     "ἀντισπῶνται",
+     "ἀσκίοισι"
+    ],
+    "B": [
+     "οὐρωδέων",
+     "μόδου",
+     "σίαλον ἐγκηρώσας",
+     "ἢν μὴ βαλάνῳ, ἢν μὴ πολὺν χρόνον ᾖ ἀδιαχώρητος",
+     "ἀντισπῶνται",
+     "ἐπανάκλινε",
+     "ἀσκίοισι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.863": {
    "locus": "K. XV 863",
@@ -14316,7 +19269,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπιτείνασθαι",
+     "οὐρωδέων"
+    ],
+    "A": [
+     "ἐπιτείνασθαι",
+     "οὐρωδέων",
+     "οὐραίου"
+    ],
+    "B": [
+     "ἐπιτείνασθαι",
+     "τέτανον ἐπιτείνασθαι δυνατὸν",
+     "οὐρωδέων",
+     "παχύτεροι",
+     "τοῦ ὀστέου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.863-864": {
    "locus": "K. XV 863–864",
@@ -14357,7 +19330,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἄρθρου"
+    ],
+    "A": [
+     "ἄρθρου"
+    ],
+    "B": [
+     "ἄρθρου",
+     "ἰδέη",
+     "ψύξεως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.865": {
    "locus": "K. XV 865",
@@ -14398,7 +19386,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀκρησίην",
+     "ἔμπυοι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.865-866": {
    "locus": "K. XV 865–866",
@@ -14439,7 +19437,25 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "διαλύηται"
+    ],
+    "A": [
+     "διαλύηται",
+     "κακῶς ἐν τῷ νῦν εἴρηται καταλόγῳ"
+    ],
+    "B": [
+     "διαλύηται",
+     "ἐμπεπλασμένα",
+     "ἀκρασίαν",
+     "ἀκρησίην",
+     "οἷον πλησμονῆς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.866-867": {
    "locus": "K. XV 866–867",
@@ -14480,7 +19496,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "μεμάθηκε φοιτᾷν"
+    ],
+    "B": [
+     "ἀληθῶς ἀκριβῶς",
+     "τῶν εἰρημένων γεγονότων",
+     "πορείης",
+     "πρόφασιν ἔχοντες"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.868": {
    "locus": "K. XV 868",
@@ -14521,7 +19551,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὅσα ἂν ᾖ τοιάδε δυσουρέεται (differs from the lemma's οἷσι δ᾿ ἂν αὐτέων ᾖ τοιάδε; construction unclear, perhaps corrupt)",
+     "ἐπισημαίνει (with μάλιστα: 'gives the clearest signs' is interpretive)",
+     "κραιπαλέων"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.868-869": {
    "locus": "K. XV 868–869",
@@ -14562,7 +19603,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "κραιπάλην",
+     "ἐγκυκλέεται",
+     "αὐστηρότερα"
+    ],
+    "B": [
+     "λαπαχθῇ",
+     "ὑποχρίσασθαι τὸ σῶμα θερμῷ",
+     "μέχρι καταπεφθήτω",
+     "ὁκόσα τῷ σώματι ξυνταθέντι βίῃ ἢ τάχει πονέειν ξυμβαίνει",
+     "πρὸς ἅπερ μάλιστα ἥδιστα ἔχουσι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.869-870": {
    "locus": "K. XV 869–870",
@@ -14603,7 +19661,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπισημαίνει",
+     "κενεαγγέοντες"
+    ],
+    "A": [
+     "ἐπισημαίνει",
+     "κενεαγγέοντες"
+    ],
+    "B": [
+     "ἐπισημαίνει",
+     "ἐπιξυντείνονται",
+     "κενεαγγέοντες",
+     "ὡσαύτως εἰρημένα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.870-871": {
    "locus": "K. XV 870–871",
@@ -14644,7 +19720,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐπίσημον γὰρ, φησὶ, τοῖς σώμασι γίνεται καθ᾿ ἑκάστην ἀλλοίωσιν",
+     "ἐπισημαίνειν",
+     "παροξύνειεν ἄν (whether it governs only the 'other pain' or the whole list)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.871-872": {
    "locus": "K. XV 871–872",
@@ -14685,7 +19772,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "οὐ κατὰ γὰρ ἀδιορίστου ἀποφαίνεσθαι ἔθος ἐστίν",
+     "ὃ τῷ προπαρεσκευασμένῳ τῷ σώματι δηλοῖ"
+    ],
+    "B": [
+     "τὰ δὲ πολλὰ τῶν ἐδεσμάτων (possibly corrupt: perhaps 'for the most part', referring to garlic, rather than 'most foods')",
+     "οὐ κατὰ γὰρ ἀδιορίστου ἀποφαίνεσθαι (word order suspect)",
+     "ὃ τῷ προπαρεσκευασμένῳ τῷ σώματι δηλοῖ (unclear reference; the phrase does not appear in the quoted lemma)",
+     "προαποζέσας",
+     "προσάρηται"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.872-873": {
    "locus": "K. XV 872–873",
@@ -14726,7 +19829,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σιτίων ἔξαψιν"
+    ],
+    "A": [
+     "σιτίων ἔξαψιν",
+     "ὦσαι"
+    ],
+    "B": [
+     "σιτίων ἔξαψιν",
+     "ἅμα καὶ τῷ μαχόμενα λέγειν αὐτά",
+     "ἐν τῷ ποτῷ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.873-874": {
    "locus": "K. XV 873–874",
@@ -14767,7 +19886,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "καυσώδης",
+     "παρέγκειται"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.874-875": {
    "locus": "K. XV 874–875",
@@ -14808,7 +19937,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σιτίων"
+    ],
+    "A": [
+     "σιτίων"
+    ],
+    "B": [
+     "σιτίων",
+     "ἐφ᾿ ἑτέρας ἀρχῆς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.875-876": {
    "locus": "K. XV 875–876",
@@ -14849,7 +19992,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἄραδον"
+    ],
+    "A": [
+     "Τινὲς γράφουσι διὰ τοῦτ᾿ αὐτὸν φυσώδη",
+     "ἄραδον"
+    ],
+    "B": [
+     "ὁπωσοῦν σκευαζόμενα",
+     "τίφας",
+     "γράφουσι διὰ τοῦτ᾿ αὐτὸν φυσώδη",
+     "ὑπογεγραμμένον",
+     "φέρομεν ἐπὶ",
+     "ἄραδον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.876-877": {
    "locus": "K. XV 876–877",
@@ -14890,7 +20052,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "δυσπεπτοτέρα (feminine subject unclear: the lentil taken with husk vs. the husk itself)",
+     "ἔστι μὲν οἷσι μάλιστα"
+    ],
+    "B": [
+     "ὥσπερ καὶ νῦν (the clause about the lentil is elliptic and its link to the preceding sentence is unclear; the text may be corrupt)",
+     "ἔστι μὲν οἷσι μάλιστα (the sense is unclear, as Galen himself admits in the following comment)",
+     "τὴν ῥίζαν (Galen's comment speaks of the root, whereas the lemma has καυλὸς; possibly a variant or corrupt lemma)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.877-878": {
    "locus": "K. XV 877–878",
@@ -14931,7 +20107,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ταύτην (refers back to the root, τὴν ῥίζαν, though the lemma has καυλός)",
+     "ἄπορον γὰρ τὸ κατὰ λόγον ἐρεῖν",
+     "ἐμπλαστικοῖς",
+     "πλέον (with προσενεγκαμένοις: 'in rather large quantity')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.879": {
    "locus": "K. XV 879",
@@ -14972,7 +20160,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπαναδιπλοῦς",
+     "ἀνυπέρβλητος"
+    ],
+    "A": [
+     "ἐπαναδιπλοῦς",
+     "ἀνυπέρβλητος"
+    ],
+    "B": [
+     "ἐπαναδιπλοῦς",
+     "ἀνυπέρβλητος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.879-880": {
    "locus": "K. XV 879–880",
@@ -15013,7 +20217,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "χολέρην"
+    ],
+    "A": [
+     "ἐρευγματωδέστερα",
+     "χολέρην"
+    ],
+    "B": [
+     "ἥκιστα",
+     "χολέρην",
+     "παλαιοτάτοισι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.880-881": {
    "locus": "K. XV 880–881",
@@ -15054,7 +20274,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "καθάπερ"
+    ],
+    "A": [
+     "καθάπερ",
+     "ἐπὶ τῇ τελευτῇ τοῦ ἦρος ἔχει δαψιλεῖς κατὰ τὸ θέρος"
+    ],
+    "B": [
+     "καθάπερ τὰ ποηφάγα τῶν ζώων μοχθηρὰ (construction apparently defective; taken as 'whereas for the grass-eating animals it is poor')",
+     "διὰ τὴν κρᾶσιν (whether the goats' temperament or the season's)",
+     "ἔχει (singular verb; taken with τῶν δένδρων as neuter-plural subject)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.881-882": {
    "locus": "K. XV 881–882",
@@ -15095,7 +20331,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συκαλὶς",
+     "ἐκταρακτικά",
+     "φορίνης"
+    ],
+    "A": [
+     "συκαλὶς",
+     "ἐκταρακτικά",
+     "φορίνης"
+    ],
+    "B": [
+     "ἐνωμότερα",
+     "περικαῆ",
+     "ἐκταρακτικά",
+     "φορίνης",
+     "συκαλὶς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.883": {
    "locus": "K. XV 883",
@@ -15136,7 +20393,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συάλους"
+    ],
+    "A": [
+     "συάλους"
+    ],
+    "B": [
+     "συάλους",
+     "οἱ δὴ μνηστῆρες οὐκ οἶδ᾿ ὅπως τοὺς συάλους ἤσθιον ... ἀναισθητότατοι πάντων ἦσαν οἱ μνηστῆρες",
+     "τοὺς γὰρ ὑπὲρ τοὺς τελείους",
+     "ἀποκύησιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.883-884": {
    "locus": "K. XV 883–884",
@@ -15177,7 +20450,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "φορίνης"
+    ],
+    "A": [
+     "φορίνης",
+     "διαφθείρεται γὰρ ὁμοίως τὰ τοιαῦτα"
+    ],
+    "B": [
+     "ἐνωμοτέρα",
+     "ὁμοίως (διαφθείρεται γὰρ ὁμοίως: possibly corrupt, perhaps for ῥᾳδίως)",
+     "φορίνης",
+     "κοιλίαν (belly or stomach)",
+     "ὑπόψυχρα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.884-885": {
    "locus": "K. XV 884–885",
@@ -15218,7 +20509,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "καυσωδέστερα",
+     "διορισαμένῳ",
+     "ἀπεστέγνωται"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.885-886": {
    "locus": "K. XV 885–886",
@@ -15259,7 +20561,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀλείφων"
+    ],
+    "A": [
+     "λέλυται",
+     "ἀλείφων"
+    ],
+    "B": [
+     "οὐκ ἔχω φάναι",
+     "ἐπιγεννᾶσθαι",
+     "ἐς ὕδωρ ἀλείφων ὡς πλεῖστον κάθιζε θερμὸν",
+     "ὥστε ἡσυχίη"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.887": {
    "locus": "K. XV 887",
@@ -15300,7 +20619,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "πυριῶντα",
+     "πυριώμενον",
+     "ἐγκοιμᾶσθαι",
+     "ἕξιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.887-888": {
    "locus": "K. XV 887–888",
@@ -15341,7 +20672,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μὴν"
+    ],
+    "A": [
+     "ὥστε ἡσυχίη καὶ ἡ κοιλίη ὑπίῃ καὶ λέλυται",
+     "μὴν"
+    ],
+    "B": [
+     "ὥστε ἡσυχίη καὶ ἡ κοιλίη ὑπίῃ καὶ λέλυται (construction; perfect λέλυται after ὥστε is odd)",
+     "μὴν (in ἢν δὲ μὴν ἀνῇ, probably a corruption of μὴ)",
+     "ἀπρακτοτέρῳ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.888-889": {
    "locus": "K. XV 888–889",
@@ -15382,7 +20729,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κατάστασιν"
+    ],
+    "A": [
+     "κατάστασιν"
+    ],
+    "B": [
+     "δυσεκνιπτοτέρα",
+     "ἀγωνιστικῶς",
+     "κατάστασιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.889-890": {
    "locus": "K. XV 889–890",
@@ -15423,7 +20785,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὑποσαρκίδιος",
+     "ἐγχειρέων γίνεσθαι"
+    ],
+    "A": [
+     "ὑποσαρκίδιος",
+     "ἐγχειρέων γίνεσθαι",
+     "ὑπὸ ταλαιπωρίης"
+    ],
+    "B": [
+     "ἐγχειρέων γίνεσθαι",
+     "μάλιστα δὲ ὑπὸ ταλαιπωρίης καὶ πυρίης καὶ ἐγκρατείης (elliptical; verb such as 'is relieved' supplied)",
+     "οὐρητικώτατος",
+     "ὑποσαρκίδιος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.891": {
    "locus": "K. XV 891",
@@ -15464,7 +20845,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπισαρκίδιον",
+     "διοιδισκόμενα"
+    ],
+    "A": [
+     "ἐπισαρκίδιον",
+     "διοιδισκόμενα"
+    ],
+    "B": [
+     "ἐπισαρκίδιον",
+     "συγκέχυται",
+     "διοιδισκόμενα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.891-892": {
    "locus": "K. XV 891–892",
@@ -15505,7 +20903,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐγχειρέων"
+    ],
+    "A": [
+     "ἐγχειρέων"
+    ],
+    "B": [
+     "τὸ ἐγχειρέων γίγνεσθαι",
+     "ἐγκράτειαν",
+     "ἀπέλιπεν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.892-893": {
    "locus": "K. XV 892–893",
@@ -15546,7 +20959,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σκοπὸς"
+    ],
+    "A": [
+     "σκοπὸς"
+    ],
+    "B": [
+     "εἴρητ᾿ ἂν",
+     "ἄλλα τέ τινα",
+     "σκοπὸς",
+     "μὴ διὰ πληθώραν ὄντως ἰσχυρὰν εἰς τὸν ὕδερον ἐμπίπτων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.893-894": {
    "locus": "K. XV 893–894",
@@ -15587,7 +21016,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀρχαίως",
+     "πάνυ",
+     "ἐκείνῳ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.895": {
    "locus": "K. XV 895",
@@ -15628,7 +21068,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σιτανείων",
+     "οὔων",
+     "οἰνάνθης"
+    ],
+    "A": [
+     "σιτανείων",
+     "οὔων",
+     "οἰνάνθης"
+    ],
+    "B": [
+     "σιτανείων",
+     "ἐν αὐτῷ",
+     "συγκαύσεως",
+     "οὔων",
+     "οἰνάνθης ἀμπέλων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.895-896": {
    "locus": "K. XV 895–896",
@@ -15669,7 +21130,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐπειδὴ διὰ τῆς ἄνω γαστρός (elliptical; supplied '[the evacuation is]')",
+     "τίνα λέγει τὴν ἄνω κοιλίαν (the lemma has κάτω; ἄνω may be corrupt)",
+     "ποτὲ μὲν τὰ μετ᾿ αὐτὴν ἅπαντα, κοιλίαν μὲν οὖν καλοῦσι κάτω (awkward syntax, possibly corrupt)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.896-897": {
    "locus": "K. XV 896–897",
@@ -15710,7 +21182,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπιπάσσων"
+    ],
+    "A": [
+     "ἐπιπάσσων",
+     "ἡμιπάγεα"
+    ],
+    "B": [
+     "ἐλπίζομεν",
+     "ἀκοῦσαι",
+     "τί τῶν εἰρημένων μορίων ἢ τίνα",
+     "περιεργίαν δὲ ἔχει μᾶλλον γνώσεως",
+     "ἐπιπάσσων πινέτω",
+     "ἑφθὰ ψυχρὰ ἐσθίειν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.897-898": {
    "locus": "K. XV 897–898",
@@ -15751,7 +21242,21 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ἐπικρατητικά"
+    ],
+    "A": [
+     "ἐπικρατητικά"
+    ],
+    "B": [
+     "ἐπικρατητικά",
+     "αὐτοῖς (in σκοπὸς δέ ἐστιν αὐτοῖς: the commentators or the prescriptions)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.898-899": {
    "locus": "K. XV 898–899",
@@ -15792,7 +21297,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "καταλαβεῖν τὴν θέρμην εἰς τοὺς πόδας"
+    ],
+    "A": [
+     "καταλαβεῖν τὴν θέρμην εἰς τοὺς πόδας"
+    ],
+    "B": [
+     "ὁκότε μὴ δεῖ τὰ σιτία προσενεγκεῖν καὶ ἀσφαλέως, ὁκότε δέῃ προσενεγκεῖν εἰδέναι",
+     "ἢ τάχα καὶ μόνον",
+     "καταλαβεῖν τὴν θέρμην εἰς τοὺς πόδας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.899-900": {
    "locus": "K. XV 899–900",
@@ -15833,7 +21353,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἄκαιρον",
+     "φαίνεται δὲ, εἰ αὐτό τις ἐξετάζει τοῦτο, μὴ συνάπτων"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.900-901": {
    "locus": "K. XV 900–901",
@@ -15874,7 +21404,31 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πνευματώδεας",
+     "ἀπολήψιας",
+     "ἐμφυσήμασιν",
+     "ἐπικρατέωσι"
+    ],
+    "A": [
+     "πνευματώδεας",
+     "ἀπολήψιας",
+     "ἐμφυσήμασιν",
+     "ἐπικρατέωσι"
+    ],
+    "B": [
+     "πνευματώδεας",
+     "φλεβῶν ἀπολήψιας",
+     "ἐμφυσήμασιν",
+     "ἐπικρατέωσι",
+     "ὑπομνήσεως παρασκευῆς",
+     "φαρμακεύειν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.902": {
    "locus": "K. XV 902",
@@ -15915,7 +21469,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀκρασίας",
+     "κατὰ τὸ συνεχὲς ἐπὶ τὴν παρασκευὴν",
+     "παρασκευῆς"
+    ],
+    "A": [
+     "ἀκρασίας",
+     "κατὰ τὸ συνεχὲς ἐπὶ τὴν παρασκευὴν",
+     "παρασκευῆς"
+    ],
+    "B": [
+     "παρασκευῆς μετέχοντος",
+     "ἐξήλεγξε",
+     "κατὰ τὸ συνεχὲς ἐπὶ τὴν παρασκευὴν",
+     "ἀκρασίας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.902-903": {
    "locus": "K. XV 902–903",
@@ -15956,7 +21530,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἔγκαυσις",
+     "οὔτε νόσος ἀξιόλογος ἀκολουθήσει καὶ"
+    ],
+    "B": [
+     "καὶ τοῦτό γε",
+     "οὔτε νόσος ἀξιόλογος ἀκολουθήσει καὶ (οὔτε ... καί construction)",
+     "αὐτοὶ (referent unclear)",
+     "κατὰ τὸν ἑαυτῶν λόγον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.903-904": {
    "locus": "K. XV 903–904",
@@ -15997,7 +21586,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "μεταβὰς δὲ ἀπὸ τούτων τῶν γνωρισμάτων αὐτὸς ἐδήλωσεν οὓς πρότερον εἶπεν",
+     "ἰδίως"
+    ],
+    "B": [
+     "μεταβὰς δὲ ἀπὸ τούτων τῶν γνωρισμάτων (construction unclear: either 'passing from these recognisable signs' or 'passing from these, by recognisable signs'; the text may be corrupt)",
+     "τὰ γὰρ ... τὸ πνεῦμα ταράττοντα ... οὐ δεῖται (neuter subject with 'require purging' is awkward; possibly meant of the persons affected)",
+     "μέλανα (understood as 'black [bile]')",
+     "λειφαίμους (rendered 'lacking in blood')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.904-905": {
    "locus": "K. XV 904–905",
@@ -16038,7 +21642,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πνευματωδῶν",
+     "ἐμπνευματουμένους"
+    ],
+    "A": [
+     "πνευματωδῶν",
+     "ἐμπνευματουμένους"
+    ],
+    "B": [
+     "πνευματωδῶν",
+     "πνευματώδεις",
+     "ἐμπνευματουμένους"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.905-906": {
    "locus": "K. XV 905–906",
@@ -16079,7 +21700,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μεταβάλλειν",
+     "διαβεβλήσεται",
+     "ἀπολήψιας"
+    ],
+    "A": [
+     "μεταβάλλειν",
+     "διαβεβλήσεται",
+     "σὺν τῷ φλεβῶν ἀπολήψιας"
+    ],
+    "B": [
+     "σὺν τῷ φλεβῶν ἀπολήψιας (article τῷ does not agree with ἀπολήψιας; taken as introducing the quoted phrase)",
+     "ἀπολήψιας",
+     "μεταβάλλειν",
+     "μὴ πολλὰ πληρῶν βιβλία (μὴ makes the clause read oddly with ἐδυνάμην ἂν; rendered as 'could not … without filling many books')",
+     "διαβεβλήσεται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.906-907": {
    "locus": "K. XV 906–907",
@@ -16120,7 +21762,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τούτῳ λεγόμενα",
+     "ὡμολόγητο καὶ παρ᾿ ἡμῶν",
+     "ἀκούῃ τις ἁπλῶς ἑκάστου"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.908": {
    "locus": "K. XV 908",
@@ -16161,7 +21814,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "στερεὴν",
+     "οὕτως. ἀφαιρέειν·",
+     "τὰ ἐπίλοιπα αὐτέων"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K15.909": {
    "locus": "K. XV 909",
@@ -16202,7 +21866,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "κατάπυκνος",
+     "φαρμακεῦσαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.909-910": {
    "locus": "K. XV 909–910",
@@ -16243,7 +21917,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "πυκνώσῃς τὴν ἕξιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.910-911": {
    "locus": "K. XV 910–911",
@@ -16284,7 +21967,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "θερμῷ",
+     "ἐς ὅτε δυνατοί εἰσι",
+     "προσκλινέσθωσαν"
+    ],
+    "A": [
+     "θερμῷ",
+     "ἐς ὅτε δυνατοί εἰσι",
+     "προσκλινέσθωσαν"
+    ],
+    "B": [
+     "ἐς ὅτε δυνατοί εἰσι",
+     "πολλῷ θερμῷ",
+     "προσκλινέσθωσαν",
+     "μή τινι κᾀν τοῖς τοιούτοις ἐπὶ πλέον εἰκῆ κατατρίβεσθαι δόξωμεν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.911-912": {
    "locus": "K. XV 911–912",
@@ -16325,7 +22028,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀποστηρίζει",
+     "ὀλισθῇ"
+    ],
+    "A": [
+     "ἀποστηρίζει",
+     "ὀλισθῇ",
+     "ὑπαλειφόμενος"
+    ],
+    "B": [
+     "ὀλισθῇ",
+     "αὐτοματισμοῦ",
+     "ἀποστηρίζει",
+     "τὰ τοιουτότροπα",
+     "πονέῃ",
+     "ἐξ ἀλείφατος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.913": {
    "locus": "K. XV 913",
@@ -16366,7 +22090,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀφελὼν τὰ προειρημένα μόρια (taken as the head, feet and wings removed from the beetles, as the lemma prescribes)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.914": {
    "locus": "K. XV 914",
@@ -16407,7 +22140,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κατὰ τὸ ὀξὺ τῆς ἄνω τάσιος"
+    ],
+    "A": [
+     "χαλκίτιδος τῷ δακτύλῳ προσεπισπασάμενος",
+     "κατὰ τὸ ὀξὺ τῆς ἄνω τάσιος",
+     "ὀπίσω"
+    ],
+    "B": [
+     "πιτύην",
+     "κύαρ",
+     "κατὰ τὸ ὀξὺ τῆς ἄνω τάσιος",
+     "κᾒν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.914-915": {
    "locus": "K. XV 914–915",
@@ -16448,7 +22199,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σηπτῷ",
+     "ἀποπιέσας",
+     "ἀναλαβὼν"
+    ],
+    "A": [
+     "σηπτῷ",
+     "ἀποπιέσας",
+     "ἀναλαβὼν"
+    ],
+    "B": [
+     "σηπτῷ",
+     "ἀποπιέσας",
+     "μὴ βρέχε",
+     "ἀναλαβὼν",
+     "γυμνασίου τε τρίψις πολλὴ",
+     "ὀριγάνου",
+     "ἀφιδρούτω"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.915-916": {
    "locus": "K. XV 915–916",
@@ -16489,7 +22263,31 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "λιπαρὰ",
+     "ἐνάλειπτον",
+     "Ὑγρῶν"
+    ],
+    "A": [
+     "λιπαρὰ",
+     "κάρφεα",
+     "ἐνάλειπτον",
+     "Ὑγρῶν"
+    ],
+    "B": [
+     "σητανίου πλύματι ἀλεύρου",
+     "λιπαρὰ",
+     "σποδὸς",
+     "μὴ ὑγρὸν",
+     "ὑγραίνειν ὡς ἐνάλειπτον",
+     "Ὑγρῶν",
+     "συνεψηθῇ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.916-917": {
    "locus": "K. XV 916–917",
@@ -16530,7 +22328,34 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μηκώνειον",
+     "σταφυλῆς ὁκόταν δύο μέρεα λειφθῇ",
+     "μηλαὶ",
+     "λεπίδος",
+     "τῷ εἰρημένῳ"
+    ],
+    "A": [
+     "μηκώνειον",
+     "σταφυλῆς ὁκόταν δύο μέρεα λειφθῇ",
+     "λεπίδος μηλαὶ τρεῖς τῷ πλάτει",
+     "τῷ εἰρημένῳ"
+    ],
+    "B": [
+     "σταφυλῆς ὁκόταν δύο μέρεα λειφθῇ",
+     "μηλαὶ",
+     "λεπίδος",
+     "τῷ εἰρημένῳ",
+     "κώνιον",
+     "μηκώνειον",
+     "σητανίου",
+     "λεκίσκιον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.918": {
    "locus": "K. XV 918",
@@ -16571,7 +22396,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σησάμου",
+     "ἀναβρογχισμόν"
+    ],
+    "A": [
+     "σησάμου",
+     "ἀναβρογχισμόν"
+    ],
+    "B": [
+     "καλουμένου σησάμου (whether a drug, a condition, or the sesame plant is meant)",
+     "θεωρημάτων",
+     "αἱμοῤῥοΐδων καὶ τῆς ἄλλης ἰάσεως (scope of πάλιν ὁμοίως: possibly the surgery of haemorrhoids)",
+     "ἀναβρογχισμόν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K15.918-919": {
    "locus": "K. XV 918–919",
@@ -16612,14 +22455,35 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "μηκωνείου",
+     "ἑδρικοῖς",
+     "ἰτρίων"
+    ],
+    "A": [
+     "μηκωνείου",
+     "ἑδρικοῖς",
+     "ἰτρίων"
+    ],
+    "B": [
+     "μηκωνείου",
+     "ἑδρικοῖς, ὑδερικοῖς τε δίδωσι",
+     "ἰτρίων",
+     "ὑστερικῶν γινομένων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   }
  },
  "summary": {
   "n_units": 405,
   "unit_verdicts": {
-   "pass": 366,
+   "pass": 172,
    "fail": 37,
+   "doubt": 194,
    "mixed": 1,
    "insufficient": 1
   },
@@ -16731,6 +22595,19 @@
   "density_vs_disagreement_spearman": {
    "rho": -0.031,
    "n": 404
+  },
+  "e_shared_doubt": {
+   "units_with_shared_doubt": 219,
+   "of_units": 405,
+   "passing_units_with_shared_doubt": 194,
+   "applied_to_verdict": true,
+   "rule": "doubts.py (2026-12-13): an entry both translators list as unsure"
+  },
+  "unit_verdicts_without_e": {
+   "pass": 366,
+   "fail": 37,
+   "mixed": 1,
+   "insufficient": 1
   }
  }
 }

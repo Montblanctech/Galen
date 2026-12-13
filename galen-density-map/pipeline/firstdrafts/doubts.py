@@ -32,8 +32,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import out_dir, read_jsonl  # noqa: E402
 
 RENDERINGS = {"A": "fable-5-1", "B": "opus-5-5"}
-# Whether a shared doubt turns a passing unit into "doubt". Off until the rule is adopted (see firstdrafts_v04_doubt_note.md).
-APPLY_TO_VERDICT = False
+# Whether a shared doubt turns a passing unit into "doubt": adopted 2026-12-13 (firstdrafts_v04_doubt_note.md).
+APPLY_TO_VERDICT = True
 KEYS = ("uncertain_greek", "uncertain_latin")
 
 

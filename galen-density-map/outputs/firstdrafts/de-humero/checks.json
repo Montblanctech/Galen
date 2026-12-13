@@ -53,7 +53,21 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ὡς οἷόν τε καὶ αὐτοὶ"
+    ],
+    "A": [
+     "ὡς οἷόν τε καὶ αὐτοὶ"
+    ],
+    "B": [
+     "ὡς οἷόν τε καὶ αὐτοὶ",
+     "καὶ ἡμεῖς δὲ αὐτοὶ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K18a.346-347": {
    "locus": "K. XVIIIA 346–347",
@@ -94,7 +108,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐοικέναι",
+     "συμβολῆς",
+     "ἧς"
+    ],
+    "A": [
+     "ἐοικέναι",
+     "συμβολῆς",
+     "ἧς Ἱπποκράτης μέμνηται συνεχῶς"
+    ],
+    "B": [
+     "ἐοικέναι",
+     "συμβολῆς ἕνεκα",
+     "ὁσάκις ... ἐγένοντο",
+     "ἧς",
+     "ἀπηντηκέναι",
+     "μετὰ τὸ τριακοστὸν ἔτος",
+     "τοῦ μὲν οὐδ’ ὅλως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.347-348": {
    "locus": "K. XVIIIA 347–348",
@@ -135,7 +172,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀμφόδου",
+     "οὖσι καὶ αὐτοῖς πολυανθρώποις"
+    ],
+    "A": [
+     "ἀμφόδου",
+     "οὖσι καὶ αὐτοῖς πολυανθρώποις"
+    ],
+    "B": [
+     "ἀμφόδου",
+     "ἐνίοις δὲ ἔοικεν ὑπὸ τῶν ἰατρῶν γενέσθαι",
+     "οὖσι καὶ αὐτοῖς πολυανθρώποις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.348-349": {
    "locus": "K. XVIIIA 348–349",
@@ -176,7 +230,32 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "οὐχ ὡς ἑωρᾶτο",
+     "καίτοι",
+     "ἀποθέσει",
+     "προσήκει δὲ οὐκ ἐπὶ μασχάλης ἐκπτώσεως, οὕτω καὶ νῦν μὲν μοχλεύειν"
+    ],
+    "A": [
+     "οὐχ ὡς ἑωρᾶτο",
+     "συμβολὰς",
+     "εἶπον",
+     "καίτοι",
+     "ἀποθέσει",
+     "προσήκει δὲ οὐκ ἐπὶ μασχάλης ἐκπτώσεως, οὕτω καὶ νῦν μὲν μοχλεύειν"
+    ],
+    "B": [
+     "οὐχ ὡς ἑωρᾶτο",
+     "νομίμως",
+     "προσήκει δὲ οὐκ ἐπὶ μασχάλης ἐκπτώσεως, οὕτω καὶ νῦν μὲν μοχλεύειν",
+     "ἀποθέσει",
+     "καίτοι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.349-350": {
    "locus": "K. XVIIIA 349–350",
@@ -217,7 +296,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐμβαλόντα",
+     "διαπλωθείσης",
+     "ἐκπληρώματος"
+    ],
+    "A": [
+     "ἐμβαλόντα",
+     "διαπλωθείσης",
+     "ἐκπληρώματος"
+    ],
+    "B": [
+     "ἐμβαλόντα τῶν μυῶν ἀνασπασθὲν εἰς τὴν μασχάλην ἐνεχθῆναι (text apparently corrupt or lacunose; ἐμβαλόντα perhaps for ἐκβαλόντα, and a phrase such as 'taking care lest' seems to be missing)",
+     "διαπλωθείσης",
+     "ἐκπληρώματος",
+     "ἀνασπασθῆναι ... ἐμβληθῆναι (asyndeton)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.350-351": {
    "locus": "K. XVIIIA 350–351",
@@ -258,7 +357,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διαντέων",
+     "καρχήσιος",
+     "ἀρκέσει τῶν κατολισθημάτων"
+    ],
+    "A": [
+     "διαντέων",
+     "καρχήσιος",
+     "ἀρκέσει τῶν κατολισθημάτων"
+    ],
+    "B": [
+     "διαντέων",
+     "καρχήσιος",
+     "ἀρκέσει τῶν κατολισθημάτων",
+     "εὐυπέρβατος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.352": {
    "locus": "K. XVIIIA 352",
@@ -299,7 +418,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀντιωμένων",
+     "ἀπάρτισιν",
+     "ἢ χαλαρά τε εἴη"
+    ],
+    "A": [
+     "ἀντιωμένων",
+     "ἀπάρτισιν",
+     "ἢ χαλαρά τε εἴη"
+    ],
+    "B": [
+     "ἀντιωμένων",
+     "ἡ ἐκ τῶν ἄρθρων",
+     "ἢ χαλαρά τε εἴη",
+     "ἀπάρτισιν",
+     "χωρὶς τῆς μεγάλης πραγματείας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.352-353": {
    "locus": "K. XVIIIA 352–353",
@@ -340,7 +480,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "βουληθεὶς τὴν ἑτοιμοτάτην ἐπὶ πλέον ἔκτασιν ... ποιεῖσθαι",
+     "κρατῆσαι τούτων"
+    ],
+    "B": [
+     "συνδέσμῳ",
+     "ἑτοιμοτάτην ἐπὶ πλέον ἔκτασιν",
+     "οὐ κρατῆσαι τούτων",
+     "ἐμπίπτει"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.354": {
    "locus": "K. XVIIIA 354",
@@ -381,7 +536,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐμπτώσεις",
+     "ὀλίγοισί",
+     "εἰκῆ"
+    ],
+    "A": [
+     "ἐμπτώσεις",
+     "ὀλίγοισί",
+     "εἰκῆ"
+    ],
+    "B": [
+     "ὅσοι (apparently for ὅσῳ, correlative with τοσούτῳ)",
+     "εὐσαρκότεροι γενηθεῖσιν ἑαυτῶν (case discord)",
+     "ἐμπτώσεις (perhaps a corruption of ἐκπτώσεις, 'fallings-out', given Hippocrates' ἐκπίπτει τε ἧσσον)",
+     "ὀλίγοισί τε εἰκῆ ταῖς διαρθρώσεσιν (corrupt; construal uncertain, perhaps εἴκει, 'yields')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.354-355": {
    "locus": "K. XVIIIA 354–355",
@@ -422,7 +597,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "φαλακρῶν",
+     "ἀνίστασθαι",
+     "ἑξῆς"
+    ],
+    "A": [
+     "φαλακρῶν",
+     "ἀνίστασθαι",
+     "ἑξῆς"
+    ],
+    "B": [
+     "φαλακρῶν",
+     "ἀνίστασθαι",
+     "ἀνατρέπονται",
+     "ἑξῆς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.355-356": {
    "locus": "K. XVIIIA 355–356",
@@ -463,7 +658,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "λεπτὴ δὲ ἡ ἄνω γνάθος, παχεῖα δὲ καὶ ἀμβλεῖα ἡ ἄνω γνάθος",
+     "οὐ δύνανται"
+    ],
+    "B": [
+     "παχεῖα δὲ καὶ ἀμβλεῖα ἡ ἄνω γνάθος (the clause on the ox, βοὶ δὲ παχεῖα μὲν ἡ προβολὴ τοῦ χείλεος, appears to have dropped out, so as printed the text contradicts itself)",
+     "ὑποβάλλειν (object understood: teeth or mouth)",
+     "ἀμφώδοντα",
+     "ἐστι (in τοῖσι μὲν γὰρ ἄλλοισίν ἐστι)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.356-357": {
    "locus": "K. XVIIIA 356–357",
@@ -504,7 +714,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐκκαρπεῖν",
+     "σκελιφροῖσι",
+     "σαρκάζειν"
+    ],
+    "A": [
+     "ἐκκαρπεῖν",
+     "σκελιφροῖσι",
+     "σαρκάζειν"
+    ],
+    "B": [
+     "σαρκάζειν",
+     "ὅτι καὶ πρὶν ἐκκαρπεῖν τὴν βαθεῖαν",
+     "ἕλιξιν",
+     "εἰλίπουν",
+     "πλείω δὲ γέγραπται περὶ αὐτοῦ, ὅτι πάντων τῶν προειρημένων ταῦτα μαρτύριά ἐστι",
+     "ὡς θᾶσσον ἐμπίπτειν",
+     "σκελιφροῖσι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.358": {
    "locus": "K. XVIIIA 358",
@@ -545,7 +778,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σαρκοφαγοῦντα τοῖς ζώοις ἑκατέροις χρῆται",
+     "οὐ τὰ· μηρυκίζοντα"
+    ],
+    "A": [
+     "χρῆσθαι πρὸς τοὺς δάκνοντας",
+     "σαρκοφαγοῦντα τοῖς ζώοις ἑκατέροις χρῆται",
+     "οὐ τὰ· μηρυκίζοντα"
+    ],
+    "B": [
+     "σαρκάζειν",
+     "χρῆσθαι πρὸς τοὺς δάκνοντας διότι μὲν ὠνόμασται",
+     "σαρκοφαγοῦντα τοῖς ζώοις ἑκατέροις χρῆται",
+     "οὐ τὰ· μηρυκίζοντα",
+     "ἀμφόδοντα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.358-359": {
    "locus": "K. XVIIIA 358–359",
@@ -586,7 +839,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὄνων ὄνυχας",
+     "ὅπλοις",
+     "τὸ τὸ ἐμβάλλεσθαι"
+    ],
+    "A": [
+     "ὄνων ὄνυχας",
+     "ὅπλοις",
+     "τὸ τὸ ἐμβάλλεσθαι",
+     "τοιοῦτον γὰρ ἐν τοῖς ὅπλοις ἔχουσι ζώοις"
+    ],
+    "B": [
+     "ὄνων ὄνυχας",
+     "ὅπλοις",
+     "τοιοῦτον γὰρ ἐν τοῖς ὅπλοις ἔχουσι ζώοις, οἷς ἐστὶ",
+     "τὸ τὸ ἐμβάλλεσθαι",
+     "τούτοις (referent unclear after the zoological digression)",
+     "ἐκεῖνα μόνα δύνανται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.360": {
    "locus": "K. XVIIIA 360",
@@ -627,7 +903,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὑπείη",
+     "Ἅπαντα"
+    ],
+    "A": [
+     "ὑπείη",
+     "Ἅπαντα"
+    ],
+    "B": [
+     "Ἅπαντα",
+     "ὡς ὑπὸ δεσμοῦ σφίγγεται",
+     "δεσμοῦ",
+     "ὑπείη"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.361": {
    "locus": "K. XVIIIA 361",
@@ -668,7 +962,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "λελιμαγχημένων",
+     "ὀλισθαίνῃ"
+    ],
+    "A": [
+     "λελιμαγχημένων",
+     "ὀλισθαίνῃ"
+    ],
+    "B": [
+     "λελιμαγχημένων",
+     "καὶ (in μᾶλλον καὶ οἷσιν, apparently for ἢ)",
+     "ὀλισθαίνῃ",
+     "χρῆσθαί τε",
+     "ὑπόμυξα",
+     "αὗται αἱ σάρκες ... αἱ τῶν λεπτῶν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.361-362": {
    "locus": "K. XVIIIA 361–362",
@@ -709,7 +1023,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀποτελούσας"
+    ],
+    "A": [
+     "οἵη ἑκάστῳ εἴη χωρίου",
+     "ἀποτελούσας"
+    ],
+    "B": [
+     "οἵη ἑκάστῳ",
+     "ἀποτελούσας",
+     "λελιμαγχημένοις",
+     "ἀνακωχέῃ",
+     "συντήξεων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.362-363": {
    "locus": "K. XVIIIA 362–363",
@@ -750,7 +1082,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "εὑρημένοις",
+     "περὶ τὴν κένωσιν",
+     "ἄνευ τῶν ἄλλων μᾶλλον γιγνομένην"
+    ],
+    "A": [
+     "εὑρημένοις",
+     "σῶμα μέν εὑρημένοις τε τοῦτο πράττῃ",
+     "περὶ τὴν κένωσιν",
+     "ἄνευ τῶν ἄλλων μᾶλλον γιγνομένην"
+    ],
+    "B": [
+     "σῶμα μέν εὑρημένοις τε",
+     "τρίβει",
+     "περὶ τὴν κένωσιν",
+     "ἄνευ τῶν ἄλλων μᾶλλον γιγνομένην",
+     "ἐν ἴσῳ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.363-364": {
    "locus": "K. XVIIIA 363–364",
@@ -791,7 +1145,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἑνὶ",
+     "λιπαρῶς"
+    ],
+    "A": [
+     "ἑνὶ",
+     "λιπαρῶς"
+    ],
+    "B": [
+     "ἑνὶ τῷ χρόνῳ (possibly corrupt for ἐν τῷ χρόνῳ; rendered 'in the course of time')",
+     "λιπαρῶς (rendered 'smoothly'; could alternatively mean 'with oil')",
+     "ἄλλα διοριεῖται ἡμῖν (taken as ἀλλὰ; the passive or impersonal construction is uncertain, and the following context reads διώρισται)",
+     "συμφέρει γὰρ καὶ ἄλλως πρῃέως (the construction is loose)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.364-365": {
    "locus": "K. XVIIIA 364–365",
@@ -832,7 +1204,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πῶς"
+    ],
+    "A": [
+     "πῶς"
+    ],
+    "B": [
+     "πῶς (in μὴ τοίνυν ὑπονοήσῃς πῶς ἔδοξάν τινες, apparently for ὡς)",
+     "διώρισται (the lemma above reads the future διοριεῖται)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.365-366": {
    "locus": "K. XVIIIA 365–366",
@@ -873,7 +1259,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "δεσμεῖσθαι",
+     "καλοῦσι γὰρ ἑκατέρως τὸ πάθημα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.367": {
    "locus": "K. XVIIIA 367",
@@ -914,7 +1310,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἑπομένοις τοῖς εἰρημένοις ἀλλὰ καὶ μαρτυροῦσιν"
+    ],
+    "A": [
+     "ἑπομένοις τοῖς εἰρημένοις ἀλλὰ καὶ μαρτυροῦσιν"
+    ],
+    "B": [
+     "ἑπομένοις τοῖς εἰρημένοις, ἀλλὰ καὶ μαρτυροῦσιν",
+     "εἰς τὶ χωρίον ἐγένετο",
+     "συνάψας τῷ πρὸς ἐκείνους ἐλέγχῳ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.367-368": {
    "locus": "K. XVIIIA 367–368",
@@ -955,7 +1366,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "αὐτοί γ·",
+     "ἐνενόησεν"
+    ],
+    "A": [
+     "μεμαθηκότος",
+     "αὐτοί γ·",
+     "πρότερον αὐτῆς",
+     "ἐνενόησεν"
+    ],
+    "B": [
+     "αὐτοί γ·",
+     "ἐνενόησεν",
+     "οὐδὲν ἐνδεῖ τοῦτο",
+     "ὥσπερ εἰ καὶ ὅσον τις",
+     "εἰ, δὲ πρώτην μὲν ἀκουστέον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.368-369": {
    "locus": "K. XVIIIA 368–369",
@@ -996,7 +1428,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "δίκαιον"
+    ],
+    "A": [
+     "κώλου",
+     "δίκαιον"
+    ],
+    "B": [
+     "μήτ’ (perhaps for μὴ τὰ)",
+     "Τοῦτο μὲν",
+     "δίκαιον",
+     "ὁμόζυγον",
+     "κοιλίας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.370": {
    "locus": "K. XVIIIA 370",
@@ -1037,7 +1487,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "εἰρήσεται",
+     "παραξύνεσιν"
+    ],
+    "A": [
+     "ἄλλα τὰ αὐτὰ τοῦ κάμνοντος",
+     "εἰρήσεται",
+     "παραξύνεσιν",
+     "ὁμιλίῃ ὁμιλέειν",
+     "τὸ ἐφεξῆς τὸ ὑγιὲς"
+    ],
+    "B": [
+     "ἄλλα τὰ αὐτὰ (probably for ἀλλὰ τὰ αὐτοῦ, with ἰδεῖν δεῖ understood)",
+     "εἰρήσεται (future; Hippocratic text has εἴρηται)",
+     "παραξύνεσιν / παρασύνεσιν",
+     "τὸ ἐφεξῆς (redundant in the final sentence, possibly corrupt)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.371": {
    "locus": "K. XVIIIA 371",
@@ -1078,7 +1549,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "προξυνιέναι",
+     "σύστασιν"
+    ],
+    "A": [
+     "προξυνιέναι δὲ δεῖ οὖν ... χρὴ",
+     "σύστασιν",
+     "τοῦτο δὲ ἄνωθεν"
+    ],
+    "B": [
+     "προξυνιέναι",
+     "παρασύνεσιν",
+     "ὧς",
+     "σύστασιν",
+     "τοῦτο δὲ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.372": {
    "locus": "K. XVIIIA 372",
@@ -1119,7 +1610,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "καὶ εἰ ἔτι ὁ κατὰ τὴν μασχάλην ἀγκὼν",
+     "ὑποπιπτούσης ἐνταῦθα τοῖς ἁπτομένοις"
+    ],
+    "A": [
+     "καὶ εἰ ἔτι ὁ κατὰ τὴν μασχάλην ἀγκὼν",
+     "ὑποπιπτούσης ἐνταῦθα τοῖς ἁπτομένοις"
+    ],
+    "B": [
+     "Παραξύνεσιν",
+     "παρακείμενον",
+     "καὶ εἰ ἔτι ὁ κατὰ τὴν μασχάλην ἀγκὼν",
+     "ὑποπιπτούσης ἐνταῦθα τοῖς ἁπτομένοις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.373": {
    "locus": "K. XVIIIA 373",
@@ -1160,7 +1669,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "παρασύνεσιν",
+     "εἰσενεγκεῖν"
+    ],
+    "A": [
+     "παρασύνεσιν",
+     "εἰσενεγκεῖν"
+    ],
+    "B": [
+     "παρασύνεσιν",
+     "εἰσενεγκεῖν (no conditional particle such as εἰ in the text; I have supplied [If])",
+     "σύντασιν",
+     "ἐμβολαὶ γεγραμμέναι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.374": {
    "locus": "K. XVIIIA 374",
@@ -1201,7 +1728,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ἐμβάλλουσιν"
+    ],
+    "A": [
+     "ἐμβάλλουσιν"
+    ],
+    "B": [
+     "ἐμβάλλουσιν (Kühn's reading literally means 'reduce, put in', which contradicts the argument; the sense requires 'drive out, promote dislocation', i.e. ἐκβάλλουσιν, and the translation follows that sense)",
+     "ἅμα τε ἐπάξιον καὶ διὰ τοῦτο (the syntax is loose; taken as 'at the same time it is worth learning for this reason too')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K18a.374-375": {
    "locus": "K. XVIIIA 374–375",
@@ -1242,7 +1783,17 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἴξιν",
+     "ἀνατεινομένου"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K18a.376": {
    "locus": "K. XVIIIA 376",
@@ -1283,7 +1834,33 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πυρίνες",
+     "διαπύρινα",
+     "ἐμπλήρωμα",
+     "ἀντεχνότερον"
+    ],
+    "A": [
+     "πυρίνες",
+     "διαπύρινα",
+     "κατὰ τὰς μασχάλας (in the clause οἷον οἱ κατὰ τὰς μασχάλας ἔχουσι πυρίνες)",
+     "ἐμπλήρωμα",
+     "ἀντεχνότερον"
+    ],
+    "B": [
+     "πυρίνες",
+     "διαπύρινα",
+     "σπαθομίλαι",
+     "ἐμπλήρωμα",
+     "διαφανέσι",
+     "ἐκπτώσιας",
+     "ἀντεχνότερον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.376-377": {
    "locus": "K. XVIIIA 376–377",
@@ -1324,7 +1901,29 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κατηγμάτων",
+     "διαφανῆ",
+     "ὑπάλειπτρον"
+    ],
+    "A": [
+     "κατηγμάτων",
+     "διαφανῆ",
+     "ὑπάλειπτρον"
+    ],
+    "B": [
+     "κατηγμάτων",
+     "ἀναλελαμμένου",
+     "τοῖσι δὲ",
+     "διαφανῆ",
+     "ὑπάλειπτρον",
+     "ἰσχαρῶν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.378": {
    "locus": "K. XVIIIA 378",
@@ -1365,7 +1964,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἕως",
+     "οἵ γε καίομεν"
+    ],
+    "A": [
+     "ἕως",
+     "οἵ γε καίομεν"
+    ],
+    "B": [
+     "ἕως (sentence appears truncated; object such as τοῦ ὑπαλείπτρου seemingly missing, supplied as '[the spatula]')",
+     "οἷον εἰς τὸ βάθος ἄντικρυς",
+     "οἵ γε καίομεν",
+     "Ὠτειλὰς (kept as a transliterated term 'ōteilai' because Galen glosses the word itself)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.379": {
    "locus": "K. XVIIIA 379",
@@ -1406,7 +2023,25 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "οὐλομελίης"
+    ],
+    "A": [
+     "οὐλομελίης",
+     "τὴν ὁλόκληρον φύσιν τῆς τῶν ἀδένων φύσεως"
+    ],
+    "B": [
+     "οὐλομελίης",
+     "οὐλομελίην",
+     "φύσιν τῆς τῶν ἀδένων φύσεως",
+     "προσεπιλαμβάνειν",
+     "οἷα ἐν οἵοισι σημαίνουσί τε καὶ δύνανται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.380": {
    "locus": "K. XVIIIA 380",
@@ -1447,7 +2082,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κατατεῖναι",
+     "ἀπολαμβάνειν"
+    ],
+    "A": [
+     "κατατεῖναι",
+     "ἀπολαμβάνειν"
+    ],
+    "B": [
+     "κατατεῖναι",
+     "κατὰ τὴν συζυγίαν",
+     "ἀπολαμβάνειν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.380-381": {
    "locus": "K. XVIIIA 380–381",
@@ -1488,7 +2140,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Σιμοῦται",
+     "πρόχειροι",
+     "χειρίσματος"
+    ],
+    "A": [
+     "Σιμοῦται",
+     "πρόχειροι",
+     "χειρίσματος"
+    ],
+    "B": [
+     "Σιμοῦται",
+     "πρόχειροι",
+     "εἴσω καὶ πρόσω τοῦ χειρίσματος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.381-382": {
    "locus": "K. XVIIIA 381–382",
@@ -1529,7 +2200,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "περιγίνεται"
+    ],
+    "A": [
+     "περιγίνεται",
+     "Τὰ κατὰ δύναμιν ἴσα"
+    ],
+    "B": [
+     "περιγίνεται (perhaps corrupt for περιτείνεται, 'is stretched round', cf. the following passage)",
+     "Τὰ κατὰ δύναμιν ἴσα (Galen's gloss on δίκαια; the sense 'equal in power' is not certain)",
+     "τὸ κατὰ τὴν ἀξίαν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.382-383": {
    "locus": "K. XVIIIA 382–383",
@@ -1570,7 +2257,33 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "καθημένους",
+     "καταλήψιες",
+     "πρόχειρα"
+    ],
+    "A": [
+     "εἴη παντάπασιν ὀλίγον ἐξῃρμένος",
+     "μέχρι πλεῖστόν τε ἐπαρθέντος",
+     "οἷόν τε γένηται ταῦτα πράττειν",
+     "καθημένους",
+     "καταλήψιες",
+     "πρόχειρα"
+    ],
+    "B": [
+     "καθήμενος",
+     "καθημένους",
+     "οἷον ὁρᾶται",
+     "διακαίεν",
+     "καταλήψιες",
+     "πρόχειρα",
+     "τοῦ βραχίονος σχήματός ἐστι χρεία"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.384": {
    "locus": "K. XVIIIA 384",
@@ -1611,7 +2324,28 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Κάτωθεν",
+     "δηλούντων",
+     "καταλήψεις"
+    ],
+    "A": [
+     "Κάτωθεν",
+     "δηλούντων τὸ πρᾶγμα",
+     "καταλήψεις"
+    ],
+    "B": [
+     "καταλήψεις",
+     "Κάτωθεν (the commentary discusses τὸ ἔκτοσθεν, so the lemma probably read ἔκτοσθεν)",
+     "δηλούντων",
+     "ἔξωθέν τι τοῦ πράγματος εἰρῆσθαι",
+     "τιμωρεούσας / τιμωρῶν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.384-385": {
    "locus": "K. XVIIIA 384–385",
@@ -1652,7 +2386,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τῇ κατ’ αὐτὸν καύσει (masculine αὐτὸν has no clear referent; taken loosely as 'at that site', i.e. the armpit)",
+     "τὸ κολάζον (rendered 'the one who punishes'; the sense may rather be 'punishing')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.385-386": {
    "locus": "K. XVIIIA 385–386",
@@ -1693,7 +2437,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀπονεμήσεις"
+    ],
+    "A": [
+     "ἀπονεμήσεις"
+    ],
+    "B": [
+     "ἀφ’ οὖ (read as ἀφ’ οὗ, 'from which')",
+     "ἀπονεμήσεις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.386-387": {
    "locus": "K. XVIIIA 386–387",
@@ -1734,7 +2492,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διακαύσουσα",
+     "διαρθρώσεως",
+     "πρώτοις"
+    ],
+    "A": [
+     "διακαύσουσα",
+     "κατὰ κύκλου",
+     "διαρθρώσεως",
+     "πρώτοις",
+     "νεύρων"
+    ],
+    "B": [
+     "πρώτοις (perhaps corrupt, e.g. for πρόσω: 'front parts'?)",
+     "διακαύσουσα (feminine participle, grammatically anomalous; read as διακαύσαντα)",
+     "κατὰ κύκλου (perhaps for κατὰ κύκλον)",
+     "ὑπάλειπτρον / ὑπολείπτρου (spatula; spelling varies)",
+     "διαρθρώσεως (odd in the sense of the spatula's 'interposition'; possibly corrupt)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.387-388": {
    "locus": "K. XVIIIA 387–388",
@@ -1775,7 +2556,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "παρὰ δὲ τοῦ τῆς ὠμιαίας φλεβὸς"
+    ],
+    "B": [
+     "παρὰ δὲ τοῦ τῆς ὠμιαίας φλεβὸς νεῦρον (construction apparently corrupt; perhaps τὸ δὲ παρὰ τῇ ὠμιαίᾳ φλεβὶ νεῦρον; rendered 'the nerve beside the shoulder vein')",
+     "τόνους (rendered 'cords')",
+     "Ὄπισθεν (the lemma's reading 'Behind' seems to conflict with Galen's objection to the variant ὀπισθίην; the text may be corrupt)",
+     "ὀπισθίην"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.388-389": {
    "locus": "K. XVIIIA 388–389",
@@ -1816,7 +2611,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ὧν ἡ φλὲψ αὕτη τῆς ἀπλατοῦς ἀφέστηκεν",
+     "ἐφ’ ἑκάτερα δὲ τῶν δύο ἕτεροι, ἀφ’ ἦς"
+    ],
+    "B": [
+     "νοῶν μὲν ἅπαντας",
+     "ἐπὶ πλάτει δ’ ἑκατέρωθεν ὁριζομένην τὸ πρόσω",
+     "μέχρι τοσούτου πάλιν ἄλλου δή τινος διαστήματος, ὧν",
+     "ἐφ’ ἑκάτερα δὲ τῶν δύο ἕτεροι",
+     "ἀφ’ ἦς"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.389-390": {
    "locus": "K. XVIIIA 389–390",
@@ -1857,7 +2668,32 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὥστε κατ’ αὐτὴν διαίρεσιν",
+     "ἐκπλήσσοιτο"
+    ],
+    "A": [
+     "καὶ οὐ μεταξὺ τῆς μασχάλης περιγράφοντος",
+     "ὧν ἠξίουν ἀπέχειν διαστημάτων",
+     "ὥστε κατ’ αὐτὴν διαίρεσιν",
+     "οὐκ ἂν ὀπίσω",
+     "σιμὸν",
+     "ἐκπλήσσοιτο"
+    ],
+    "B": [
+     "νοεῖσθαί σοι τοῦ μετὰ τῆς φλεβὸς καὶ οὐ μεταξὺ τῆς μασχάλης περιγράφοντος ἔξωθεν τένοντος",
+     "ὧν ἠξίουν ἀπέχειν διαστημάτων μεταξὺ διάστημά τι",
+     "ὥστε κατ’ αὐτὴν διαίρεσιν",
+     "οὐκ ἂν ὀπίσω τῆς διαρθρώσεώς ἐστι",
+     "ὥσπερ γε καὶ τὸ κατ’ ὦμον ἡ μασχάλη",
+     "ἐκπλήσσοιτο",
+     "ἐπιεικῶς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.390-391": {
    "locus": "K. XVIIIA 390–391",
@@ -1898,7 +2734,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐκπλήσσοιτο",
+     "τουτέστιν ἐπὶ πλέον διΐστασθαι τὸ τοῖς χείλεσιν ἕλκος",
+     "οὐ τοῦ σπασμοῦ κίνδυνος ἀκολουθήσειε μόνος"
+    ],
+    "A": [
+     "ἐκπλήσσοιτο",
+     "τουτέστιν ἐπὶ πλέον διΐστασθαι τὸ τοῖς χείλεσιν ἕλκος",
+     "οὐ τοῦ σπασμοῦ κίνδυνος ἀκολουθήσειε μόνος",
+     "προδεδέσθαι"
+    ],
+    "B": [
+     "ἐκπλήσσοιτο",
+     "τουτέστιν ἐπὶ πλέον διΐστασθαι τὸ τοῖς χείλεσιν ἕλκος",
+     "οὐ τοῦ σπασμοῦ κίνδυνος ἀκολουθήσειε μόνος",
+     "γυμνωθέντος τοῦ δέρματος",
+     "νεῦρα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.392": {
    "locus": "K. XVIIIA 392",
@@ -1939,7 +2797,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἥκειν",
+     "φλεγμαίνει"
+    ],
+    "A": [
+     "ἥκειν",
+     "μὴ γινομένοις",
+     "φλεγμαίνει"
+    ],
+    "B": [
+     "ποτε (probably for τότε)",
+     "ἡμῖν ἥκειν (corrupt; perhaps ἡνίκα ἦν)",
+     "μὴ γινομένοις ψυχροῖς",
+     "ἡνίκα δ’ ἂν φλεγμαίνει (sense requires 'no longer inflamed'; perhaps μηκέτι φλεγμαίνῃ)",
+     "δυσχερείας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.393": {
    "locus": "K. XVIIIA 393",
@@ -1980,7 +2858,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀπολειφθείη"
+    ],
+    "A": [
+     "ἀπολειφθείη"
+    ],
+    "B": [
+     "ἀπολειφθείη (lit. 'be left behind'; rendered 'be done away with', i.e. reduced or closed up)",
+     "δυνάμει (taken as 'in effect')",
+     "μὴ. (stray full stop in Kühn's text, ignored)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.393-394": {
    "locus": "K. XVIIIA 393–394",
@@ -2021,7 +2914,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ταὐτὸν"
+    ],
+    "A": [
+     "ταὐτὸν",
+     "διά τε τὴν διαστροφὴν ... αἰτία δὲ"
+    ],
+    "B": [
+     "καταπορηθῇ",
+     "τὸ ἀτροφώτερον ταὐτὸν γίγνεσθαι",
+     "τούτῳ δ’ αὐτῷ πάλιν ἕπεται. τελειωθέντος",
+     "διά τε τὴν διαστροφὴν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.394-395": {
    "locus": "K. XVIIIA 394–395",
@@ -2062,7 +2972,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὑποβρύχιοι",
+     "γαλιάγκωνες"
+    ],
+    "A": [
+     "ὑποβρύχιοι",
+     "γαλιάγκωνες"
+    ],
+    "B": [
+     "γαλιάγκωνες",
+     "ὑποβρύχιοι",
+     "γεγράψεται",
+     "χαλεπὸν δὲ εὑρεῖν ἑτέραν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.395-396": {
    "locus": "K. XVIIIA 395–396",
@@ -2103,7 +3031,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἔμπτωσιν"
+    ],
+    "A": [
+     "ἔμπτωσιν",
+     "τὸ ἐκραγῆναι"
+    ],
+    "B": [
+     "ἔμπτωσιν",
+     "ἐκπυῆσαι δυνατόν ἐστι τὸ ἐκραγῆναι",
+     "εὐυπέρβατον",
+     "ἐνδέχεται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.397": {
    "locus": "K. XVIIIA 397",
@@ -2144,7 +3089,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀρίδα",
+     "ἕξις"
+    ],
+    "A": [
+     "ἀρίδα",
+     "ἕξις"
+    ],
+    "B": [
+     "ἂν ἤδη ἂν (doubled ἂν, probably corrupt)",
+     "ἀρίδα (taken as a carpenter's borer/auger, ἀρίς; other Hippocratic texts read τρύπανον)",
+     "ἕξις (rendered 'habit', i.e. bodily condition of the flesh)",
+     "δύναται … δύνανται (shift from singular to plural subject)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.397-398": {
    "locus": "K. XVIIIA 397–398",
@@ -2185,7 +3148,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀποτενούμενος",
+     "προμηθεῖσθαι"
+    ],
+    "A": [
+     "ἀποτενούμενος",
+     "ὅτι δὲ διὰ τὸ μὴ κινεῖσθαι",
+     "προμηθεῖσθαι"
+    ],
+    "B": [
+     "κἀν τῷ παραχρῆμα φαίνηται",
+     "ἀσθενοῦς τεινομένου",
+     "βίαιος",
+     "ὅτι δὲ",
+     "ἀποτενούμενος",
+     "σύνδεσμος",
+     "προμηθεῖσθαι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.398-399": {
    "locus": "K. XVIIIA 398–399",
@@ -2226,7 +3211,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "δοκέοντας",
+     "ἀποπασθῇ",
+     "εἰ ἄλλως ἐθέλοις"
+    ],
+    "A": [
+     "δοκέοντας",
+     "ἀποπασθῇ",
+     "εἰ ἄλλως ἐθέλοις"
+    ],
+    "B": [
+     "ἀπογνῶναι ἢ ἀπορῆσαι δοκέοντας αὐτοὶ σφᾶς αὐτοὺς ἐμβαλέειν",
+     "εἰ ἄλλως ἐθέλοις",
+     "ἐς τὸ ἄνω μέρος ἔχειν",
+     "ἀποπασθῇ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.399-400": {
    "locus": "K. XVIIIA 399–400",
@@ -2267,7 +3272,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Σύνζευξιν"
+    ],
+    "A": [
+     "Σύνζευξιν"
+    ],
+    "B": [
+     "Σύνζευξιν",
+     "ἐνδείκνυται",
+     "καμπὰς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.400-401": {
    "locus": "K. XVIIIA 400–401",
@@ -2308,7 +3328,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπανορθωσάμενος"
+    ],
+    "A": [
+     "ἐπανορθωσάμενος"
+    ],
+    "B": [
+     "μέχρι μ΄ ἡμέρας",
+     "τριῶν δακτύλων διάστημα τὸ μεταξὺ γενόμενον",
+     "ἐπανορθωσάμενος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.401-402": {
    "locus": "K. XVIIIA 401–402",
@@ -2349,7 +3384,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "χάριν τοῦ νομίσαι τινὰ"
+    ],
+    "B": [
+     "χάριν τοῦ νομίσαι (sense requires a negative; perhaps μὴ has fallen out: 'so that no one should suppose')",
+     "εὐπαθεῖς",
+     "ἐσχημάτισται (perfect tense is odd in a past narrative; perhaps read ἐσχημάτιστο)",
+     "κακοπαθείας"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.402-403": {
    "locus": "K. XVIIIA 402–403",
@@ -2390,7 +3439,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀναμοχλεύσειεν",
+     "περιέτρεπον",
+     "ἐπιφανὴς"
+    ],
+    "A": [
+     "ἀναμοχλεύσειεν",
+     "περιέτρεπον",
+     "αὐτὸν ἑαυτοῖς οὐκ ἐμαυτοῦ",
+     "ἐπιφανὴς",
+     "ὅ τι τε κελεύοι με πράττειν"
+    ],
+    "B": [
+     "περιέτρεπόν τε παρέχειν αὐτὸν ἑαυτοῖς οὐκ ἐμαυτοῦ",
+     "ἐπιφανὴς",
+     "ὥς τις ἂν διέσπασε",
+     "αὐτὸς ὑποβαλὼν ... μηδὲν εὑρὼν (anacoluthic construction)",
+     "ἀναμοχλεύσειεν αὐτὸ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.403-404": {
    "locus": "K. XVIIIA 403–404",
@@ -2431,7 +3503,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "νομίζων ὅπως κομισθείη",
+     "καμφθῆναι",
+     "αὐτῆς"
+    ],
+    "A": [
+     "νομίζων ὅπως κομισθείη",
+     "καμφθῆναι",
+     "αὐτῆς"
+    ],
+    "B": [
+     "ἀποσπασθῆναι τοῦ ἀκρωμίου",
+     "νομίζων ὅπως κομισθείη",
+     "μὴ γενομένης αὐτῆς τῆς ἐπιδέσεως",
+     "καμφθῆναι",
+     "δεξαμένῃ",
+     "ἀτρεκέως ἀποκαυλισθῇ",
+     "παραμηκέως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.404-405": {
    "locus": "K. XVIIIA 404–405",
@@ -2472,7 +3567,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συνενδείξασθαι",
+     "ἐπισφακελίσῃ"
+    ],
+    "A": [
+     "δι’ ὅλως",
+     "μετ’ αὐτοῦ καὶ συνενδείξασθαι",
+     "ἐπισφακελίσῃ"
+    ],
+    "B": [
+     "συνενδείξασθαι",
+     "ἐπισφακελίσῃ",
+     "ἀτρεκέως ἀποκαυλισθεῖσαν",
+     "ἀκρίς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.405-406": {
    "locus": "K. XVIIIA 405–406",
@@ -2513,7 +3627,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "τούτοισι τοῖσι"
+    ],
+    "A": [
+     "ὥσπερ τὰ κῶλα μόνην δυναμένην",
+     "τούτοισι τοῖσι"
+    ],
+    "B": [
+     "ἐνδέχεται",
+     "περιβολὴν",
+     "παραγαγεῖν",
+     "ὦν",
+     "ἐνεγκεῖν",
+     "τούτοισι τοῖσι",
+     "ἔπειτα μὴν ἐπὶ ἧσσον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K18a.406-407": {
    "locus": "K. XVIIIA 406–407",
@@ -2554,7 +3688,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "δῆθεν"
+    ],
+    "A": [
+     "κατὰ τὰ χωρία ἀποδεικνύναι",
+     "δῆθεν"
+    ],
+    "B": [
+     "Βέλτιον ἦν εἰπεῖν ἐπὶ ἧσσον γίνεται (the correction repeats the wording of the lemma as printed, so the lemma or the comment may be corrupt)",
+     "κατὰ τὰ χωρία ἀποδεικνύναι (perhaps to be read καλὰ τὰ χωρία, 'to make the parts look well')",
+     "δῆθεν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.407-408": {
    "locus": "K. XVIIIA 407–408",
@@ -2595,7 +3745,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κατήξιός"
+    ],
+    "A": [
+     "κατήξιός",
+     "προσιητρεύειν"
+    ],
+    "B": [
+     "κατήξιος",
+     "ξυνιᾶσι μὲν οὖν ἴσως οὐδὲ οἱ ἁπλῶς ἐπιδέοντες",
+     "παράφοροι",
+     "ἐπεσοφίσαντο"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.408-409": {
    "locus": "K. XVIIIA 408–409",
@@ -2636,7 +3803,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀσηρὴ"
+    ],
+    "A": [
+     "ἀσηρὴ",
+     "καίτοι ἐγγυτάτω ἂν οὕτως"
+    ],
+    "B": [
+     "ἐξογκώσαντες",
+     "ἐγγυτάτω ἂν οὕτως",
+     "ἀσηρὴ",
+     "χαῦνα",
+     "τὰ τοιαῦτα συμφύεσθαι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.409-410": {
    "locus": "K. XVIIIA 409–410",
@@ -2677,7 +3862,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐῤῥιμμένου",
+     "ἐῤῥιμμέναι",
+     "ἀχθομένου"
+    ],
+    "A": [
+     "ἐῤῥιμμένου",
+     "ἐῤῥιμμέναι",
+     "ἀχθομένου"
+    ],
+    "B": [
+     "ἐῤῥιμμένου",
+     "ἐῤῥιμμέναι",
+     "ἀχθομένου",
+     "ἀπολαμβάνεται",
+     "στενοχωρίῃ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.410-411": {
    "locus": "K. XVIIIA 410–411",
@@ -2718,7 +3924,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "λέγονται δὶς ἐν",
+     "ψιλοῦται"
+    ],
+    "A": [
+     "λέγονται δὶς ἐν",
+     "ψιλοῦται"
+    ],
+    "B": [
+     "στενυγροχωρίῳ",
+     "λέγονται δὶς ἐν",
+     "οὔπω τις οὕτω δασκίοις ἐν οὔρεσιν ἀνὴρ",
+     "κατὰ παραγωγήν τινα γεγενημένης",
+     "ψιλοῦται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.412": {
    "locus": "K. XVIIIA 412",
@@ -2759,7 +3984,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πηγάνεια",
+     "πτέρνα"
+    ],
+    "A": [
+     "πηγάνεια",
+     "πτέρνα"
+    ],
+    "B": [
+     "πηγάνεια",
+     "πτέρνα",
+     "κιγκλισμός",
+     "ὅπερ ἀληθῶς εἶπεν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.413": {
    "locus": "K. XVIIIA 413",
@@ -2800,7 +4043,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πλοώδης"
+    ],
+    "A": [
+     "πλοώδης"
+    ],
+    "B": [
+     "πλοώδης",
+     "σκελετῷ ζώῳ",
+     "τρωθῇ",
+     "εὐαπόλυτα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.413-414": {
    "locus": "K. XVIIIA 413–414",
@@ -2841,7 +4100,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐπιτροχώτερον",
+     "ἐπιῤῥέπει"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.414-415": {
    "locus": "K. XVIIIA 414–415",
@@ -2882,7 +4151,32 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἠνάγκαστο",
+     "ἀτενὴς",
+     "ἅτε ὑπάρχων αὐτὸς"
+    ],
+    "A": [
+     "ἐννοιῶν",
+     "ἠνάγκαστο",
+     "ἀτενὴς",
+     "ἅτε ὑπάρχων αὐτὸς"
+    ],
+    "B": [
+     "ζῶον φαινόμενον",
+     "ἠνάγκαστο",
+     "καθ’ ὃ πυκινοκίνητος αὐτὸς ἐδήλωσεν",
+     "ἀτενὴς",
+     "ἅτε ὑπάρχων αὐτὸς",
+     "τὸ ἄγχιστα μὲν τὴν ἀμφιβολίαν ἣν ἔχει",
+     "κιγκλισμὸν",
+     "πλοώδης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.415-416": {
    "locus": "K. XVIIIA 415–416",
@@ -2923,7 +4217,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τὸ οὕτω ἐγγυτάτω τὸ πυκινοκινήτου"
+    ],
+    "A": [
+     "ἤτοι πλησίον τοῦ ἄρθρου πυκινοκίνητον ἐνδείξεται τὴν κλεῖν εἰρημένον",
+     "τὸ οὕτω ἐγγυτάτω τὸ πυκινοκινήτου",
+     "οὐ πάντῃ ἐποίουν τοῦ προσήκοντος"
+    ],
+    "B": [
+     "δῆλον μὲν γὰρ ἐγγυτάτω",
+     "ἤτοι (without a corresponding ἤ)",
+     "ὅπερ ἐμοὶ δοκεῖ μᾶλλον ἄν τις ἀκούῃ ὀρθῶς",
+     "ἐνίοις ἔδοξε συνάπτειν τὸ ἄγχιστα",
+     "τὸ οὕτω ἐγγυτάτω τὸ πυκινοκινήτου",
+     "συναλθεσθῆναι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.416-417": {
    "locus": "K. XVIIIA 416–417",
@@ -2964,7 +4278,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "νομὴν",
+     "ὁμολογέει"
+    ],
+    "A": [
+     "νομὴν",
+     "ὁμολογέει δὲ ὁμοῦ μὲν"
+    ],
+    "B": [
+     "ἀνεμνήσθη",
+     "νομὴν",
+     "ὁμολογέει",
+     "ἐνταυθοῖ δὲ οὐδεμία παθήματος ἐπίδεσις οὐδενὸς τοιαύτη"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.417-418": {
    "locus": "K. XVIIIA 417–418",
@@ -3005,7 +4337,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "αὐτοῦ καθιεμένου",
+     "τυγχάνειν"
+    ],
+    "A": [
+     "αὐτοῦ καθιεμένου",
+     "τυγχάνειν"
+    ],
+    "B": [
+     "ἀποκαυλισθῇ",
+     "αὐτοῦ καθιεμένου",
+     "τυγχάνειν",
+     "ὀλίγαι ἡμέραι τῆς πωρώσιος γένοιτ’ ἄν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.418-419": {
    "locus": "K. XVIIIA 418–419",
@@ -3046,7 +4396,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τῶν παρηλλαγμένων",
+     "ἐπὶ τοῦ πρὸς τὸ δέρμα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.419-420": {
    "locus": "K. XVIIIA 419–420",
@@ -3087,7 +4447,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "περιῤῥηδὲς",
+     "συμπορσύνοι",
+     "ἔστι δ’ οἷσι μὲν"
+    ],
+    "A": [
+     "περιῤῥηδὲς",
+     "συμπορσύνοι",
+     "ἔστι δ’ οἷσι μὲν"
+    ],
+    "B": [
+     "περιῤῥηδὲς",
+     "συμπορσύνοι",
+     "καὶ τὸν βραχίονα, εἰ ἀνάγοι",
+     "ὑπαυχένιον",
+     "ἔστι δ’ οἷσι μὲν",
+     "ἐς τὸ κάτω φιλέει ὑποδύνειν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.421": {
    "locus": "K. XVIIIA 421",
@@ -3128,7 +4510,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διανάγειν"
+    ],
+    "A": [
+     "διανάγειν",
+     "τῆς χειρὸς μόρια",
+     "ἀπωθεῖν ἐκτός"
+    ],
+    "B": [
+     "διανάγειν",
+     "χειρὸς (in τὰ διεστῶτα τῆς χειρὸς μόρια, possibly corrupt for κλειδὸς)",
+     "ἀνάγοντα",
+     "ἀντιστήριγμα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K18a.422-423": {
    "locus": "K. XVIIIA 422–423",
@@ -3169,14 +4569,37 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διακινουμένου",
+     "παρέχειν",
+     "ἐπήγετο"
+    ],
+    "A": [
+     "διακινουμένου",
+     "παρέχειν",
+     "ἐπήγετο"
+    ],
+    "B": [
+     "παρέχειν (probably corrupt for παράγειν, 'bringing across')",
+     "οὐχ ὡς ἀχρήστου τοῦ προτέρου",
+     "διακινουμένου",
+     "τὰ πολλὰ",
+     "ὑπακούοι τὸ ἔργον",
+     "ἐπήγετο"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   }
  },
  "summary": {
   "n_units": 77,
   "unit_verdicts": {
    "fail": 4,
-   "pass": 73
+   "doubt": 64,
+   "pass": 9
   },
   "a": {
    "pass": 69,
@@ -3286,6 +4709,17 @@
   "density_vs_disagreement_spearman": {
    "rho": 0.015,
    "n": 77
+  },
+  "e_shared_doubt": {
+   "units_with_shared_doubt": 67,
+   "of_units": 77,
+   "passing_units_with_shared_doubt": 64,
+   "applied_to_verdict": true,
+   "rule": "doubts.py (2026-12-13): an entry both translators list as unsure"
+  },
+  "unit_verdicts_without_e": {
+   "fail": 4,
+   "pass": 73
   }
  }
 }

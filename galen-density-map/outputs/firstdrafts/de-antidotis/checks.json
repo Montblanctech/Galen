@@ -53,7 +53,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "δυνάμεις",
+     "διαφοραί"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.1-2": {
    "locus": "K. XIV 1–2",
@@ -94,7 +104,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὁ καθ' ἡμᾶς Ἄτταλος (rendered 'our Attalus'; possibly 'Attalus of our own time', or 'our [Pergamene] Attalus')",
+     "ἐπαγγέλλονται (rendered 'profess', i.e. claim to serve)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.2-3": {
    "locus": "K. XIV 2–3",
@@ -135,7 +155,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἐπιδιδόμενον",
+     "ἤτοι"
+    ],
+    "B": [
+     "ἐπιλαμβανόμεναι",
+     "δηλητηρίων"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.3-4": {
    "locus": "K. XIV 3–4",
@@ -176,7 +209,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "προσφερόμενον",
+     "πραότερον ἴσχειν αὐτόν"
+    ],
+    "A": [
+     "προσφερόμενον",
+     "πραότερον ἴσχειν αὐτόν"
+    ],
+    "B": [
+     "ἄνευ μίξεως ὕδατος ἢ οἴνου ἢ τοιούτου μιγνύς",
+     "καρωδῶς",
+     "ξηραῖνον φάρμακον ἐκ πολλοῦ προσφερόμενον",
+     "καὶ τοῦ τὸν ὀπὸν ἔχοντος ἤδη πως κεχρονικότος",
+     "πραότερον ἴσχειν αὐτόν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.4-5": {
    "locus": "K. XIV 4–5",
@@ -217,7 +269,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "καθολικῷ"
+    ],
+    "A": [
+     "ἐμοὶ σκευασία",
+     "καθολικῷ"
+    ],
+    "B": [
+     "ἀρέσκει μάλιστα αὐτῷ ἐμοὶ σκευασία (text apparently corrupt; read as ἡ ἐμὴ σκευασία, 'my preparation')",
+     "σύνταξιν αὐτοκρατορικὴν (imperial stipend or allowance; exact administrative sense uncertain)",
+     "καθολικῷ (financial official, rationalis; kept as a title)",
+     "Πῶς ἄν καλλίστη σκευάζηται (ἄν with the subjunctive is irregular)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.5-6": {
    "locus": "K. XIV 5–6",
@@ -258,7 +327,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὅμως"
+    ],
+    "A": [
+     "ὅμως"
+    ],
+    "B": [
+     "ὅμως (possibly a corruption of ὁμοίως, 'likewise')",
+     "αὖθις (rendered 'in turn'; could mean 'again, on another occasion')",
+     "βάλλοντες ... ἀσθενῆ (the construction is loose; taken as 'putting in drugs that are weak')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.6-7": {
    "locus": "K. XIV 6–7",
@@ -299,7 +383,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σαφῶς",
+     "θηριακὰ"
+    ],
+    "A": [
+     "σαφῶς",
+     "θηριακὰ"
+    ],
+    "B": [
+     "λόγου διδάσκοντος",
+     "σαφῶς",
+     "θηριακὰ",
+     "κᾂν ἅπαξ τις ἤδη",
+     "μεταλλικὰ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.8": {
    "locus": "K. XIV 8",
@@ -340,7 +443,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "συγκλητικῶν ἀρξάντων τῆς χώρας"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.8-9": {
    "locus": "K. XIV 8–9",
@@ -381,7 +493,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τίνα δὲ καὶ κατ' αὐτὴν τὴν Ἰταλίαν (indirect question with no governing verb; text possibly defective)",
+     "καθ' ἕκαστον ἐνιαυτὸν ὥρᾳ θέρους ἀπό τε Κρήτης (punctuation and construction of this clause unclear)",
+     "λυγῶν (withies / osiers, or the chaste-tree Vitex agnus-castus)",
+     "βοτανικῶν ἀνδρῶν (herbalists / herb-gatherers)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.9-10": {
    "locus": "K. XIV 9–10",
@@ -422,7 +546,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "καινουργία"
+    ],
+    "A": [
+     "καινουργία"
+    ],
+    "B": [
+     "καινουργία",
+     "ἕκαστον αὐτὸν",
+     "ὡς μηδὲν τῶν ἀπ' αὐτῆς ἐνδεῖν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.10-11": {
    "locus": "K. XIV 10–11",
@@ -463,7 +602,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἄμεινον αὐτοῦ γνωρίζουσιν"
+    ],
+    "B": [
+     "ἁδρότερον",
+     "ἐσφιγμένον",
+     "δριμύτατον",
+     "ἑορακότας πολλάκις ταὐτόν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.11-12": {
    "locus": "K. XIV 11–12",
@@ -504,7 +657,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀλληλουχίαν"
+    ],
+    "A": [
+     "ἀλληλουχίαν"
+    ],
+    "B": [
+     "κατὰ συμβεβηκὸς δέ τι καὶ παρεπόμενον αὐτῇ (elliptical construction; the referent of αὐτῇ is taken as ἀρετῇ, with γνωρίσματα ... ἔσται understood)",
+     "ἀλληλουχίαν",
+     "θρομβῶδες"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.12-13": {
    "locus": "K. XIV 12–13",
@@ -545,7 +713,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀπήφρισεν"
+    ],
+    "A": [
+     "ἐπὶ πλέον",
+     "ἀπήφρισεν"
+    ],
+    "B": [
+     "θηριακὴν. (the full stop after it leaves the sentence with τις ἐμβαλὼν without a main verb; I have taken it as an anacoluthon)",
+     "μετὰ γ΄ ἐνιαυτὸν (a numeral with a singular noun; I have read it as an ordinal, 'after the third year')",
+     "οἰνίζουσαν",
+     "ἐπὶ πλέον ἥψησέ τε καὶ ἀπήφρισεν (whether this means 'for a longer time' or 'excessively')",
+     "ἄλλως (I have read it as ἄλλος, 'another man')",
+     "ἴσως δὲ καὶ ἄρτου μὴ καλῶς κατεσκευασμένου, πλέον μεμίχθαι (the partitive genitive construction)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.13-14": {
    "locus": "K. XIV 13–14",
@@ -586,7 +773,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κρίσεως"
+    ],
+    "A": [
+     "φθάσαντες",
+     "κρίσεως"
+    ],
+    "B": [
+     "κρίσεως",
+     "διαμένουσι τοῦ λοιποῦ",
+     "μηδὲ πέψει τῇ κατὰ γαστέρα, καὶ φλέβας ἐναργῶς συντελεῖν τι",
+     "τῶν παλαιουμένων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.14-15": {
    "locus": "K. XIV 14–15",
@@ -627,7 +831,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἐν τοῖς πρώτοις, ἢ τρισὶν, ἢ τέτρασιν ἔτεσιν",
+     "ἄπεπτος",
+     "πρὸ κ΄ ἐτῶν"
+    ],
+    "B": [
+     "ἐν τοῖς πρώτοις, ἢ τρισὶν, ἢ τέτρασιν ἔτεσιν (the construction is awkward and a word such as δυσὶν may have fallen out; rendered 'in the first three or four years')",
+     "ἀφικνουμένους (taken as 'arriving at' this quality, i.e. at the aged state; no object is expressed)",
+     "μετέστη (the subject is unclear: the wine, or the quality of pungency)",
+     "συνέβαινε δ' αὐτοῖς καὶ παλαιοῦσθαι χρόνῳ παμπόλλῳ (possibly meaning that they age only after a very long time)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.15-16": {
    "locus": "K. XIV 15–16",
@@ -668,7 +888,31 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Ἀρσινίου",
+     "Τιτακαζηνοῦ",
+     "Τίβας",
+     "ἀποδεῖ"
+    ],
+    "A": [
+     "Ἀρσινίου",
+     "Τιτακαζηνοῦ",
+     "Τιβηνοῦ",
+     "Τίβας",
+     "ἔθνεσιν",
+     "ἀποδεῖ"
+    ],
+    "B": [
+     "Ἀρσινίου",
+     "Τιτακαζηνοῦ",
+     "Τίβας",
+     "ἀποδεῖ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.16-17": {
    "locus": "K. XIV 16–17",
@@ -709,7 +953,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "στοιβὴν",
+     "κρίβανοι"
+    ],
+    "A": [
+     "στοιβὴν",
+     "κρίβανοι"
+    ],
+    "B": [
+     "καὶ τοῦ μέσου, κατὰ τὴν κρᾶσιν (punctuation: Kühn's comma separates 'intermediate' from 'in krasis'; I take them together)",
+     "στοιβὴν (the plant stoibē, left untranslated)",
+     "ἐνέκρυψεν αὐτῇ πληρώσας κεράμια (construction: buried the filled jars in the stoibē)",
+     "κρίβανοι (ovens)",
+     "εξέδραν (breathing missing in the text; taken as ἐξέδραν, exedra)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.17-18": {
    "locus": "K. XIV 17–18",
@@ -750,7 +1013,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μονιμώτερον",
+     "ἀποτίθεται πρότερον",
+     "κολυμβάδα"
+    ],
+    "A": [
+     "μονιμώτερον",
+     "ἀποτίθεται πρότερον",
+     "τοὺς ἄλλους ἐστὶ παρ' ἡμῖν δι' ἔτους θερμαίνειν διόλου",
+     "κολυμβάδα"
+    ],
+    "B": [
+     "ζέσαι",
+     "μονιμώτερον",
+     "ἀποτίθεται πρότερον",
+     "ὥσπερ καὶ τοὺς ἄλλους ἐστὶ παρ' ἡμῖν δι' ἔτους θερμαίνειν διόλου",
+     "σκεπόμενον ἑκατέρωθεν",
+     "κολυμβάδα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.18-19": {
    "locus": "K. XIV 18–19",
@@ -791,7 +1077,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "γενόμενον",
+     "Τριφύλλινον",
+     "τοῦ μέρους"
+    ],
+    "A": [
+     "γενόμενον",
+     "Τριφύλλινον",
+     "τοῦ μέρους"
+    ],
+    "B": [
+     "τοῦ μέρους",
+     "γενόμενον",
+     "Τριφύλλινον",
+     "στοιβῆς",
+     "ἄλλ'"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.19-20": {
    "locus": "K. XIV 19–20",
@@ -832,7 +1139,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὡς ἔνιοι καὶ κατὰ τοῦτο σφάλλονται (ὡς taken as explanatory 'since')",
+     "μηδὲν ἔχον ἔγκλημα (neuter participle with masculine οἶνον; taken loosely as 'it')",
+     "βραχὺ πλείων ληφθῇ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.20-21": {
    "locus": "K. XIV 20–21",
@@ -873,7 +1191,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κεκραμένον"
+    ],
+    "A": [
+     "Εἰς",
+     "τὸ κεκραμένον"
+    ],
+    "B": [
+     "κεκραμένον",
+     "οἶον (read as οἷον)",
+     "ἐπεὶ δ' ἄχρηστον ἐφάνη μοι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.21-22": {
    "locus": "K. XIV 21–22",
@@ -914,7 +1248,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "μέχρι πολλοῦ τὰ αὐτὰ",
+     "Τούβρεον"
+    ],
+    "A": [
+     "μέχρι πολλοῦ τὰ αὐτὰ",
+     "πρὸς τὸ παχύτερον γίνεσθαι",
+     "Τούβρεον"
+    ],
+    "B": [
+     "γίνεσθαι (infinitive without a governing verb in πρὸς τὸ παχύτερον γίνεσθαι; the construction seems defective)",
+     "μέχρι πολλοῦ τὰ αὐτὰ",
+     "Τούβρεον (place-name or epithet unclear; possibly corrupt)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K14.22-23": {
    "locus": "K. XIV 22–23",
@@ -955,7 +1307,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Βρῖττον",
+     "ἐγεώργει"
+    ],
+    "A": [
+     "Βρῖττον",
+     "ἐγεώργει"
+    ],
+    "B": [
+     "Βρῖττον",
+     "ἀκριβῶς (in ἀκριβῶς ἐν αὐτῷ φαυλοτάτου)",
+     "ἐγεώργει",
+     "οὐ μὴν δριμύ γε"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.23-24": {
    "locus": "K. XIV 23–24",
@@ -996,7 +1366,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀπέλιπέ"
+    ],
+    "A": [
+     "ἀπέλιπέ"
+    ],
+    "B": [
+     "τῶν ἐν αὐταῖς ἁμαρτάνοντες",
+     "ἀπέλιπέ τινα",
+     "εἰς ἄκρον ἀρίστων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.24-25": {
    "locus": "K. XIV 24–25",
@@ -1037,7 +1422,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "Ἐγγαδηνὸν",
+     "ἕτερον ὄνομα δεύτερον ἔχον",
+     "τοῦ κατὰ τὰ καπηλεῖα",
+     "τοσούτῳ τοῦ κατ' Αἴγυπτον γενομένου"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.25-26": {
    "locus": "K. XIV 25–26",
@@ -1078,7 +1475,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐκλέγων",
+     "ὡς ἐφ' ἡλικίᾳ",
+     "αἱρήσεται"
+    ],
+    "A": [
+     "ἐκλέγων (participle without finite verb; the sentence τοῦ δ' Ὑμηττίου ... δριμύτατον is anacoluthic, probably corrupt)",
+     "ὡς ἐφ' ἡλικίᾳ",
+     "αἱρήσεται"
+    ],
+    "B": [
+     "τοῦ διετοῦς γευομένου",
+     "ἐκλέγων",
+     "ὡς ἐφ' ἡλικίᾳ",
+     "αἱρήσεται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.26-27": {
    "locus": "K. XIV 26–27",
@@ -1119,7 +1536,27 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τρίβωνες"
+    ],
+    "A": [
+     "τρίβωνες",
+     "αὐτὰ (in ἕψειν αὐτὰ)",
+     "ἄπεπτον"
+    ],
+    "B": [
+     "τρίβωνες",
+     "μόρια",
+     "ἐκμάττεται",
+     "αὐτὰ (in μέχρι γὰρ πόσου χρὴ ἕψειν αὐτὰ)",
+     "κιῤῥόν",
+     "ἁπλᾶς δυνάμεις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.28": {
    "locus": "K. XIV 28",
@@ -1160,7 +1597,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "εἶτ' ἐπ' αὐτῷ τὸ Θάσιον"
+    ],
+    "A": [
+     "τῶν γε κατὰ τὴν ἡμετέραν Ἀσίαν γενομένων, καὶ πρὶν αὐξηθῆναι ... ἔγραψαν τὰς προσηγορίας",
+     "εἶτ' ἐπ' αὐτῷ τὸ Θάσιον"
+    ],
+    "B": [
+     "καὶ πρὶν αὐξηθῆναι τὴν Ῥωμαίων δύναμιν, ἔνδοξον γεγενῆσθαι τὸν Φαλερῖνον",
+     "οὐ μὴν ἀσαφὲς τοῦτο",
+     "εἶτ' ἐπ' αὐτῷ τὸ Θάσιον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.28-29": {
    "locus": "K. XIV 28–29",
@@ -1201,7 +1654,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "παραλαμβανομένου"
+    ],
+    "A": [
+     "παραλαμβανομένου"
+    ],
+    "B": [
+     "ἐν τοῖς εὐωδεστέροις ᾖ τοῦ παραλαμβανομένου",
+     "παραλαμβανομένου",
+     "χάριτος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.29-30": {
    "locus": "K. XIV 29–30",
@@ -1242,7 +1710,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "φρύγανα"
+    ],
+    "A": [
+     "φρύγανα"
+    ],
+    "B": [
+     "ἄκανθαι",
+     "φρύγανα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.30-31": {
    "locus": "K. XIV 30–31",
@@ -1283,7 +1765,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἔνιαι (feminine; the implied noun is unclear, perhaps γραφαί 'written recipes' or συμμετρίαι 'proportions')",
+     "ἐξ αὐτῶν (taken as 'of these same herbs')",
+     "ἐκφέρουσιν (subject taken as the plants, not the perfumers)",
+     "θλάσπι (plant identity left untranslated)",
+     "ἐπεὶ δ' ... ἀντίγραφα (the sentence has no main clause; it breaks off in the text as printed)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.31-32": {
    "locus": "K. XIV 31–32",
@@ -1324,7 +1819,32 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ο",
+     "ιγ",
+     "ὁλογράμματα",
+     "πολυθρονίου",
+     "ὄθεται"
+    ],
+    "A": [
+     "ο",
+     "ιγ",
+     "ὁλογράμματα",
+     "πολυθρονίου",
+     "ὄθεται"
+    ],
+    "B": [
+     "τὸ μὲν πέντε ποιούντων ἐννέα, καθάπερ καὶ τὸ ο, τὸ δὲ ιγ (text probably corrupt; the numeral letters intended are unclear)",
+     "ὁλογράμματα αὐτοκράτορος (title of Menecrates' book; sense of αὐτοκράτορος uncertain)",
+     "πολυθρονίου",
+     "Εὔδιον",
+     "κυανῶν οὐκ ὄθεται λιμένων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.33": {
    "locus": "K. XIV 33",
@@ -1365,7 +1885,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "δρύϊνα ἂν",
+     "ἀδηρίτων γόων",
+     "αἱμηρῶν",
+     "θάψον"
+    ],
+    "B": [
+     "ἀδηρίτων ἰὸν ἔχουσα γόων",
+     "Οὐ μὲν ἀπεχθόμενος καὶ δρύας ἀντιάσειε",
+     "Καὶ κατὰ φωλειὸν θερμὸς ἔνερθε μένοι",
+     "Οὐκ ἀλέγοι δρύϊνα ἂν",
+     "ἀναίμακτον δ' ἔχει ἰὸν",
+     "Μέμψατο",
+     "πόμα Μήδης",
+     "Τύμματα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.33-34": {
    "locus": "K. XIV 33–34",
@@ -1406,7 +1947,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πέρας",
+     "κωφὸν κῦμα βιαζόμενον"
+    ],
+    "A": [
+     "ἔθηκε",
+     "οὕτως",
+     "πέρας",
+     "κωφὸν κῦμα βιαζόμενον"
+    ],
+    "B": [
+     "Βοσκόμενος",
+     "ἄλης",
+     "κυμήνειεν",
+     "σφυγμὸν",
+     "ἱλάσκωνται",
+     "μακρὸν ... πετάσειε πέρας",
+     "κωφὸν κῦμα βιαζόμενον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.35": {
    "locus": "K. XIV 35",
@@ -1447,7 +2011,32 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὠτρύνατο",
+     "βυθοῦ"
+    ],
+    "A": [
+     "ὠτρύνατο",
+     "βυθοῦ",
+     "καυλὸς",
+     "δαμναμένοιο πόρου"
+    ],
+    "B": [
+     "βυθοῦ",
+     "Ἤτ'",
+     "ὠτρύνατο",
+     "χώρην",
+     "λάμψειεν",
+     "Τῷ",
+     "ἔσχετο",
+     "κενεὴν σεύμενος ἐς Κυθέρην",
+     "ἰλὺν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.35-36": {
    "locus": "K. XIV 35–36",
@@ -1488,7 +2077,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "Δύσπνοον"
+    ],
+    "A": [
+     "πᾶσαν ἐπ' ἠὼ Δύσπνοον",
+     "διὰ βάρος ἄμμιγα χεύας"
+    ],
+    "B": [
+     "Δύσπνοον",
+     "πᾶσαν ἐπ' ἠὼ",
+     "παρθέμενος",
+     "διὰ βάρος",
+     "γναμπτῆρι",
+     "Εὐνάστειραν",
+     "ἀεὶ πνείοντας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K14.37": {
    "locus": "K. XIV 37",
@@ -1529,7 +2138,37 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἅλωα",
+     "χυτὸν",
+     "Οὖλα",
+     "φερέει",
+     "πέζαν"
+    ],
+    "A": [
+     "ἅλωα",
+     "χυτὸν",
+     "Οὖλα",
+     "φερέει",
+     "πέζαν",
+     "ἄκρα"
+    ],
+    "B": [
+     "ἅλωα",
+     "χυτὸν",
+     "ἂν",
+     "ἀμφοτέρῳ",
+     "φερέει",
+     "Οὖλα",
+     "πυγμαίης χειρὸς",
+     "πέζαν",
+     "δέρξεται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.37-38": {
    "locus": "K. XIV 37–38",
@@ -1570,7 +2209,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "εὐδίφρου"
+    ],
+    "A": [
+     "εὐδίφρου",
+     "ἐλεγχομένας",
+     "τερσύναι"
+    ],
+    "B": [
+     "οἰδήνῃ",
+     "κακὸν",
+     "κυκεῶνα",
+     "ἐντύναις",
+     "εὐδίφρου",
+     "περιαγέος",
+     "δύναιτο τροχοὺς Πλάσασθαι δ'"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.38-39": {
    "locus": "K. XIV 38–39",
@@ -1611,7 +2271,32 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Ἐντείναις",
+     "ῥῆξαι σέλας",
+     "κόρσην"
+    ],
+    "A": [
+     "Ἐντείναις",
+     "ῥῆξαι σέλας",
+     "κόρσην",
+     "βουνιάδος"
+    ],
+    "B": [
+     "Ἐντείναις",
+     "κόρσην",
+     "ῥῆξαι σέλας",
+     "τρισσὴν",
+     "συνδονέων",
+     "παρθέμενος",
+     "ἐφελκομένου",
+     "μελιπτόρθου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.39-40": {
    "locus": "K. XIV 39–40",
@@ -1652,7 +2337,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀγλαϊὴν"
+    ],
+    "A": [
+     "ἀγλαϊὴν",
+     "στήσαιο",
+     "λιβυστιάδος"
+    ],
+    "B": [
+     "Ἤ ἔτι (opening of the line after [40]; the transmitted Ἤ looks corrupt, so I took the line as continuing the list)",
+     "ἀγλαϊὴν (taken as 'the bright [pepper]', i.e. white pepper set beside the dark pepper)",
+     "σχοῖνον (schoenus, aromatic rush)",
+     "πρασίοιο (prasion)",
+     "ὁλκὰς βαρυέσσας (holkai, drachm-weights)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.40-41": {
    "locus": "K. XIV 40–41",
@@ -1693,7 +2397,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διῃνάμενος",
+     "ἐκ·"
+    ],
+    "A": [
+     "διῃνάμενος",
+     "ἐκ·"
+    ],
+    "B": [
+     "ἐκ·",
+     "διῃνάμενος",
+     "τετράδα τοσσατίην",
+     "Δοιὰς",
+     "ἐμφέρεται",
+     "κυανωπὸν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.42": {
    "locus": "K. XIV 42",
@@ -1734,7 +2458,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "περιόδους",
+     "ἀνωδυνίην"
+    ],
+    "A": [
+     "περιόδους",
+     "Ἱλάσεται τὴν σὴν αἰὲν ἀνωδυνίην"
+    ],
+    "B": [
+     "ἀνωδυνίην",
+     "Βουρίννα",
+     "ὃ δ'",
+     "περιόδους",
+     "τῶν ἐντὸς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.42-43": {
    "locus": "K. XIV 42–43",
@@ -1775,7 +2518,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὀρόβου"
+    ],
+    "A": [
+     "ὀρόβου",
+     "σύριγγος",
+     "φοῦ"
+    ],
+    "B": [
+     "ὀρόβου",
+     "θλάσπεως",
+     "σχοίνου ἄνθους",
+     "χαλκίτεως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.43-44": {
    "locus": "K. XIV 43–44",
@@ -1816,7 +2577,24 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὁλογραμμάτως"
+    ],
+    "A": [
+     "ὁλογραμμάτως",
+     "α΄."
+    ],
+    "B": [
+     "Ἀνδρομάχου; (the question mark in Kühn's punctuation after ἐθαύμασα δὲ ἓν μόνον τοῦ νεωτέρου Ἀνδρομάχου seems corrupt; translated as a statement)",
+     "τὸν νέπετον (masculine form; transliterated as 'nepetos')",
+     "ὁλογραμμάτως (taken as 'in full letters', i.e. written out in words rather than numerals)",
+     "δεύτερον δὲ ἐπὶ τῷδε καὶ διὰ τῶν ἐμμέτρως γεγραμμένων (elliptical; the verb has to be supplied)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.45": {
    "locus": "K. XIV 45",
@@ -1857,7 +2635,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "φωλεᾶς"
+    ],
+    "A": [
+     "οὐ κατὰ πολὺ τῆς τῶν πλειάδων ἐπιτολῆς",
+     "ἰωδέστερα",
+     "φωλεᾶς"
+    ],
+    "B": [
+     "φωλεᾶς / φωλεᾷ (rendered 'lying in the den', i.e. the winter retreat; form and sense of the noun uncertain)",
+     "τὸ σκληροῖς, καὶ ὀλιγοσάρκοις ὑπάρχειν αὐτοῖς (dative construction after τό is awkward; possibly corrupt)",
+     "οὐ κατὰ πολὺ τῆς τῶν πλειάδων ἐπιτολῆς (whether 'not long before' or 'not long after' the rising is meant)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.45-46": {
    "locus": "K. XIV 45–46",
@@ -1898,7 +2693,31 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κακάβῃ",
+     "ἄκαπνα",
+     "κριβανίτης",
+     "ἰπνίτης"
+    ],
+    "A": [
+     "κακάβῃ",
+     "ἄκαπνα",
+     "κριβανίτης",
+     "ἰπνίτης"
+    ],
+    "B": [
+     "κακάβῃ",
+     "συστάσεως",
+     "ἀκανθῶν",
+     "κριβανίτης",
+     "ἰπνίτης",
+     "ἄκαπνα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.46-47": {
    "locus": "K. XIV 46–47",
@@ -1939,7 +2758,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἥμισυ μέρος σταθμοῦ (presumably half the weight of the viper flesh)",
+     "προστρίψασθαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.47-48": {
    "locus": "K. XIV 47–48",
@@ -1980,7 +2809,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τιθέντες (participle without a finite verb; rendered as an instruction)",
+     "ὁ δὲ καττιτερινὸς (masculine; taken as referring to tin, the metal, rather than the vessel)",
+     "ἀλύπως"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.48-49": {
    "locus": "K. XIV 48–49",
@@ -2021,7 +2861,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τὸν τοιοῦτον",
+     "ἰὸν ἐπιτρεφόμενον",
+     "κάνδιδον",
+     "ἐμβληθῶσι",
+     "κονιορτῶδες",
+     "διατίτρησιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.50": {
    "locus": "K. XIV 50",
@@ -2062,7 +2916,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "τὶ πυρῶν νέων",
+     "ὀστρακωθῇ",
+     "καταθέσεως κάρφους"
+    ],
+    "B": [
+     "τὶ πυρῶν (περιπλάσας τὶ πυρῶν νέων: the noun 'dough' (σταῖς) appears to be missing; 'some dough of wheat' is supplied from the following τὸ περιπλασθὲν σταίς)",
+     "σταίς (accent and form as printed in Kühn)",
+     "κάρφους (rendered 'straw'; could also be a dry twig or stalk)",
+     "τὸ τῶν λευκῶν ὀρόβων ('meal' supplied as the noun understood with τό)",
+     "οὐκ οἶδεν ὅπως π΄ (probably corrupt; perhaps οὐκ οἶδ᾽ ὅπως, 'I do not know why'; the sentence runs on into the next unit, where π΄ = 80 drachms)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.50-51": {
    "locus": "K. XIV 50–51",
@@ -2103,7 +2974,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "μὲν εἶναι δραχμὰς … βούλεται (the sentence begins in the preceding context with π΄, i.e. 80 drachms; the construction is awkward)",
+     "ἐπ' αὐτὸ παραγίνεσθαι τολμῶν",
+     "τῆς θηριακῆς δυνάμεως (δύναμις taken as 'remedy, compound medicine')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.51-52": {
    "locus": "K. XIV 51–52",
@@ -2144,7 +3026,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "κραναῆς",
+     "ἐπ' αὐτῷ"
+    ],
+    "B": [
+     "ἐκ πόντου (printed lower-case; taken as 'from Pontus', i.e. Pontic phu, rather than 'from the sea')",
+     "δυσπαραποίητος",
+     "Καίσαρι (rendered 'for Caesar', i.e. the reigning emperor)",
+     "φυρήσασθαι (infinitive taken as imperatival)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.52-53": {
    "locus": "K. XIV 52–53",
@@ -2185,7 +3082,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "κυκλίσκοι",
+     "ὑπὸ μὲν τῶν ἐπιμεληθέντων ἐμπειρίας φαρμάκων",
+     "ἠπιστάμην",
+     "ὥσπερ ἄλλας τινὰς, οὕτω καὶ τὸ ἀμάρακον εἶδον γεννώμενον",
+     "μυροπῶλαι",
+     "ἀμαράκινον μύρον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.54": {
    "locus": "K. XIV 54",
@@ -2226,7 +3137,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὡντινῶν",
+     "δυνάμεων"
+    ],
+    "A": [
+     "ὡντινῶν",
+     "δυνάμεων"
+    ],
+    "B": [
+     "ὡντινῶν",
+     "δυνάμεων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.54-55": {
    "locus": "K. XIV 54–55",
@@ -2267,7 +3194,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Ξένης",
+     "σαγαπηνιζούσῃ",
+     "συστὰν"
+    ],
+    "A": [
+     "Ξένης",
+     "σαγαπηνιζούσῃ",
+     "τὸ δὲ τῇ καλλίστῃ χαλβάνῃ σαγαπηνιζούσῃ",
+     "συστὰν"
+    ],
+    "B": [
+     "ἀπὸ τῆς Ξένης (place name 'Xene', or read ξένης, 'from abroad')",
+     "αὐτὸ (unclear referent: the counterfeit or the genuine long pepper)",
+     "σαγαπηνιζούσῃ",
+     "συστὰν",
+     "νάρθηκός (kept as 'narthex')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.55-56": {
    "locus": "K. XIV 55–56",
@@ -2308,7 +3257,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὀποκάλπασον"
+    ],
+    "A": [
+     "ὡς εἰς θάμνου μέγεθος ἀνήκειν",
+     "ὀποκάλπασον"
+    ],
+    "B": [
+     "κασσίαν (in the list of 'these three' one would expect κιννάμωμον, since sagapenum and opocalpasum are the products of change; the text may be corrupt, translated as it stands)",
+     "ὀποκάλπασον (transliterated as 'opocalpasum'; identity of the substance uncertain)",
+     "ὡς εἰς θάμνου μέγεθος ἀνήκειν (construed as describing the cassia, 'such as to rise to the size of a shrub')",
+     "ἐν μὲν τῷ μεταξὺ (μέν without answering δέ; rendered 'in the intermediate stage')",
+     "ἰδέαν (rendered 'character')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.56-57": {
    "locus": "K. XIV 56–57",
@@ -2349,7 +3316,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τραγίζον"
+    ],
+    "A": [
+     "τραγίζον",
+     "τῆς ἰδιότητος"
+    ],
+    "B": [
+     "ἀποτίθεται",
+     "τραγίζον",
+     "ἔχον ἐνίοτε σαφεστάτην διάκρισιν",
+     "ἀναιρετικόν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.57-58": {
    "locus": "K. XIV 57–58",
@@ -2390,7 +3374,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὑπόχυμα",
+     "ἔστι δ' ὅτε καὶ ἀρχόμενον ὑπόχυμα (construction: taken as a further object of διαφορεῖ)",
+     "αὐξήσεις αὐτοῦ τὴν δύναμιν (αὐτοῦ taken as referring to the drug into which the myrrh is put)",
+     "δυνάμεων (in the heading, taken as 'drugs')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.58-59": {
    "locus": "K. XIV 58–59",
@@ -2431,7 +3427,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κατὰ τὸν τρόπον τοῦ θέρους"
+    ],
+    "A": [
+     "κατὰ τὸν τρόπον τοῦ θέρους",
+     "περὶ ὧν ἐφεξῆς ἐρῶ"
+    ],
+    "B": [
+     "ὡς ὑπὲρ ἄλλου τινὸς φαρμάκου",
+     "κατὰ τὸν τρόπον τοῦ θέρους",
+     "κατάστασις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.59-60": {
    "locus": "K. XIV 59–60",
@@ -2472,7 +3484,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐκ γενετῆς σφῶν αὐτῶν"
+    ],
+    "A": [
+     "ἐκ γενετῆς σφῶν αὐτῶν"
+    ],
+    "B": [
+     "ἐκ γενετῆς σφῶν αὐτῶν",
+     "τὸ ἴδιον ἐν ἑκάστῳ γένει πρωτεῦον",
+     "τὰ ὑπερβάλλοντα τῶν συμμέτρων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.60-61": {
    "locus": "K. XIV 60–61",
@@ -2513,7 +3540,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "δηλη τηρίοις"
+    ],
+    "B": [
+     "δηλη τηρίοις (printed divided; read as δηλητηρίοις, 'deleterious')",
+     "ε΄. (numeral 'five', its noun βιβλίοις following in the next passage)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.61-62": {
    "locus": "K. XIV 61–62",
@@ -2554,7 +3593,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὀπιζόμενον",
+     "τριβακωτάτους",
+     "κατὰ τὸ πάρεργον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.62-63": {
    "locus": "K. XIV 62–63",
@@ -2595,7 +3645,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "παρασκευὴν"
+    ],
+    "A": [
+     "παρασκευὴν",
+     "αὐτοκρατόρων κινναμώμων",
+     "καὶ ὅτι οὐ γίνεται"
+    ],
+    "B": [
+     "καὶ ὅτι οὐ γίνεται μακροχρόνιος",
+     "παρασκευὴν τῶν αὐτοκρατόρων κινναμώμων",
+     "γραφὰς",
+     "ὕλης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.64": {
    "locus": "K. XIV 64",
@@ -2636,7 +3704,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἔνιοι τῶν τοιούτων φαρμάκων",
+     "γλωττοκωμίου"
+    ],
+    "A": [
+     "ἔνιοι τῶν τοιούτων φαρμάκων",
+     "γλωττοκωμίου"
+    ],
+    "B": [
+     "ἔνιοι τῶν τοιούτων φαρμάκων",
+     "ὅσον καὶ τῷ χρόνῳ",
+     "γλωττοκωμίου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.64-65": {
    "locus": "K. XIV 64–65",
@@ -2677,7 +3762,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διαπώλετο",
+     "πεφθήσεται",
+     "λυπηρόν"
+    ],
+    "A": [
+     "διαπώλετο",
+     "πεφθήσεται",
+     "λυπηρόν"
+    ],
+    "B": [
+     "πεφθήσεται",
+     "διαπώλετο",
+     "μηδὲ λ΄. πεπληρωμένων ἐτῶν",
+     "φαιῷ",
+     "κυανοῦ",
+     "οὐ μὴν, ὥστε δάκνειν, λυπηρόν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.65-66": {
    "locus": "K. XIV 65–66",
@@ -2718,7 +3825,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "δαμασωνίου"
+    ],
+    "A": [
+     "δαμασωνίου"
+    ],
+    "B": [
+     "ἐν ᾖ (read ἐν ᾗ)",
+     "αὐτοῦ (πολλὰ μὲν οὖν ἐστιν αὐτοῦ: referent taken as Hadrian; possibly the cinnamon)",
+     "σκεύη",
+     "κλώνια",
+     "δαμασωνίου",
+     "ὁ μὲν στ΄. ὁ δὲ ζ΄. (construction completed by τὰς ἐκφύσεις ἔχων in the following sentence)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.66-67": {
    "locus": "K. XIV 66–67",
@@ -2759,7 +3884,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "δυνάμεων"
+    ],
+    "A": [
+     "δυνάμεων"
+    ],
+    "B": [
+     "ἐκφύσεις",
+     "δυνάμεων",
+     "ἀφέστηκε τοῖς γνωρίσμασιν ἑκατέρου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.67-68": {
    "locus": "K. XIV 67–68",
@@ -2800,7 +3940,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὀποκαλπαθίζον"
+    ],
+    "A": [
+     "ὀποκαλπαθίζον",
+     "Μιναίαν"
+    ],
+    "B": [
+     "ὀποκαλπαθίζον",
+     "εὐτροφίαν",
+     "εὐτραφῆ",
+     "ἐν τῷ μονίμῳ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.68-69": {
    "locus": "K. XIV 68–69",
@@ -2841,7 +3998,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "εὐπραπέλων"
+    ],
+    "A": [
+     "εὐπραπέλων"
+    ],
+    "B": [
+     "ποιεῖν (in τοῖς ἀξιοῦσιν ... ποιεῖν διπλάσιον πίνειν: construction awkward, possibly corrupt; rendered 'to have us drink')",
+     "πιτυρίου (taken as bran bread, i.e. coarse bread)",
+     "εὐπραπέλων λόγων (rendered 'witty sayings')",
+     "φαρμακιτίδων βίβλων (rendered 'books on drugs')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.69-70": {
    "locus": "K. XIV 69–70",
@@ -2882,7 +4055,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐν πόλεσιν",
+     "τὸ οἷον δένδρον"
+    ],
+    "A": [
+     "ἐν πόλεσιν",
+     "τὸ οἷον δένδρον"
+    ],
+    "B": [
+     "ῥοῦν",
+     "ἐπαγγελίαν",
+     "τὸ οἷον δένδρον",
+     "μεταφοραῖς",
+     "ἐν πόλεσιν",
+     "βοηθείαις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.70-71": {
    "locus": "K. XIV 70–71",
@@ -2923,7 +4116,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "φίλοις αὐτοκράτορσιν"
+    ],
+    "B": [
+     "φίλοις αὐτοκράτορσιν (read as 'friends of the emperors'; the dative αὐτοκράτορσιν may be corrupt for αὐτοκρατόρων, or the phrase may mean 'friends, emperors')",
+     "πρὸς τῷ μὴ πάντῃ δοκεῖν (taken as purpose/'to the end that'; could be 'in addition to its not seeming')",
+     "ἐκεῖ νος (taken as ἐκεῖνος, printed divided in Kühn)",
+     "ἀντολικῶν (taken as ἀνατολικῶν, 'eastern')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.72": {
    "locus": "K. XIV 72",
@@ -2964,7 +4171,36 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "λαέρκινον",
+     "πικρὸν",
+     "Γιζὶ",
+     "μοτὼ",
+     "ἀρηβὼ"
+    ],
+    "A": [
+     "λαέρκινον",
+     "πικρὸν",
+     "Γιζὶ",
+     "μοτὼ",
+     "ἀρηβὼ"
+    ],
+    "B": [
+     "ὁμοία (feminine subject, apparently carpesium understood as a plant, βοτάνη)",
+     "λαέρκινον",
+     "τὸ πικρὸν (said to be named from a mountain; possibly a corrupted place-name)",
+     "εἰς ἄλλα πολλὰ τῶν κατὰ μέρος (the noun understood, 'particular preparations')",
+     "Γιζὶ",
+     "μοτὼ",
+     "ἀρηβὼ",
+     "δαφνῖτιν",
+     "καἰ (misprint for καὶ)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.72-73": {
    "locus": "K. XIV 72–73",
@@ -3005,7 +4241,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συριγγίδος"
+    ],
+    "A": [
+     "συριγγίδος"
+    ],
+    "B": [
+     "Γιζὶ",
+     "συριγγίδος",
+     "ἡ γοῦν συνεχέστατα ... πιπρασκομένη"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.73-74": {
    "locus": "K. XIV 73–74",
@@ -3046,7 +4297,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὄμφας",
+     "ἀκέραιος",
+     "ἀγλαΐην"
+    ],
+    "A": [
+     "ὄμφας",
+     "ἀκέραιος",
+     "ἀγλαΐην"
+    ],
+    "B": [
+     "ὄμφας",
+     "ἀκέραιος πιπρασκομένη",
+     "ὡς εἰώθασιν",
+     "στήσαιο",
+     "ἀγλαΐην",
+     "ἀκμαίῳ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.74-75": {
    "locus": "K. XIV 74–75",
@@ -3087,7 +4360,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἕλκον"
+    ],
+    "A": [
+     "οὔτε",
+     "ἕλκον τῷ σταθμῷ τὸ φάρμακον πάντα συμφώνως εἴρηται",
+     "ἀγλαΐα"
+    ],
+    "B": [
+     "καὶ τὰς δραχ. ιβ΄. ἕλκον τῷ σταθμῷ τὸ φάρμακον πάντα",
+     "ἕλκον",
+     "καθ' οὗ",
+     "βαρύσταθμον",
+     "ἀνεῖναι",
+     "ἐκεῖνον μὲν ἑψήσαντες"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.75-76": {
    "locus": "K. XIV 75–76",
@@ -3128,7 +4421,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τίτραται",
+     "Ἐστρεατικὸν"
+    ],
+    "A": [
+     "πανουργηθὲν",
+     "τίτραται",
+     "Ἐστρεατικὸν",
+     "Ἰβηρικὴν"
+    ],
+    "B": [
+     "ἐπίστασθαι χρὴ γνωρίζειν",
+     "τίτραται μέντοι καὶ αὐτὸ ταχέως",
+     "Κυκλάσιν",
+     "ἀφ' οὖ",
+     "Ἐστρεατικὸν",
+     "αὐτῇ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.76-77": {
    "locus": "K. XIV 76–77",
@@ -3169,7 +4484,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "εἰς ὁμοίου πανουργίαν"
+    ],
+    "A": [
+     "εἰς ὁμοίου πανουργίαν"
+    ],
+    "B": [
+     "εἰς ὁμοίου πανουργίαν",
+     "Ἐστρεατικοῦ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.77-78": {
    "locus": "K. XIV 77–78",
@@ -3210,7 +4539,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐῤῥιμμένοις"
+    ],
+    "A": [
+     "ἐῤῥιμμένοις",
+     "οὔτε παραποιούμενα φάρμακα καὶ πᾶσι γιγνωσκόμενα"
+    ],
+    "B": [
+     "ἐῤῥιμμένοις",
+     "ὑδερικοῖς",
+     "Ἐστρεατικὸν",
+     "πενταπέτηλον",
+     "οὔτε παραποιούμενα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.78-79": {
    "locus": "K. XIV 78–79",
@@ -3251,7 +4598,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀκμαιότερον",
+     "τινὲς",
+     "πεδιάδος",
+     "τοῦ πολλοῦ τούτου στύρακος"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.79-80": {
    "locus": "K. XIV 79–80",
@@ -3292,7 +4651,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐν τῇ Μίλτῳ"
+    ],
+    "A": [
+     "ἐν τῇ Μίλτῳ",
+     "ὠχρότατον",
+     "Γαλατείας"
+    ],
+    "B": [
+     "ἐν τῇ Μίλτῳ",
+     "τὸ μέν πού τι πρόσθεν εἴρηται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.80-81": {
    "locus": "K. XIV 80–81",
@@ -3333,7 +4708,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κυανωπὸν",
+     "ἐν αὐτῷ"
+    ],
+    "A": [
+     "κυανωπὸν",
+     "σχεδὸν ἅπαντα ἐμβάλλουσι",
+     "ἐν αὐτῷ"
+    ],
+    "B": [
+     "κυανωπὸν",
+     "καὶ οἷον ἔνθλασμά",
+     "ἐν αὐτῷ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.81-82": {
    "locus": "K. XIV 81–82",
@@ -3374,7 +4767,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἄλλων"
+    ],
+    "A": [
+     "ἄλλων",
+     "γινώσκοντί σοι"
+    ],
+    "B": [
+     "γινώσκοντί σοι (the main verb, e.g. σαφὲς ἔσται, appears to be missing; supplied as '[it will be plain]')",
+     "Ἀκταίῳ μίσγοις, Συγκεράσας μέλιτι (unclear whether this pairs a verse phrase with its prose equivalent or quotes the verse only)",
+     "ἄλλων (probably corrupt for ἄλλο; translated as 'another')",
+     "φαρμάκου (taken here as 'ingredient' rather than 'drug')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.82-83": {
    "locus": "K. XIV 82–83",
@@ -3415,7 +4825,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀκρεμόνων"
+    ],
+    "A": [
+     "ἀκρεμόνων",
+     "ὀποὺς καὶ τοὺς χυλοὺς"
+    ],
+    "B": [
+     "οἱ μὲν οὖν καρποὶ μετὰ τῶν βλαστημάτων τε καὶ περικαρπίων, ἀνθῶν τε καὶ φύλλων, ὅσα περ τούτων εἰς τὴν θηριακὴν ἐμβάλλονται (the sentence lacks a main predicate; there may be a lacuna, or the list of herbs may be meant as its continuation)",
+     "κατεξηραμμένα ... ἔχοντα (neuter participles agreeing with the masculine ὀποὺς καὶ χυλοὺς; the text may be corrupt)",
+     "ἀκρεμόνων",
+     "περικαρπίοις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.84": {
    "locus": "K. XIV 84",
@@ -3456,7 +4883,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σφραγὶς"
+    ],
+    "A": [
+     "σῦριγξ",
+     "σφραγὶς"
+    ],
+    "B": [
+     "σφραγὶς",
+     "ὅ τε τοῦ βαλσάμου ὀπὸς",
+     "ἐάν γε ἀσφαλέστερον εἶναί σοι δόξῃ, μὴ κόπτειν αὐτὸν ὑγρὸν ὄντα",
+     "τὰ τρία γένη"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.84-85": {
    "locus": "K. XIV 84–85",
@@ -3497,7 +4941,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μηκώεινόν",
+     "πλατύνοιτο"
+    ],
+    "A": [
+     "μηκώεινόν",
+     "πλατύνοιτο"
+    ],
+    "B": [
+     "μηκώεινόν",
+     "πλατύνοιτο",
+     "ἐμπεπλασμένα",
+     "κύτει"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.85-86": {
    "locus": "K. XIV 85–86",
@@ -3538,7 +5000,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "μετὰ τὸ εἶναι λελειωμένα"
+    ],
+    "B": [
+     "μετὰ τὸ εἶναι λελειωμένα (syntax odd; possibly corrupt, e.g. for μετὰ τοῦ οἴνου λελειωμένα)",
+     "προσεμβαλλέσθω τὶ καὶ τοῦ μέλιτος τετηγμένῃ ῥητίνῃ (unclear whether the subject is the honey or the flattened storax and galbanum)",
+     "τὸ ἐνεστηκὸς ἀγγεῖον τῷ ὕδατι",
+     "παραχείσθω τοῖς ἐν τῇ θυείᾳ διὰ μεγάλου δοίδυκος"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.86-87": {
    "locus": "K. XIV 86–87",
@@ -3579,7 +5055,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "τὰ τοῦ μοχλοῦ πέρατος",
+     "πᾶν αὐτό"
+    ],
+    "B": [
+     "τὰ τοῦ μοχλοῦ πέρατος (genitive singular πέρατος after τὰ is odd; perhaps read πέρατα, 'the ends of the bar')",
+     "ἡμερῶν στ΄ ἢ ζ΄ (construed as the length of the intervals)",
+     "μοχλῶν (rendered 'iron bars', i.e. pounding bars distinct from the δοῖδυξ)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.87-88": {
    "locus": "K. XIV 87–88",
@@ -3620,7 +5110,19 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "φυλακτέον",
+     "πυῤῥὰν",
+     "διακεκαυμένοις",
+     "ἐμφυσᾷν αὐτῇ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K14.88-89": {
    "locus": "K. XIV 88–89",
@@ -3661,7 +5163,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἴσχει"
+    ],
+    "A": [
+     "ἴσχει"
+    ],
+    "B": [
+     "ἐν τῷδε",
+     "ἴσχει",
+     "πρασίζον",
+     "γραφὴν",
+     "παραποιεῖσθαι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.89-90": {
    "locus": "K. XIV 89–90",
@@ -3702,7 +5221,31 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπὶ τῇ τροφῇ τε",
+     "ἰδέας"
+    ],
+    "A": [
+     "Πρὸ πάντων θ' ἁπλῶς",
+     "Προδιδούς",
+     "ἐπὶ τῇ τροφῇ τε",
+     "ἰδέας"
+    ],
+    "B": [
+     "ἰδέας",
+     "Πρὸ πάντων θ' ἁπλῶς τὰ φαῦλα δηλητήρια",
+     "Ἐπὶ τῇ τροφῇ τε",
+     "προσφέρεσθαι δ' ὅταν δοκῇ",
+     "Ἐμέσαντι πάντως",
+     "τοῖς ἐντυχοῦσιν ἑρπετοῖς",
+     "Ὕδρων",
+     "κεραστῶν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.90-91": {
    "locus": "K. XIV 90–91",
@@ -3743,7 +5286,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "θηραφίων",
+     "ἀνθηδόνων",
+     "ζωρότερον",
+     "κόλον"
+    ],
+    "A": [
+     "θηραφίων",
+     "ἀνθηδόνων",
+     "ζωρότερον",
+     "ἢ κόλον"
+    ],
+    "B": [
+     "θηραφίων",
+     "ἀνθηδόνων",
+     "ζωρότερον",
+     "κόλον",
+     "Ἀποστάσεις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.92": {
    "locus": "K. XIV 92",
@@ -3784,7 +5350,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "παραυτίκα",
+     "αὐτὰς"
+    ],
+    "A": [
+     "παραυτίκα",
+     "αὐτὰς"
+    ],
+    "B": [
+     "αὐτὰς",
+     "Προσενεγκέον",
+     "παραυτίκα",
+     "ὥραισι τρισὶν",
+     "τρυγῶδες",
+     "σπάσματα",
+     "ἐκ γλυκέος κεκραμένης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.92-93": {
    "locus": "K. XIV 92–93",
@@ -3825,7 +5412,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Θᾶττον"
+    ],
+    "A": [
+     "Θᾶττον",
+     "τὸ κρεῖσσον",
+     "τῶν καλῶν ἐκ μιγμάτων"
+    ],
+    "B": [
+     "τὸ μὲν βέλτιον, ἢ τοῦ Κρητικοῦ, Ἢ καὶ Σκυθικοῦ τὸ κρεῖσσον, τοῦ Ποντικοῦ Θᾶττον",
+     "Θᾶττον",
+     "πεπονημένον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.93-94": {
    "locus": "K. XIV 93–94",
@@ -3866,7 +5470,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "αὐτὸς",
+     "ἀπόβαλε"
+    ],
+    "A": [
+     "αὐτὸς",
+     "ἀπόβαλε"
+    ],
+    "B": [
+     "αὐτὸς (in Ἔκβαλλέ τ' αὐτὸς: the nominative 'yourself' is odd; possibly corrupt for αὐτὰς or a word for the entrails)",
+     "ἕψει (future 'you will boil' or a corruption of the imperative ἕψε; rendered as an imperative)",
+     "ἀπόβαλε (with τῶν ὀσταρίων τὴν σάρκα: taken as 'strip the flesh from the little bones')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.94-95": {
    "locus": "K. XIV 94–95",
@@ -3907,7 +5528,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀπορῇς",
+     "στῆσον"
+    ],
+    "A": [
+     "Βαλεῖν τοιοῦτον μίγμα γεγονὸς μὴ πάνυ",
+     "ἀπορῇς",
+     "στῆσον",
+     "περιγραφῆς τυχεῖν"
+    ],
+    "B": [
+     "λεπτοτάτῃ (dative agreeing with ταύτῃ, i.e. the squill; perhaps corrupt for λεπτοτάτου with ἀλεύρου)",
+     "λεοτριβῶν (taken as λειοτριβῶν)",
+     "στῆσον ᾗ σοι φίλον",
+     "Βαλεῖν τοιοῦτον μίγμα γεγονὸς μὴ πάνυ ... ἀπορῇς (construction corrupt; taken as 'lest you be at a loss how to put together')",
+     "Ἅπας' ἀνάγκη (taken as 'under every compulsion')",
+     "πολεμουμένων",
+     "περιγραφῆς τυχεῖν (taken as 'met his end')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.96": {
    "locus": "K. XIV 96",
@@ -3948,7 +5592,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σφαιρίων"
+    ],
+    "A": [
+     "σφαιρίων",
+     "ῥᾶ",
+     "ἡδυχρόου"
+    ],
+    "B": [
+     "Τῶν τ' ἐξ ἑκάστου μίγματος δὶς δώδεκα (sense of μίγματος here unclear: 'for the mixture' / 'of each component')",
+     "Τούτων ἑκάστου τὰς ἴσας δυώδεκα (whether 'the same, twelve' or 'twelve each, equal')",
+     "τοῦ πρασίου σπέρματος τῶν σφαιρίων (σφαιρίων: the seed-heads/capsules of prasion)",
+     "χἀτέρας δὶς τέσσαρας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.97": {
    "locus": "K. XIV 97",
@@ -3989,7 +5651,25 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ρ΄"
+    ],
+    "A": [
+     "ρ΄",
+     "Σχοίνου"
+    ],
+    "B": [
+     "ρ΄ (in δύο δραχμὰς ρ΄., a numeral 100 that makes no sense after 'two drachms'; probably corrupt or intrusive)",
+     "βαλσάμου, καρποῦ τε (taken as 'balsam, that is its fruit', i.e. carpobalsamum; could be 'balsam and its fruit')",
+     "δὶς τρεῖς ἑκάστου μίγματος δραχμῆς σταθμῷ (taken as six drachms of each ingredient)",
+     "ὑγρᾶς ἔτι (taken as 'still moist')",
+     "Λημνίας (understood as Lemnian earth; the noun is not expressed)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.98": {
    "locus": "K. XIV 98",
@@ -4030,7 +5710,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κᾀν μετάλλοις γίνεται"
+    ],
+    "A": [
+     "κᾀν μετάλλοις γίνεται"
+    ],
+    "B": [
+     "Τινὲς δ' ἀνὰ δύο φασὶν",
+     "καὶ μέλιτος ποιῶν πάχος",
+     "κᾀν μετάλλοις γίνεται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.98-99": {
    "locus": "K. XIV 98–99",
@@ -4071,7 +5766,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἀποδίδου",
+     "κεκραμένης"
+    ],
+    "B": [
+     "δεύσας",
+     "Συνεκλεάνας",
+     "κασσιτερινοῖς"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.100": {
    "locus": "K. XIV 100",
@@ -4112,7 +5821,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἄμμι δ' αὖτις",
+     "ἄμμεως"
+    ],
+    "A": [
+     "ὅτι δὲ καὶ σαφέστερον εἴρηται τῶν ὑπὸ Δαμοκράτους γεγραμμένων",
+     "καὶ αὐτοῦ",
+     "ἄμμι δ' αὖτις",
+     "ἄμμεως"
+    ],
+    "B": [
+     "σαφέστερον εἴρηται τῶν ὑπὸ Δαμοκράτους γεγραμμένων",
+     "κατὰ τὴν ἐκ παραδόσεως τῶν ἐν αὐτῇ συμμετρίαν",
+     "ἄμμι δ' αὖτις",
+     "ἄμμεως",
+     "ἶσον αὖτις ἐπ' αὐτοῖς Διπλάσιον",
+     "πάνακός τ' ὀπὸς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.100-101": {
    "locus": "K. XIV 100–101",
@@ -4153,7 +5884,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "χάλτην",
+     "ἀμήτου"
+    ],
+    "A": [
+     "χάλτην",
+     "ἀμήτου",
+     "Καὶ δέ νυ",
+     "ἀπὸ χαλκίτεως τε Χυλὸν"
+    ],
+    "B": [
+     "ἀπὸ χαλκίτεως (function of ἀπὸ unclear; possibly corrupt for a word such as 'roasted')",
+     "ἀπὸ θλάσπεως (same use of ἀπὸ)",
+     "χάλτην (probably corrupt; perhaps χαίτην, 'tresses' / stigmas of crocus)",
+     "ξανθοῖό (whether it qualifies crocus or a separate ingredient)",
+     "καλάμην (reed / stalk; whether it means calamus or the stalk of the rush)",
+     "ἀμήτου (meaning unclear; 'unharvested'? possibly corrupt)",
+     "δραχμὰς β΄ (two drachmas seems inconsistent with 'double'; perhaps corrupt for ιβ΄)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.101-102": {
    "locus": "K. XIV 101–102",
@@ -4194,7 +5948,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Αοιπὴ"
+    ],
+    "A": [
+     "Αοιπὴ",
+     "δὶς δέ τι τόσσον ἐν ἀρτίσκοις βάρος εἴη"
+    ],
+    "B": [
+     "Αοιπὴ (taken as a misprint for Λοιπὴ, 'lastly')",
+     "δὶς δέ τι τόσσον ἐν ἀρτίσκοις βάρος εἴη (exact reference of 'twice that weight' unclear: twice the viper pastilles or twice the poppy juice)",
+     "σχοίνου καλάμου τ' εὐώδεος (εὐώδεος construed with καλάμου only)",
+     "ἐκ πόντου τε Φοῦ ('phu from Pontus')",
+     "Καὶ κιναμώμου εἰσὶν ἴσαι (equal to which preceding quantity is not explicit)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.103": {
    "locus": "K. XIV 103",
@@ -4235,7 +6007,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "φαρμακιτίδων"
+    ],
+    "A": [
+     "φαρμακιτίδων",
+     "κατὰ τὸ θέρος",
+     "μετὰ τὰ πρῶτα σύμπαντος",
+     "ὀπώρας",
+     "σιλιγνίτου"
+    ],
+    "B": [
+     "κατὰ τὸ θέρος (sits awkwardly with the following avoidance of summer; possibly corrupt, e.g. for πρὸ τοῦ θέρους)",
+     "μετὰ τὰ πρῶτα σύμπαντος (construction of σύμπαντος unclear; taken as 'the whole of the summer after its first part')",
+     "φαρμακιτίδων βίβλων (title of Crito's work; rendered as 'books on drugs (Pharmakitides)')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.103-104": {
    "locus": "K. XIV 103–104",
@@ -4276,7 +6067,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἔλασμα",
+     "μύακος",
+     "ἐγκάρδιον"
+    ],
+    "A": [
+     "ἔλασμα",
+     "μύακος",
+     "ἐγκάρδιον"
+    ],
+    "B": [
+     "ἀκμαίαν (singular, although σκίλλας is plural; perhaps read ἀκμαίας)",
+     "ἔλασμα (literally a beaten metal plate or bar; here the pounding implement, i.e. the pestle)",
+     "μύακος (mussel-shell used as a scoop)",
+     "ἐγκάρδιον (the 'heart' or core of the squill bulb)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.104-105": {
    "locus": "K. XIV 104–105",
@@ -4317,7 +6128,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "κᾄπειτα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.106": {
    "locus": "K. XIV 106",
@@ -4358,7 +6178,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.106-107": {
    "locus": "K. XIV 106–107",
@@ -4399,7 +6226,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "γάλλου",
+     "φύλλου"
+    ],
+    "A": [
+     "γάλλου",
+     "φύλλου"
+    ],
+    "B": [
+     "γάλλου",
+     "φύλλου",
+     "S\"",
+     "ὑποκυστίδος (spelling for ὑποκιστίδος)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.108": {
    "locus": "K. XIV 108",
@@ -4440,7 +6285,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σκίγκου"
+    ],
+    "A": [
+     "σκίγκου"
+    ],
+    "B": [
+     "S\" (read as the sign for one half)",
+     "♃ (read as the recipe sign ℞)",
+     "οἱ δὲ γ΄ (after σμύρνης: unit of the variant figure unclear, drachms or obols)",
+     "θλάσπεως",
+     "σχοίνου",
+     "σκίγκου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.109": {
    "locus": "K. XIV 109",
@@ -4481,7 +6344,31 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Ἰλλυρίδος",
+     "κύφεως",
+     "πελεκίνου"
+    ],
+    "A": [
+     "Ἰλλυρίδος",
+     "μίλτου Λημνίου",
+     "κύφεως",
+     "πελεκίνου",
+     "σχοίνου"
+    ],
+    "B": [
+     "Ἰλλυρίδος",
+     "πελεκίνου",
+     "σκίγκου ὀσφύος",
+     "κύφεως",
+     "Ὀρβανοῦ",
+     "ὀβολὸν α΄ S\""
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.109-110": {
    "locus": "K. XIV 109–110",
@@ -4522,7 +6409,19 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "φλόμου",
+     "μηκωνείου",
+     "πετροσελίνου",
+     "σχοίνου ἄνθους"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.110-111": {
    "locus": "K. XIV 110–111",
@@ -4563,7 +6462,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἀθαμαντικοῦ (with οἴνου Χίου; probably corrupt)"
+    ],
+    "B": [
+     "οἴνου Χίου ἀθαμαντικοῦ",
+     "Ἀφροδᾶ",
+     "κασσίας σύριγγος μελαίνης",
+     "ὀποῦ Κυρηναϊκοῦ",
+     "βουφθάλμου Αἰγυπτίου",
+     "S\"",
+     "♃"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.111-112": {
    "locus": "K. XIV 111–112",
@@ -4604,7 +6520,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ῥήου"
+    ],
+    "A": [
+     "ῥήου",
+     "πετροσελίνου ἀνὰ (ἀνὰ with a single item is anomalous)"
+    ],
+    "B": [
+     "ὡς Νικόστρατος",
+     "πετροσελίνου ἀνὰ δραχ. η΄ (ἀνὰ with a single ingredient)",
+     "ῥήου Ποντικοῦ",
+     "ῥίζης γλυκείας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.112-113": {
    "locus": "K. XIV 112–113",
@@ -4645,7 +6578,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σκίγκου"
+    ],
+    "A": [
+     "τερμινθίνης, ἀνὰ δραχμὰς ιδ΄",
+     "σκίγκου",
+     "ἀπαρίνης"
+    ],
+    "B": [
+     "ιστ΄ (twice; read as 16 = ις΄)",
+     "τερμινθίνης, ἀνὰ (ἀνά with a single ingredient; text possibly defective)",
+     "κροκομάγματος ἴσας (ἴσας, sc. δραχμάς, taken as 'an equal amount')",
+     "ὀποῦ Κυρηναϊκοῦ",
+     "πρασίου",
+     "σκίγκου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.113-114": {
    "locus": "K. XIV 113–114",
@@ -4686,7 +6639,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ᾖ Καῖσαρ συμφώνως",
+     "τῶν λοιπῶν ἀναξηραίνουσα",
+     "δυσαρεστήματα"
+    ],
+    "A": [
+     "ᾖ Καῖσαρ συμφώνως",
+     "τῶν λοιπῶν ἀναξηραίνουσα",
+     "δυσαρεστήματα"
+    ],
+    "B": [
+     "ᾖ Καῖσαρ συμφώνως",
+     "χελώνης θαλασσίας",
+     "τῶν λοιπῶν ἀναξηραίνουσα",
+     "δυσαρεστήματα",
+     "δυστραπέλως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.114-115": {
    "locus": "K. XIV 114–115",
@@ -4727,7 +6701,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πᾶσάν τ᾿ ἀντίδοτον εἶπον ποιεῖν"
+    ],
+    "A": [
+     "πᾶσάν τ᾿ ἀντίδοτον εἶπον ποιεῖν"
+    ],
+    "B": [
+     "ξε. β΄",
+     "ἐπ᾿ ἐνιαυτόν",
+     "πᾶσάν τ᾿ ἀντίδοτον εἶπον ποιεῖν",
+     "καστορίου η΄"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.115-116": {
    "locus": "K. XIV 115–116",
@@ -4768,7 +6758,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἔνι"
+    ],
+    "A": [
+     "ἔνι",
+     "σχοίνου"
+    ],
+    "B": [
+     "δὶς δ΄",
+     "ἔνι",
+     "θλάσπεως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.116-117": {
    "locus": "K. XIV 116–117",
@@ -4809,7 +6815,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπιῤῥεπέστερον",
+     "ὀπίζεται"
+    ],
+    "A": [
+     "ἐπιῤῥεπέστερον",
+     "Ὁλκάδας",
+     "ὀπίζεται"
+    ],
+    "B": [
+     "μηκωνείου",
+     "ἐπιῤῥεπέστερον",
+     "ὡς τάσδ᾿ ὁμοίως οὕτως σκεύασον",
+     "οὐδέν ἐστιν οὐδὲ μίγμ᾿ ἁπλοῦν",
+     "ὀπίζεται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.118": {
    "locus": "K. XIV 118",
@@ -4850,7 +6876,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Ὄνυχας"
+    ],
+    "A": [
+     "Ὄνυχας",
+     "Σχοίνου",
+     "ταύταις ἴσας"
+    ],
+    "B": [
+     "λεοτριβήσαντες",
+     "Ὄνυχας",
+     "τερμινθίνης τῆς κεκαυμένης",
+     "προσαποδόντες",
+     "κύκλους"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.119": {
    "locus": "K. XIV 119",
@@ -4891,7 +6936,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἑκτικός"
+    ],
+    "A": [
+     "ἑκτικός"
+    ],
+    "B": [
+     "ἑκτικός",
+     "χρείαν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.119-120": {
    "locus": "K. XIV 119–120",
@@ -4932,7 +6991,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "Σχοίνου λεπτῆς",
+     "Λημνίας τῆς καλῆς",
+     "Καὶ τοὺς ἔχοντας ἀσθενῆ θώρηκα"
+    ],
+    "B": [
+     "Λημνίας (the noun understood is unclear: Lemnian earth or Lemnian ruddle, μίλτος)",
+     "Κελτικῆς (taken as Celtic nard, which is understood)",
+     "ψυλλίου (psyllium/fleawort; possibly corrupt in an antidote of this kind)",
+     "ἴσον (whether the equal amount applies only to amomum and roses or to the whole group whose dose follows)",
+     "δραστική",
+     "πυρέσσοντας λάθρα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.120-121": {
    "locus": "K. XIV 120–121",
@@ -4973,7 +7050,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "πολὺ πλέον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.121-122": {
    "locus": "K. XIV 121–122",
@@ -5014,7 +7100,31 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συμπιεῖν",
+     "ῥεπέστερον",
+     "δίϋγρον"
+    ],
+    "A": [
+     "συμπιεῖν",
+     "καταχέαι",
+     "τοὺς ἐνοχλουμένους",
+     "ῥεπέστερον",
+     "δίϋγρον"
+    ],
+    "B": [
+     "δίϋγρον",
+     "συμπιεῖν",
+     "Ἑνῶν",
+     "ῥεπέστερον",
+     "ὀποῦ (Κυρηναϊκοῦ)",
+     "ποιεῖν (position in line)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.122-123": {
    "locus": "K. XIV 122–123",
@@ -5055,7 +7165,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Αἰθιοπικοῦ",
+     "σταγόνας"
+    ],
+    "A": [
+     "Αἰθιοπικοῦ",
+     "βαλσάμου",
+     "σταγόνας",
+     "ε΄. ἑκάστου β΄. ὀβολοὺς",
+     "Κρητικοῦ δὲ ταὐτὸ"
+    ],
+    "B": [
+     "Κελτικῆς Στάχυός τε νάρδου",
+     "Αἰθιοπικοῦ",
+     "Μήκωνος, ὀπίου",
+     "σταγόνας",
+     "Κασίας μελαίνης ε΄. ἑκάστου β΄. ὀβολοὺς",
+     "ἀνὰ ε΄. τριώβολον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.123-124": {
    "locus": "K. XIV 123–124",
@@ -5096,7 +7229,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Λημνίας",
+     "σκίγκου"
+    ],
+    "A": [
+     "Λημνίας Σμύρνης",
+     "Ἡ τοῦ Φαλερίνου",
+     "σκίγκου"
+    ],
+    "B": [
+     "Λημνίας",
+     "τοῦ προσφάτου",
+     "μίγματος",
+     "Δὶς τρὶς",
+     "σκίγκου",
+     "Ἡ (read as ἢ)",
+     "ἐρίφου γ΄. τὰς ἴσας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.124-125": {
    "locus": "K. XIV 124–125",
@@ -5137,7 +7292,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Ἴσον δὲ τούτοις, τούτοις πάλιν Ἴσον"
+    ],
+    "A": [
+     "Ἴσον δὲ τούτοις, τούτοις πάλιν Ἴσον",
+     "Ναρδοστάχυός τε τὰς ἴσας σμύρνης δραχμὰς",
+     "Σχοίνου"
+    ],
+    "B": [
+     "τὰς ἴσας σμύρνης δραχμὰς",
+     "πετραίου πηγάνου",
+     "Ἀνισαρίου",
+     "Ἴσον δὲ τούτοις, τούτοις πάλιν Ἴσον",
+     "Ἀμμωνιακοῦ θυμιάματος",
+     "Καὶ γ΄."
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.125-126": {
    "locus": "K. XIV 125–126",
@@ -5178,7 +7353,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἴσον"
+    ],
+    "B": [
+     "Χάρμην",
+     "Χάρμου",
+     "μίγματος",
+     "δεύσας"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.127": {
    "locus": "K. XIV 127",
@@ -5219,7 +7408,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "Ἄλλας τε δυνάμεις καὶ διδοὺς αὕτως πάλιν",
+     "σητοκόπον"
+    ],
+    "B": [
+     "Δὶς δ᾿ εἴκοσιν καὶ ε΄. Κρητικοῦ καλοῦ, Καὶ προσφάτου. πρόσβαλλε σκορδίου δραχμὰς (punctuation and quantity unclear: 'twice twenty and five' may mean 45 or 2 × 25 = 50)",
+     "αὐτὸν (masculine, where the feminine ἀντίδοτον would be expected)",
+     "Ἄλλας τε δυνάμεις καὶ διδοὺς αὕτως πάλιν (construction apparently corrupt; sense of δυνάμεις as 'remedies' conjectural)",
+     "Πάλιν δ᾿ ἑκάστου μίγματος δὶς δ΄ (sense of μίγματος here unclear)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.127-128": {
    "locus": "K. XIV 127–128",
@@ -5260,7 +7464,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μηκωνείου"
+    ],
+    "A": [
+     "Χάρμης / Χάρμιδός",
+     "μηκωνείου",
+     "ὀπίου, μηκωνείου"
+    ],
+    "B": [
+     "μηκωνείου",
+     "χάριτα",
+     "Μίαν δὲ πρὸς ταύταισι καὶ δὶς δ΄. Σχοίνου",
+     "Νάρδου δὶς η΄. στάχυος Ἰνδικῆς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.129": {
    "locus": "K. XIV 129",
@@ -5301,7 +7523,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὄνυχός",
+     "γεγραμμένον"
+    ],
+    "A": [
+     "Δὶς δ΄. δὲ σκορδίου κόμης δραχ. ζ΄.",
+     "ὄνυχός",
+     "γεγραμμένον"
+    ],
+    "B": [
+     "Δὶς δ΄. δὲ σκορδίου κόμης δραχ. ζ΄. (the distribution of the quantities between parsley seed, scordium and bdellium is unclear)",
+     "ὄνυχός τε τῆς διαυγοῦς (whether τῆς διαυγοῦς goes with ὄνυχος or with Βδέλλης; whether ὄνυξ means onycha here)",
+     "ἀτμήτου",
+     "γεγραμμένον (presumably for γεγραμμένων)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.130": {
    "locus": "K. XIV 130",
@@ -5342,7 +7583,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μηκωναρίου",
+     "ἑτέρας δὶς δώδεκα"
+    ],
+    "A": [
+     "μηκωναρίου",
+     "ἑτέρας δὶς δώδεκα",
+     "Παταρικῆς"
+    ],
+    "B": [
+     "μηκωναρίου",
+     "ἑτέρας δὶς δώδεκα",
+     "Δίδου β΄. τὸ πλεῖστον ἡμέρας",
+     "ὀπὸν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.130-131": {
    "locus": "K. XIV 130–131",
@@ -5383,7 +7643,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "λέον",
+     "ἀπολύτου",
+     "καταφέρει"
+    ],
+    "A": [
+     "λέον",
+     "ἀπολύτου",
+     "καταφέρει"
+    ],
+    "B": [
+     "λέον",
+     "καταφέρει",
+     "ἀπολύτου",
+     "κράματος κεκραμένου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.131-132": {
    "locus": "K. XIV 131–132",
@@ -5424,7 +7704,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κύτος",
+     "κατασκευὴν",
+     "πεφρισμένου"
+    ],
+    "A": [
+     "κύτος",
+     "κατασκευὴν",
+     "πεφρισμένου"
+    ],
+    "B": [
+     "κύτος",
+     "Κεχρονισμένον τε καὶ κατασκευὴν ἔχον",
+     "πεφρισμένου",
+     "Ἔχει δὲ ῥόδων μὲν οὐγγίας δὶς τέσσαρας (the list of ingredients appears incomplete)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.133": {
    "locus": "K. XIV 133",
@@ -5465,7 +7765,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Αὐτὸν"
+    ],
+    "A": [
+     "Αὐτὸν",
+     "σκιαῖς δυσὶ"
+    ],
+    "B": [
+     "Αὐτὸν",
+     "ἐν σκιαῖς δυσὶ ... ἡμέραις",
+     "ἀπ᾿ αὐτῶν",
+     "Σχοίνου",
+     "εὖ κεκομμένης",
+     "ψῦξον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.133-134": {
    "locus": "K. XIV 133–134",
@@ -5506,7 +7825,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ψῦξον"
+    ],
+    "A": [
+     "ψῦξον",
+     "ἀθάλασσον"
+    ],
+    "B": [
+     "Ἴσας",
+     "ψῦξον",
+     "αὐτὸν",
+     "εὐλαβῶς ἔχοντες ὡς εἰληφότες",
+     "ἐπιλάβωσιν",
+     "ἄτοπον",
+     "μεταφρένων",
+     "ἐκφέρεται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.134-135": {
    "locus": "K. XIV 134–135",
@@ -5547,7 +7887,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Ἀπαραχάρακτον",
+     "τὴν ὁμοίως εἰρημένην",
+     "δύ᾿ ὀβολοὺς δραχμὴν μίαν",
+     "Ἄσωνος"
+    ],
+    "A": [
+     "Ἀπαραχάρακτον",
+     "τὴν ὁμοίως εἰρημένην",
+     "δύ᾿ ὀβολοὺς δραχμὴν μίαν",
+     "Ἄσωνος"
+    ],
+    "B": [
+     "Ἀπαραχάρακτον",
+     "τὴν ὁμοίως εἰρημένην",
+     "Ἄσωνος",
+     "δύ᾿ ὀβολοὺς δραχμὴν μίαν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.135-136": {
    "locus": "K. XIV 135–136",
@@ -5588,7 +7950,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συγχρίσματά"
+    ],
+    "A": [
+     "συγχρίσματά",
+     "ληξιφάρμακα",
+     "ληξιπύρετα",
+     "ἐντὸς ἐπιγραφομένην"
+    ],
+    "B": [
+     "συγχρίσματα",
+     "κατὰ τὴν ἐντὸς ἐπιγραφομένην τῶν βιβλίων αὐτοῦ",
+     "σπάσματα",
+     "ἐφεξῆς γράφει τὰ πινόμενα φάρμακα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.137": {
    "locus": "K. XIV 137",
@@ -5629,7 +8010,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Ἄσωνος"
+    ],
+    "A": [
+     "Ἄσωνος",
+     "τοῦ ἐν Ἄσωνος"
+    ],
+    "B": [
+     "τοῦ ἐν Ἄσωνος (apparently corrupt; a book number may have dropped out)",
+     "καὶ ποτίσματα κέκληκεν (whether καὶ means 'also' or the drugs are called 'drugs and potions')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.137-138": {
    "locus": "K. XIV 137–138",
@@ -5670,7 +8066,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀναγκαζόμενον ἐμεῖσθαι"
+    ],
+    "A": [
+     "ἀναγκαζόμενον ἐμεῖσθαι",
+     "μηκώνειον"
+    ],
+    "B": [
+     "ἀναγκαζόμενον ἐμεῖσθαι",
+     "ὑδρέλαιον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.139": {
    "locus": "K. XIV 139",
@@ -5711,7 +8122,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "μὲν (in λεανθὲν μὲν μετ᾿ οἴνου ἀκράτου, with no answering δέ)",
+     "κεδρίας (cedar resin or cedar oil)",
+     "ἄλλο κατ᾿ ἰδίαν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.139-140": {
    "locus": "K. XIV 139–140",
@@ -5752,7 +8174,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κονίας κληματίνης",
+     "γλυκὺ"
+    ],
+    "A": [
+     "κονίας κληματίνης",
+     "γλυκὺ"
+    ],
+    "B": [
+     "ῥαφάνους (radishes or cabbages)",
+     "τοξικόν",
+     "ἐφήμερον",
+     "ἰξίαν",
+     "πολυγόνου",
+     "κονίας κληματίνης",
+     "κογχυλίων",
+     "γλυκὺ (sweet wine/must)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.140-141": {
    "locus": "K. XIV 140–141",
@@ -5793,7 +8237,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἄπληστα",
+     "κώνους πλείστας"
+    ],
+    "A": [
+     "ἄπληστα",
+     "κώνους πλείστας"
+    ],
+    "B": [
+     "οὐκ ἄπληστα φαγεῖν",
+     "κώνους πλείστας",
+     "κώνους πλείονας τρώγειν",
+     "στέαρ ἑφθὸν ὕδατι διηθημένον",
+     "χαμαιλέοντος",
+     "♃"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.142": {
    "locus": "K. XIV 142",
@@ -5834,7 +8298,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πητυὰν"
+    ],
+    "A": [
+     "ἀπήθημα",
+     "πητυὰν"
+    ],
+    "B": [
+     "ἐκθρομβώσεις",
+     "πητυὰν μεθ᾿ ὕδατος κρηναίου ἢ σιλφίου καὶ θείου τὸ ἴσον λεανθέντα (the syntax of this clause is loose; possibly corrupt)",
+     "κάρυα βασιλικὰ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.143": {
    "locus": "K. XIV 143",
@@ -5875,7 +8355,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐρινεῶν",
+     "κομίζεσθαι"
+    ],
+    "A": [
+     "ἐρινεῶν",
+     "κομίζεσθαι"
+    ],
+    "B": [
+     "ἐρινεῶν",
+     "διέντας",
+     "λούειν",
+     "καθιέναι",
+     "ἐπιβᾶσαν",
+     "κομίζεσθαι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.143-144": {
    "locus": "K. XIV 143–144",
@@ -5916,7 +8416,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἄλλων",
+     "ἀπήθημα"
+    ],
+    "A": [
+     "ἄλλων",
+     "ἀπήθημα",
+     "λύσας"
+    ],
+    "B": [
+     "ὁ δὲ (whether 'another' physician or Apollonius Mys again)",
+     "μετ᾿ ἄλλων (possibly corrupt; 'with other things')",
+     "κάρυα βασιλικὰ ε΄ (construction unclear: perhaps an alternative remedy, 'or five royal nuts')",
+     "ἀνακόψας",
+     "ἀπήθημα",
+     "μοχθηρόν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.144-145": {
    "locus": "K. XIV 144–145",
@@ -5957,7 +8478,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀπολυτικοῖς"
+    ],
+    "A": [
+     "τὸ πλησίον",
+     "ἀπολυτικοῖς"
+    ],
+    "B": [
+     "τὸ πλησίον (taken as τὸν πλησίον, 'neighbour', governed by ἐπὶ κακῷ; the sentence construction is doubtful)",
+     "ἀπολυτικοῖς (title of Heliodorus' poem, transliterated as Apolytika; sense unclear)",
+     "σπείροντα θεοῖς (scattering 'for the gods' is odd beside φαεσίμβροτον; text may be corrupt)",
+     "φθοροποιῶν (rendered 'destructive agents')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.146": {
    "locus": "K. XIV 146",
@@ -5998,7 +8536,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τοῦ βοηθηθῆναι τοῖς δυναμένοις",
+     "ἐπὶ συμβαινόντων"
+    ],
+    "A": [
+     "τοῦ βοηθηθῆναι τοῖς δυναμένοις",
+     "ἐπὶ συμβαινόντων",
+     "ἐξεχόντων"
+    ],
+    "B": [
+     "πωθέντων",
+     "ἐπὶ συμβαινόντων",
+     "τοῦ βοηθηθῆναι τοῖς δυναμένοις",
+     "περιγράφειν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.147": {
    "locus": "K. XIV 147",
@@ -6039,7 +8596,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Κωδίου Τούκου",
+     "ἱερᾶς βοτάνης"
+    ],
+    "A": [
+     "Κωδίου Τούκου",
+     "ἱερᾶς βοτάνης"
+    ],
+    "B": [
+     "Κωδίου Τούκου",
+     "ἱερᾶς βοτάνης",
+     "ἐλαίῳ",
+     "καὶ κυάθων β΄"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.148": {
    "locus": "K. XIV 148",
@@ -6080,7 +8655,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "νηστωρίτου"
+    ],
+    "A": [
+     "νηστωρίτου"
+    ],
+    "B": [
+     "λίθου νηστωρίτου",
+     "στομαχικοῖς ἀποξύνουσιν τὴν τροφὴν",
+     "ὁλκῆς μιᾶς",
+     "πλευριτικὴ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.148-149": {
    "locus": "K. XIV 148–149",
@@ -6121,7 +8712,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κύφεως",
+     "πυρήνων καθαρῶν φοινίκων"
+    ],
+    "A": [
+     "κύφεως",
+     "πυρήνων καθαρῶν φοινίκων"
+    ],
+    "B": [
+     "πυρήνων καθαρῶν φοινίκων",
+     "καρύων τῆς σαρκὸς",
+     "κύφεως",
+     "σελίνου",
+     "πληγήν",
+     "γραφαῖς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.150": {
    "locus": "K. XIV 150",
@@ -6162,7 +8773,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀδιάπτωτον"
+    ],
+    "A": [
+     "ἀδιάπτωτον",
+     "τοξικῶν"
+    ],
+    "B": [
+     "ἐπίκρισιν",
+     "ἀδιάπτωτον",
+     "κατεχόμενα δεύτερα",
+     "μεταπεμψάμενος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.150-151": {
    "locus": "K. XIV 150–151",
@@ -6203,7 +8831,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "χαρακίου",
+     "περεατικοῦ",
+     "χόνδρου ὀποβαλσάμου"
+    ],
+    "A": [
+     "χαρακίου",
+     "περεατικοῦ",
+     "χόνδρου ὀποβαλσάμου",
+     "κωρυκίου"
+    ],
+    "B": [
+     "χαρακίου",
+     "περεατικοῦ",
+     "χόνδρου ὀποβαλσάμου",
+     "νήσσης αἵματος, ἄῤῥενος καὶ θηλείας ξηροῦ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.151-152": {
    "locus": "K. XIV 151–152",
@@ -6244,7 +8893,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μηκωναρίου",
+     "ἑκατονταμιγμάτου"
+    ],
+    "A": [
+     "μηκωναρίου",
+     "ἑκατονταμιγμάτου"
+    ],
+    "B": [
+     "μηκωναρίου σπέρματος (the following passage has μηκώνειον, poppy juice, among the ingredients to be steeped, so this may be corrupt)",
+     "ἑκατονταμιγμάτου",
+     "λύει (whether it means 'releases/expels' or 'dissolves')",
+     "νευρικὴν συμπάθειαν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.152-153": {
    "locus": "K. XIV 152–153",
@@ -6285,7 +8952,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μηκώνειον"
+    ],
+    "A": [
+     "μηκώνειον",
+     "πρὸς δύναμιν"
+    ],
+    "B": [
+     "ὀποβαλ σάμου (word divided in Kühn's text; opobalsamum also appears again at the end of the preparation)",
+     "μηκώνειον (poppy juice; the ingredient list has μηκωναρίου σπέρματος, poppy seed)",
+     "ὡς πάχος ἔχειν",
+     "σχοίνου ἄνθους",
+     "κασσίας μελαίνης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.153-154": {
    "locus": "K. XIV 153–154",
@@ -6326,7 +9011,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "φέρεσθαι",
+     "ἡδυχρόου μάγματος"
+    ],
+    "A": [
+     "φέρεσθαι",
+     "ἡδυχρόου μάγματος",
+     "ῥᾶ Ποντικοῦ"
+    ],
+    "B": [
+     "συλλημμάτων",
+     "ἀκινδύνως φέρεσθαι",
+     "τετραμηνιαῖα",
+     "τριμηνιαῖα",
+     "Σπανοῦ",
+     "ἡδυχρόου μάγματος",
+     "ὀποῦ Κυρηναϊκοῦ",
+     "πληγὴν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.154-155": {
    "locus": "K. XIV 154–155",
@@ -6367,7 +9075,32 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Ἰλλυρίδος",
+     "σχοίνου",
+     "λιβανωτίδος"
+    ],
+    "A": [
+     "Ἰλλυρίδος",
+     "σχοίνου",
+     "λιβανωτίδος",
+     "γλυκείας"
+    ],
+    "B": [
+     "Ἰλλυρίδος",
+     "πρασίου",
+     "σχοίνου",
+     "λιβανωτίδος",
+     "ἐν ἄλλῳ",
+     "κρόκου δ΄ (unit unclear, apparently drachms)",
+     "πεπέρεως λευκοῦ μίαν, καὶ μακροῦ μίαν (unit understood as drachm)",
+     "♃ (recipe sign)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.155-156": {
    "locus": "K. XIV 155–156",
@@ -6408,7 +9141,27 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κονύζης λεπτῆς",
+     "κύφεως"
+    ],
+    "A": [
+     "κονύζης λεπτῆς",
+     "κύφεως",
+     "λιβανωτίδος"
+    ],
+    "B": [
+     "ἐπτισμένου",
+     "κονύζης λεπτῆς",
+     "κύφεως",
+     "πανακείας",
+     "μίαν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.157": {
    "locus": "K. XIV 157",
@@ -6449,7 +9202,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "πελεκίνου",
+     "σκίγκου",
+     "ῥοῦ Ποντικοῦ"
+    ],
+    "B": [
+     "S\" (after δραχμὰς β΄, taken as the sign for a half)",
+     "ῥοῦ Ποντικοῦ (rha Ponticum, i.e. rhubarb, or Pontic sumach, ῥοῦς?)",
+     "στροβίλων (pine kernels or whole pine cones)",
+     "σταφίδος ἀγρίας (wild raisin, i.e. stavesacre)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.158": {
    "locus": "K. XIV 158",
@@ -6490,7 +9259,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πλῆθος δίδοται ἐσθίειν",
+     "ῥοὸς τοῦ ἐπὶ τὰ ὄψα"
+    ],
+    "A": [
+     "πλῆθος δίδοται ἐσθίειν",
+     "ῥοὸς τοῦ ἐπὶ τὰ ὄψα"
+    ],
+    "B": [
+     "πλῆθος δίδοται ἐσθίειν",
+     "ῥοὸς τοῦ ἐπὶ τὰ ὄψα",
+     "Ποικίλαι τῶν πολλῶν ἀντίδοτοι",
+     "οἱ δὲ μίαν",
+     "στύρακος μίαν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.159": {
    "locus": "K. XIV 159",
@@ -6531,7 +9319,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πικρολώτου"
+    ],
+    "A": [
+     "πικρολώτου",
+     "σχοίνου ἄνθους"
+    ],
+    "B": [
+     "S\"",
+     "σχοίνου ἄνθους α΄",
+     "πικρολώτου",
+     "ὀπίου μήκωνος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.159-160": {
    "locus": "K. XIV 159–160",
@@ -6572,7 +9377,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὕδαδος"
+    ],
+    "A": [
+     "ὕδαδος",
+     "ἰδαίου χαμαιπίτυος",
+     "σταφίδος ἀγρίας"
+    ],
+    "B": [
+     "ἰδαίου (taken with χαμαιπίτυος as 'Idaean ground-pine'; it may be a separate ingredient or corrupt)",
+     "ὕδαδος (read as ὕδατος)",
+     "πρασίου λεπτοῦ",
+     "κονύζης λεπτῆς",
+     "πηγάνου ἀγρίου γ΄ (unit of weight not stated; drachmas assumed)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.161": {
    "locus": "K. XIV 161",
@@ -6613,7 +9437,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Μηδικοῦ",
+     "φιλοκράτου"
+    ],
+    "A": [
+     "Μηδικοῦ",
+     "φιλοκράτου"
+    ],
+    "B": [
+     "φιλοκράτου",
+     "Μηδικοῦ",
+     "μηκωνείου",
+     "πιτυᾶς νεβροῦ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.161-162": {
    "locus": "K. XIV 161–162",
@@ -6654,7 +9496,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "λεῖος",
+     "ἀναφορικοῖς"
+    ],
+    "A": [
+     "λεῖος",
+     "ἀναφορικοῖς",
+     "φοῦ"
+    ],
+    "B": [
+     "λεῖος",
+     "Ἀριούσιος",
+     "προεμηκόσι",
+     "ἀναφορικοῖς",
+     "χαμαιπίτυος πρασίου",
+     "πλευριτικοῖς καὶ αἷμα ἀνάγουσι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.162-163": {
    "locus": "K. XIV 162–163",
@@ -6695,7 +9558,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μελίης",
+     "ῥέοντας σάρκας"
+    ],
+    "A": [
+     "ἠμεμηκότας",
+     "μελίης",
+     "ῥέοντας σάρκας"
+    ],
+    "B": [
+     "μελίης",
+     "Μηνουκιανὸς",
+     "λοβῶν",
+     "ἐχέτωσαν τὸ τριώβολον",
+     "καταφερομένοις",
+     "ῥέοντας σάρκας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.163-164": {
    "locus": "K. XIV 163–164",
@@ -6736,7 +9620,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "εἰλεώδεις",
+     "ὥστε τὸ φάρμακον ἀναλαβεῖν"
+    ],
+    "A": [
+     "εἰλεώδεις",
+     "κνεώρου",
+     "ὥστε τὸ φάρμακον ἀναλαβεῖν"
+    ],
+    "B": [
+     "σπάσματα",
+     "τοὺς περὶ κύστιν εἰλεώδεις",
+     "Λημνίας",
+     "ὥστε τὸ φάρμακον ἀναλαβεῖν",
+     "ἀμώμου γ΄",
+     "δι᾿ ὕδατος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.164-165": {
    "locus": "K. XIV 164–165",
@@ -6777,7 +9682,30 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Ἀντιπάτρου",
+     "πνιγομένους"
+    ],
+    "A": [
+     "Ἀντιπάτρου",
+     "δεύτερα",
+     "πνιγομένους"
+    ],
+    "B": [
+     "ὡς Ξενοκράτης παρὰ Νικοστράτῳ (sense of παρά: 'as reported in/by Nicostratus')",
+     "Νεῖλος Ἀντιπάτρου (genitive: pupil, son, or 'Antipater's [antidote] as Nilus records')",
+     "κινναμώ μου β΄ (word split in the text; the unit of measure, presumably drachms, is missing)",
+     "τριώβολον",
+     "πνιγομένους",
+     "κυάθου μέγεθος (a liquid measure given as a 'size'; the text may be corrupt)",
+     "πότιζε κυάθου μέγεθος οἰνομέλιτι καὶ πρὸς τὰ θανάσιμα (punctuation and construal uncertain)",
+     "ἐπιληπτικοῖς πυρέσσουσι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.166": {
    "locus": "K. XIV 166",
@@ -6818,7 +9746,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὑακινθίνου σπέρματος"
+    ],
+    "A": [
+     "σμύρνης (listed twice with differing quantities, 28 and 20 drachms; possibly corrupt)",
+     "ὑακινθίνου σπέρματος",
+     "κέγχρου ἀγρίας"
+    ],
+    "B": [
+     "σμύρνης δραχ. κ΄ (myrrh listed a second time; possibly a corruption for another ingredient)",
+     "ὑακινθίνου σπέρματος",
+     "λευκοΐου σπέρματος",
+     "κέγχρου ἀγρίας (feminine agreement unusual)",
+     "σελίνου σπέρματος ιβ΄ (unit of weight missing)",
+     "σισάρου",
+     "οἰνάνθης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.167": {
    "locus": "K. XIV 167",
@@ -6859,7 +9808,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Ἰλλυρίδος",
+     "ἀδριανοῦ"
+    ],
+    "A": [
+     "Ἰλλυρίδος",
+     "ἀδριανοῦ",
+     "μύρου καλοῦ",
+     "καλάμου ῥίζης"
+    ],
+    "B": [
+     "Ἰλλυρίδος",
+     "S\".",
+     "ἀδριανοῦ",
+     "σταφυλίνου",
+     "μήου",
+     "ἐπέγραψαν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.168": {
    "locus": "K. XIV 168",
@@ -6900,7 +9871,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Ἄσωνος",
+     "ἐνειμένον",
+     "σφαιρία"
+    ],
+    "A": [
+     "Ἄσωνος",
+     "ἐνειμένον",
+     "σφαιρία"
+    ],
+    "B": [
+     "τῶν Ἄσωνος",
+     "παραπλέκων",
+     "δεύτερον τῆς ἡμέρας",
+     "κενοῦ",
+     "ἐνειμένον",
+     "μεθ᾿ ὕδατος καὶ ὑδρομέλιτος κυάθων γ΄",
+     "σφαιρία"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.168-169": {
    "locus": "K. XIV 168–169",
@@ -6941,7 +9935,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Μιθρέου",
+     "ξηράναντος"
+    ],
+    "A": [
+     "Μιθρέου",
+     "ἀδιάπνευστον",
+     "ξηράναντος"
+    ],
+    "B": [
+     "ξηράναντος",
+     "Μιθρέου",
+     "λευκῆς ἀμπέλου",
+     "τὸ ἅπαξ διδόμενον τῆς ἡμέρας, τοῦτο τριπλοῦν, καὶ διπλοῦν τοῦ φαρμάκου διδόναι",
+     "ὁ γὰρ οἶνος αὐτάρκης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.169-170": {
    "locus": "K. XIV 169–170",
@@ -6982,7 +9996,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "τρὶς ἐπ᾿ ἄλλας ἡμέρας λαμβανέτω, ὅπερ ἔθος ἔχει",
+     "εὐτονωτέροις"
+    ],
+    "B": [
+     "ὁ γὰρ οἶνος αὐτάρκης",
+     "τρὶς ἐπ᾿ ἄλλας ἡμέρας",
+     "τῷ ὑδροφόβῳ",
+     "κεκραμένου",
+     "μίλτου"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.170-171": {
    "locus": "K. XIV 170–171",
@@ -7023,7 +10053,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Βελχιόνιος",
+     "ἐντεριώνης",
+     "Διόνυσον"
+    ],
+    "A": [
+     "Βελχιόνιος",
+     "ἐντεριώνης",
+     "Διόνυσον"
+    ],
+    "B": [
+     "Βελχιόνιος",
+     "Διόνυσον",
+     "κατισχομένοις",
+     "ἐντεριώνης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.172": {
    "locus": "K. XIV 172",
@@ -7064,7 +10114,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σκίγκου",
+     "συμπίωσι"
+    ],
+    "A": [
+     "σκίγκου",
+     "συμπίωσι"
+    ],
+    "B": [
+     "συμπίωσι",
+     "γο",
+     "σκίγκου",
+     "τὰς τῶν ἔξωθεν ἐπιτιθεμένας σκευασίας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.172-173": {
    "locus": "K. XIV 172–173",
@@ -7105,7 +10173,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "γλοιοῦ",
+     "Βαφούλλου",
+     "κεκρατημένοις"
+    ],
+    "A": [
+     "γλοιοῦ σχεῖν τὸ πάθος",
+     "Βαφούλλου",
+     "ἢ Ἥρα",
+     "κεκρατημένοις"
+    ],
+    "B": [
+     "γλοιοῦ",
+     "σχεῖν τὸ πάθος",
+     "ἀναλωθῇ",
+     "Λευκὴ Βαφούλλου, ἢ Ἥρα",
+     "κεκρατημένοις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.173-174": {
    "locus": "K. XIV 173–174",
@@ -7146,7 +10236,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀμόλυντος"
+    ],
+    "A": [
+     "γο S\"",
+     "ἀμόλυντος"
+    ],
+    "B": [
+     "ἀμόλυντος",
+     "γο S\". δραχ. α΄.",
+     "ἡ λύσις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.174-175": {
    "locus": "K. XIV 174–175",
@@ -7187,7 +10293,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Κοντικοῦ"
+    ],
+    "A": [
+     "Κοντικοῦ",
+     "κυνὸς μελαίνης, ὑαίνης"
+    ],
+    "B": [
+     "πιτυᾶς (rennet; form uncertain)",
+     "Κοντικοῦ (probably corrupt for Ποντικοῦ)",
+     "κυνὸς μελαίνης, ὑαίνης (the substance taken from the black bitch and the hyena is not named; a noun such as dung or fat may have dropped out)",
+     "ὑδροφόβῳ (noun understood: condition/affection)",
+     "Σεβαστή (the Augusta/Empress)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.175-176": {
    "locus": "K. XIV 175–176",
@@ -7228,7 +10352,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "δηκτά",
+     "χελώνης",
+     "ἑρπετοῦ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.176-177": {
    "locus": "K. XIV 176–177",
@@ -7269,7 +10404,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σταφίδος ἀγρίας"
+    ],
+    "A": [
+     "σταφίδος ἀγρίας"
+    ],
+    "B": [
+     "ἐπιτετευγμένον",
+     "πεπληγότων",
+     "μετὰ σπουδῆς",
+     "σταφίδος ἀγρίας",
+     "θείου ὀρυκτοῦ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.177-178": {
    "locus": "K. XIV 177–178",
@@ -7310,7 +10462,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἑρβανικάτου",
+     "ἀρχῇ"
+    ],
+    "A": [
+     "ἑρβανικάτου",
+     "κέστρου",
+     "σκορπιακῆς βοτάνης",
+     "ἀρχῇ"
+    ],
+    "B": [
+     "ἑρβανικάτου (apparently a corrupt transliteration of a Latin plant name, perhaps 'herba vettonica'; left untranslated)",
+     "γέγραπται δὲ ἐν τῇ γραφῇ, καὶ Ῥωμαϊστὶ (sense of the construction uncertain)",
+     "ᾖ (read as ᾗ, 'which')",
+     "ἀρχῇ (taken as 'for the first time')",
+     "ἐπ᾿ ἐνιαυτὸν / ἐνιαυτὸν πινομένη (taken as 'for a year'; possibly 'once a year')",
+     "σκορπιακῆς βοτάνης (identity of the plant uncertain)",
+     "ἀναγαλλίδος (anagallis; identification uncertain)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.178-179": {
    "locus": "K. XIV 178–179",
@@ -7351,7 +10526,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κάγχρυος",
+     "σταφίδος ἀγρίας"
+    ],
+    "A": [
+     "κάγχρυος",
+     "σταφίδος ἀγρίας",
+     "Ἀραβᾶ"
+    ],
+    "B": [
+     "πιτυῶν ἐριφείων",
+     "κέστρου",
+     "κάγχρυος",
+     "σταφίδος ἀγρίας",
+     "ἐπιτετευγμένον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.180": {
    "locus": "K. XIV 180",
@@ -7392,7 +10587,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὀχλαγωγοῦ",
+     "Μηδίου"
+    ],
+    "A": [
+     "ἀπύρου, ἀπύρου (repeated, probably corrupt)",
+     "ὀχλαγωγοῦ",
+     "Μηδίου"
+    ],
+    "B": [
+     "ἀπύρου, ἀπύρου (the second ἀπύρου looks like a dittography or a lost noun)",
+     "ὀχλαγωγοῦ",
+     "καλαμινθίνης",
+     "περιήκει",
+     "Σιμμία τοῦ Μηδίου (son of Medius, or 'the Mede')",
+     "διδοὺς (participle with no main verb; rendered as an imperative)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.181": {
    "locus": "K. XIV 181",
@@ -7433,7 +10649,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κυπρίου"
+    ],
+    "A": [
+     "κυπρίου"
+    ],
+    "B": [
+     "κυπρίου ῥίζης (perhaps corrupt for κυπέρου, cf. the parallel recipe in the following context)",
+     "πνίγας ὑστερικάς",
+     "ὁ Ταραντῖνος ἐν τῷ πρὸς Ἀστυδάμαντα",
+     "Ἄλλη (feminine, noun understood)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.181-182": {
    "locus": "K. XIV 181–182",
@@ -7474,7 +10706,28 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὀποῦ Λιβυκοῦ",
+     "ὀχλαγωγὸς",
+     "κόκκου κνιδίου"
+    ],
+    "A": [
+     "ὀποῦ Λιβυκοῦ",
+     "ὀχλαγωγὸς",
+     "κόκκου κνιδίου"
+    ],
+    "B": [
+     "συστραφῇ",
+     "ὀποῦ Λιβυκοῦ",
+     "ἴσον",
+     "ὀχλαγωγὸς",
+     "κόκκου κνιδίου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.183": {
    "locus": "K. XIV 183",
@@ -7515,7 +10768,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "Δωροθέου Ἡλίου",
+     "κάγ χρυος",
+     "σφαιρίων"
+    ],
+    "B": [
+     "κάγ χρυος (printed split; read as κάγχρυος, 'kachrys')",
+     "κοτύλας ἡμισείας (plural with 'half'; sense presumably 'half a kotyle')",
+     "τοῦ φλοιοῦ (bark of aristolochia, an odd specification)",
+     "Δωροθέου Ἡλίου (name or patronymic uncertain)",
+     "παρὰ πυλῶν Ἀσκληπιοῦ (literally 'at the gates'; Pliny's 'temple of Asclepius' is presumably meant)",
+     "πιτυᾶς νεβρείας (rendered 'fawn's rennet')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.184": {
    "locus": "K. XIV 184",
@@ -7556,7 +10827,32 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "στάχυος",
+     "ἀποβάλλειν",
+     "ἀπεμέσει"
+    ],
+    "A": [
+     "τοῦ χελώνης",
+     "στάχυος",
+     "εἰ ἀποβάλλειν",
+     "ἀπεμέσει"
+    ],
+    "B": [
+     "δραχ. δ΄. στατῆρας β΄",
+     "κυάθου· ἥμισυ",
+     "ἐλαίας τὸ ἥμισυ",
+     "ἀπεμέσει",
+     "ἀποβάλλειν",
+     "πιτυᾶς",
+     "στάχυος",
+     "Ἡ τοῦ ἀγροίκου ἐχιοδήκτου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.185": {
    "locus": "K. XIV 185",
@@ -7597,7 +10893,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Νικήσας"
+    ],
+    "A": [
+     "Νικήσας",
+     "ἄγοντα δίδου"
+    ],
+    "B": [
+     "Νικήσας",
+     "λείου",
+     "Ἡμίσεως δραχμὴν",
+     "Χίῳ δ᾿ ἐγκεράσας",
+     "ἑρπετὰ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.186": {
    "locus": "K. XIV 186",
@@ -7638,7 +10952,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μάδον",
+     "χειρωνείαν",
+     "κερκίδα",
+     "ἐντεριῶναι"
+    ],
+    "A": [
+     "μάδον",
+     "χειρωνείαν",
+     "κερκίδα",
+     "ἐντεριῶναι"
+    ],
+    "B": [
+     "μάδον",
+     "χειρωνείαν",
+     "κερκίδα",
+     "ἐντεριῶναι",
+     "φαλάγγια"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.186-187": {
    "locus": "K. XIV 186–187",
@@ -7679,7 +11016,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κατάκλυσις"
+    ],
+    "A": [
+     "κατάῤῥοπος",
+     "κατάκλυσις"
+    ],
+    "B": [
+     "κατάκλυσις (probably for κατάκλισις, 'lying position'; as transmitted it would mean 'drenching/flooding')",
+     "ἐναποβεβρεγμένου",
+     "καταντλεῖν τοῖς ὠφελεῖν δυναμένοις",
+     "νεβροῦ πιτυᾶς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.187-188": {
    "locus": "K. XIV 187–188",
@@ -7720,7 +11074,27 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ῥευματίζειν",
+     "συντόνως κατεχομένοις"
+    ],
+    "A": [
+     "ῥευματίζειν",
+     "Ὑβριστοῦ",
+     "συντόνως κατεχομένοις"
+    ],
+    "B": [
+     "ῥευματίζειν",
+     "περιστάσεις",
+     "ὡς λεπτοτάτου",
+     "συντόνως κατεχομένοις",
+     "πιτυᾶς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.188-189": {
    "locus": "K. XIV 188–189",
@@ -7761,7 +11135,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "λυσσοδήκτων",
+     "ἀθαλάσσῳ"
+    ],
+    "A": [
+     "λυσσοδήκτων",
+     "ἀθαλάσσῳ"
+    ],
+    "B": [
+     "ὕδατος δ΄",
+     "λυσσοδήκτων",
+     "ῥίζας",
+     "λείας",
+     "ἀθαλάσσῳ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.189-190": {
    "locus": "K. XIV 189–190",
@@ -7802,7 +11195,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "σταφίδος ἀγρίας"
+    ],
+    "B": [
+     "ἀνὰ δραχ. β΄ (drachms mixed with parts in the same recipe; possibly corrupt for μέρη β΄)",
+     "ἀναλάμβανε (in the last recipe it has no stated vehicle, perhaps χαλβάνῃ has dropped out)",
+     "σταφίδος ἀγρίας (rendered 'wild staphis', i.e. stavesacre)",
+     "θείου ἀπύρου (rendered 'unfired sulphur')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.191": {
    "locus": "K. XIV 191",
@@ -7843,7 +11250,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Μόνον θεραπεύειν"
+    ],
+    "A": [
+     "Μόνον θεραπεύειν",
+     "τὸ δ᾿ ἀπὸ ζιγγιβέρεως",
+     "Παντὸς τριφύλλου"
+    ],
+    "B": [
+     "τὸ δ᾿ ἀπὸ ζιγγιβέρεως (ἀπὸ possibly corrupt for αὐτὸ, 'the same amount')",
+     "Παντὸς τριφύλλου (Παντὸς unclear: 'all' of the preceding, or part of the plant name)",
+     "Μόνον θεραπεύειν",
+     "μηκωνίου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.192": {
    "locus": "K. XIV 192",
@@ -7884,7 +11309,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "καί τι ἐπὶ προσφάτου",
+     "δύο ἐκ πάντων σταθμῶν",
+     "δύο δώδεκα",
+     "Ἑρπυλλαρίου"
+    ],
+    "A": [
+     "καί τι ἐπὶ προσφάτου",
+     "δύο ἐκ πάντων σταθμῶν",
+     "δύο δώδεκα",
+     "Ἑρπυλλαρίου"
+    ],
+    "B": [
+     "Ἑρπυλλαρίου",
+     "καί τι ἐπὶ προσφάτου",
+     "δύο ἐκ πάντων σταθμῶν",
+     "δύο δώδεκα",
+     "ἀνεθὲν ἥμισυ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.192-193": {
    "locus": "K. XIV 192–193",
@@ -7925,7 +11373,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τοῖς καλουμένοις Ψυλλίοις",
+     "ζωροτέροις"
+    ],
+    "A": [
+     "τοῖς καλουμένοις Ψυλλίοις",
+     "ζωροτέροις",
+     "Πλῆθος τὸ πᾶν δὶς ε΄"
+    ],
+    "B": [
+     "ἀρτιθήροις",
+     "τοῖς καλουμένοις Ψυλλίοις",
+     "Ἐν ζωροτέροις κυάθοισι κράματα δέκα",
+     "μακρῶν",
+     "δὶς ε΄"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.193-194": {
    "locus": "K. XIV 193–194",
@@ -7966,7 +11434,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "δραχμῶν τὸ πλῆθος"
+    ],
+    "A": [
+     "Ἐλαττόνων",
+     "καὶ μὲν ἂν",
+     "δραχμῶν τὸ πλῆθος"
+    ],
+    "B": [
+     "καὶ μὲν ἂν τὴν πρόσφατον",
+     "δραχμῶν τὸ πλῆθος",
+     "βραχύ τε δαψιλέστερον",
+     "Ἐκ τοῦ γένους τε τῶν πρὸς τοὺς θανασίμους"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.195": {
    "locus": "K. XIV 195",
@@ -8007,7 +11493,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κατέχοντ᾿"
+    ],
+    "A": [
+     "κατέχοντ᾿"
+    ],
+    "B": [
+     "κατέχοντ᾿",
+     "παντελῶς ὕδωρ βραχὺ",
+     "Ἱερὰν",
+     "ὡς ἐρῶ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.195-196": {
    "locus": "K. XIV 195–196",
@@ -8048,7 +11550,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ζωροτέροις"
+    ],
+    "A": [
+     "Ἥ κᾀν τρισὶν γε",
+     "μόνοις τρισὶν",
+     "ζωροτέροις",
+     "Διπλοῦν προσοίσεις δεύτερον τῷ φαρμάκῳ"
+    ],
+    "B": [
+     "Ἥ κᾀν τρισὶν γε τοῖς σφοδρῶς δεδηγμένοις",
+     "μόνοις τρισὶν δοκεῖ",
+     "Διπλοῦν προσοίσεις δεύτερον",
+     "ζωροτέροις",
+     "λευκῆς ἀμπέλου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.196-197": {
    "locus": "K. XIV 196–197",
@@ -8089,7 +11611,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὑδροφόβους δεδοικότας"
+    ],
+    "A": [
+     "ὑδροφόβους δεδοικότας",
+     "ὄρθρον τ᾿ ἄγαν"
+    ],
+    "B": [
+     "ὑδροφόβους δεδοικότας",
+     "Βρεττανικῆς",
+     "βέλτιστον ἄν ᾖ σοι παρὸν",
+     "πολὺς ... κύων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.197-198": {
    "locus": "K. XIV 197–198",
@@ -8130,7 +11669,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἀρέσκει τὶ",
+     "ᾖ",
+     "Ἀκίδων τε φαύλοις φαρμάκοις βεβλαμμένων",
+     "κᾀμπελίτιδος"
+    ],
+    "B": [
+     "ἀρέσκει τὶ (apparently corrupt; translated as a conditional 'if something')",
+     "βεβλαμμένων (literally 'damaged'; perhaps for βεβαμμένων 'dipped'; rendered 'tainted')",
+     "Δὶς κέ (read as 'twice 25', κε΄ = 25)",
+     "Ἴσας τ᾿ ἐλαίου (understood as 'equal drachms of oil')",
+     "πρασίου (rendered 'horehound')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.198-199": {
    "locus": "K. XIV 198–199",
@@ -8171,7 +11728,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ιβ΄. ὁλκῆς ἥμισυ",
+     "Δὶς πέντε καὶ δέκα"
+    ],
+    "A": [
+     "ὀμφακίνης κηκίδος",
+     "ιβ΄. ὁλκῆς ἥμισυ",
+     "Δὶς πέντε καὶ δέκα"
+    ],
+    "B": [
+     "χαλβάνης τ᾿ ὀβολοῦ πλέον",
+     "ιβ΄. ὁλκῆς ἥμισυ",
+     "ἀτμήτου",
+     "λεπτοῦ",
+     "τρὶς β΄",
+     "Δὶς πέντε καὶ δέκα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.199-200": {
    "locus": "K. XIV 199–200",
@@ -8212,7 +11790,38 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Λεῖον",
+     "ῥυπῶδες",
+     "ἀμόλυντος",
+     "ἔγνω",
+     "θᾶττον"
+    ],
+    "A": [
+     "σφόδρ᾿ εἰ καὶ κατακαίεται ταχὺ",
+     "Λεῖον",
+     "ῥυπῶδες",
+     "ἀμόλυντος",
+     "ἔγνω",
+     "θᾶττον",
+     "ὅσα καύσοις σμιλίῳ τε γίγνεται"
+    ],
+    "B": [
+     "σφόδρ᾿ εἰ καὶ κατακαίεται (perhaps for εὐκατακαίεται)",
+     "ἀμπελῖτιν",
+     "Λεῖον",
+     "ῥυπῶδες",
+     "ἀμόλυντος",
+     "ἔγνω",
+     "Συκίας (for σικύας?)",
+     "θᾶττον",
+     "καύσοις (corrupt; perhaps καυτῆρσι)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.200-201": {
    "locus": "K. XIV 200–201",
@@ -8253,7 +11862,30 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "λοίφ᾿",
+     "Μηδικὸν",
+     "Νικήσας"
+    ],
+    "A": [
+     "λοίφ᾿",
+     "Μηδικὸν",
+     "Νικήσας"
+    ],
+    "B": [
+     "ταῖς ἀντιδότοις ποτήμασι Τοῖς ἐχιοδήκτοις",
+     "καὶ τὰ λοίφ᾿, ὡς εἴπομεν Ποεῖν ἐπ᾿ ἐκείνων ταῦτα",
+     "καὶ τοῖς δ᾿ ἁρμόττει",
+     "Μηδικὸν",
+     "Νικήσας πείρᾳ κέκρικεν",
+     "ἀσφαλτώδους",
+     "Ἤρα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.202": {
    "locus": "K. XIV 202",
@@ -8294,7 +11926,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συσταθμίαις",
+     "Ἡμίσεως δραχμὴν"
+    ],
+    "A": [
+     "συσταθμίαις",
+     "Ἡμίσεως δραχμὴν"
+    ],
+    "B": [
+     "Ἡμίσεως δραχμὴν",
+     "στήσας",
+     "ἴσον ἠδὲ τριφύλλου Καρπὸν, ὅσον δραχμῆς σταθμὸν ἄγοντα δίδου",
+     "Ἐξ ἑνὸς",
+     "συσταθμίαις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.202-203": {
    "locus": "K. XIV 202–203",
@@ -8335,7 +11986,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "λιβανωτίδος"
+    ],
+    "A": [
+     "ἰοῦ ἕνα ἀφιέναι δοκεῖ",
+     "λιβανωτίδος"
+    ],
+    "B": [
+     "ἰοῦ ἕνα ἀφιέναι δοκεῖ (text apparently corrupt; rendered as if ἰὸν ἀφιέναι, 'discharge venom')",
+     "ἐμπνευματώσεις κώλου",
+     "λιβανωτίδος",
+     "χαλκίτιδος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.203-204": {
    "locus": "K. XIV 203–204",
@@ -8376,7 +12044,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τρυγόνος",
+     "φύλλου",
+     "θινὰ"
+    ],
+    "A": [
+     "τρυγόνος",
+     "φύλλου",
+     "θινὰ"
+    ],
+    "B": [
+     "τρυγόνος",
+     "φύλλου",
+     "θινὰ",
+     "πολυμίγματον",
+     "προλαμβανομένην τε καὶ ἐπιλαμβανομένην"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.204-205": {
    "locus": "K. XIV 204–205",
@@ -8417,7 +12106,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τὸ παρακείμενον"
+    ],
+    "A": [
+     "τὸ παρακείμενον",
+     "ἐντὸς ἀλγήμασιν"
+    ],
+    "B": [
+     "καὶ προσέτι τὴν διὰ τῆς Λημνίας μίλτου παραλιπὼν τὴν ἑκατονταμίγματον",
+     "ἑκατονταμίγματον",
+     "παρεγχύσεις",
+     "τὸ παρακείμενον",
+     "δραχ. ε΄. S."
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.206": {
    "locus": "K. XIV 206",
@@ -8458,7 +12165,23 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐκτὸς"
+    ],
+    "A": [
+     "ἐκτὸς"
+    ],
+    "B": [
+     "ἐκτὸς (τὰ ἐκτὸς ἀλγήματα: the preceding description of this antidote has τοῖς ἐντὸς ἀλγήμασιν, so ἐκτὸς may be a corruption of ἐντὸς, 'internal')",
+     "ἐπιλαμβανομένη (taken as 'taken afterwards', parallel to ἐπιδιδομένη in the following recipe)",
+     "φοῦ",
+     "πετροσελίνου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.206-207": {
    "locus": "K. XIV 206–207",
@@ -8499,7 +12222,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Ἰλλυρικῆς",
+     "σχοίνου ἄνθους",
+     "σκίγκου"
+    ],
+    "A": [
+     "Ἰλλυρικῆς",
+     "σχοίνου ἄνθους",
+     "κύφεως",
+     "σκίγκου"
+    ],
+    "B": [
+     "Ἰλλυρικῆς",
+     "θλάσπεως",
+     "σχοίνου ἄνθους",
+     "σκίγκου",
+     "Μίλτου σφραγῖδος Λημνίας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.207-208": {
    "locus": "K. XIV 207–208",
@@ -8540,7 +12285,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀποκαταῤῥίπτουσιν",
+     "ἀφέδρου"
+    ],
+    "A": [
+     "κοτύλης δραχμῆς",
+     "ἀποκαταῤῥίπτουσιν",
+     "ἀγνοοῦντος τοῦ τεχνίτου",
+     "ἀφέδρου",
+     "ἀνὰ δραχ. ιδ΄"
+    ],
+    "B": [
+     "μετὰ κοτύλης δραχμῆς ῥοδίνου",
+     "ἀποκαταῤῥίπτουσιν",
+     "ἀφέδρου",
+     "γλυκείας χυλοῦ δραχ. β΄. ῥόδων ξηρῶν, ἀνὰ δραχ. ιδ΄",
+     "λυκίου Ἰνδικοῦ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K14.208-209": {
    "locus": "K. XIV 208–209",
@@ -8581,13 +12348,39 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σκίγκου",
+     "σκορπιούρου",
+     "σίου",
+     "οδ΄"
+    ],
+    "A": [
+     "σκίγκου",
+     "σκορπιούρου",
+     "σίου",
+     "οδ΄"
+    ],
+    "B": [
+     "ὀξυμυρσίνης",
+     "σκίγκου",
+     "σκορπιούρου",
+     "σίου",
+     "πρασίου",
+     "οδ΄ (74 dr. of germander: numeral possibly corrupt)",
+     "ἐπ᾿ ἐνιαυτόν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   }
  },
  "summary": {
   "n_units": 209,
   "unit_verdicts": {
-   "pass": 206,
+   "pass": 41,
+   "doubt": 165,
    "fail": 3
   },
   "a": {
@@ -8698,6 +12491,17 @@
   "density_vs_disagreement_spearman": {
    "rho": -0.241,
    "n": 209
+  },
+  "e_shared_doubt": {
+   "units_with_shared_doubt": 167,
+   "of_units": 209,
+   "passing_units_with_shared_doubt": 165,
+   "applied_to_verdict": true,
+   "rule": "doubts.py (2026-12-13): an entry both translators list as unsure"
+  },
+  "unit_verdicts_without_e": {
+   "pass": 206,
+   "fail": 3
   }
  }
 }

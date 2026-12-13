@@ -5,8 +5,10 @@ dated on release and each gets a Zenodo DOI.
 
 ## [Unreleased]
 
-### Prepared, not applied: shared doubts as check (e) (2026-12-13)
-- `pipeline/firstdrafts/doubts.py`: the source words both translators listed as unsure, per passage, recorded as `e` in `checks.json` by `checks.py score` and shown on the page ("Both translators unsure of: …"). Whether they count in the verdict is open (`doubts.APPLY_TO_VERDICT`, off); the numbers and the two options are in `firstdrafts_v04_doubt_note.md`. Prompted by Sean Coughlin's reading of *Simple Drugs* 6.1.1, which passed all three checks although both translators had listed τρίψις and εἰληφυῖα as unsure. No data or page is changed yet.
+### Changed: shared doubts as check (e), counted in the verdict (2026-12-13)
+- `pipeline/firstdrafts/doubts.py`: the source words both translators listed as unsure, per passage, recorded as `e` in `checks.json` by `checks.py score` and shown on the page ("Both translators unsure of: …"). Prompted by Sean Coughlin's reading of *Simple Drugs* 6.1.1, which passed all three checks although both translators had listed τρίψις and εἰληφυῖα as unsure.
+- **Adopted in the verdict** (`doubts.APPLY_TO_VERDICT = True`), in a dated note written first (`firstdrafts_v04_doubt_note.md`): a passage that passes (a)–(c) but has a shared doubt reads "in doubt", not "pass". This changes the pre-registered unit rule after the fact, so both sets of verdicts are kept and reported side by side. Across all seventeen works, passing passages fall from 3,712 to 1,469 of 3,924; 2,243 are now in doubt. No model was called again.
+- Pages, landing, library and method pages rebuilt; the method page explains the new verdict and the scholarly table has an "In doubt" column. Each work's README has a dated section with its own counts.
 
 ### Corrected: book openings filed under the wrong book, and a credit (2026-12-13)
 Reported by Sean Coughlin (Czech Academy of Sciences) by email on 2026-12-13, for *Simple Drugs*; every work was then audited.

@@ -53,7 +53,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐκλύονται",
+     "συντήκοντος"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K11.343-344": {
    "locus": "K. XI 343–344",
@@ -94,7 +104,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "πώρους"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.344-345": {
    "locus": "K. XI 344–345",
@@ -135,7 +154,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐλέφαντα"
+    ],
+    "A": [
+     "ἐλέφαντα",
+     "ἐπισημαίνει"
+    ],
+    "B": [
+     "παραληφθείη",
+     "ἐλέφαντα",
+     "ὑφ’ ἡμᾶς",
+     "ὠχρὰν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.345-346": {
    "locus": "K. XI 345–346",
@@ -176,7 +212,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "σπαραγμῶν"
+    ],
+    "A": [
+     "δι’ αὐτῶν καὶ συνεχῶν ἐμέτων",
+     "σπαραγμῶν"
+    ],
+    "B": [
+     "σπαραγμῶν",
+     "ἄσης",
+     "δυσκολίας",
+     "δι’ αὐτῶν καὶ συνεχῶν ἐμέτων (text possibly corrupt; perhaps δι’ αὐτῶν τῶν συνεχῶν ἐμέτων)",
+     "ὅσα μέτρια"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.346-347": {
    "locus": "K. XI 346–347",
@@ -217,7 +271,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πήξαντες"
+    ],
+    "A": [
+     "στέρνον ἔχοντε",
+     "πήξαντες"
+    ],
+    "B": [
+     "στέρνον (apparently corrupt; translated as if στενόν, 'narrow')",
+     "ἔχοντε (read as ἔχοντες)",
+     "πήξαντες (taken as 'having fixed/stuck' the hellebore shoots into the radishes)",
+     "δι’ ὀξυμέλιτος (taken as 'in oxymel')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.347-348": {
    "locus": "K. XI 347–348",
@@ -258,7 +329,21 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "δεῖσθαι"
+    ],
+    "A": [
+     "δεῖσθαι"
+    ],
+    "B": [
+     "δεῖσθαι (infinitive without governing verb; rendered 'there is need')",
+     "φλεγματίου ὑδέρου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.348-349": {
    "locus": "K. XI 348–349",
@@ -299,7 +384,18 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "κατάστασις",
+     "πεφθῶσι",
+     "ἀποκάθαρσιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K11.349-350": {
    "locus": "K. XI 349–350",
@@ -340,7 +436,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὀργᾷ",
+     "κατὰ τὸν αὐτοῦ λόγον"
+    ],
+    "A": [
+     "ὀργᾷ",
+     "κατὰ τὸν αὐτοῦ λόγον"
+    ],
+    "B": [
+     "ὀργᾷ",
+     "κατὰ τὸν αὐτοῦ λόγον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.350-351": {
    "locus": "K. XI 350–351",
@@ -381,7 +493,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "βλαπτομένην",
+     "εὐρουστάτους"
+    ],
+    "A": [
+     "βλαπτομένην",
+     "εὐρουστάτους"
+    ],
+    "B": [
+     "βλαπτομένην",
+     "ἣν ἐξ ἀνάγκης βλάπτεσθαι",
+     "ἐξ ἀπεψιῶν πολλῶν ... ὄντες",
+     "εὐρουστάτους"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.351-352": {
    "locus": "K. XI 351–352",
@@ -422,7 +552,31 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ποιεῖν",
+     "ἀσῶντες",
+     "γαργαρίζοντες"
+    ],
+    "A": [
+     "δοῦναι ποιεῖν",
+     "ἀλγοῦντες",
+     "ἀσῶντες",
+     "γαργαρίζοντες",
+     "τραγοριγάνου"
+    ],
+    "B": [
+     "ἄκρατον",
+     "ποιεῖν",
+     "τοῦ νοσοῦντος ἂν ἐπιτηδείου πρὸς τὴν κάθαρσιν ὄντος",
+     "γαργαρίζοντες",
+     "ἀσῶντες",
+     "ὀργᾷ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.352-353": {
    "locus": "K. XI 352–353",
@@ -463,7 +617,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τὸ διὰ τῆς κολοκυνθίδος, ἱερὰν δ’ αὐτὴν (neuter τὸ followed by feminine αὐτὴν; taken as the preparation called hiera)",
+     "ἀπωθουμένης"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.354": {
    "locus": "K. XI 354",
@@ -504,7 +668,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὅσον περὶ τῆς γαστρὸς ὑψηλὸν"
+    ],
+    "A": [
+     "ὅσον περὶ τῆς γαστρὸς ὑψηλὸν"
+    ],
+    "B": [
+     "ὑπήλατον",
+     "ὅσον περὶ τῆς γαστρὸς ὑψηλὸν",
+     "ἀποῤῥῦψαι",
+     "στόμαχος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.354-355": {
    "locus": "K. XI 354–355",
@@ -545,7 +725,24 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἐνίοτε μὲν ὅταν ἀποτύχῃ καθαίροντα",
+     "τὰ δὲ"
+    ],
+    "B": [
+     "καθαρτικὺν (evidently a misprint for καθαρτικὸν)",
+     "ἐνίοτε μὲν ... τὰ δὲ (the contrast is loose; taken as 'sometimes [some] ... others')",
+     "πρὸς τὸ βλάπτειν μηδὲν (taken as 'besides doing no harm')",
+     "νευρωδέστατον (rendered 'most nervous', i.e. most richly supplied with nerves)",
+     "ἀναστομοῦν (rendered 'unstop', i.e. open the mouths of)",
+     "αὐτῶν in τὰς ὁδοὺς αὐτῶν (whether the humours' passages or the drugs')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K11.355-356": {
    "locus": "K. XI 355–356",
@@ -586,14 +783,22 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   }
  },
  "summary": {
   "n_units": 14,
   "unit_verdicts": {
    "fail": 4,
-   "pass": 10
+   "pass": 2,
+   "doubt": 8
   },
   "a": {
    "pass": 11,
@@ -703,6 +908,17 @@
   "density_vs_disagreement_spearman": {
    "rho": -0.392,
    "n": 14
+  },
+  "e_shared_doubt": {
+   "units_with_shared_doubt": 8,
+   "of_units": 14,
+   "passing_units_with_shared_doubt": 8,
+   "applied_to_verdict": true,
+   "rule": "doubts.py (2026-12-13): an entry both translators list as unsure"
+  },
+  "unit_verdicts_without_e": {
+   "fail": 4,
+   "pass": 10
   }
  }
 }

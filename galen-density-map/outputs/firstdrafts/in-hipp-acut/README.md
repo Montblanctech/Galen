@@ -49,3 +49,6 @@ A rendering that both models get wrong in the same way passes (b): the two model
 
 ## Book openings under the wrong book, corrected (2026-12-13)
 A Kühn page marker just before a book's first `<div>` still carries the previous book, and `units.py` read a unit's books from every token, markers included, so a unit holding a book's title and first lines listed two books and was filed under the first. 2 units were on the wrong book page: K15.626, K15.732. Their `books` field in `units.jsonl` now names only the book their words belong to, and the book pages are rebuilt; the Greek, renderings and checks of these units are unchanged. The unit holding the title of book 2 and its first lemma (34 Greek words, K. XV 514) listed books 1 and 2 and was dropped by the keep filter (books 2–4), so it was never drafted; it is still missing from the page. Found in the audit that followed Sean Coughlin's report of the same fault in *Simple Drugs* books 6–11; see `CHANGELOG.md`.
+
+## Shared doubts counted in the verdict (2026-12-13)
+A new check (e) marks a passage "in doubt" when both translators listed the same Greek word as unsure (`firstdrafts_v04_doubt_note.md`). 219 of 405 passages have a shared doubt. Of the 366 passages that passed (a)–(c), 172 now pass and 194 are in doubt; the earlier verdicts are kept in `checks.json` (`verdict_without_e`).

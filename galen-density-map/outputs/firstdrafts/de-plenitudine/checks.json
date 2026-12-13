@@ -48,7 +48,16 @@
     "n": 0
    },
    "d": null,
-   "verdict": "insufficient"
+   "verdict": "insufficient",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὀλιγώτερον ἑτέρῳ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "insufficient"
   },
   "K7.513-514": {
    "locus": "K. VII 513–514",
@@ -89,7 +98,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "πάντα μᾶλλον ἢ δύναμιν ἑρμηνεύουσιν",
+     "ἐκτοπίζει τὸν λόγον εἰς τοιοῦτον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.514-515": {
    "locus": "K. VII 514–515",
@@ -130,7 +149,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "πρὸς τὴν μηδ’ ὅλως ὑπάρχουσαν σχέσιν",
+     "σωφρονῶν",
+     "χώρας"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.515-516": {
    "locus": "K. VII 515–516",
@@ -171,7 +201,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ἑλκώδη"
+    ],
+    "A": [
+     "ἑλκώδη"
+    ],
+    "B": [
+     "ὄκνον τε πρὸς τὰς κινήσεις καὶ τάσεις τῶν μελῶν (whether τάσεις is governed by πρὸς or is a separate item in the list)",
+     "ἑλκώδη καὶ κοπώδη αἴσθησιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K7.516-517": {
    "locus": "K. VII 516–517",
@@ -212,7 +256,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "(ἐστὶν)",
+     "ἐκείνων"
+    ],
+    "A": [
+     "(ἐστὶν)",
+     "ἐκείνων αὐτῶν"
+    ],
+    "B": [
+     "ἀταλαιπωρότερον",
+     "(ἐστὶν)",
+     "τὸ πολύ",
+     "ἀναλογισμῷ",
+     "ἐκείνων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.517-518": {
    "locus": "K. VII 517–518",
@@ -253,7 +316,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀσᾶσθαι",
+     "πρὸς τοῖς ἀνθρώποις"
+    ],
+    "A": [
+     "ἀσᾶσθαι",
+     "πρὸς τοῖς ἀνθρώποις"
+    ],
+    "B": [
+     "ἀσᾶσθαί",
+     "πρὸς τοῖς ἀνθρώποις"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.518-519": {
    "locus": "K. VII 518–519",
@@ -294,7 +373,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἢ βαρυνομένης",
+     "οὐκ ἄν τις ὀρθῶς φαίη φαύλως μὲν διακεῖσθαι, εἶναι δὲ αὐτῇ τὸ βαρῦνον πολὺ"
+    ],
+    "B": [
+     "οὐκ ἄν τις ὀρθῶς φαίη φαύλως μὲν διακεῖσθαι, εἶναι δὲ αὐτῇ τὸ βαρῦνον πολὺ (sense of the μὲν…δὲ antithesis unclear; text possibly corrupt, perhaps a negative has dropped out before εἶναι)",
+     "διατείνει (read as subjunctive διατείνῃ after κἂν)",
+     "ἢ βαρυνομένης (taken as explanatory 'that is, weighed down')",
+     "αὐτοῦ (in ὑπὸ τῆς ποιότητος αὐτοῦ, taken to refer to τὸ λυποῦν)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.519-520": {
    "locus": "K. VII 519–520",
@@ -335,7 +429,23 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ταῦτα πάντως δ’ εἴ τί φασιν"
+    ],
+    "A": [
+     "ταῦτα πάντως δ’ εἴ τί φασιν"
+    ],
+    "B": [
+     "ταῦτα πάντως δ’ εἴ τί φασιν",
+     "ἑτοίμως συγχωροῦσιν",
+     "ὑπηρξάμεθα",
+     "ἄνω καὶ κάτω"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K7.520-521": {
    "locus": "K. VII 520–521",
@@ -376,7 +486,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀνευρυνθέντες"
+    ],
+    "A": [
+     "ἀνευρυνθέντες"
+    ],
+    "B": [
+     "περιτοναίον (read as περιτοναίου)",
+     "ἀνευρυνθέντες (read as ἀνευρυνθέντος; the construction τοῦ περιτοναίον ῥαγέντος ἢ ἀνευρυνθέντες appears corrupt)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.521-522": {
    "locus": "K. VII 521–522",
@@ -417,7 +541,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "στεγόντων"
+    ],
+    "A": [
+     "στεγόντων"
+    ],
+    "B": [
+     "σχέσεις",
+     "μὴ στεγόντων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.522-523": {
    "locus": "K. VII 522–523",
@@ -458,7 +596,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "φυσεκῶν"
+    ],
+    "A": [
+     "φυσεκῶν"
+    ],
+    "B": [
+     "φυσεκῶν (printed thus; taken as φυσικῶν, i.e. the title On Natural Powers/Faculties)",
+     "ἰδίᾳ δὲ διά τινος ἑτέρας πραγματείας (the other treatise is not named; possibly De temperamentis)",
+     "ὁμιλῶν τις τοῖσδε τοῖς γράμμασιν (\"anyone who engages with / reads these writings\")"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.523-524": {
    "locus": "K. VII 523–524",
@@ -499,7 +652,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πλοκάμοις"
+    ],
+    "A": [
+     "πλοκάμοις"
+    ],
+    "B": [
+     "ἔγχυμα",
+     "πλοκάμοις",
+     "ἑκάστου δὲ τῶν καθ’ ἑκάτερον ἰδίᾳ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.524-525": {
    "locus": "K. VII 524–525",
@@ -540,7 +708,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "(εἰς τὸ πάσχον)"
+    ],
+    "A": [
+     "(εἰς τὸ πάσχον)"
+    ],
+    "B": [
+     "(εἰς τὸ πάσχον)",
+     "ὕπαρξις",
+     "ἐν τῷ πρὸς τὶ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.525-526": {
    "locus": "K. VII 525–526",
@@ -581,7 +764,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀνατίθενται"
+    ],
+    "A": [
+     "ἀνατίθενται"
+    ],
+    "B": [
+     "(τε)",
+     "ἀνατίθενται εἰς τὰ εἰρημένα",
+     "καταφάσκουσι τὴν ἐρώτησιν",
+     "ἤσκηται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.526-527": {
    "locus": "K. VII 526–527",
@@ -622,7 +821,20 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὁποῖα ἐκ τούτων ἐστὶν αὐτῶν ἑκάτερα"
+    ],
+    "A": [
+     "ὁποῖα ἐκ τούτων ἐστὶν αὐτῶν ἑκάτερα"
+    ],
+    "B": [
+     "ὁποῖα ἐκ τούτων ἐστὶν αὐτῶν ἑκάτερα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.527-528": {
    "locus": "K. VII 527–528",
@@ -663,7 +875,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "εἰκτικώτερα",
+     "προστάτης",
+     "ἐναντιώτατα πέπονθεν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.529": {
    "locus": "K. VII 529",
@@ -704,7 +927,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "οὐ γὰρ δὴ ἁπλῶς γε ταύτης πάσης οὐδὲ τοῦτο",
+     "εἴπερ ἄρα γένος οὐ ταὐτὸν κατὰ τὰ νεῦρα"
+    ],
+    "A": [
+     "οὐ γὰρ δὴ ἁπλῶς γε ταύτης πάσης οὐδὲ τοῦτο",
+     "εἴπερ ἄρα γένος οὐ ταὐτὸν κατὰ τὰ νεῦρα"
+    ],
+    "B": [
+     "οὐ γὰρ δὴ ἁπλῶς γε ταύτης πάσης οὐδὲ τοῦτο",
+     "εἴπερ ἄρα γένος οὐ ταὐτὸν κατὰ τὰ νεῦρα",
+     "τὸ περιττὸν τῆς αἰσθήσεως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.529-530": {
    "locus": "K. VII 529–530",
@@ -745,7 +985,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "αἰσθητὰ"
+    ],
+    "A": [
+     "αἰσθητὰ",
+     "ὡσαύτως αἰσθητὰ γαστρὶ καὶ κύστει"
+    ],
+    "B": [
+     "αἰσθητὰ (in the passive form, apparently used actively, 'perceptive of'; possibly a corruption of αἰσθητικὰ)",
+     "κῶλον (accented as 'limb', not κόλον 'colon')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.530-531": {
    "locus": "K. VII 530–531",
@@ -786,7 +1041,28 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "εἰ μὴ ἄρα καὶ οἱ μυελοὶ πάντες ἐκ τῶν ἀναισθήτων εἰσίν",
+     "διασημαίνει"
+    ],
+    "A": [
+     "εἰ μὴ ἄρα καὶ οἱ μυελοὶ πάντες ἐκ τῶν ἀναισθήτων εἰσίν",
+     "διασημαίνει",
+     "βραχέα"
+    ],
+    "B": [
+     "διασημαίνει",
+     "εἰ μὴ ἄρα καὶ οἱ μυελοὶ πάντες ἐκ τῶν ἀναισθήτων εἰσίν",
+     "νωτιαῖος",
+     "παρ έγχυμα",
+     "τὰ κατὰ τὰς πύλας ἐμφυόμενα",
+     "διαπλέκοντα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.531-532": {
    "locus": "K. VII 531–532",
@@ -827,7 +1103,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ὡς εὐτυχὴς δέ τις"
+    ],
+    "B": [
+     "καὶ τάχα ἄν τις ἐν τούτοις τοῖς σπλάγχνοις ᾖ (ἄν τις ... ᾖ apparently corrupt; read as 'whatever sensation ... there is')",
+     "ὡς εὐτυχὴς δέ τις, ὃς οὐκ ᾔσθετο ... οὕτω συνεχῶς ἅπασι γιγνομένου (construction loose)",
+     "ὡς ἐπὶ τοῖς κατὰ τὸ ἧπαρ ὄγκοις, αὐτοῦ τε τοῦ σπλάγχνου βαρέος"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.532-533": {
    "locus": "K. VII 532–533",
@@ -868,7 +1157,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὑπὸ γὰρ (τῆς) τῶν μυῶν (ἐν) ὅλου κώλου κινουμένου",
+     "(τῆς)",
+     "(ἐν)"
+    ],
+    "A": [
+     "ὑπὸ γὰρ (τῆς) τῶν μυῶν (ἐν) ὅλου κώλου κινουμένου"
+    ],
+    "B": [
+     "ὑπὸ γὰρ (τῆς) τῶν μυῶν (ἐν) ὅλου κώλου κινουμένου",
+     "(τῆς)",
+     "(ἐν)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.533-534": {
    "locus": "K. VII 533–534",
@@ -909,7 +1215,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐφ’ ἣν τὸ σκέλος ὅλον ἐμπέφυκεν"
+    ],
+    "A": [
+     "ἐφ’ ἣν τὸ σκέλος ὅλον ἐμπέφυκεν"
+    ],
+    "B": [
+     "ἐξ ἑτέρου τε πέφυκεν ἑτέροις ἐγγίνεσθαι",
+     "ἀτονώτερον μὲν αὐτοῦ",
+     "ἐφ’ ἣν τὸ σκέλος ὅλον ἐμπέφυκεν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.534-535": {
    "locus": "K. VII 534–535",
@@ -950,7 +1271,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀῤῥώστῳ",
+     "κνήμην"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.535-536": {
    "locus": "K. VII 535–536",
@@ -991,7 +1322,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ᾖ"
+    ],
+    "A": [
+     "ᾖ"
+    ],
+    "B": [
+     "ᾖ (subjunctive without construction; read as εἴη/ἐστί)",
+     "ἐφιέμενον (neuter participle; referent unclear, taken as the muscle/limb seeking to be moved)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.536-537": {
    "locus": "K. VII 536–537",
@@ -1032,7 +1377,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [
+     "ἕτοιμεν"
+    ],
+    "A": [
+     "ἕτοιμεν",
+     "ἥ τίς ποτέ"
+    ],
+    "B": [
+     "ἕτοιμεν (read as ἕτοιμον, 'it is open to him')",
+     "ἥ τίς ποτέ (read as ἥτις ποτέ)",
+     "παραδιαζευκτικῶς",
+     "ὑγιεινῶν (taken as the title of Erasistratus' Hygiene)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "fail"
   },
   "K7.537-538": {
    "locus": "K. VII 537–538",
@@ -1073,7 +1435,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "(καὶ)",
+     "ἐπίσαξιν"
+    ],
+    "A": [
+     "ἀναγκαῖον ἦ",
+     "(καὶ)",
+     "ἐπίσαξιν"
+    ],
+    "B": [
+     "ἀναγκαῖον ἦ (ἦ is probably corrupt, perhaps for ἐστι or ἄν; rendered as 'must necessarily')",
+     "(καὶ) bracketed in Kühn before τὰς κατ’ αὐτὰς ἐνεργείας: the syntax is incomplete, translated literally as '(and)'",
+     "ἐπίσαξιν",
+     "ἔγχυμα",
+     "τοῦ πνεύματος ἀγγεῖα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.538-539": {
    "locus": "K. VII 538–539",
@@ -1114,7 +1496,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἁφὴ",
+     "ἑλκώδεις"
+    ],
+    "A": [
+     "ἁφὴ",
+     "ἑλκώδεις"
+    ],
+    "B": [
+     "ἑλκώδεις",
+     "ἁφὴ τείνεται",
+     "παρεμπίπλανται",
+     "ὡς κόπου φαινομένου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.539-540": {
    "locus": "K. VII 539–540",
@@ -1155,7 +1555,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "εἰς μηδὲν ἐπιφανὲς ἐπὶ μηδέτερα ὑπαλλάξαι",
+     "τὸ· μεμειῶσθαι (stray punctuation in Kühn)",
+     "τῷ πρῶτον λεχθέντι τριῶν ἀκολούθησιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.541": {
    "locus": "K. VII 541",
@@ -1196,7 +1607,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἐπὶ τὸ σημαινόμενον"
+    ],
+    "B": [
+     "ἐπὶ (in ὁμοειδές γε πάντως ἐπὶ τὸ σημαινόμενον; perhaps a corruption of ἐστὶ, translated as if ἐστὶ)",
+     "τὴν ἀρχὴν (adverbial 'at all')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.541-542": {
    "locus": "K. VII 541–542",
@@ -1237,7 +1660,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "στομάχου"
+    ],
+    "A": [
+     "στομάχου"
+    ],
+    "B": [
+     "αὐτοῦ χιτῶνος (singular αὐτοῦ referring to the plural φλεβῶν; perhaps read αὐτῶν)",
+     "φλεβῶν; (Kühn's question mark; translated as a statement)",
+     "τῶν πληθυνόντων",
+     "στομάχου (gullet/oesophagus or mouth of the stomach)",
+     "πλῆθος (rendered 'plethos')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.542-543": {
    "locus": "K. VII 542–543",
@@ -1278,7 +1718,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τῆς δυνάμεως τὰς ἐνεργείας (word order odd; taken as 'the activities of the faculty')",
+     "τοῦ Ἀσκληπιάδου μᾶλλον (taken as genitive of comparison, 'more than Asclepiades')",
+     "εὑρήσεις τινὰς εἰπεῖν (infinitive after εὑρήσεις is unusual, with the subject 'him' understood; perhaps a participle such as εἰπόντα should be read)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.543-544": {
    "locus": "K. VII 543–544",
@@ -1319,7 +1770,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ὀλιγωρότερον",
+     "καθαιρουμένης",
+     "οὐδὲν δὲ ἡμῖν εἰς τὰ προκείμενα πλέον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.544-545": {
    "locus": "K. VII 544–545",
@@ -1360,7 +1822,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ὀλίγον εἶναι"
+    ],
+    "B": [
+     "ὀλίγον εἶναι (rendered 'in a short while'; the phrase is syntactically odd and possibly corrupt, perhaps for ἐν ὀλίγῳ or ὀλίγου; it might alternatively refer to making the blood little)",
+     "τὰ τῆς ἰσχύος (rendered 'what pertains to strength')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.545-546": {
    "locus": "K. VII 545–546",
@@ -1401,7 +1875,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "παρεμπίμπλασθαι",
+     "ἑλκώδη"
+    ],
+    "A": [
+     "παρεμπίμπλασθαι",
+     "ἑλκώδη"
+    ],
+    "B": [
+     "κοπῶδες",
+     "παρεμπίμπλασθαι",
+     "ἑλκώδη"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.546-547": {
    "locus": "K. VII 546–547",
@@ -1442,7 +1933,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "οὕτως εἰπόντων",
+     "ὡς ὑπὸ αἰτίου τῆς πληθώρας ἀποτελούμενον",
+     "μεταφρένῳ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.547-548": {
    "locus": "K. VII 547–548",
@@ -1483,7 +1985,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "οἵαπερ"
+    ],
+    "A": [
+     "οἵαπερ"
+    ],
+    "B": [
+     "οἵαπερ",
+     "κᾀν",
+     "δύναμιν",
+     "σύμμετρον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.548-549": {
    "locus": "K. VII 548–549",
@@ -1524,7 +2042,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πνευματωθέντος"
+    ],
+    "A": [
+     "πνευματωθέντος"
+    ],
+    "B": [
+     "φλέγμα εἰς ὁτιοῦν ἄλλο μόριον, ἢ καὶ αὐτὰς τὰς φλέβας",
+     "πνευματωθέντος",
+     "νεῦρα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.549-550": {
    "locus": "K. VII 549–550",
@@ -1565,7 +2098,20 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [
+     "κώλῳ"
+    ],
+    "B": [
+     "τονώδη",
+     "ὡς πρὸς τὴν δύναμιν",
+     "διεφυσήθη"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K7.550-551": {
    "locus": "K. VII 550–551",
@@ -1606,7 +2152,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "(μόρια)"
+    ],
+    "A": [
+     "(μόρια)"
+    ],
+    "B": [
+     "(μόρια) — apparently stray or misplaced word at the head of the passage, perhaps carried over from the preceding sentence",
+     "ὁπωσοῦν ἀνιῶν — active participle where a passive infinitive (ἀνιᾶσθαι) would be expected alongside νύττεσθαι and δάκνεσθαι; possibly corrupt",
+     "ἡ δὲ τῆς ἀνίας ἰδέα πάμπολυ διαλλάττουσα — participle with no finite verb; construed as 'while the form ... differs'",
+     "πολὺ — rendered 'much' to keep the link with πλῆθος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.551-552": {
    "locus": "K. VII 551–552",
@@ -1647,7 +2209,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀμύττοντες",
+     "ἐν τοῖς συμπτώμασιν αἰτιῶν",
+     "φρίκην"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.552-553": {
    "locus": "K. VII 552–553",
@@ -1688,7 +2261,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "συντήξει",
+     "ἀήθως παραληφθεῖσι",
+     "δι’ αὐτοὺς τοὺς ἐν τῷ σώματι χυμοὺς"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.553-554": {
    "locus": "K. VII 553–554",
@@ -1729,7 +2313,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "περιεχομένων",
+     "παρεμπίμπλασθαι"
+    ],
+    "A": [
+     "περιεχομένων",
+     "παρεμπίμπλασθαι"
+    ],
+    "B": [
+     "(περιεχομένων) — bracketed in Kühn; the sense would expect περιεχόντων ('containing'); rendered as printed, 'contained'",
+     "παρεμπίμπλασθαι — Erasistratus' term, rendered 'being over-filled'",
+     "πολὺ δὲ μᾶλλον οὐδὲ — elliptical; taken as 'much less still is ... such a sign'"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.554-555": {
    "locus": "K. VII 554–555",
@@ -1770,7 +2371,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἡ διὰ χρόνον σημείωσις τοῦ πλήθους"
+    ],
+    "A": [
+     "ἡ διὰ χρόνον σημείωσις τοῦ πλήθους"
+    ],
+    "B": [
+     "ἡ διὰ χρόνον σημείωσις τοῦ πλήθους",
+     "παρεμπίμπλασθαι",
+     "ὤνηνται"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.555-556": {
    "locus": "K. VII 555–556",
@@ -1811,7 +2427,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κακῶ",
+     "θήσεται"
+    ],
+    "A": [
+     "ὧν ὡς",
+     "κακῶ",
+     "ὡς τὸ παρεμπίμπλασθαι φάναι",
+     "θήσεται"
+    ],
+    "B": [
+     "καίτοι γε ὧν ὡς ἐν αἵματι μόνῳ ... ὑποτίθεται (text apparently corrupt; read as 'those who suppose', perhaps ὅσοι ... ὑποτίθενται)",
+     "οὐ κακῶ (read as οὐ κακῶς)",
+     "ἔτι γε μὴν μᾶλλον, ὡς τὸ παρεμπίμπλασθαι φάναι ... θήσεται (construction unclear)",
+     "ἣν ἐκεῖνος ἐθεάσατο μόνος (antecedent of ἣν unclear: the diagnosis, or the invisible vessels)",
+     "ἄχρι λόγου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.557": {
    "locus": "K. VII 557",
@@ -1852,7 +2489,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐλέγχονται δὲ αὐτῶν πολὺ μειζόνως"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.557-558": {
    "locus": "K. VII 557–558",
@@ -1893,7 +2539,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐπὶ τῶν ἐξ ἀρχῆς ἐδεσμάτων"
+    ],
+    "A": [
+     "ἐπὶ τῶν ἐξ ἀρχῆς ἐδεσμάτων"
+    ],
+    "B": [
+     "ἐπὶ τῶν ἐξ ἀρχῆς ἐδεσμάτων",
+     "καί τισιν αὐτῶν ἐν πλησμονῇ",
+     "κᾂν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.558-559": {
    "locus": "K. VII 558–559",
@@ -1934,7 +2595,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἱμᾶσι"
+    ],
+    "A": [
+     "ἱμᾶσι"
+    ],
+    "B": [
+     "ἱμᾶσι",
+     "οὐδὲ δύο τινὰ τούτων ἀναμιμνήσκεσθαι τοῖς ἀνθρώποις ὑπάρχοντα",
+     "ἠξίωσε"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.559-560": {
    "locus": "K. VII 559–560",
@@ -1975,7 +2651,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ὑφ’ ἡμῶν",
+     "πρὸς ἡμῶν"
+    ],
+    "B": [
+     "ὑφ’ ἡμῶν (first occurrence; sense and the later ὑφ’ ὑμῶν suggest 'by you', possibly a corruption)",
+     "πρὸς ἡμῶν λεγόμενα (possibly for ὑμῶν, 'stated by you')",
+     "ἐν τοιούτοις συμπτώμασιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.560-561": {
    "locus": "K. VII 560–561",
@@ -2016,7 +2706,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἔγχυμα"
+    ],
+    "A": [
+     "ἔγχυμα",
+     "ἔγνων μὴ νῦν ... προῄρημαι"
+    ],
+    "B": [
+     "ἔγνων μὴ νῦν, ἐν δὲ τῷ περὶ φλεβοτομίας λόγῳ ... προῄρημαι (the syntax is loose and possibly corrupt)",
+     "ἔγχυμα",
+     "οὐδ’ αὐτούς",
+     "ὄγκου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.561-562": {
    "locus": "K. VII 561–562",
@@ -2057,7 +2764,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τῷ ἐπισχεῖν τὸ κινοῦν"
+    ],
+    "A": [
+     "τῷ ἐπισχεῖν τὸ κινοῦν",
+     "κοινὸν κοινὸν"
+    ],
+    "B": [
+     "ἐν αἰσθητικῷ σώματι",
+     "τῷ ἐπισχεῖν τὸ κινοῦν",
+     "κοινὸν [562] κοινὸν (apparent dittography, translated once)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.562-563": {
    "locus": "K. VII 562–563",
@@ -2098,7 +2821,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀνάλογον ἡ πιμελὴ μᾶλλον αὔξεται",
+     "ἐν πιμελῇ μᾶλλον ἡ σὰρξ ἢ μόνη πιμελή"
+    ],
+    "A": [
+     "θάτερον αὐτῶν ὁποτερονοῦν",
+     "ἀνάλογον ἡ πιμελὴ μᾶλλον αὔξεται",
+     "ἐν πιμελῇ μᾶλλον ἡ σὰρξ ἢ μόνη πιμελή"
+    ],
+    "B": [
+     "ἢ πλέονας ἢ ἐλάττους",
+     "ἀνάλογον ἡ πιμελὴ μᾶλλον αὔξεται",
+     "ἐν πιμελῇ μᾶλλον ἡ σὰρξ ἢ μόνη πιμελή",
+     "αὐλοὺς ἢ σωλῆνας πνεύματι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.563-564": {
    "locus": "K. VII 563–564",
@@ -2139,7 +2881,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τοῦ πρὸς τὴν δύναμιν",
+     "ἐκείνων ἂν εἴη πλῆθος αὐτῶν",
+     "τὸ δὲ τῆς πολυαιμίας"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.564-565": {
    "locus": "K. VII 564–565",
@@ -2180,7 +2933,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ὅ ποτε ὁμωνυμίαις ἐνδείκνυται",
+     "καίεσθαι τῷ σώματι, καθάπερ ζέοντι"
+    ],
+    "B": [
+     "ἐς τοσοῦτον, ὅ ποτε ὁμωνυμίαις ἐνδείκνυται",
+     "ἔνιοί τινες ἐξ αὐτῶν",
+     "καίεσθαι τῷ σώματι",
+     "πνευματοῦσθαί",
+     "χεῖσθαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.566": {
    "locus": "K. VII 566",
@@ -2221,7 +2990,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ψλεψὶ"
+    ],
+    "A": [
+     "ὡς τοῦ μέντοι μικτοῦ",
+     "ψλεψὶ"
+    ],
+    "B": [
+     "ψλεψὶ (evidently a misprint for φλεψὶ)",
+     "ὡς τοῦ μέντοι μικτοῦ (the construction with ὡς is awkward; taken as continuing the genitive absolute, 'but rather of mixed blood')",
+     "ὄγκος (rendered 'swelling'; literally 'bulk')"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.566-567": {
    "locus": "K. VII 566–567",
@@ -2262,7 +3047,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τὸ περὶ τὴν ἀρχαίαν ἀναλογίαν πάντως πλεονάσαι",
+     "διάχυσιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.567-568": {
    "locus": "K. VII 567–568",
@@ -2303,7 +3098,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "τινὰ διάθεσιν"
+    ],
+    "B": [
+     "κατάῤῥοπον ἐσχηματίσθαι",
+     "χύσις",
+     "ἐπιφέρει τινὰ διάθεσιν (possibly corrupt for τονώδη διάθεσιν)",
+     "τοῦ τε μᾶλλόν τε καὶ ἧττον ἐν αὐτῷ, διαφορὰ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.568-569": {
    "locus": "K. VII 568–569",
@@ -2344,7 +3153,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "(διὰ)",
+     "ἐπιδίδοται"
+    ],
+    "A": [
+     "(διὰ)",
+     "ἐπιδίδοται"
+    ],
+    "B": [
+     "ἢ εἴπερ ἐν τῷ πρὸς τὶ τὸ πλῆθος",
+     "ἐπιδίδοται",
+     "(διὰ) ὑπερβολήν",
+     "τῆς ὡς πρὸς αὐτὸν συμμετρίας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.569-570": {
    "locus": "K. VII 569–570",
@@ -2385,7 +3212,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "παρεμπίμπλανται",
+     "ἑαυτῶν"
+    ],
+    "A": [
+     "παρεμπίμπλανται",
+     "ἑαυτῶν"
+    ],
+    "B": [
+     "εὐτονώτεροί τε καὶ ἰσχυρότεροι ἑαυτῶν",
+     "παρεμπίμπλανται",
+     "πληροῦσθαι τῶν φλεβῶν τοὺς χιτῶνας",
+     "ἑκάστω",
+     "ἐν τῷ πρὸς τὴν δύναμιν πλήθει"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.570-571": {
    "locus": "K. VII 570–571",
@@ -2426,7 +3272,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "δέρμασι"
+    ],
+    "B": [
+     "εἰ γὰρ διά τι τῶν ἔξωθεν ... καὶ ὀξεῖς δὲ πυρετοὶ τούτου τοῦ γένους εἰσίν (the sentence is elliptical and has no clear apodosis; the text may be corrupt or lacunose)",
+     "κατασκηπτόντων"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.571-572": {
    "locus": "K. VII 571–572",
@@ -2467,7 +3325,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὡς εἰ καὶ ὁπότερον ἂν καταληφθείη μέρος"
+    ],
+    "A": [
+     "ὡς εἰ καὶ ὁπότερον ἂν καταληφθείη μέρος"
+    ],
+    "B": [
+     "ὡς εἰ καὶ ὁπότερον ἂν καταληφθείη μέρος",
+     "ὄγκος",
+     "πρὸς τὴν δύναμιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.572-573": {
    "locus": "K. VII 572–573",
@@ -2508,7 +3381,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "πρὸς τὴν δύναμιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.573-574": {
    "locus": "K. VII 573–574",
@@ -2549,7 +3431,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "ἐκ (δὲ) τῆς τῶν ἀρτηριῶν κινήσεως"
+    ],
+    "B": [
+     "ἐκ (δὲ) — Kühn's bracketed δὲ makes no sense in the construction and is left untranslated",
+     "καίτοι μὴ μεταδιδοῦσι ταῖς ἀρτηρίαις αἵματος — the dative participle is taken as agreeing with Nicarchus and Praxagoras ('although they do not give the arteries a share of blood'); it could perhaps refer to the veins not passing blood to the arteries",
+     "ὕπωχρον",
+     "ὠχρὰ",
+     "ἐξέρυθρον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.574-575": {
    "locus": "K. VII 574–575",
@@ -2590,7 +3487,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "πρὸς ταύτης",
+     "μά λιστα (printed split; read μάλιστα)",
+     "ἀδδηφαγίας (for ἀδηφαγίας)",
+     "ἔχουσι (referring to the urines or to the patients)",
+     "ἔτνει κυάμων",
+     "ἄχροια"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.575-576": {
    "locus": "K. VII 575–576",
@@ -2631,7 +3542,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τὰ δὲ τῶν ὕπνων ... βραχὺ πλείω τοῦ κατὰ φύσιν",
+     "ἐξαίρετον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.576-577": {
    "locus": "K. VII 576–577",
@@ -2672,7 +3593,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μελαγχολικὸς χυμὸς ἕως οὗ λέγεται"
+    ],
+    "A": [
+     "μελαγχολικὸς χυμὸς ἕως οὗ λέγεται"
+    ],
+    "B": [
+     "μελαγχολικὸς χυμὸς ἕως οὗ λέγεται",
+     "τὰς ὀρέξεις ἐποίησε"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.577-578": {
    "locus": "K. VII 577–578",
@@ -2713,7 +3648,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀκούειν χρὴ ποθεῖν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.578-579": {
    "locus": "K. VII 578–579",
@@ -2754,7 +3698,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "θερμαινομένη",
+     "ἐγκαύσεσί"
+    ],
+    "A": [
+     "θερμαινομένη",
+     "ἐγκαύσεσί"
+    ],
+    "B": [
+     "θερμαινομένη (read as θερμαινομένης, agreeing with τῆς καρδίας)",
+     "θερμότερόν τε καὶ ψυχρότερον (τε καὶ taken as alternative: 'hotter or colder')",
+     "ἐγκαύσεσι (exposures to burning heat / sun-scorching)",
+     "ἐπὶ πλέον (more extensively / for a longer time)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.579-580": {
    "locus": "K. VII 579–580",
@@ -2795,7 +3757,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "κατὰ συζυγίαν",
+     "ἤτοι θερμοτέρου ... ἢ ψυχροτέρου τε καὶ ὑγροτέρου",
+     "καθ’ ἕτερον δέ τοι τρόπον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.580-581": {
    "locus": "K. VII 580–581",
@@ -2836,7 +3809,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἰδέαν",
+     "τὸ προστεθὲν αὐτάρκως διορισαμένους",
+     "αὐτόθι που καταπαῦσαι τὸ γράμμα",
+     "κεκοινώνηκε τοῦ στοχάζεσθαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.581-582": {
    "locus": "K. VII 581–582",
@@ -2877,7 +3862,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "λουόμενον",
+     "κίνησις ἐν ὅλῳ τῷ σώματι καταστῇ"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.582-583": {
    "locus": "K. VII 582–583",
@@ -2918,15 +3913,32 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "συστατικὰ"
+    ],
+    "A": [
+     "συστατικὰ"
+    ],
+    "B": [
+     "προσθεὶς (nominative participle with no finite verb; the construction is elliptical)",
+     "νέμων τὴν αἰτίαν (taken as 'assigning importance/weight')",
+     "συστατικὰ πάντων αὐτῶν (sense of συστατικά: 'contributing to the formation of')",
+     "ἡ τῶν, ἐκκρίσεων (stray comma in Kühn)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   }
  },
  "summary": {
   "n_units": 71,
   "unit_verdicts": {
    "insufficient": 1,
-   "pass": 66,
-   "fail": 4
+   "pass": 29,
+   "fail": 4,
+   "doubt": 37
   },
   "a": {
    "pass": 54,
@@ -3036,6 +4048,18 @@
   "density_vs_disagreement_spearman": {
    "rho": 0.028,
    "n": 70
+  },
+  "e_shared_doubt": {
+   "units_with_shared_doubt": 40,
+   "of_units": 71,
+   "passing_units_with_shared_doubt": 37,
+   "applied_to_verdict": true,
+   "rule": "doubts.py (2026-12-13): an entry both translators list as unsure"
+  },
+  "unit_verdicts_without_e": {
+   "insufficient": 1,
+   "pass": 66,
+   "fail": 4
   }
  }
 }

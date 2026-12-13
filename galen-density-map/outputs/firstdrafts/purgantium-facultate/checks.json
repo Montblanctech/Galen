@@ -53,7 +53,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.323-324": {
    "locus": "K. XI 323–324",
@@ -94,7 +101,26 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἔπαθλόν",
+     "ἀποδυσάμενος"
+    ],
+    "A": [
+     "ἔπαθλόν τινα",
+     "ἀποδυσάμενος"
+    ],
+    "B": [
+     "ἔπαθλόν",
+     "ἀποδυσάμενος",
+     "ἐοίκαμεν ... ἂν δράσειν",
+     "κεφάλαιον",
+     "ἀκολουθίᾳ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.324-325": {
    "locus": "K. XI 324–325",
@@ -135,7 +161,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "οἰκείων"
+    ],
+    "A": [
+     "οἰκείων"
+    ],
+    "B": [
+     "τῶν οἰκείων",
+     "μετ’ αὐτῶν",
+     "ἀναμνῆσαι τοὺς ἄνδρας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.326": {
    "locus": "K. XI 326",
@@ -176,7 +217,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "στάσιμα"
+    ],
+    "B": [
+     "βούλεσθε",
+     "ὑδατω δῶν",
+     "σκοποὺς"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.326-327": {
    "locus": "K. XI 326–327",
@@ -217,7 +271,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "φλεβοτομοῖεν",
+     "τῶν ἄλλων",
+     "ἀνα τρέπονται"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.327-328": {
    "locus": "K. XI 327–328",
@@ -258,7 +323,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὑπήλατον"
+    ],
+    "A": [
+     "ὑπήλατον"
+    ],
+    "B": [
+     "Ἀσκληπιάδας",
+     "ὑπήλατόν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.329": {
    "locus": "K. XI 329",
@@ -299,7 +378,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "τολμήσῃς"
+    ],
+    "A": [
+     "τολμήσῃς"
+    ],
+    "B": [
+     "τολμήσῃς",
+     "ἡμιμοχθήροις",
+     "κοινῷ λόγῳ",
+     "ὑπηλάτων"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.329-330": {
    "locus": "K. XI 329–330",
@@ -340,7 +435,19 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐθελήσας",
+     "πράξαι",
+     "ἦτρον",
+     "ὄγκον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.330-331": {
    "locus": "K. XI 330–331",
@@ -381,7 +488,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "βδάλλοντα"
+    ],
+    "A": [
+     "φλυαροῦντας",
+     "βδάλλοντα"
+    ],
+    "B": [
+     "βδάλλοντα",
+     "ἀντιλαμβανόμενον",
+     "ἀλλοιοῦσθαι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.332": {
    "locus": "K. XI 332",
@@ -422,7 +545,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐξαρκεῖ",
+     "θιασώταις"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.332-333": {
    "locus": "K. XI 332–333",
@@ -463,7 +596,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἐτίθετο",
+     "μὴ ὅτι",
+     "τὴν ἡμετέραν σοφίαν σοφοί"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.333-334": {
    "locus": "K. XI 333–334",
@@ -504,7 +648,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "παροινεῖσθαι"
+    ],
+    "A": [
+     "παροινεῖσθαι",
+     "ἐπλήρωσέ"
+    ],
+    "B": [
+     "παροινεῖσθαι",
+     "ἄπορος",
+     "ᾧ δῆλον",
+     "εἶθ’ οὕτως κενοῦσθαι",
+     "ἐπιπολάζον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.334-335": {
    "locus": "K. XI 334–335",
@@ -545,7 +707,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "fail"
+   "verdict": "fail",
+   "e": {
+    "shared": [],
+    "A": [
+     "ὡς ἐπὶ τοῖς τῆς μελαίνης ἀγωγοῖς"
+    ],
+    "B": [
+     "ὡς ἐπὶ τοῖς τῆς μελαίνης ἀγωγοῖς (sense of ὡς in the clause beginning ἀσθενείᾳ γάρ που; possibly corrupt)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "fail"
   },
   "K11.336": {
    "locus": "K. XI 336",
@@ -586,7 +759,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "Θρᾳξὶ Βιθυνοῖς",
+     "προσαράμενον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.336-337": {
    "locus": "K. XI 336–337",
@@ -627,7 +810,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πηξάσης τῆς γαστρός"
+    ],
+    "A": [
+     "πηξάσης τῆς γαστρός"
+    ],
+    "B": [
+     "πηξάσης τῆς γαστρὸς",
+     "ἔργον δὲ ἐκείνου ποιουμένου ... ἀλλὰ καὶ εἴ τις ἄλλος (elliptical construction)",
+     "φαρμακέα"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.337-338": {
    "locus": "K. XI 337–338",
@@ -668,7 +866,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κοινωνίαν"
+    ],
+    "A": [
+     "κοινωνίαν"
+    ],
+    "B": [
+     "ἀναισχυντεῖ",
+     "ὑπέμεινεν",
+     "κοινωνίαν",
+     "διακρίσεως"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.338-339": {
    "locus": "K. XI 338–339",
@@ -709,7 +923,18 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "λογιατρούς",
+     "κατεγνώκασί τε τοῦ λόγου",
+     "καταγελῶσιν οὐκ ὀρθῶς"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.339-340": {
    "locus": "K. XI 339–340",
@@ -750,7 +975,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐθισμοὺς"
+    ],
+    "A": [
+     "οὐ μαίνου",
+     "ἐθισμοὺς"
+    ],
+    "B": [
+     "ἐπηρεάσοντας",
+     "ἐμπληξίας",
+     "ἐθισμοὺς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.340-341": {
    "locus": "K. XI 340–341",
@@ -791,7 +1032,20 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀλωπεκίας",
+     "ἐλέφαντας",
+     "κεφαλαίᾳ",
+     "θεραπευσάμενον",
+     "ἐκεῖνα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.341-342": {
    "locus": "K. XI 341–342",
@@ -832,13 +1086,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἦ πού γε",
+     "τριβαῖς",
+     "σοφοὶ δὲ ἡμῖν οὗτοι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   }
  },
  "summary": {
   "n_units": 20,
   "unit_verdicts": {
-   "pass": 19,
+   "pass": 10,
+   "doubt": 9,
    "fail": 1
   },
   "a": {
@@ -949,6 +1215,17 @@
   "density_vs_disagreement_spearman": {
    "rho": -0.125,
    "n": 20
+  },
+  "e_shared_doubt": {
+   "units_with_shared_doubt": 9,
+   "of_units": 20,
+   "passing_units_with_shared_doubt": 9,
+   "applied_to_verdict": true,
+   "rule": "doubts.py (2026-12-13): an entry both translators list as unsure"
+  },
+  "unit_verdicts_without_e": {
+   "pass": 19,
+   "fail": 1
   }
  }
 }

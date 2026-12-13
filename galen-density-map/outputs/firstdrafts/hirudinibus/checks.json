@@ -53,7 +53,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐκμειλίττουσαι",
+     "διαπιεσθήσεται",
+     "προεκνιτρούσθω"
+    ],
+    "A": [
+     "ἐκμειλίττουσαι",
+     "διαπιεσθήσεται",
+     "προεκνιτρούσθω"
+    ],
+    "B": [
+     "ἐκμειλίττουσαι",
+     "ἐπὶ πολλοῖς",
+     "διαπιεσθήσεται",
+     "ἰῶδες",
+     "προεκνιτρούσθω",
+     "καταχριέσθω"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.317-318": {
    "locus": "K. XI 317–318",
@@ -94,7 +116,29 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "προσέξομεν",
+     "σώματα",
+     "κατειλικτέον"
+    ],
+    "A": [
+     "προσέξομεν",
+     "τὰ δὲ σώματα",
+     "ἐρίῳ ἔλαιον βραχὺ κατειλικτέον"
+    ],
+    "B": [
+     "αὐτὰ",
+     "προσέξομεν",
+     "σώματα",
+     "ὑποδακρύει",
+     "κατειλικτέον",
+     "ἅψοιντο"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.318-319": {
    "locus": "K. XI 318–319",
@@ -135,7 +179,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἐκκωλύομεν",
+     "ἀποκριθῇ",
+     "εἰς χεῖρας"
+    ],
+    "A": [
+     "ἐκκωλύομεν",
+     "ἕως ἂν αὔταρκες ἀποκριθῇ",
+     "εἰς χεῖρας"
+    ],
+    "B": [
+     "ἐκκωλύομεν",
+     "ἀποῤῥεῖν",
+     "ἀποκριθῇ",
+     "κατασκήπτειν",
+     "εἰς χεῖρας"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.319-320": {
    "locus": "K. XI 319–320",
@@ -176,7 +241,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κόλποις"
+    ],
+    "A": [
+     "κόλποις"
+    ],
+    "B": [
+     "κόλποις",
+     "ἐκμοχλεῦσαι",
+     "καταφλεγμαῖνον",
+     "γενομένων δὲ ἔτι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.320-321": {
    "locus": "K. XI 320–321",
@@ -217,7 +298,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "φθοροποιοὺς"
+    ],
+    "A": [
+     "φθοροποιοὺς",
+     "ἰώδους"
+    ],
+    "B": [
+     "ἐμμήνων φθοροποιοὺς δυνάμεις ἑλκύσαι",
+     "ἔμμηνα κουφίσαι",
+     "ἐμπνευμάτωσιν",
+     "παρακειμένης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K11.321-322": {
    "locus": "K. XI 321–322",
@@ -258,13 +356,31 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πυριᾷν",
+     "σφηνώσεις"
+    ],
+    "A": [
+     "πυριᾷν",
+     "σφηνώσεις"
+    ],
+    "B": [
+     "προλουσάμενοι ἢ ἐν θερμῷ πυριᾷν ἢ σπόγγῳ",
+     "πυριᾷν",
+     "σφηνώσεις",
+     "πυκνότερον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   }
  },
  "summary": {
   "n_units": 6,
   "unit_verdicts": {
-   "pass": 6
+   "doubt": 6
   },
   "a": {
    "pass": 6,
@@ -373,6 +489,16 @@
   "density_vs_disagreement_spearman": {
    "rho": -0.501,
    "n": 6
+  },
+  "e_shared_doubt": {
+   "units_with_shared_doubt": 6,
+   "of_units": 6,
+   "passing_units_with_shared_doubt": 6,
+   "applied_to_verdict": true,
+   "rule": "doubts.py (2026-12-13): an entry both translators list as unsure"
+  },
+  "unit_verdicts_without_e": {
+   "pass": 6
   }
  }
 }
