@@ -22,3 +22,6 @@ Each passage translated twice, independently: rendering A by `claude-fable-5-1`,
 - Flags, places for a reader to look, not confirmed errors: the fidelity check flags 4 of 448 sentence pairs in A (8.9 per 1,000) and 32 of 464 in B (69.0) (`fidelity_*.json`); the names check flags 23 pairs in A (51.3 per 1,000) and 18 in B (38.8) (`names_*.json`). They play no part in the verdicts.
 
 One model family translates, back-translates and judges, so the checks share lineage with the translators.
+
+## Shared doubts counted in the verdict (2026-12-13)
+A new check (e) marks a passage "in doubt" when both translators listed the same Greek word as unsure (`firstdrafts_v04_doubt_note.md`). 65 of 85 passages have a shared doubt. Of the 81 passages that passed (a)–(c), 20 now pass and 61 are in doubt; the earlier verdicts are kept in `checks.json` (`verdict_without_e`).

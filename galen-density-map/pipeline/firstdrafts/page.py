@@ -256,7 +256,7 @@ def main() -> None:
     s = checks.get("summary", {})
 
     def mark(v: str) -> str:
-        cls = {"pass": "ok", "fail": "bad", "n/a": "na", "not_run": "na", "missing": "na", "judge_failed_gate": "na", "mixed": "mixed", "insufficient": "na"}.get(v, "na")
+        cls = {"pass": "ok", "fail": "bad", "n/a": "na", "not_run": "na", "missing": "na", "judge_failed_gate": "na", "mixed": "mixed", "insufficient": "na", "doubt": "mixed"}.get(v, "na")
         return f'<span class="chk {cls}" title="{esc(v)}">{esc(v)}</span>'
 
     # the original-language column is marked as such, so a screen reader reads it with the right voice (2026-11-13 audit)
@@ -274,14 +274,14 @@ def main() -> None:
 {meth_html(w, T, slug, built, P)}
 """]
     # summary table
-    app.append(f"<table class=sum><tr>{'<th>books</th>' if P else ''}<th>units</th><th>{T['adj']} words</th><th>targets</th><th>(a) back-translation pass</th><th>(b) A/B agreement pass</th><th>(c) {T['lex']['short']} judge pass</th><th>units failing ≥2 checks</th>{'<th>flags A / B</th>' if P else ''}</tr>")
+    app.append(f"<table class=sum><tr>{'<th>books</th>' if P else ''}<th>units</th><th>{T['adj']} words</th><th>targets</th><th>(a) back-translation pass</th><th>(b) A/B agreement pass</th><th>(c) {T['lex']['short']} judge pass</th><th>units failing ≥2 checks</th><th>units in doubt (e)</th>{'<th>flags A / B</th>' if P else ''}</tr>")
     def rs(k, s=s):
         v = s.get(k) or {}
         return f"{v.get('pass', '–')}/{(v.get('pass') or 0) + (v.get('fail') or 0)}" if v else "not run"
     def sum_row(s, us, n_t, lead="", gate=None, tail=""):
         g = gate if gate else (' · judge gate ' + str((s.get('c_gate') or {}).get('correct')) + '/' + str((s.get('c_gate') or {}).get('controls')) if s.get('c_gate') else '')
         return (f"<tr>{lead}<td>{len(us)}</td><td>{sum(int(u.get('n_tokens', 0)) for u in us)}</td><td>{n_t}</td><td>{rs('a', s)}</td><td>{rs('b', s)} (term level {(s.get('b_term_level') or {}).get('pct', '–')}%)</td>"
-                f"<td>{rs('c', s)}{g}</td><td>{(s.get('unit_verdicts') or {}).get('fail', 0)}</td>{tail}</tr>")
+                f"<td>{rs('c', s)}{g}</td><td>{(s.get('unit_verdicts') or {}).get('fail', 0)}</td><td>{(s.get('unit_verdicts') or {}).get('doubt', 0)}</td>{tail}</tr>")
     if P:
         for ps, ss, pm, us in psum:
             ids = {u["unit_id"] for u in us}
@@ -290,7 +290,7 @@ def main() -> None:
         app.append("</table>")
     else:
         app.append(sum_row(s, units, meta.get('n_targets', '')) + "</table>")
-    app.append(f"<p class=\"small meth\">Check (a): the English back-translated into {T['adj']} by a third model shares at least half of the unit's term lemmas with the source. Check (b): the two renderings agree on at least 70% of the unit's target terms. Check (c): a model judge, salted with 10 planted errors and 10 anchors it had to get right, finds at least 80% of the term renderings within the {T['lex']['short']} entry's senses, with at most 2 outside. A unit fails when it fails two of three.</p>")
+    app.append(f"<p class=\"small meth\">Check (a): the English back-translated into {T['adj']} by a third model shares at least half of the unit's term lemmas with the source. Check (b): the two renderings agree on at least 70% of the unit's target terms. Check (c): a model judge, salted with 10 planted errors and 10 anchors it had to get right, finds at least 80% of the term renderings within the {T['lex']['short']} entry's senses, with at most 2 outside. A unit fails when it fails two of three. Check (e), added 2026-12-13: a unit that would pass but where both translators listed the same {T['adj']} word as unsure is marked in doubt and does not pass, however well the renderings agree (firstdrafts_v04_doubt_note.md).</p>")
     if P:
         app.append(f"<p class=\"small meth\">Flags, under each passage: {FLAG_NOTE}. Sentence by sentence, each rendering is compared with the Greek for numbers, negations and words of more or less, "
                      "and for the names of drugs and parts of the body (a name in the English with none in the Greek, or a name in the Greek with none in the English). "
@@ -330,6 +330,12 @@ def main() -> None:
 <div class="col eng a"><div class=ch>Rendering A (fable-5-1){' · unsure: ' + esc(', '.join(((rend['A'].get(uid) or {}).get('response') or {}).get(uk, []) or [])) if ((rend['A'].get(uid) or {}).get('response') or {}).get(uk) else ''}</div>{highlight(a_eng, spans_a, mk, T['label']) if a_eng else '<em class=small>no rendering</em>'}</div>
 <div class="col eng b"><div class=ch>Rendering B (opus-5-5){' · unsure: ' + esc(', '.join(((rend['B'].get(uid) or {}).get('response') or {}).get(uk, []) or [])) if ((rend['B'].get(uid) or {}).get('response') or {}).get(uk) else ''}</div>{highlight(b_eng, spans_b, mk, T['label']) if b_eng else '<em class=small>no rendering</em>'}</div>
 </div>""")
+        # (e) shared doubts (doubts.py, 2026-12-13): the source words both translators said they were unsure of, shown on
+        # every page that has them, whether or not they count in the verdict (Sean Coughlin's southernwood case, Simp. 6.1.1)
+        sh = (ck.get("e") or {}).get("shared") or []
+        if sh:
+            parts.append(f'<div class="flags doubts">Both translators unsure of: <span lang={src_lang}>{esc(", ".join(sh))}</span>. '
+                         f'Agreement checks cannot vouch for these words; read them against the {esc(T["adj"])}.</div>')
         if P:
             parts.append(flags_html(flags.get(uid, []), src_lang))
         if rows:

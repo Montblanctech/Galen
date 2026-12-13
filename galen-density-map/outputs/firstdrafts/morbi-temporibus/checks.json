@@ -53,7 +53,14 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.440-441": {
    "locus": "K. VII 440–441",
@@ -94,7 +101,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "εἰς ἀρχὴν ὀλιγοχρόνιον εἰσάγειν τὴν ἀκμήν",
+     "ἀποκοπῆς"
+    ],
+    "A": [
+     "εἰς ἀρχὴν ὀλιγοχρόνιον εἰσάγειν τὴν ἀκμήν",
+     "ἐξ ἀποκοπῆς"
+    ],
+    "B": [
+     "εἰς ἀρχὴν ὀλιγοχρόνιον εἰσάγειν τὴν ἀκμήν",
+     "κᾄπειθ’ ἑξῆς εἴη",
+     "ἀποκοπῆς",
+     "περιόδους"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.441-442": {
    "locus": "K. VII 441–442",
@@ -135,7 +160,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τῶν ἐν μέρει καιρῶν",
+     "τὸ γάρ τοι χρήσιμον ... κέκτηται",
+     "οὗ γὰρ οὐκ ἔστι μέρη, πῶς ἂν εἴη γένεσις ἐν χρόνῳ τοῦδε"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.442-443": {
    "locus": "K. VII 442–443",
@@ -176,7 +212,21 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὀργᾷ"
+    ],
+    "A": [
+     "ὀργᾷ"
+    ],
+    "B": [
+     "ὀργᾷ",
+     "ἐπὶ μακροτέρου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.444": {
    "locus": "K. VII 444",
@@ -217,7 +267,28 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀνακείμενον",
+     "χύσις",
+     "περιστάσει"
+    ],
+    "A": [
+     "ἀνακείμενον",
+     "χύσις",
+     "περιστάσει",
+     "παρεμπτώσει"
+    ],
+    "B": [
+     "ἀνακείμενον",
+     "περιστάσει",
+     "χύσις",
+     "οἱονεὶ γένεσιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.444-445": {
    "locus": "K. VII 444–445",
@@ -258,7 +329,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "γενέσιας",
+     "ἐκπυϊσκόμενον",
+     "πεπαῦσθαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.445-446": {
    "locus": "K. VII 445–446",
@@ -299,7 +381,22 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀχύλωτα"
+    ],
+    "A": [
+     "ἀχύλωτα"
+    ],
+    "B": [
+     "ἀναπνευστικῶν (supplied noun: organs/parts)",
+     "ἀχύλωτα",
+     "ἠτυχῆσθαι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.446-447": {
    "locus": "K. VII 446–447",
@@ -340,7 +437,24 @@
     "verdict": "fail"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ὑπογραφήν"
+    ],
+    "A": [
+     "ὥσπερ δὴ καὶ (εἰ) παχυτέρα μὲν αὐτῆς καὶ ἐλάττων γινομένη",
+     "ὑπογραφήν"
+    ],
+    "B": [
+     "ὥσπερ δὴ καὶ (εἰ) παχυτέρα μὲν αὐτῆς καὶ ἐλάττων γινομένη (αὐτῆς and the unanswered μὲν look corrupt; the referent of παχυτέρα, the discharge or the mucus, is unclear)",
+     "ὑπογραφήν",
+     "βλέννα",
+     "λήμης"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.448": {
    "locus": "K. VII 448",
@@ -381,7 +495,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἔοικα παραλείψειν αὐτὸν ἅπαντα"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.448-449": {
    "locus": "K. VII 448–449",
@@ -422,7 +545,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "διαλυομένην"
+    ],
+    "A": [
+     "ἀπὸ τῶν ἴσων ἀριθμῶν",
+     "ἀκμαστικὴν",
+     "τὴν φύσιν ... διαλυομένην"
+    ],
+    "B": [
+     "ἀπὸ τῶν ἴσων ἀριθμῶν ἑστήκῃ",
+     "διαλυομένην",
+     "τὴν φύσιν ὁρῶντες ἐναργῶς"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.449-450": {
    "locus": "K. VII 449–450",
@@ -463,7 +603,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "οἵ τε ἄλλοι πάντες ὅ τε τῆς ἀκμῆς οὐδὲν ἧττον (ἔστιν) ὅ τε τῶν ἄλλων ἕκαστος",
+     "(ἔστιν)"
+    ],
+    "A": [
+     "οἵ τε ἄλλοι πάντες ὅ τε τῆς ἀκμῆς οὐδὲν ἧττον (ἔστιν) ὅ τε τῶν ἄλλων ἕκαστος"
+    ],
+    "B": [
+     "οἵ τε ἄλλοι πάντες ὅ τε τῆς ἀκμῆς οὐδὲν ἧττον (ἔστιν) ὅ τε τῶν ἄλλων ἕκαστος",
+     "(ἔστιν)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.450-451": {
    "locus": "K. VII 450–451",
@@ -504,7 +659,18 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τὸν τράχηλον ἀφαιρούμενοι",
+     "ἄναρχον",
+     "κατάπτωσιν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.451-452": {
    "locus": "K. VII 451–452",
@@ -545,7 +711,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἀκόλουθον"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.452-453": {
    "locus": "K. VII 452–453",
@@ -586,7 +761,23 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [
+     "παρέγχυσις",
+     "διασημαίνοντος"
+    ],
+    "B": [
+     "σκιῤῥώδει (dative agreeing with ἥπατι, 'in a scirrhous liver'; possibly a corruption of σκιῤῥώδη agreeing with ὄγκον, 'a scirrhous swelling in the liver')",
+     "προφήναντας",
+     "ἐπαναβῇ",
+     "ἤδη που",
+     "κοινωνίας αὐτῶν"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.453-454": {
    "locus": "K. VII 453–454",
@@ -627,7 +818,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "ἀπλατεῖ",
+     "ἐλάττονος τούτου καθ’ ἕτερα νοσήματα γινομένου"
+    ],
+    "A": [
+     "ἀπλατεῖ",
+     "ἐλάττονος τούτου καθ’ ἕτερα νοσήματα γινομένου"
+    ],
+    "B": [
+     "ἐλάττονος τούτου καθ’ ἕτερα νοσήματα γινομένου",
+     "ἀπλατεῖ",
+     "ἀποφάσεως",
+     "οὗ τος"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.454-455": {
    "locus": "K. VII 454–455",
@@ -668,7 +877,27 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "κατὰ τοῦτο αὐτοῖς γίνεσθαι συμβαίνει"
+    ],
+    "A": [
+     "ἔνια μὲν γὰρ αὐτῶν ἔχει τὴν κατασκευὴν, ὅταν ἀκριβῶς αὐτὴν ἔχῃ συμπληρουμένην",
+     "καινὸς (probably for κοινός)",
+     "κατὰ τοῦτο αὐτοῖς γίνεσθαι συμβαίνει",
+     "τὸ συνέχον αὐτὸ τῆς ἀπωλείας"
+    ],
+    "B": [
+     "καινὸς (translated as if κοινός 'common'; the transmitted text means 'new')",
+     "ἔχει τὴν κατασκευὴν ... συμπληρουμένην (the sense is incomplete and a qualifier such as 'fatal' may have dropped out)",
+     "κατὰ τοῦτο αὐτοῖς γίνεσθαι συμβαίνει",
+     "τὸ συνέχον (possibly the technical 'containing/sustaining cause')",
+     "ἐν τῷ πρός τι συνισταμένου"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.455-456": {
    "locus": "K. VII 455–456",
@@ -709,7 +938,17 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἔχουσα τὴν σύστασιν (participle with no finite verb; the sense 'has its constitution' is supplied)",
+     "ἁπάντων τῶν καλῶς γινομένων (taken as a conditional genitive absolute, 'provided that everything is done properly')"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.456-457": {
    "locus": "K. VII 456–457",
@@ -750,7 +989,25 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πεταλώδη"
+    ],
+    "A": [
+     "πεταλώδη"
+    ],
+    "B": [
+     "ἐναιώρημα",
+     "ὠχρότητα",
+     "ζοφῶδες",
+     "κριμνώδη",
+     "πεταλώδη",
+     "νεφέλη τις, ἢ ἐναιώρημα μέλαν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.457-458": {
    "locus": "K. VII 457–458",
@@ -791,7 +1048,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "μηκέτι"
+    ],
+    "A": [
+     "μέχρι δ’ ἂν μηκέτι τι τούτων ᾖ"
+    ],
+    "B": [
+     "πυῤῥὸν",
+     "γαστέρα",
+     "μηκέτι",
+     "τὴν ἀρχὴν",
+     "φθάνον"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.458-459": {
    "locus": "K. VII 458–459",
@@ -832,7 +1106,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "τὸν ἀρχῆς ἔτι μένει καιρὸν (article apparently missing: read τὸν τῆς ἀρχῆς)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.460": {
    "locus": "K. VII 460",
@@ -873,7 +1156,16 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "καιροὺς"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.460-461": {
    "locus": "K. VII 460–461",
@@ -914,7 +1206,22 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "βέλτιον δὲ ἂν ἐξεργάσασθαι τὴν τέχνην αὐτοῦ"
+    ],
+    "A": [
+     "βέλτιον δὲ ἂν ἐξεργάσασθαι τὴν τέχνην αὐτοῦ"
+    ],
+    "B": [
+     "ἀγωνιστικόν",
+     "βέλτιον δὲ ἂν ἐξεργάσασθαι τὴν τέχνην αὐτοῦ",
+     "ἄρτι"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
   },
   "K7.461-462": {
    "locus": "K. VII 461–462",
@@ -955,13 +1262,24 @@
     "verdict": "pass"
    },
    "d": null,
-   "verdict": "pass"
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "πρὸς Ἀρχιγένους",
+     "τοῖσδε"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
   }
  },
  "summary": {
   "n_units": 23,
   "unit_verdicts": {
-   "pass": 23
+   "pass": 11,
+   "doubt": 12
   },
   "a": {
    "pass": 22,
@@ -1071,6 +1389,16 @@
   "density_vs_disagreement_spearman": {
    "rho": 0.011,
    "n": 23
+  },
+  "e_shared_doubt": {
+   "units_with_shared_doubt": 12,
+   "of_units": 23,
+   "passing_units_with_shared_doubt": 12,
+   "applied_to_verdict": true,
+   "rule": "doubts.py (2026-12-13): an entry both translators list as unsure"
+  },
+  "unit_verdicts_without_e": {
+   "pass": 23
   }
  }
 }

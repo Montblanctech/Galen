@@ -5,6 +5,9 @@ share tags.
 2026-11-10: a front page for readers, not only for researchers. Every quotation is copied verbatim from rendering A of a
 unit that passed the machine checks (the script refuses a quote it cannot find in a passing unit); every number is read
 from the data. Nothing here is model-written.
+2026-12-13: check (e), shared doubts (doubts.py). A unit that passes (a)-(c) but where both translators listed the same
+source word as unsure now reads "doubt", not "pass". A quote must still come from a unit that passed (a)-(c); its page
+names the shared doubts, if any. The scholarly table counts the passages in doubt beside those failing.
 2026-12-01: the Galen Reader overhaul (galenreader.com). One frame for every page (chrome.py, assets/gr.css, assets/gr.js),
 all seventeen works with a page counted and listed, the four printed volumes shown with their covers. Reader view is the
 default; the methods, the checks, the data, the citation and the maker's names sit in Scholarly view.
@@ -56,7 +59,8 @@ APART = ["simpl-med", "comp-sec-locos", "de-antidotis", "theriac-pisonem"]   # p
 def unit_text(slug: str, uid: str) -> tuple[str, str]:
     d = json.loads((FD / slug / "data.json").read_text(encoding="utf-8"))
     a = {r["unit_id"]: r["translation"] for r in d["renderings"]["A"]}
-    verdict = d["checks"]["units"].get(uid, {}).get("verdict")
+    u = d["checks"]["units"].get(uid, {})
+    verdict = u.get("verdict_without_e", u.get("verdict"))   # passed (a)-(c); a shared doubt is shown on its page
     return PB.sub(" ", a[uid]).replace("  ", " "), verdict
 
 
@@ -181,8 +185,8 @@ def home(cat: dict, F: dict) -> str:
 <div class=sec-head><span class=sch-tag>Scholarly view</span><h2>How these translations are made</h2>
 <p>Galen Reader grew out of the Galen Density Project, which measures how much of Galen's vocabulary the standard Greek dictionaries cover, and uses the gaps to find where a translation needs care. Every number on these pages traces to a file in the project's repository.</p></div>
 <div class=sch-grid>
-<div class=sch-card><h3>Two translations, three checks</h3><p>The Greek is Kühn's edition (1821–33) as digitised by First1KGreek. Two language models, both Anthropic's, translated every passage separately, with the same instructions, the neighbouring passages for context, and no dictionary or glossary. Each passage is translated back into Greek, the two versions are compared term by term, and a model judge tests the technical terms against Liddell–Scott–Jones.</p><p><a href="https://doi.org/{C.METHODS_DOI}">The methods preprint</a> · <a href="first-drafts/#scholarly" data-show-sch>The library, with every work's numbers</a></p></div>
-<div class=sch-card><h3>What the checks mean</h3><p>They are automated agreement tests, not a reading of the Greek. A passage that fails stays on the page, marked; a passage that passes has not been checked by a person either. A sample read of 39 passages by a model reader found 35 faithful and 4 with minor slips, which the checks did not predict.</p><p><a href="findings/">What the texts say</a> · <a href="{C.ISSUE_URL}">Report a correction</a></p></div>
+<div class=sch-card><h3>Two translations, three checks</h3><p>The Greek is Kühn's edition (1821–33) as digitised by First1KGreek. Two language models, both Anthropic's, translated every passage separately, with the same instructions, the neighbouring passages for context, and no dictionary or glossary. Each passage is translated back into Greek, the two versions are compared term by term, and a model judge tests the technical terms against Liddell–Scott–Jones. Where both models say they are unsure of the same Greek word, the passage is marked as in doubt and does not pass, however well they agree.</p><p><a href="https://doi.org/{C.METHODS_DOI}">The methods preprint</a> · <a href="first-drafts/#scholarly" data-show-sch>The library, with every work's numbers</a></p></div>
+<div class=sch-card><h3>What the checks mean</h3><p>They are automated agreement tests, not a reading of the Greek. A passage that fails stays on the page, marked; a passage that passes has not been checked by a person either, and two models can agree on the same wrong reading. A sample read of 39 passages by a model reader found 35 faithful and 4 with minor slips, which the checks did not predict.</p><p><a href="findings/">What the texts say</a> · <a href="{C.ISSUE_URL}">Report a correction</a></p></div>
 <div class=sch-card><h3>Galen's words fall through the dictionary</h3><p>Of {total:,} words distinctive to Galen and thinly glossed, sorted by machine and not yet checked by a person:</p>
 <div class=gapbar>{seg(thin, "var(--gold)")}{seg(none_, "var(--ox)")}{seg(art, "var(--rule)")}</div>
 <ul class=legend><li><i style="background:var(--gold)"></i><b>{thin:,}</b> with only a thin, one-sense entry</li><li><i style="background:var(--ox)"></i><b>{none_:,}</b> with no entry in the digital LSJ</li><li><i style="background:var(--rule)"></i><b>{art:,}</b> probable software errors, set aside</li></ul>
@@ -209,7 +213,7 @@ def library_page(cat: dict, F: dict) -> str:
     for s in C.PRINT_ORDER + ONLINE_ORDER:
         w = cat[s]
         rows.append(f'<tr><td><a href="{s}/">{esc(w["title_eng"])}</a><br><i>{esc(w["title_lat"])}</i></td><td>{esc(C.kuhn_label(w))}</td>'
-                    f'<td>{f"Vol. {C.ROMAN[C.IN_VOL[s]]}" if s in C.IN_VOL else "online"}</td><td class=n>{w["units"]:,}</td><td class=n>{w["grc"]:,}</td><td class=n>{w["fail"]}</td></tr>')
+                    f'<td>{f"Vol. {C.ROMAN[C.IN_VOL[s]]}" if s in C.IN_VOL else "online"}</td><td class=n>{w["units"]:,}</td><td class=n>{w["grc"]:,}</td><td class=n>{w["fail"]}</td><td class=n>{w.get("doubt", 0)}</td></tr>')
     o = [C.head("The library · Galen Reader", f"All {F['site.works']} works of Galen on Galen Reader, free to read in English beside the Greek.", p),
          C.mast(p, "lib"),
          f"""<main id=main>
@@ -219,12 +223,12 @@ def library_page(cat: dict, F: dict) -> str:
 <section class=sec style="padding-top:1rem"><div class=wrap>{library(cat, p, "")}</div></section>
 <section class="sch sch-band sec" id=scholarly><div class=wrap>
 <div class=sec-head><span class=sch-tag>Scholarly view</span><h2>The works, with their numbers</h2>
-<p>Passages, Greek words and the passages that failed two or more of the three machine checks, for every work. Each work's page gives its edition, its earlier translations, both renderings, the checks and its citation line.</p></div>
-<div class=tablewrap><table class=nums><thead><tr><th>Work</th><th>Kühn</th><th>Print</th><th class=n>Passages</th><th class=n>Greek words</th><th class=n>Failing ≥2 checks</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>
+<p>Passages, Greek words, the passages that failed two or more of the three machine checks, and the passages in doubt (both translators unsure of the same Greek word), for every work. Each work's page gives its edition, its earlier translations, both renderings, the checks and its citation line.</p></div>
+<div class=tablewrap><table class=nums><thead><tr><th>Work</th><th>Kühn</th><th>Print</th><th class=n>Passages</th><th class=n>Greek words</th><th class=n>Failing ≥2 checks</th><th class=n>In doubt</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>
 <div class=sch-grid style="margin-top:2.5rem">
 <div class=sch-card><h3>The series and the works apart</h3><p>Thirteen of the works form the Galen First Drafts series (concept DOI <a href="https://doi.org/{C.CONCEPT_DOI}">{C.CONCEPT_DOI}</a>). The others were drafted in parts, each part checked as its own run:</p>{apart_notes()}</div>
 <div class=sch-card><h3>A sample read</h3><p>On 2026-11-11, 39 passages, three from each work of the series chosen at random, were read against the Greek by a model reader, not a scholar. 35 were faithful, 4 had minor slips (in the two Hippocratic commentaries, e.g. the midday meal given as "the morning meal"), none was seriously wrong. The check marks did not predict the slips. <a href="{C.REPO_URL}/blob/master/firstdrafts_sample_read_2026-11-11.md">The full record</a>.</p></div>
-<div class=sch-card><h3>Terms and method</h3><ul><li><a href="terms/">The term index</a>: every key term and how each rendering gave it</li><li><a href="../method/">The method on other texts</a>, scored against a human translation</li><li><a href="https://doi.org/{C.METHODS_DOI}">The methods preprint</a></li><li>Specs: <code>firstdrafts_v0_spec.md</code> (cycle 1), <code>firstdrafts_v02_spec.md</code> (cycles 2 and 3); status per work: <code>phase1/README_translation_status.md</code></li></ul></div>
+<div class=sch-card><h3>Terms and method</h3><ul><li><a href="terms/">The term index</a>: every key term and how each rendering gave it</li><li><a href="../method/">The method on other texts</a>, scored against a human translation</li><li><a href="https://doi.org/{C.METHODS_DOI}">The methods preprint</a></li><li>Specs: <code>firstdrafts_v0_spec.md</code> (cycle 1), <code>firstdrafts_v02_spec.md</code> (cycles 2 and 3), <code>firstdrafts_v04_doubt_note.md</code> (shared doubts, 2026-12-13); status per work: <code>phase1/README_translation_status.md</code></li></ul></div>
 <div class="sch-card wide"><h3>Cite</h3><div class=cite-box>{C.cite_line(2026)}</div><p style="margin-top:.8rem">Translations by William Pepperman (Galen Density Project, Montblanc Tech LLC). <a href="{C.ISSUE_URL}">Report a correction</a>.</p></div>
 </div></div></section>
 </main>""", C.foot(p), "</body></html>"]

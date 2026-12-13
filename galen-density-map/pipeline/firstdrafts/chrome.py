@@ -75,6 +75,7 @@ def catalog() -> dict[str, dict]:
                                   grc=sum(int(u.get("n_tokens", 0)) for u in us),
                                   eng=sum(len((r.get("translation") or "").split()) for r in d["renderings"]["A"]),
                                   fail=sum(1 for v in (d.get("checks") or {}).get("units", {}).values() if v.get("verdict") == "fail"),
+                                  doubt=sum(1 for v in (d.get("checks") or {}).get("units", {}).values() if v.get("verdict") == "doubt"),
                                   books=sorted({b for u in us for b in re.findall(r"\d+", str(u.get("books", "")))}, key=int))
     return out
 

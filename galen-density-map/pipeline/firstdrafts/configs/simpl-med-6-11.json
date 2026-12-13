@@ -40,7 +40,8 @@
     "match": {
      "subtype": "book"
     },
-    "attr": "n"
+    "attr": "n",
+    "marker_ref": "{book}.pr"
    },
    {
     "name": "chapter",
@@ -82,7 +83,7 @@
    ]
   },
   "extra": {},
-  "marker_re": "\\[(\\d+\\.[A-Za-z0-9]+\\.\\d+)\\]"
+  "marker_re": "\\[(\\d+\\.[A-Za-z0-9]+(?:\\.\\d+)?)\\]"
  },
  "tagger": {
   "name": "odycy_precomputed",

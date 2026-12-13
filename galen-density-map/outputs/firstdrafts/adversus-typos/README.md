@@ -50,3 +50,6 @@ A rendering that both models get wrong in the same way passes (b): the two model
 
 ## The judge gate failed by one control, and the judge was at fault
 Check (c) under judge v0.3 got 19 of 20 controls. The miss is a plant: the rendering *twenty-four (four and twenty)*, taken from another target, was shown for κέρδος ('gain, profit'), and the judge answered in_range although its own note says the rendering is mismatched. That is a judge error, and the gate exists to catch it. By the pre-registered rule, check (c) is reported unused for this work; the unit verdicts above use (a) and (b) only.
+
+## Shared doubts counted in the verdict (2026-12-13)
+A new check (e) marks a passage "in doubt" when both translators listed the same Greek word as unsure (`firstdrafts_v04_doubt_note.md`). 19 of 38 passages have a shared doubt. Of the 28 passages that passed (a)–(c), 18 now pass and 10 are in doubt; the earlier verdicts are kept in `checks.json` (`verdict_without_e`).

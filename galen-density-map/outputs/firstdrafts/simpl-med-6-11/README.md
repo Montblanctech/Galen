@@ -4,7 +4,7 @@
 
 **Unverified.** No scholar has read these drafts. They are for reading and for correction, not for quotation. The banner says so on every page; the apparatus says where to look, not that the text is right.
 
-**Earlier translations we know of.** Books 6–8: a French translation with the Greek by C. Manco (doctoral thesis, Montpellier and Bologna, 2020). The prefaces of books 6–11 and the first two entries of book 6: English by M. Coughlin (ancientmedicine.org, 2023). All eleven books: a free French version by H. Fayard (1548). An unreviewed machine translation into English of Kühn XI and XII, the volumes containing these books, was posted at Source Library (sourcelibrary.org) during 2026. The drafts were translated from the Greek alone.
+**Earlier translations we know of.** Books 6–8: a French translation with the Greek by C. Manco (doctoral thesis, Montpellier and Bologna, 2020). The prefaces of books 6–11 and the first two entries of book 6: English by Sean Coughlin (ancientmedicine.org, 2023). All eleven books: a free French version by H. Fayard (1548). An unreviewed machine translation into English of Kühn XI and XII, the volumes containing these books, was posted at Source Library (sourcelibrary.org) during 2026. The drafts were translated from the Greek alone.
 
 ## Source and units
 - Greek: C. G. Kühn, *Claudii Galeni Opera Omnia* vol. XI p. 789 to vol. XII p. 377 (Leipzig 1826), First1KGreek `urn:cts:greekLit:tlg0057.tlg075.1st1K-grc1`, CC BY-SA 4.0. Config: `pipeline/firstdrafts/configs/simpl-med-6-11.json`.
@@ -26,3 +26,9 @@ Each passage translated twice, independently: rendering A by `claude-fable-5-1`,
 3. The second judge draw judged all 6,810 items again, as in books 1–5, so the gate and the item verdicts come from the same run.
 
 One model family translates, back-translates and judges, so the checks share lineage with the translators.
+
+## Book prefaces under the wrong book, and book 6's preface missing (reported 2026-12-13)
+Reported by Sean Coughlin by email on 2026-12-13. The text between a book's `<div>` and its first entry, the book's preface, had no unit marker of its own, so `generic.py` glued it to the last entry of the book before: the prefaces of books 7–11 are in Simp.6.9.8 (358 Greek words of book 7), Simp.7.12.32 (149 of book 8), Simp.8.24.2 (871 of book 9), Simp.9.3.40 (1,216 of book 10) and Simp.10.2.30 (184 of book 11). Book 6's preface (1,411 Greek words) was glued to book 5 and dropped by the keep filter, so it was never drafted. The fault is fixed in `generic.py` (`marker_ref` on the book level, set in `configs/simpl-med-6-11.json`): rebuilt, the units give six prefaces of their own (6.pr to 11.pr), five shortened entries, and 8.24.2 (22 words) joined to 8.24.1. The files in this folder and the pages still hold the old units until those units are drafted and checked again. Every other unit is unchanged. The credit for the English of the prefaces and the first two entries of book 6 is corrected to Sean Coughlin (it said "M. Coughlin"). Printed Vol. I, set from these drafts, carries the same fault.
+
+## Shared doubts counted in the verdict (2026-12-13)
+A new check (e) marks a passage "in doubt" when both translators listed the same Greek word as unsure (`firstdrafts_v04_doubt_note.md`). 195 of 548 passages have a shared doubt. Of the 521 passages that passed (a)–(c), 331 now pass and 190 are in doubt; the earlier verdicts are kept in `checks.json` (`verdict_without_e`).

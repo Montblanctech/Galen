@@ -21,3 +21,9 @@ Each passage translated twice, independently: rendering A by `claude-fable-5-1`,
 - Flags, places for a reader to look, not confirmed errors: the fidelity check flags 117 of 1,890 sentence pairs in A (61.9 per 1,000) and 122 of 1,942 in B (62.8) (`fidelity_*.json`); the names check flags 191 pairs in A (101.1 per 1,000) and 197 in B (101.4) (`names_*.json`). They play no part in the verdicts.
 
 One model family translates, back-translates and judges, so the checks share lineage with the translators.
+
+## Book openings under the wrong book, corrected (2026-12-13)
+A Kühn page marker just before a book's first `<div>` still carries the previous book, and `units.py` read a unit's books from every token, markers included, so a unit holding a book's title and first lines listed two books and was filed under the first. 1 unit were on the wrong book page: K14.106. Their `books` field in `units.jsonl` now names only the book their words belong to, and the book pages are rebuilt; the Greek, renderings and checks of these units are unchanged. Found in the audit that followed Sean Coughlin's report of the same fault in *Simple Drugs* books 6–11; see `CHANGELOG.md`. The printed volume set from these drafts carries the same misplacement.
+
+## Shared doubts counted in the verdict (2026-12-13)
+A new check (e) marks a passage "in doubt" when both translators listed the same Greek word as unsure (`firstdrafts_v04_doubt_note.md`). 167 of 209 passages have a shared doubt. Of the 206 passages that passed (a)–(c), 41 now pass and 165 are in doubt; the earlier verdicts are kept in `checks.json` (`verdict_without_e`).
