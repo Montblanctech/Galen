@@ -743,6 +743,10 @@ def cmd_score(slug: str, key_path: Path | None, subset: str | None) -> None:
         (out / "reference" / "reference_agreement_items.jsonl").write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in d["items"]), encoding="utf-8")
     name = "checks_calibration.json" if subset == "calibration" else "checks.json"
     (out / name).write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
+    if name == "checks.json":   # (e) shared doubts, reported beside a-d; doubts.APPLY_TO_VERDICT decides whether they count
+        import doubts
+        doubts.apply(slug, doubts.APPLY_TO_VERDICT)
+        result = json.loads((out / name).read_text(encoding="utf-8"))
     print(json.dumps(result["summary"], ensure_ascii=False, indent=1))
     if d and subset == "calibration":
         halt = [t for t, v in d["per_rendering"].items() if v["below_halt_line"]]

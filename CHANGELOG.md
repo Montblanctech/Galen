@@ -5,6 +5,9 @@ dated on release and each gets a Zenodo DOI.
 
 ## [Unreleased]
 
+### Prepared, not applied: shared doubts as check (e) (2026-12-13)
+- `pipeline/firstdrafts/doubts.py`: the source words both translators listed as unsure, per passage, recorded as `e` in `checks.json` by `checks.py score` and shown on the page ("Both translators unsure of: …"). Whether they count in the verdict is open (`doubts.APPLY_TO_VERDICT`, off); the numbers and the two options are in `firstdrafts_v04_doubt_note.md`. Prompted by Sean Coughlin's reading of *Simple Drugs* 6.1.1, which passed all three checks although both translators had listed τρίψις and εἰληφυῖα as unsure. No data or page is changed yet.
+
 ### Corrected: book openings filed under the wrong book, and a credit (2026-12-13)
 Reported by Sean Coughlin (Czech Academy of Sciences) by email on 2026-12-13, for *Simple Drugs*; every work was then audited.
 

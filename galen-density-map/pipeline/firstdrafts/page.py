@@ -256,7 +256,7 @@ def main() -> None:
     s = checks.get("summary", {})
 
     def mark(v: str) -> str:
-        cls = {"pass": "ok", "fail": "bad", "n/a": "na", "not_run": "na", "missing": "na", "judge_failed_gate": "na", "mixed": "mixed", "insufficient": "na"}.get(v, "na")
+        cls = {"pass": "ok", "fail": "bad", "n/a": "na", "not_run": "na", "missing": "na", "judge_failed_gate": "na", "mixed": "mixed", "insufficient": "na", "doubt": "mixed"}.get(v, "na")
         return f'<span class="chk {cls}" title="{esc(v)}">{esc(v)}</span>'
 
     # the original-language column is marked as such, so a screen reader reads it with the right voice (2026-11-13 audit)
@@ -330,6 +330,12 @@ def main() -> None:
 <div class="col eng a"><div class=ch>Rendering A (fable-5-1){' · unsure: ' + esc(', '.join(((rend['A'].get(uid) or {}).get('response') or {}).get(uk, []) or [])) if ((rend['A'].get(uid) or {}).get('response') or {}).get(uk) else ''}</div>{highlight(a_eng, spans_a, mk, T['label']) if a_eng else '<em class=small>no rendering</em>'}</div>
 <div class="col eng b"><div class=ch>Rendering B (opus-5-5){' · unsure: ' + esc(', '.join(((rend['B'].get(uid) or {}).get('response') or {}).get(uk, []) or [])) if ((rend['B'].get(uid) or {}).get('response') or {}).get(uk) else ''}</div>{highlight(b_eng, spans_b, mk, T['label']) if b_eng else '<em class=small>no rendering</em>'}</div>
 </div>""")
+        # (e) shared doubts (doubts.py, 2026-12-13): the source words both translators said they were unsure of, shown on
+        # every page that has them, whether or not they count in the verdict (Sean Coughlin's southernwood case, Simp. 6.1.1)
+        sh = (ck.get("e") or {}).get("shared") or []
+        if sh:
+            parts.append(f'<div class="flags doubts">Both translators unsure of: <span lang={src_lang}>{esc(", ".join(sh))}</span>. '
+                         f'Agreement checks cannot vouch for these words; read them against the {esc(T["adj"])}.</div>')
         if P:
             parts.append(flags_html(flags.get(uid, []), src_lang))
         if rows:

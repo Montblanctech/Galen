@@ -193,3 +193,13 @@ def test_units_py_page_marker_before_a_book_div_keeps_the_previous_book(tmp_path
     toks = units.tei_tokens(write_tei(tmp_path, body))
     by = {t["surface"]: t.get("book") for t in toks}
     assert by.get("[11]") == "1" and by["γ"] == "2"
+
+
+# (e) shared doubts, 2026-12-13: Sean Coughlin's southernwood case (Simp. 6.1.1) passed (a), (b) and (c) although both
+# translators listed τρίψις and εἰληφυῖα as words they were unsure of.
+def test_shared_doubts_match_accent_blind_and_inside_phrases():
+    import doubts
+    a = ["τρίψις", "εἰληφυῖα", "εἴτε τὸ πρὸς τούτοις ἓν ἐκ πολλῶν δηλοῦσιν", "συγχωρήσειεν"]
+    b = ["τριψις", "εἰληφυῖα αὐτοῦ", "εἴτε τὸ πρὸς τούτοις ἓν ἐκ πολλῶν δηλοῦσιν", "ὠμηλύσει"]
+    assert doubts.shared_doubts(a, b) == ["τρίψις", "εἰληφυῖα", "εἴτε τὸ πρὸς τούτοις ἓν ἐκ πολλῶν δηλοῦσιν"]
+    assert doubts.shared_doubts(["ἀβρότονον"], ["ἀψίνθιον"]) == [] and doubts.shared_doubts([], ["x"]) == []
