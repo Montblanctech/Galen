@@ -25,3 +25,6 @@ All checks were made through the Claude Code command-line tool, with `claude-son
 The fidelity and names checks strip this work's volume.page markers (such as `[12.378]`) as well as plain page markers; before this fix almost every passage was flagged for an added number. The other works' results are unchanged.
 
 One model family translates, back-translates and judges, so the checks share lineage with the translators.
+
+## Book openings under the wrong book, corrected (2026-12-13)
+A Kühn page marker just before a book's first `<div>` still carries the previous book, and `units.py` read a unit's books from every token, markers included, so a unit holding a book's title and first lines listed two books and was filed under the first. 9 units were on the wrong book page: K12.498, K12.599, K12.696, K12.804, K12.894, K13.1, K13.116, K13.228, K13.321. Their `books` field in `units.jsonl` now names only the book their words belong to, and the book pages are rebuilt; the Greek, renderings and checks of these units are unchanged. Found in the audit that followed Sean Coughlin's report of the same fault in *Simple Drugs* books 6–11; see `CHANGELOG.md`. The printed volume set from these drafts carries the same misplacement.

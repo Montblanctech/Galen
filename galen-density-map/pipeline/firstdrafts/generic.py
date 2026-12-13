@@ -166,6 +166,14 @@ def tei_tokens(xml_path, cfg: dict) -> list[dict]:
                     state[deeper] = None
                 if u["reset_ref_on_level"]:
                     state["page"] = None
+                # a level with "marker_ref" opens a unit of its own where it starts, so the text between this level's
+                # start and its first break (a book's preface) is not glued to the previous book's last entry
+                # (fixed 2026-12-13: in Simple Drugs 6-11 each preface sat in the prior book's last entry, and book 6's,
+                # glued to book 5, was dropped by the keep filter)
+                if lv.get("marker_ref"):
+                    ref = lv["marker_ref"].format(**{x: state[x] for x in names})
+                    state["page"] = ref
+                    toks.append({"surface": f"[{ref}]", "page": ref, "chapter": chap(), "book": state.get("book"), "head": False, "pb": True, "level": True})
                 break
         if _matches(el, "pb", brk):
             n = el.get(brk.get("attr", "n"))
@@ -207,7 +215,7 @@ def unit_boundaries(toks: list[dict], ucfg: dict) -> list[int]:
     min_tokens = int(ucfg["min_tokens"])
     n = len(toks)
     is_end = [(not t.get("pb")) and is_end_s(t["surface"]) for t in toks]
-    boundaries = [0]
+    boundaries, hard = [0], set()
     for i, t in enumerate(toks):
         if t.get("pb") and i > 0:
             j = i - 1
@@ -219,10 +227,16 @@ def unit_boundaries(toks: list[dict], ucfg: dict) -> list[int]:
                 continue
             if cut > boundaries[-1]:
                 boundaries.append(cut)
+                if t.get("level"):
+                    hard.add(cut)
     boundaries.append(n)
     merged = [boundaries[0]]
     for b in boundaries[1:]:
         if b - merged[-1] < min_tokens and len(merged) > 1 and b != n:
+            # a short unit just before a level marker (a book's last entry before the next preface) joins the unit
+            # before it, never the preface after it; elsewhere a short unit joins the next one, as before
+            if b in hard and merged[-1] not in hard:
+                merged[-1] = b
             continue
         merged.append(b)
     boundaries = merged
@@ -615,7 +629,8 @@ def build(cfg: dict) -> dict:
         wds = [t for t in seg if not t.get("pb")]
         pages = _ordered([t["page"] for t in seg], u["ref_sort"])
         chapters = _ordered([t["chapter"] for t in seg], u["chapter_sort"])
-        books = _ordered([t.get("book") for t in seg], u["book_sort"])
+        # from the words, not the markers (see units.py, 2026-12-13): a page marker before a book's <div> carries the book before
+        books = _ordered([t.get("book") for t in wds], u["book_sort"])
         if not pages:
             pages = [chapters[0] if chapters else str(k + 1)]
         uid = f"{ident['prefix']}{pages[0]}" + (f"{ident['range']}{pages[-1]}" if len(pages) > 1 else "")

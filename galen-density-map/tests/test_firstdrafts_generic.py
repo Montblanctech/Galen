@@ -133,3 +133,63 @@ def test_galen_config_reproduces_published_adversus_lycum():
     assert new == old
     import csv
     assert res["targets"] == [{**r, "target_no": int(r["target_no"])} for r in csv.DictReader((PUBLISHED / "targets.csv").open(encoding="utf-8"))]
+
+
+# Regression, 2026-12-13 (reported by Sean Coughlin for Simple Drugs 6-11): a book's preface, the text between the book
+# div and its first section, had no marker of its own, so it was glued to the last entry of the book before, and the
+# keep filter then dropped book 6's preface with book 5. `marker_ref` on the book level opens a unit there.
+def test_marker_ref_gives_a_book_preface_its_own_unit(tmp_path):
+    body = ('<div type="textpart" subtype="book" n="6"><div type="textpart" subtype="chapter" n="1">'
+            '<div type="textpart" subtype="section" n="1"><p>Una duae.</p></div></div></div>'
+            '<div type="textpart" subtype="book" n="7"><head>LIBER VII</head><p>Prooemium longum est.</p>'
+            '<div type="textpart" subtype="chapter" n="1"><div type="textpart" subtype="section" n="1"><p>Tres quattuor.</p></div></div></div>')
+    xml = write_tei(tmp_path, body)
+    old = lat_cfg()
+    toks = generic.tei_tokens(xml, old)
+    surf = [t["surface"] for t in toks]
+    # without marker_ref, book 7's title and preface sit in the unit of 6.1.1, the last entry of book 6
+    assert units_of(toks, generic.unit_boundaries(toks, old["unit"]))[0] == surf[:surf.index("[7.1.1]")]
+    new = lat_cfg()
+    new["unit"]["levels"] = [dict(new["unit"]["levels"][0], marker_ref="{book}.pr"), new["unit"]["levels"][1]]
+    toks = generic.tei_tokens(xml, new)
+    units = units_of(toks, generic.unit_boundaries(toks, new["unit"]))
+    assert units == [["[6.pr]", "[6.1.1]", "Una", "duae."], ["[7.pr]", "LIBER", "VII", "Prooemium", "longum", "est."],
+                     ["[7.1.1]", "Tres", "quattuor."]]
+    assert {t["book"] for t in toks if t["surface"] in ("Prooemium", "LIBER")} == {"7"}
+
+
+def test_short_entry_before_a_preface_joins_the_entry_before_it(tmp_path):
+    body = ('<div type="textpart" subtype="book" n="8"><div type="textpart" subtype="chapter" n="1">'
+            '<div type="textpart" subtype="section" n="1"><p>a b c d e.</p></div>'
+            '<div type="textpart" subtype="section" n="2"><p>f.</p></div></div></div>'
+            '<div type="textpart" subtype="book" n="9"><p>g h i j k.</p>'
+            '<div type="textpart" subtype="chapter" n="1"><div type="textpart" subtype="section" n="1"><p>l m n o p.</p></div></div></div>')
+    xml = write_tei(tmp_path, body)
+    cfg = lat_cfg(min_tokens=3)
+    cfg["unit"]["levels"] = [dict(cfg["unit"]["levels"][0], marker_ref="{book}.pr"), cfg["unit"]["levels"][1]]
+    toks = generic.tei_tokens(xml, cfg)
+    units = units_of(toks, generic.unit_boundaries(toks, cfg["unit"]))
+    # 8.1.2 ('f.') is too short: it joins 8.1.1, never the preface of book 9
+    assert ["[8.1.2]", "f."] == units[0][-2:] and units[1][0] == "[9.pr]"
+
+
+# Regression, 2026-12-13: in page-based works a <pb> just before a book div still carries the previous book, so a unit's
+# books must come from its words, not from every token in it (the opening of book N+1 was filed under book N).
+def test_page_marker_before_a_book_div_keeps_the_previous_book(tmp_path):
+    body = ('<div type="textpart" subtype="book" n="1"><p><pb n="10"/>α β.</p></div><pb n="11"/>'
+            '<div type="textpart" subtype="book" n="2"><head>ΒΙΒΛΙΟΝ Β.</head><p>γ δ.</p></div>')
+    xml = write_tei(tmp_path, body)
+    toks = generic.tei_tokens(xml, pb_cfg())
+    by = {t["surface"]: t.get("book") for t in toks}
+    assert by["[11]"] == "1" and by["ΒΙΒΛΙΟΝ"] == "2" and by["γ"] == "2"
+    unit = [t for t in toks if t["surface"] in ("[11]", "ΒΙΒΛΙΟΝ", "Β.", "γ", "δ.")]
+    assert generic._ordered([t.get("book") for t in unit if not t.get("pb")], "int") == ["2"]
+
+
+def test_units_py_page_marker_before_a_book_div_keeps_the_previous_book(tmp_path):
+    units = pytest.importorskip("units")  # the page-based splitter of the Galen works (needs beta_code)
+    body = ('<div type="textpart" subtype="book" n="1"><p><pb n="10"/>α β.</p></div><pb n="11"/>'
+            '<div type="textpart" subtype="book" n="2"><head>ΒΙΒΛΙΟΝ Β.</head><p>γ δ.</p></div>')
+    toks = units.tei_tokens(write_tei(tmp_path, body))
+    by = {t["surface"]: t.get("book") for t in toks}
+    assert by.get("[11]") == "1" and by["γ"] == "2"

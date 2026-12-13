@@ -204,7 +204,9 @@ def main() -> None:
         wds = [t for t in seg if not t.get("pb")]
         pages = sorted({t["page"] for t in seg if t["page"]}, key=int)
         chapters = sorted({t["chapter"] for t in seg if t["chapter"]}, key=chapter_key)
-        books = sorted({t.get("book") for t in seg if t.get("book")}, key=int)
+        # the book is taken from the words, not the page markers: a page marker just before a book's first <div> still
+        # carries the previous book, which filed each book's title and opening lines under the book before it (2026-12-13)
+        books = sorted({t.get("book") for t in wds if t.get("book")}, key=int)
         uid = f"K{w['kuhn_vol_short']}.{pages[0]}" + (f"-{pages[-1]}" if len(pages) > 1 else "")
         while any(u["unit_id"] == uid for u in units):
             uid += "x"
