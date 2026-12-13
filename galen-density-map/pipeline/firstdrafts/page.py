@@ -274,14 +274,14 @@ def main() -> None:
 {meth_html(w, T, slug, built, P)}
 """]
     # summary table
-    app.append(f"<table class=sum><tr>{'<th>books</th>' if P else ''}<th>units</th><th>{T['adj']} words</th><th>targets</th><th>(a) back-translation pass</th><th>(b) A/B agreement pass</th><th>(c) {T['lex']['short']} judge pass</th><th>units failing ≥2 checks</th>{'<th>flags A / B</th>' if P else ''}</tr>")
+    app.append(f"<table class=sum><tr>{'<th>books</th>' if P else ''}<th>units</th><th>{T['adj']} words</th><th>targets</th><th>(a) back-translation pass</th><th>(b) A/B agreement pass</th><th>(c) {T['lex']['short']} judge pass</th><th>units failing ≥2 checks</th><th>units in doubt (e)</th>{'<th>flags A / B</th>' if P else ''}</tr>")
     def rs(k, s=s):
         v = s.get(k) or {}
         return f"{v.get('pass', '–')}/{(v.get('pass') or 0) + (v.get('fail') or 0)}" if v else "not run"
     def sum_row(s, us, n_t, lead="", gate=None, tail=""):
         g = gate if gate else (' · judge gate ' + str((s.get('c_gate') or {}).get('correct')) + '/' + str((s.get('c_gate') or {}).get('controls')) if s.get('c_gate') else '')
         return (f"<tr>{lead}<td>{len(us)}</td><td>{sum(int(u.get('n_tokens', 0)) for u in us)}</td><td>{n_t}</td><td>{rs('a', s)}</td><td>{rs('b', s)} (term level {(s.get('b_term_level') or {}).get('pct', '–')}%)</td>"
-                f"<td>{rs('c', s)}{g}</td><td>{(s.get('unit_verdicts') or {}).get('fail', 0)}</td>{tail}</tr>")
+                f"<td>{rs('c', s)}{g}</td><td>{(s.get('unit_verdicts') or {}).get('fail', 0)}</td><td>{(s.get('unit_verdicts') or {}).get('doubt', 0)}</td>{tail}</tr>")
     if P:
         for ps, ss, pm, us in psum:
             ids = {u["unit_id"] for u in us}
@@ -290,7 +290,7 @@ def main() -> None:
         app.append("</table>")
     else:
         app.append(sum_row(s, units, meta.get('n_targets', '')) + "</table>")
-    app.append(f"<p class=\"small meth\">Check (a): the English back-translated into {T['adj']} by a third model shares at least half of the unit's term lemmas with the source. Check (b): the two renderings agree on at least 70% of the unit's target terms. Check (c): a model judge, salted with 10 planted errors and 10 anchors it had to get right, finds at least 80% of the term renderings within the {T['lex']['short']} entry's senses, with at most 2 outside. A unit fails when it fails two of three.</p>")
+    app.append(f"<p class=\"small meth\">Check (a): the English back-translated into {T['adj']} by a third model shares at least half of the unit's term lemmas with the source. Check (b): the two renderings agree on at least 70% of the unit's target terms. Check (c): a model judge, salted with 10 planted errors and 10 anchors it had to get right, finds at least 80% of the term renderings within the {T['lex']['short']} entry's senses, with at most 2 outside. A unit fails when it fails two of three. Check (e), added 2026-12-13: a unit that would pass but where both translators listed the same {T['adj']} word as unsure is marked in doubt and does not pass, however well the renderings agree (firstdrafts_v04_doubt_note.md).</p>")
     if P:
         app.append(f"<p class=\"small meth\">Flags, under each passage: {FLAG_NOTE}. Sentence by sentence, each rendering is compared with the Greek for numbers, negations and words of more or less, "
                      "and for the names of drugs and parts of the body (a name in the English with none in the Greek, or a name in the Greek with none in the English). "

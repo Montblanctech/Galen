@@ -92,6 +92,12 @@ A unit fails when it fails two of the three (thresholds pre-registered in `check
   targets, get the weakest check), a rendering in range but wrong for this passage, anything outside the target
   words. Targets without an entry are not judged at all.
 
+- **(e) Shared doubts** (added 2026-12-13, `doubts.py`, `firstdrafts_v04_doubt_note.md`). Each translator returns a
+  list of the source words it is unsure of. A unit that passes (a)–(c) but where both lists name the same word
+  (accent-blind, or one word inside the other's phrase) is marked "doubt" and does not pass; the verdict without (e)
+  is kept beside it. *Cannot catch:* a word neither model doubts. It was added after a scholar showed a passage that
+  passed (a)–(c) with both models agreeing on a wrong sense of a word both had listed as unsure.
+
 None of the checks reads the passage as a scholar would. A passage without the red rule is not checked; it only did
 not fail. The reference check (d), on calibration passages with a published human translation, is reported beside
 the three and is never part of the verdict.
