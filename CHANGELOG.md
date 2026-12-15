@@ -5,6 +5,19 @@ dated on release and each gets a Zenodo DOI.
 
 ## [Unreleased]
 
+### Corrected: chapter labels on the first section of a book or chapter (2026-12-15)
+
+The label above 121 passages in 13 works listed a chapter the passage doesn't contain. It was always the chapter just
+before, and usually the last chapter of the previous book, so a book's opening passage read like "K. XIII 946, ch. 6.17,
+7.1" instead of "ch. 7.1". Cause: the same page-marker bug fixed for books on 2026-12-13. A page marker just before a new
+book's or chapter's first `<div>` still carries the chapter before, and the label was taken from every token, markers
+included. `units.py` and `generic.py` now take chapters from the words; the marker list is kept only for the id fallback,
+so no unit id changes. The `chapters` field was corrected in each published `units.jsonl` (adversus-lycum 2,
+comp-per-genera 16, comp-sec-locos 12, de-antidotis 4, de-humero 14, de-plenitudine 2, difficultate-respirationis 8,
+in-hipp-acut 38, in-hipp-salubri 7, morbi-temporibus 2, purgantium-facultate 1, simpl-med-1-5 13, theriac-pisonem 2),
+checked by re-splitting each First1KGreek text. Greek, English, checks and verdicts are unchanged. A new test checks
+that no published passage lists a chapter of a book it isn't in.
+
 ### Corrected: wrong book numbers in the drafts' book headings (2026-12-15)
 - **What was wrong.** The Greek heads some books with a letter counted as its place in the alphabet (ΒΙΒΛΙΟΝ Ζ for book 6, Η for 7, Θ for 8, Ι for 9, Κ for 10, Λ for 11). Where the drafts read the letter as a Greek numeral instead (Ζ = 7, Η = 8, … Λ = 30), their English heading names the wrong book. 16 headings across three works: *Simple Drugs* books 6–11, A on 7.pr and 8.pr, B on 6.pr, 7.pr, 8.pr, 9.pr and 11.pr ("Book 30 [Λ]"); *Composition of Drugs by Kind*, A on book 7, B on books 6 and 7; *Composition of Drugs by Place*, A on books 6 and 8, B on books 6–9. Every other book heading in all seventeen works was read and names its own book.
 - **Fixed on the page.** `page.py` (`BOOK_HEAD_FIX`) puts the right book number in those 16 headings on the pages and in `data.json`. Each fix names the exact wrong heading, so a fresh draft is left alone. The renderings, back-translations, checks and verdicts are unchanged (the translators' own doubt notes on these letters still show), and the Greek is shown as the edition prints it.

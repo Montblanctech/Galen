@@ -628,11 +628,14 @@ def build(cfg: dict) -> dict:
         seg = toks[boundaries[k]:boundaries[k + 1]]
         wds = [t for t in seg if not t.get("pb")]
         pages = _ordered([t["page"] for t in seg], u["ref_sort"])
-        chapters = _ordered([t["chapter"] for t in seg], u["chapter_sort"])
+        # chapters from the words, like books (2026-12-15): a page marker before a chapter's <div> carries the chapter before.
+        # The marker-inclusive list is kept only for the id fallback below, so unit ids do not change.
+        seg_chapters = _ordered([t["chapter"] for t in seg], u["chapter_sort"])
+        chapters = _ordered([t["chapter"] for t in wds], u["chapter_sort"])
         # from the words, not the markers (see units.py, 2026-12-13): a page marker before a book's <div> carries the book before
         books = _ordered([t.get("book") for t in wds], u["book_sort"])
         if not pages:
-            pages = [chapters[0] if chapters else str(k + 1)]
+            pages = [seg_chapters[0] if seg_chapters else str(k + 1)]
         uid = f"{ident['prefix']}{pages[0]}" + (f"{ident['range']}{pages[-1]}" if len(pages) > 1 else "")
         while any(x["unit_id"] == uid for x in units):
             uid += "x"

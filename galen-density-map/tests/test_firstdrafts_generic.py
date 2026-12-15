@@ -195,6 +195,29 @@ def test_units_py_page_marker_before_a_book_div_keeps_the_previous_book(tmp_path
     assert by.get("[11]") == "1" and by["γ"] == "2"
 
 
+# Regression, 2026-12-15: the same page marker also carries the previous chapter, so a book's opening section was
+# labelled with the last chapter of the book before ("K. XIII 946, ch. 6.17, 7.1"). Chapters come from the words too.
+def test_page_marker_before_a_chapter_div_keeps_the_previous_chapter(tmp_path):
+    body = ('<div type="textpart" subtype="book" n="1"><div type="textpart" subtype="chapter" n="5"><p><pb n="10"/>α β.</p>'
+            '</div></div><pb n="11"/><div type="textpart" subtype="book" n="2"><div type="textpart" subtype="chapter" n="1">'
+            '<head>ΒΙΒΛΙΟΝ Β.</head><p>γ δ.</p></div></div>')
+    toks = generic.tei_tokens(write_tei(tmp_path, body), pb_cfg())
+    unit = [t for t in toks if t["surface"] in ("[11]", "ΒΙΒΛΙΟΝ", "Β.", "γ", "δ.")]
+    words = [t["chapter"] for t in unit if not t.get("pb")]
+    assert len(set(words)) == 1 and words[0] != [t for t in unit if t.get("pb")][0]["chapter"]
+
+
+def test_published_units_list_only_chapters_of_their_own_books():
+    root = Path(__file__).resolve().parents[1] / "outputs" / "firstdrafts"
+    for f in sorted(root.glob("*/units.jsonl")):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            u = json.loads(line)
+            books = set(u.get("books") or [])
+            for c in u.get("chapters") or []:
+                if "." in c and books:
+                    assert c.split(".")[0] in books, (f.parent.name, u["unit_id"], c, sorted(books))
+
+
 # (e) shared doubts, 2026-12-13: Sean Coughlin's southernwood case (Simp. 6.1.1) passed (a), (b) and (c) although both
 # translators listed τρίψις and εἰληφυῖα as words they were unsure of.
 def test_shared_doubts_match_accent_blind_and_inside_phrases():
