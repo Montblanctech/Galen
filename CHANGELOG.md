@@ -5,6 +5,11 @@ dated on release and each gets a Zenodo DOI.
 
 ## [Unreleased]
 
+### Corrected: wrong book numbers in the drafts' book headings (2026-12-15)
+- **What was wrong.** The Greek heads some books with a letter counted as its place in the alphabet (ΒΙΒΛΙΟΝ Ζ for book 6, Η for 7, Θ for 8, Ι for 9, Κ for 10, Λ for 11). Where the drafts read the letter as a Greek numeral instead (Ζ = 7, Η = 8, … Λ = 30), their English heading names the wrong book. 16 headings across three works: *Simple Drugs* books 6–11, A on 7.pr and 8.pr, B on 6.pr, 7.pr, 8.pr, 9.pr and 11.pr ("Book 30 [Λ]"); *Composition of Drugs by Kind*, A on book 7, B on books 6 and 7; *Composition of Drugs by Place*, A on books 6 and 8, B on books 6–9. Every other book heading in all seventeen works was read and names its own book.
+- **Fixed on the page.** `page.py` (`BOOK_HEAD_FIX`) puts the right book number in those 16 headings on the pages and in `data.json`. Each fix names the exact wrong heading, so a fresh draft is left alone. The renderings, back-translations, checks and verdicts are unchanged (the translators' own doubt notes on these letters still show), and the Greek is shown as the edition prints it.
+- Pages of the three works rebuilt; nothing else on the site changes but the sitemap dates.
+
 ### Changed: shared doubts as check (e), counted in the verdict (2026-12-13)
 - `pipeline/firstdrafts/doubts.py`: the source words both translators listed as unsure, per passage, recorded as `e` in `checks.json` by `checks.py score` and shown on the page ("Both translators unsure of: …"). Prompted by Sean Coughlin's reading of *Simple Drugs* 6.1.1, which passed all three checks although both translators had listed τρίψις and εἰληφυῖα as unsure.
 - **Adopted in the verdict** (`doubts.APPLY_TO_VERDICT = True`), in a dated note written first (`firstdrafts_v04_doubt_note.md`): a passage that passes (a)–(c) but has a shared doubt reads "in doubt", not "pass". This changes the pre-registered unit rule after the fact, so both sets of verdicts are kept and reported side by side. Across all seventeen works, passing passages fall from 3,712 to 1,469 of 3,924; 2,243 are now in doubt. No model was called again.
