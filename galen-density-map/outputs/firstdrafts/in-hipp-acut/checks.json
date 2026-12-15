@@ -14,6 +14,52 @@
  "work": "in-hipp-acut",
  "subset": null,
  "units": {
+  "K15.514": {
+   "locus": "K. XV 514",
+   "difficulty_tier": "low",
+   "punch_density_per100": 0.0,
+   "a": {
+    "verdict": "pass",
+    "A": {
+     "term_recall": 1.0,
+     "n_terms": 1,
+     "content_recall": 0.611,
+     "n_content": 18,
+     "bt_tokens": 33,
+     "verdict": "pass"
+    },
+    "B": {
+     "term_recall": 1.0,
+     "n_terms": 1,
+     "content_recall": 0.556,
+     "n_content": 18,
+     "bt_tokens": 32,
+     "verdict": "pass"
+    }
+   },
+   "b": {
+    "n": 1,
+    "agree": 1,
+    "rate": 1.0,
+    "verdict": "pass"
+   },
+   "c": {
+    "verdict": "n/a",
+    "n": 0
+   },
+   "d": null,
+   "verdict": "pass",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "θερμάσμασι",
+     "διαλῦσαι"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "pass"
+  },
   "K15.514-515": {
    "locus": "K. XV 514–515",
    "difficulty_tier": "low",
@@ -22479,38 +22525,38 @@
   }
  },
  "summary": {
-  "n_units": 405,
+  "n_units": 406,
   "unit_verdicts": {
-   "pass": 172,
+   "pass": 173,
    "fail": 37,
    "doubt": 194,
    "mixed": 1,
    "insufficient": 1
   },
   "a": {
-   "pass": 332,
+   "pass": 333,
    "fail": 66,
    "n_a_or_not_run": 7,
-   "pass_pct": 83.4,
+   "pass_pct": 83.5,
    "wilson95": [
-    79.45,
-    86.75
+    79.5,
+    86.78
    ]
   },
   "b": {
-   "pass": 293,
+   "pass": 294,
    "fail": 111,
    "n_a_or_not_run": 1,
-   "pass_pct": 72.5,
+   "pass_pct": 72.6,
    "wilson95": [
-    67.98,
-    76.65
+    68.05,
+    76.71
    ]
   },
   "c": {
    "pass": 378,
    "fail": 26,
-   "n_a_or_not_run": 1,
+   "n_a_or_not_run": 2,
    "pass_pct": 93.6,
    "wilson95": [
     90.74,
@@ -22518,11 +22564,11 @@
    ]
   },
   "b_term_level": {
-   "n": 2820,
-   "agree": 2203,
-   "pct": 78.12,
+   "n": 2821,
+   "agree": 2204,
+   "pct": 78.13,
    "wilson95": [
-    76.56,
+    76.57,
     79.61
    ]
   },
@@ -22537,18 +22583,18 @@
     ]
    },
    "fourway_only": {
-    "n": 1867,
-    "agree": 1431,
-    "pct": 76.65,
+    "n": 1868,
+    "agree": 1432,
+    "pct": 76.66,
     "wilson95": [
-     74.67,
-     78.51
+     74.69,
+     78.52
     ]
    }
   },
   "a_mean_term_recall": {
    "A": 0.708,
-   "B": 0.689
+   "B": 0.69
   },
   "a_mean_content_recall": {
    "A": 0.612,
@@ -22562,6 +22608,7 @@
    "defective_anchor_misses": 0,
    "note": ""
   },
+  "c_gates_small_sheets": null,
   "c_exploratory_not_preregistered": null,
   "c_item_level": {
    "A": {
@@ -22578,14 +22625,14 @@
   "d_reference_agreement": null,
   "memory_consistency": {
    "A": {
-    "n_with_prior": 1789,
-    "consistent": 1550,
-    "pct": 86.64
+    "n_with_prior": 1790,
+    "consistent": 1551,
+    "pct": 86.65
    },
    "B": {
-    "n_with_prior": 1785,
-    "consistent": 1540,
-    "pct": 86.27
+    "n_with_prior": 1786,
+    "consistent": 1541,
+    "pct": 86.28
    }
   },
   "uncertain_flags": {
@@ -22593,18 +22640,18 @@
    "B": 123
   },
   "density_vs_disagreement_spearman": {
-   "rho": -0.031,
-   "n": 404
+   "rho": -0.025,
+   "n": 405
   },
   "e_shared_doubt": {
    "units_with_shared_doubt": 219,
-   "of_units": 405,
+   "of_units": 406,
    "passing_units_with_shared_doubt": 194,
    "applied_to_verdict": true,
    "rule": "doubts.py (2026-12-13): an entry both translators list as unsure"
   },
   "unit_verdicts_without_e": {
-   "pass": 366,
+   "pass": 367,
    "fail": 37,
    "mixed": 1,
    "insufficient": 1

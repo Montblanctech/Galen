@@ -1,30 +1,31 @@
 {
- "units": 548,
+ "units": 553,
  "per_rendering": {
   "A": {
-   "units_with_translation": 548,
-   "anchored": 548,
-   "markers_match": 548,
-   "bead_1:1": 3591,
-   "bead_2:1": 214,
-   "bead_1:2": 23
+   "units_with_translation": 553,
+   "anchored": 553,
+   "markers_match": 553,
+   "bead_1:1": 3631,
+   "bead_2:1": 216,
+   "bead_1:2": 24
   },
   "B": {
-   "units_with_translation": 548,
-   "anchored": 547,
-   "markers_match": 547,
-   "bead_1:1": 3456,
-   "bead_1:2": 352,
-   "bead_2:1": 117
+   "units_with_translation": 553,
+   "anchored": 552,
+   "markers_match": 552,
+   "bead_1:1": 3476,
+   "bead_1:2": 381,
+   "bead_2:1": 115,
+   "bead_0:1": 2
   }
  },
  "term_table": {
-  "rows": 3488,
-  "with_lsj_entry": 3395,
-  "both_rendered": 3488,
-  "agree": 2831,
-  "disagree": 657,
+  "rows": 3528,
+  "with_lsj_entry": 3434,
+  "both_rendered": 3528,
+  "agree": 2857,
+  "disagree": 671,
   "uncertain_A": 27,
-  "uncertain_B": 113
+  "uncertain_B": 114
  }
 }

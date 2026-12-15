@@ -1,4 +1,5 @@
 unit_id,target_no,surface,surface_clean,odycy_lemma,dilemma_lemma,pos,punch_tier,tier_v3,fourway,class,page
+K15.514,12,πλευροῦ,πλευροῦ,πλευρόν,πλευρόν,NOUN,,,genuinely_hard,fourway:genuinely_hard,514
 K15.514-515,39,ἐξηγήσεις,ἐξηγήσεις,ἐξηγήσεις,ἐξήγησις,NOUN,,,genuinely_hard,fourway:genuinely_hard,515
 K15.514-515,62,ἐμὴν,ἐμὴν,ἐμός,ἐμός,ADJ,,,genuinely_hard,fourway:genuinely_hard,515
 K15.514-515,67,ἀποδείξεις,ἀποδείξεις,ἀποδείξις,ἀποδείκνυμι,NOUN,,,genuinely_hard,fourway:genuinely_hard,515

@@ -1,6 +1,6 @@
 {
 "summary": {
-"built": "2026-11-29",
+"built": "2026-12-14",
 "works": [
 "adversus-lycum",
 "comp-per-genera",
@@ -20,7 +20,7 @@
 "theriac-pisonem"
 ],
 "n_works": 16,
-"occurrences": 22531,
+"occurrences": 22532,
 "lemmas": 2970,
 "lemmas_without_lsj_entry": 94,
 "lemmas_with_entry_but_no_first_sense": 197,
@@ -60,7 +60,7 @@
 "in_three_or_more_works": 944,
 "diverging_three_or_more": 515,
 "missing_anchors": 0,
-"units_cited": 2964
+"units_cited": 2965
 },
 "most_inconsistent": [
 "lemma:κεφαλαιον",
@@ -10031,7 +10031,7 @@
 {
 "unit": "K13.116",
 "kuhn": "K. XIII 116",
-"file": "book-7.html",
+"file": "book-8.html",
 "A": "sect",
 "B": "sect",
 "agree": "y"
@@ -15242,7 +15242,7 @@
 {
 "unit": "K15.732",
 "kuhn": "K. XV 732",
-"file": "book-3.html",
+"file": "book-4.html",
 "A": "precision",
 "B": "precision",
 "agree": "y"
@@ -20796,7 +20796,7 @@
 {
 "unit": "K13.228",
 "kuhn": "K. XIII 228",
-"file": "book-8.html",
+"file": "book-9.html",
 "A": "marjoram unguent",
 "B": "marjoram unguent",
 "agree": "y"
@@ -31504,7 +31504,7 @@
 {
 "unit": "K12.599",
 "kuhn": "K. XII 599",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "winds",
 "B": "winds",
 "agree": "y"
@@ -34940,7 +34940,7 @@
 {
 "unit": "K13.1",
 "kuhn": "K. XIII 1",
-"file": "book-6.html",
+"file": "book-7.html",
 "A": "antidotes",
 "B": "antidotes",
 "agree": "y"
@@ -34980,7 +34980,7 @@
 {
 "unit": "K13.321",
 "kuhn": "K. XIII 321",
-"file": "book-9.html",
+"file": "book-10.html",
 "A": "antidotes",
 "B": "antidotes",
 "agree": "y"
@@ -40838,7 +40838,7 @@
 {
 "unit": "K7.888-889",
 "kuhn": "K. VII 888",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "demonstrations",
 "B": "demonstrations",
 "agree": "y"
@@ -50059,7 +50059,7 @@
 {
 "unit": "K13.1",
 "kuhn": "K. XIII 1",
-"file": "book-6.html",
+"file": "book-7.html",
 "A": "arteriacs",
 "B": "arterial remedies",
 "agree": "n"
@@ -70531,7 +70531,7 @@
 {
 "unit": "K12.498",
 "kuhn": "K. XII 498",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "remedies",
 "B": "remedies",
 "agree": "y"
@@ -78015,7 +78015,7 @@
 {
 "unit": "K13.1",
 "kuhn": "K. XIII 1",
-"file": "book-6.html",
+"file": "book-7.html",
 "A": "still more generically",
 "B": "more generically",
 "agree": "n"
@@ -80242,7 +80242,7 @@
 {
 "unit": "K13.228",
 "kuhn": "K. XIII 228",
-"file": "book-8.html",
+"file": "book-9.html",
 "A": "must-oil (gleukinon)",
 "B": "must oil",
 "agree": "y"
@@ -90486,7 +90486,7 @@
 {
 "unit": "K14.106",
 "kuhn": "K. XIV 106",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "deleterious",
 "B": "noxious",
 "agree": "n"
@@ -92455,7 +92455,7 @@
 {
 "unit": "K13.859",
 "kuhn": "K. XIII 859",
-"file": "book-5.html",
+"file": "book-6.html",
 "A": "conditions",
 "B": "dispositions",
 "agree": "n"
@@ -92700,7 +92700,7 @@
 {
 "unit": "K12.498",
 "kuhn": "K. XII 498",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "condition",
 "B": "affection",
 "agree": "n"
@@ -101258,7 +101258,7 @@
 {
 "unit": "K12.498",
 "kuhn": "K. XII 498",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "distinction",
 "B": "distinction",
 "agree": "y"
@@ -101330,7 +101330,7 @@
 {
 "unit": "K13.1",
 "kuhn": "K. XIII 1",
-"file": "book-6.html",
+"file": "book-7.html",
 "A": "distinction",
 "B": "distinction",
 "agree": "y"
@@ -103115,7 +103115,7 @@
 {
 "unit": "K13.321",
 "kuhn": "K. XIII 321",
-"file": "book-9.html",
+"file": "book-10.html",
 "A": "twofold",
 "B": "twofold",
 "agree": "y"
@@ -109262,7 +109262,7 @@
 {
 "unit": "K13.652",
 "kuhn": "K. XIII 652",
-"file": "book-3.html",
+"file": "book-4.html",
 "A": "those ulcers that are hard to cicatrize",
 "B": "hard to cicatrise",
 "agree": "n"
@@ -109270,7 +109270,7 @@
 {
 "unit": "K13.652",
 "kuhn": "K. XIII 652",
-"file": "book-3.html",
+"file": "book-4.html",
 "A": "hard to cicatrize",
 "B": "hard to cicatrise",
 "agree": "n"
@@ -109697,7 +109697,7 @@
 {
 "unit": "K13.859",
 "kuhn": "K. XIII 859",
-"file": "book-5.html",
+"file": "book-6.html",
 "A": "hard-to-treat",
 "B": "hard-to-treat",
 "agree": "y"
@@ -112112,7 +112112,7 @@
 {
 "unit": "K7.825",
 "kuhn": "K. VII 825",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "dyspnoea",
 "B": "difficulty of breathing",
 "agree": "n"
@@ -118793,7 +118793,7 @@
 {
 "unit": "K13.1",
 "kuhn": "K. XIII 1",
-"file": "book-6.html",
+"file": "book-7.html",
 "A": "eclectics (lick-remedies)",
 "B": "linctuses",
 "agree": "n"
@@ -123711,7 +123711,7 @@
 {
 "unit": "K13.321",
 "kuhn": "K. XIII 321",
-"file": "book-9.html",
+"file": "book-10.html",
 "A": "ulcerous",
 "B": "ulcerous",
 "agree": "y"
@@ -128627,7 +128627,7 @@
 {
 "unit": "K13.652",
 "kuhn": "K. XIII 652",
-"file": "book-3.html",
+"file": "book-4.html",
 "A": "plasters",
 "B": "plasters",
 "agree": "y"
@@ -128987,7 +128987,7 @@
 {
 "unit": "K13.859",
 "kuhn": "K. XIII 859",
-"file": "book-5.html",
+"file": "book-6.html",
 "A": "plasters",
 "B": "plasters",
 "agree": "y"
@@ -134735,7 +134735,7 @@
 {
 "unit": "K13.562",
 "kuhn": "K. XIII 562",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "some of them",
 "B": "some",
 "agree": "n"
@@ -136497,7 +136497,7 @@
 {
 "unit": "K12.599",
 "kuhn": "K. XII 599",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "some",
 "B": "others",
 "agree": "n"
@@ -136873,7 +136873,7 @@
 {
 "unit": "K13.1",
 "kuhn": "K. XIII 1",
-"file": "book-6.html",
+"file": "book-7.html",
 "A": "some",
 "B": "some",
 "agree": "y"
@@ -137097,7 +137097,7 @@
 {
 "unit": "K13.321",
 "kuhn": "K. XIII 321",
-"file": "book-9.html",
+"file": "book-10.html",
 "A": "others",
 "B": "others",
 "agree": "y"
@@ -140004,7 +140004,7 @@
 {
 "unit": "K7.825",
 "kuhn": "K. VII 825",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "exegesis",
 "B": "exegesis",
 "agree": "y"
@@ -152468,7 +152468,7 @@
 {
 "unit": "K15.732",
 "kuhn": "K. XV 732",
-"file": "book-3.html",
+"file": "book-4.html",
 "A": "expression",
 "B": "exposition",
 "agree": "n"
@@ -155163,7 +155163,7 @@
 {
 "unit": "K13.562",
 "kuhn": "K. XIII 562",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "companions",
 "B": "companions",
 "agree": "y"
@@ -155421,7 +155421,7 @@
 {
 "unit": "K13.763",
 "kuhn": "K. XIII 763",
-"file": "book-4.html",
+"file": "book-5.html",
 "A": "of a different genus",
 "B": "different in genus",
 "agree": "y"
@@ -164820,7 +164820,7 @@
 {
 "unit": "K14.106",
 "kuhn": "K. XIV 106",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "viper",
 "B": "a viper",
 "agree": "y"
@@ -169084,7 +169084,7 @@
 {
 "unit": "K13.562",
 "kuhn": "K. XIII 562",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "our",
 "B": "our",
 "agree": "y"
@@ -177281,7 +177281,7 @@
 {
 "unit": "K15.732",
 "kuhn": "K. XV 732",
-"file": "book-3.html",
+"file": "book-4.html",
 "A": "theorems",
 "B": "theorems",
 "agree": "y"
@@ -177726,7 +177726,7 @@
 {
 "unit": "K14.106",
 "kuhn": "K. XIV 106",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "theriac",
 "B": "theriac",
 "agree": "y"
@@ -178207,7 +178207,7 @@
 {
 "unit": "K14.106",
 "kuhn": "K. XIV 106",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "theriac",
 "B": "the one named theriac",
 "agree": "n"
@@ -181034,7 +181034,7 @@
 {
 "unit": "K14.106",
 "kuhn": "K. XIV 106",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "cure",
 "B": "healing",
 "agree": "n"
@@ -181915,7 +181915,7 @@
 {
 "unit": "K7.888-889",
 "kuhn": "K. VII 888",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "physician",
 "B": "physician",
 "agree": "y"
@@ -184010,7 +184010,7 @@
 {
 "unit": "K13.228",
 "kuhn": "K. XIII 228",
-"file": "book-8.html",
+"file": "book-9.html",
 "A": "jaundiced",
 "B": "icterics",
 "agree": "n"
@@ -191760,7 +191760,7 @@
 {
 "unit": "K13.652",
 "kuhn": "K. XIII 652",
-"file": "book-3.html",
+"file": "book-4.html",
 "A": "malignant",
 "B": "malignant",
 "agree": "y"
@@ -199321,7 +199321,7 @@
 {
 "unit": "K15.626",
 "kuhn": "K. XV 626",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "enumeration",
 "B": "catalogue",
 "agree": "n"
@@ -207693,7 +207693,7 @@
 {
 "unit": "K12.498",
 "kuhn": "K. XII 498",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "headache",
 "B": "headache",
 "agree": "y"
@@ -210860,7 +210860,7 @@
 {
 "unit": "K13.228",
 "kuhn": "K. XIII 228",
-"file": "book-8.html",
+"file": "book-9.html",
 "A": "castor oil",
 "B": "castor oil",
 "agree": "y"
@@ -244527,7 +244527,7 @@
 {
 "unit": "K7.888-889",
 "kuhn": "K. VII 889",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "longer",
 "B": "longer",
 "agree": "y"
@@ -244811,7 +244811,7 @@
 {
 "unit": "K13.946",
 "kuhn": "K. XIII 946",
-"file": "book-6.html",
+"file": "book-7.html",
 "A": "malagmata",
 "B": "malagmata ('emollients')",
 "agree": "y"
@@ -245979,7 +245979,7 @@
 {
 "unit": "K13.946",
 "kuhn": "K. XIII 946",
-"file": "book-6.html",
+"file": "book-7.html",
 "A": "emollient",
 "B": "that soften",
 "agree": "n"
@@ -256762,7 +256762,7 @@
 {
 "unit": "K13.946",
 "kuhn": "K. XIII 946",
-"file": "book-6.html",
+"file": "book-7.html",
 "A": "moderately",
 "B": "moderately",
 "agree": "y"
@@ -269747,7 +269747,7 @@
 {
 "unit": "K13.1",
 "kuhn": "K. XIII 1",
-"file": "book-6.html",
+"file": "book-7.html",
 "A": "more recent physicians",
 "B": "more recent [physicians]",
 "agree": "y"
@@ -270673,7 +270673,7 @@
 {
 "unit": "K13.562",
 "kuhn": "K. XIII 562",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "those wounded in the nerves",
 "B": "the nerve-wounded",
 "agree": "y"
@@ -271269,7 +271269,7 @@
 {
 "unit": "K13.321",
 "kuhn": "K. XIII 321",
-"file": "book-9.html",
+"file": "book-10.html",
 "A": "nephritic",
 "B": "nephritic",
 "agree": "y"
@@ -271683,7 +271683,7 @@
 {
 "unit": "K13.321",
 "kuhn": "K. XIII 321",
-"file": "book-9.html",
+"file": "book-10.html",
 "A": "kidneys",
 "B": "kidneys",
 "agree": "y"
@@ -279312,7 +279312,7 @@
 {
 "unit": "K12.599",
 "kuhn": "K. XII 599",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "journeys",
 "B": "journeys",
 "agree": "y"
@@ -281118,7 +281118,7 @@
 {
 "unit": "K7.888-889",
 "kuhn": "K. VII 888",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "proper to it",
 "B": "proper",
 "agree": "n"
@@ -282445,7 +282445,7 @@
 {
 "unit": "K15.626",
 "kuhn": "K. XV 626",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "wines",
 "B": "of the wines",
 "agree": "y"
@@ -291142,7 +291142,7 @@
 {
 "unit": "K15.626",
 "kuhn": "K. XV 626",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "oxymel",
 "B": "oxymel",
 "agree": "y"
@@ -304917,7 +304917,7 @@
 {
 "unit": "K13.562",
 "kuhn": "K. XIII 562",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "These notes",
 "B": "These",
 "agree": "n"
@@ -321288,7 +321288,7 @@
 {
 "unit": "K7.888-889",
 "kuhn": "K. VII 889",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "press (of affairs)",
 "B": "press",
 "agree": "y"
@@ -329155,24 +329155,24 @@
 "lsj_first_sense": "rib",
 "lsj_first_sense_raw": "rib",
 "lsj_senses": "3",
-"n": 6,
+"n": 7,
 "n_works": 2,
 "works": [
 {
 "work": "in-hipp-acut",
-"n": 3,
+"n": 4,
 "A": [
 [
 "side",
 "side",
-3
+4
 ]
 ],
 "B": [
 [
 "side",
 "side",
-3
+4
 ]
 ],
 "modal": "side",
@@ -329181,9 +329181,17 @@
 "modal_B": "side",
 "core_A": "sid",
 "core_B": "sid",
-"agree_ab": 3,
-"both_ab": 3,
+"agree_ab": 4,
+"both_ab": 4,
 "loci": [
+{
+"unit": "K15.514",
+"kuhn": "K. XV 514",
+"file": "book-2.html",
+"A": "side",
+"B": "side",
+"agree": "y"
+},
 {
 "unit": "K15.728-729",
 "kuhn": "K. XV 729",
@@ -333825,7 +333833,7 @@
 {
 "unit": "K13.763",
 "kuhn": "K. XIII 763",
-"file": "book-4.html",
+"file": "book-5.html",
 "A": "qualities",
 "B": "qualities",
 "agree": "y"
@@ -336546,7 +336554,7 @@
 {
 "unit": "K13.763",
 "kuhn": "K. XIII 763",
-"file": "book-4.html",
+"file": "book-5.html",
 "A": "of many uses (polychrēsta)",
 "B": "polychrest",
 "agree": "n"
@@ -336554,7 +336562,7 @@
 {
 "unit": "K13.763",
 "kuhn": "K. XIII 763",
-"file": "book-4.html",
+"file": "book-5.html",
 "A": "polychrēsta (of many uses)",
 "B": "polychrest",
 "agree": "n"
@@ -336698,7 +336706,7 @@
 {
 "unit": "K13.859",
 "kuhn": "K. XIII 859",
-"file": "book-5.html",
+"file": "book-6.html",
 "A": "polychrēsta (of many uses)",
 "B": "polychrest",
 "agree": "n"
@@ -339322,7 +339330,7 @@
 {
 "unit": "K13.228",
 "kuhn": "K. XIII 228",
-"file": "book-8.html",
+"file": "book-9.html",
 "A": "potable",
 "B": "potable",
 "agree": "y"
@@ -383484,7 +383492,7 @@
 {
 "unit": "K7.888-889",
 "kuhn": "K. VII 888",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "writings",
 "B": "treatises",
 "agree": "n"
@@ -383546,7 +383554,7 @@
 {
 "unit": "K12.894",
 "kuhn": "K. XII 894",
-"file": "book-5.html",
+"file": "book-6.html",
 "A": "written treatise",
 "B": "treatise",
 "agree": "n"
@@ -389177,7 +389185,7 @@
 {
 "unit": "K12.894",
 "kuhn": "K. XII 894",
-"file": "book-5.html",
+"file": "book-6.html",
 "A": "intelligent",
 "B": "intelligent",
 "agree": "y"
@@ -390015,7 +390023,7 @@
 {
 "unit": "K13.458",
 "kuhn": "K. XIII 458",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "compositions",
 "B": "compounding",
 "agree": "n"
@@ -390063,7 +390071,7 @@
 {
 "unit": "K13.652",
 "kuhn": "K. XIII 652",
-"file": "book-3.html",
+"file": "book-4.html",
 "A": "compositions",
 "B": "compoundings",
 "agree": "n"
@@ -390219,7 +390227,7 @@
 {
 "unit": "K12.696",
 "kuhn": "K. XII 696",
-"file": "book-3.html",
+"file": "book-4.html",
 "A": "composition",
 "B": "composition",
 "agree": "y"
@@ -390227,7 +390235,7 @@
 {
 "unit": "K12.696",
 "kuhn": "K. XII 696",
-"file": "book-3.html",
+"file": "book-4.html",
 "A": "composition",
 "B": "composition",
 "agree": "y"
@@ -392005,7 +392013,7 @@
 {
 "unit": "K14.106",
 "kuhn": "K. XIV 106",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "concise",
 "B": "brief",
 "agree": "n"
@@ -397285,7 +397293,7 @@
 {
 "unit": "K7.888-889",
 "kuhn": "K. VII 889",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "leisure",
 "B": "leisure",
 "agree": "y"
@@ -404914,7 +404922,7 @@
 {
 "unit": "K12.894",
 "kuhn": "K. XII 894",
-"file": "book-5.html",
+"file": "book-6.html",
 "A": "practitioners of the art",
 "B": "craftsmen",
 "agree": "n"
@@ -412345,7 +412353,7 @@
 {
 "unit": "K13.228",
 "kuhn": "K. XIII 228",
-"file": "book-8.html",
+"file": "book-9.html",
 "A": "rubbing",
 "B": "rubbing",
 "agree": "y"
@@ -415209,7 +415217,7 @@
 {
 "unit": "K13.458",
 "kuhn": "K. XIII 458",
-"file": "book-1.html",
+"file": "book-2.html",
 "A": "outline",
 "B": "outline",
 "agree": "y"
@@ -425272,7 +425280,7 @@
 {
 "unit": "K7.888-889",
 "kuhn": "K. VII 888",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "commentaries",
 "B": "books",
 "agree": "n"
@@ -427914,7 +427922,7 @@
 {
 "unit": "K12.804",
 "kuhn": "K. XII 804",
-"file": "book-4.html",
+"file": "book-5.html",
 "A": "hypopion (the bruise under the eye)",
 "B": "hypopion",
 "agree": "y"
@@ -432255,7 +432263,7 @@
 {
 "unit": "K12.599",
 "kuhn": "K. XII 599",
-"file": "book-2.html",
+"file": "book-3.html",
 "A": "medicinal",
 "B": "medicinal",
 "agree": "y"
@@ -437130,7 +437138,7 @@
 {
 "unit": "K13.321",
 "kuhn": "K. XIII 321",
-"file": "book-9.html",
+"file": "book-10.html",
 "A": "inflammatory",
 "B": "phlegmonous",
 "agree": "n"
@@ -450169,7 +450177,7 @@
 {
 "unit": "K13.228",
 "kuhn": "K. XIII 228",
-"file": "book-8.html",
+"file": "book-9.html",
 "A": "bilious",
 "B": "bilious",
 "agree": "y"
@@ -451457,7 +451465,7 @@
 {
 "unit": "K12.696",
 "kuhn": "K. XII 696",
-"file": "book-3.html",
+"file": "book-4.html",
 "A": "use",
 "B": "use",
 "agree": "y"
@@ -455046,7 +455054,7 @@
 {
 "unit": "K13.946",
 "kuhn": "K. XIII 946",
-"file": "book-6.html",
+"file": "book-7.html",
 "A": "diffusion",
 "B": "a kind of melting",
 "agree": "n"

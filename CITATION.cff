@@ -17,14 +17,14 @@ abstract: >
   density map; the LSJ-Gold and LS-Gold lemmatizer benchmarks and the
   LSJ-Gold lexicon; and Galen First Drafts: machine first-draft English
   translations of thirteen works of Galen with no complete published English
-  translation by a scholar known to us (244,007 words of Greek; several are
+  translation by a scholar known to us (244,041 words of Greek; several are
   also in Source Library's unreviewed machine English, posted 2026), each with two independent
   renderings, the Greek, and pre-registered machine checks, plus a catalogue
   of 678 items found in the drafts with an attestation check against
   Fichtner's Corpus Galenicum and the fragment collections. Four more drug
   works made the same way (Simple Drugs, Composition of Drugs by Place, On
   Antidotes, On Theriac to Piso) are listed apart on the site and not counted
-  among the thirteen: seventeen works and 561,867 words of Greek in all. The
+  among the thirteen: seventeen works and 563,312 words of Greek in all. The
   drafts are unverified; the site is https://galenreader.com/. Data products are CC-BY-4.0 (the drafts and Greek-derived
   files CC-BY-SA-4.0, following First1KGreek); the pipeline code is MIT.
 keywords:
