@@ -1,0 +1,48 @@
+{
+ "spec": "firstdrafts_v03_judge_note.md",
+ "anchor_rule": "v03",
+ "seed": 20261214,
+ "subset": null,
+ "tag": "missing12",
+ "units": [
+  "Simp.10.2.30",
+  "Simp.10.pr",
+  "Simp.11.pr",
+  "Simp.6.9.8",
+  "Simp.6.pr",
+  "Simp.7.12.32",
+  "Simp.7.pr",
+  "Simp.8.24.1-8.24.2",
+  "Simp.8.pr",
+  "Simp.9.3.40",
+  "Simp.9.pr"
+ ],
+ "n_items": 178,
+ "n_real": 158,
+ "n_anchor": 10,
+ "n_plant": 10,
+ "n_groups": 18,
+ "group_size": 10,
+ "anchor_candidates_valid": 1907,
+ "first_sense_glosses_rejected_by_validator": 871,
+ "lsj_entry_chars": {
+  "min": 22,
+  "median": 522,
+  "max": 4313
+ },
+ "key": "published after scoring",
+ "units_as_judged": [
+  "Simp.10.1",
+  "Simp.10.2.30",
+  "Simp.11.prooemium",
+  "Simp.6.9.8",
+  "Simp.6.prooemium",
+  "Simp.7.12.32",
+  "Simp.7.prooemium",
+  "Simp.8.24.2",
+  "Simp.8.prooemium",
+  "Simp.9.3.40",
+  "Simp.9.prooemium"
+ ],
+ "note": "judged 2026-12-14 under the unit ids of the first split; the ids here are those of the current split (the six prefaces are N.pr; the sheet's items for 8.24.2 are the second half of 8.24.1-8.24.2)"
+}

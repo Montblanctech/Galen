@@ -52,3 +52,6 @@ A Kühn page marker just before a book's first `<div>` still carries the previou
 
 ## Shared doubts counted in the verdict (2026-12-13)
 A new check (e) marks a passage "in doubt" when both translators listed the same Greek word as unsure (`firstdrafts_v04_doubt_note.md`). 219 of 405 passages have a shared doubt. Of the 366 passages that passed (a)–(c), 172 now pass and 194 are in doubt; the earlier verdicts are kept in `checks.json` (`verdict_without_e`).
+
+## The opening of book 2 added (2026-12-14)
+The unit holding the title of book 2 and its first lemma (`K15.514`, 34 Greek words, one target word) is now in the files and on the page: **406 units**. It was drafted by the same two models with the same prompt (under the id `K15.514x`; `drafted_as` in its rows) and back-translated. (a) pass, (b) pass; it has no item on the judge's sheet, so (c) is not available; no shared doubt: it passes. Every other unit is unchanged. Whole work now: 173 pass, 194 in doubt, 37 fail, 1 mixed, 1 cannot be scored.

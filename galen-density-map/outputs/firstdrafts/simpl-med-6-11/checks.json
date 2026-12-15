@@ -14,6 +14,83 @@
  "work": "simpl-med-6-11",
  "subset": null,
  "units": {
+  "Simp.6.pr": {
+   "locus": "Simp. 6.pr",
+   "difficulty_tier": "low",
+   "punch_density_per100": 2.13,
+   "a": {
+    "verdict": "pass",
+    "A": {
+     "term_recall": 0.857,
+     "n_terms": 7,
+     "content_recall": 0.59,
+     "n_content": 437,
+     "bt_tokens": 1390,
+     "verdict": "pass"
+    },
+    "B": {
+     "term_recall": 0.857,
+     "n_terms": 7,
+     "content_recall": 0.611,
+     "n_content": 437,
+     "bt_tokens": 1353,
+     "verdict": "pass"
+    }
+   },
+   "b": {
+    "n": 8,
+    "agree": 7,
+    "rate": 0.875,
+    "verdict": "pass"
+   },
+   "c": {
+    "verdict": "judge_failed_gate",
+    "n": 16,
+    "exploratory_not_preregistered": {
+     "n": 16,
+     "in_range": 16,
+     "out_of_range": 0,
+     "unsure": 0,
+     "missing": 0,
+     "share_in_range": 1.0,
+     "verdict": "pass"
+    },
+    "sheet": "missing12"
+   },
+   "d": null,
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "Τάνιτρόν",
+     "ἀντιφραζόντων",
+     "ὀφιονίκοις",
+     "Κόγχλας"
+    ],
+    "A": [
+     "Τάνιτρόν",
+     "ἀντιφραζόντων",
+     "ὀφιονίκοις",
+     "Κόγχλας",
+     "ὡροσκόπων",
+     "μεταμορφώσεις"
+    ],
+    "B": [
+     "ΒΙΒΛΙΟΝ Ζ",
+     "Τάνιτρον",
+     "ἀντιφραζόντων",
+     "ὀφιονίκοις",
+     "Κόγχλας",
+     "προποτισμῶν",
+     "ἐνδεικτικῶς",
+     "ἰσχυρότα τόν",
+     "Ἀριχιγένην",
+     "περιέργους",
+     "ἀετοῦ"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
+  },
   "Simp.6.1.1": {
    "locus": "Simp. 6.1.1",
    "difficulty_tier": "low",
@@ -7321,24 +7398,24 @@
   },
   "Simp.6.9.8": {
    "locus": "Simp. 6.9.8",
-   "difficulty_tier": "low",
-   "punch_density_per100": 2.45,
+   "difficulty_tier": "high",
+   "punch_density_per100": 5.2,
    "a": {
     "verdict": "pass",
     "A": {
      "term_recall": 1.0,
      "n_terms": 8,
-     "content_recall": 0.679,
-     "n_content": 209,
-     "bt_tokens": 540,
+     "content_recall": 0.631,
+     "n_content": 84,
+     "bt_tokens": 177,
      "verdict": "pass"
     },
     "B": {
-     "term_recall": 0.875,
+     "term_recall": 1.0,
      "n_terms": 8,
-     "content_recall": 0.651,
-     "n_content": 209,
-     "bt_tokens": 533,
+     "content_recall": 0.631,
+     "n_content": 84,
+     "bt_tokens": 179,
      "verdict": "pass"
     }
    },
@@ -7349,36 +7426,102 @@
     "verdict": "pass"
    },
    "c": {
+    "verdict": "judge_failed_gate",
     "n": 16,
-    "in_range": 16,
-    "out_of_range": 0,
-    "unsure": 0,
-    "missing": 0,
-    "share_in_range": 1.0,
-    "verdict": "pass"
+    "exploratory_not_preregistered": {
+     "n": 16,
+     "in_range": 16,
+     "out_of_range": 0,
+     "unsure": 0,
+     "missing": 0,
+     "share_in_range": 1.0,
+     "verdict": "pass"
+    },
+    "sheet": "missing12"
    },
    "d": null,
    "verdict": "doubt",
    "e": {
     "shared": [
-     "ἥλους"
+     "μυρμηκίας",
+     "ὀπὸν"
     ],
     "A": [
-     "Η (book numeral, versus Ἕβδομον in the text)",
-     "ᾖ (in θερμότερον ᾖ καθ’ ἡμᾶς, perhaps ἢ)",
      "μυρμηκίας",
-     "ἥλους"
+     "ὀπὸν"
     ],
     "B": [
-     "ΒΙΒΛΙΟΝ Η (numeral Η = 8 conflicts with Ἕβδομον in the preface)",
-     "θερμότερον ᾖ καθ’ ἡμᾶς γιγνόμενον (ᾖ is syntactically odd; rendered as if absent)",
      "ἥλους",
-     "ἐπηρεάσειν",
-     "νεκρούντων"
+     "μυρμηκίας",
+     "τὰ ταῖς κόραις ἐπισκοτοῦντα",
+     "ὀπὸν"
     ],
     "verdict": "doubt"
    },
    "verdict_without_e": "pass"
+  },
+  "Simp.7.pr": {
+   "locus": "Simp. 7.pr",
+   "difficulty_tier": "low",
+   "punch_density_per100": 1.12,
+   "a": {
+    "verdict": "pass",
+    "A": {
+     "term_recall": 0.75,
+     "n_terms": 8,
+     "content_recall": 0.68,
+     "n_content": 147,
+     "bt_tokens": 360,
+     "verdict": "pass"
+    },
+    "B": {
+     "term_recall": 0.75,
+     "n_terms": 8,
+     "content_recall": 0.667,
+     "n_content": 147,
+     "bt_tokens": 373,
+     "verdict": "pass"
+    }
+   },
+   "b": {
+    "n": 8,
+    "agree": 4,
+    "rate": 0.5,
+    "verdict": "fail"
+   },
+   "c": {
+    "verdict": "judge_failed_gate",
+    "n": 16,
+    "exploratory_not_preregistered": {
+     "n": 16,
+     "in_range": 16,
+     "out_of_range": 0,
+     "unsure": 0,
+     "missing": 0,
+     "share_in_range": 1.0,
+     "verdict": "pass"
+    },
+    "sheet": "missing12"
+   },
+   "d": null,
+   "verdict": "mixed",
+   "e": {
+    "shared": [
+     "ᾖ"
+    ],
+    "A": [
+     "ᾖ",
+     "προσρήσει",
+     "νεκρούντων"
+    ],
+    "B": [
+     "ΒΙΒΛΙΟΝ Η (heading says eighth book while the text says seventh treatise)",
+     "ᾖ (in ἕτερον δὲ θερμότερον ᾖ καθ’ ἡμᾶς γιγνόμενον; translated as if ἢ, 'hotter than we are')",
+     "ὅροις (boundaries / definitions)"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "mixed"
   },
   "Simp.7.10.1": {
    "locus": "Simp. 7.10.1",
@@ -13192,61 +13335,122 @@
   },
   "Simp.7.12.32": {
    "locus": "Simp. 7.12.32",
-   "difficulty_tier": "mid",
-   "punch_density_per100": 2.9,
+   "difficulty_tier": "high",
+   "punch_density_per100": 6.9,
    "a": {
     "verdict": "pass",
     "A": {
-     "term_recall": 0.75,
-     "n_terms": 8,
-     "content_recall": 0.633,
-     "n_content": 109,
-     "bt_tokens": 212,
+     "term_recall": 0.8,
+     "n_terms": 5,
+     "content_recall": 0.714,
+     "n_content": 35,
+     "bt_tokens": 59,
      "verdict": "pass"
     },
     "B": {
-     "term_recall": 0.75,
+     "term_recall": 0.6,
+     "n_terms": 5,
+     "content_recall": 0.714,
+     "n_content": 35,
+     "bt_tokens": 56,
+     "verdict": "pass"
+    }
+   },
+   "b": {
+    "n": 5,
+    "agree": 3,
+    "rate": 0.6,
+    "verdict": "fail"
+   },
+   "c": {
+    "verdict": "judge_failed_gate",
+    "n": 8,
+    "exploratory_not_preregistered": {
+     "n": 8,
+     "in_range": 8,
+     "out_of_range": 0,
+     "unsure": 0,
+     "missing": 0,
+     "share_in_range": 1.0,
+     "verdict": "pass"
+    },
+    "sheet": "missing12"
+   },
+   "d": null,
+   "verdict": "mixed",
+   "e": {
+    "shared": [
+     "ἅρμολαν",
+     "βησασὰν"
+    ],
+    "A": [
+     "ἅρμολαν",
+     "βησασὰν"
+    ],
+    "B": [
+     "ἅρμολαν",
+     "βησασὰν",
+     "ἀπόστασιν"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "mixed"
+  },
+  "Simp.8.pr": {
+   "locus": "Simp. 8.pr",
+   "difficulty_tier": "low",
+   "punch_density_per100": 1.34,
+   "a": {
+    "verdict": "pass",
+    "A": {
+     "term_recall": 1.0,
      "n_terms": 8,
-     "content_recall": 0.661,
-     "n_content": 109,
-     "bt_tokens": 210,
+     "content_recall": 0.62,
+     "n_content": 79,
+     "bt_tokens": 151,
+     "verdict": "pass"
+    },
+    "B": {
+     "term_recall": 1.0,
+     "n_terms": 8,
+     "content_recall": 0.658,
+     "n_content": 79,
+     "bt_tokens": 157,
      "verdict": "pass"
     }
    },
    "b": {
     "n": 8,
-    "agree": 6,
-    "rate": 0.75,
+    "agree": 7,
+    "rate": 0.875,
     "verdict": "pass"
    },
    "c": {
+    "verdict": "judge_failed_gate",
     "n": 16,
-    "in_range": 16,
-    "out_of_range": 0,
-    "unsure": 0,
-    "missing": 0,
-    "share_in_range": 1.0,
-    "verdict": "pass"
+    "exploratory_not_preregistered": {
+     "n": 16,
+     "in_range": 16,
+     "out_of_range": 0,
+     "unsure": 0,
+     "missing": 0,
+     "share_in_range": 1.0,
+     "verdict": "pass"
+    },
+    "sheet": "missing12"
    },
    "d": null,
    "verdict": "doubt",
    "e": {
     "shared": [
-     "βησασὰν",
-     "κατ’ αὐτὰ",
      "Θ"
     ],
     "A": [
-     "βησασὰν",
-     "κατ’ αὐτὰ",
-     "ΒΙΒΛΙΟΝ Θ"
+     "Θ"
     ],
     "B": [
-     "ἅρμολαν",
-     "βησασὰν",
-     "ἀπόστασιν",
-     "Θ",
-     "κατ’ αὐτὰ"
+     "κατ’ αὐτὰ (in ἀναμνήσαντες οὖν πάλιν κατ’ αὐτὰ)",
+     "Θ (book numeral: the heading reads Book 9, though the work is cited here as Book 8)"
     ],
     "verdict": "doubt"
    },
@@ -21122,114 +21326,127 @@
    },
    "verdict_without_e": "pass"
   },
-  "Simp.8.24.1": {
-   "locus": "Simp. 8.24.1",
-   "difficulty_tier": "mid",
-   "punch_density_per100": 2.94,
+  "Simp.8.24.1-8.24.2": {
+   "locus": "Simp. 8.24.1–8.24.2",
+   "difficulty_tier": "high",
+   "punch_density_per100": 5.36,
    "a": {
     "verdict": "pass",
     "A": {
-     "term_recall": 0.667,
-     "n_terms": 3,
-     "content_recall": 0.632,
-     "n_content": 19,
-     "bt_tokens": 36,
+     "term_recall": 0.833,
+     "n_terms": 6,
+     "content_recall": 0.647,
+     "n_content": 34,
+     "bt_tokens": 58,
      "verdict": "pass"
     },
     "B": {
      "term_recall": 0.667,
-     "n_terms": 3,
-     "content_recall": 0.579,
-     "n_content": 19,
-     "bt_tokens": 38,
+     "n_terms": 6,
+     "content_recall": 0.588,
+     "n_content": 34,
+     "bt_tokens": 61,
      "verdict": "pass"
     }
    },
    "b": {
-    "n": 3,
-    "agree": 2,
-    "rate": 0.667,
-    "verdict": "fail"
+    "n": 6,
+    "agree": 5,
+    "rate": 0.833,
+    "verdict": "pass"
    },
    "c": {
+    "verdict": "judge_failed_gate",
     "n": 6,
-    "in_range": 5,
-    "out_of_range": 1,
-    "unsure": 0,
-    "missing": 0,
-    "share_in_range": 0.833,
-    "verdict": "pass"
+    "exploratory_not_preregistered": {
+     "n": 6,
+     "in_range": 6,
+     "out_of_range": 0,
+     "unsure": 0,
+     "missing": 0,
+     "share_in_range": 1.0,
+     "verdict": "pass"
+    },
+    "sheet": "missing12"
    },
    "d": null,
    "verdict": "pass",
    "e": {
     "shared": [],
     "A": [],
-    "B": [],
+    "B": [
+     "ἀδήκτως"
+    ],
     "verdict": "none"
    },
    "verdict_without_e": "pass"
   },
-  "Simp.8.24.2": {
-   "locus": "Simp. 8.24.2",
+  "Simp.9.pr": {
+   "locus": "Simp. 9.pr",
    "difficulty_tier": "mid",
-   "punch_density_per100": 3.24,
+   "punch_density_per100": 3.1,
    "a": {
     "verdict": "pass",
     "A": {
      "term_recall": 1.0,
      "n_terms": 7,
-     "content_recall": 0.571,
-     "n_content": 319,
-     "bt_tokens": 903,
+     "content_recall": 0.57,
+     "n_content": 309,
+     "bt_tokens": 849,
      "verdict": "pass"
     },
     "B": {
-     "term_recall": 1.0,
+     "term_recall": 0.857,
      "n_terms": 7,
-     "content_recall": 0.564,
-     "n_content": 319,
-     "bt_tokens": 874,
+     "content_recall": 0.566,
+     "n_content": 309,
+     "bt_tokens": 876,
      "verdict": "pass"
     }
    },
    "b": {
     "n": 8,
-    "agree": 8,
-    "rate": 1.0,
+    "agree": 7,
+    "rate": 0.875,
     "verdict": "pass"
    },
    "c": {
+    "verdict": "judge_failed_gate",
     "n": 16,
-    "in_range": 16,
-    "out_of_range": 0,
-    "unsure": 0,
-    "missing": 0,
-    "share_in_range": 1.0,
-    "verdict": "pass"
+    "exploratory_not_preregistered": {
+     "n": 16,
+     "in_range": 16,
+     "out_of_range": 0,
+     "unsure": 0,
+     "missing": 0,
+     "share_in_range": 1.0,
+     "verdict": "pass"
+    },
+    "sheet": "missing12"
    },
    "d": null,
-   "verdict": "pass",
+   "verdict": "doubt",
    "e": {
-    "shared": [],
+    "shared": [
+     "ΒΙΒΛΙΟΝ Ι",
+     "ἐμπύρευμά"
+    ],
     "A": [
+     "ΒΙΒΛΙΟΝ Ι",
      "φανίονται",
      "ἀμφοτέρου",
-     "ἐν λόγῳ φαρμάκων",
-     "ἐν εἴδει"
+     "ἐμπύρευμά"
     ],
     "B": [
-     "ΒΙΒΛΙΟΝ Ι (the numeral Ι = 10 conflicts with the start of Book 9; possibly corrupt)",
-     "ἐφεξῆς δ’ αὐτῷ",
+     "ΒΙΒΛΙΟΝ Ι",
+     "αὐτῷ",
      "κύτινοι",
      "ῥῆον",
-     "ὀμφάκιον",
-     "ἐμπύρευμα",
-     "ἀποκαίουσαν",
-     "καὶ τῇ κατὰ τὴν ὄσφρησιν αἰσθήσει καὶ τῇ κατὰ τὴν γεῦσιν, οἷς τε φαίνονται πράττοντα (construction loose)",
-     "ὕλης"
+     "ὀμφάκιόν",
+     "ἐμπύρευμά",
+     "οἷς τε φαίνονται πράττοντα"
     ],
-    "verdict": "none"
+    "verdict": "doubt"
    },
    "verdict_without_e": "pass"
   },
@@ -24496,23 +24713,78 @@
   "Simp.9.3.40": {
    "locus": "Simp. 9.3.40",
    "difficulty_tier": "low",
-   "punch_density_per100": 1.51,
+   "punch_density_per100": 2.27,
    "a": {
     "verdict": "pass",
     "A": {
-     "term_recall": 0.875,
+     "term_recall": 0.75,
      "n_terms": 8,
-     "content_recall": 0.677,
-     "n_content": 424,
-     "bt_tokens": 1190,
+     "content_recall": 0.517,
+     "n_content": 29,
+     "bt_tokens": 53,
      "verdict": "pass"
     },
     "B": {
      "term_recall": 0.75,
      "n_terms": 8,
-     "content_recall": 0.639,
-     "n_content": 424,
-     "bt_tokens": 1204,
+     "content_recall": 0.552,
+     "n_content": 29,
+     "bt_tokens": 51,
+     "verdict": "pass"
+    }
+   },
+   "b": {
+    "n": 8,
+    "agree": 5,
+    "rate": 0.625,
+    "verdict": "fail"
+   },
+   "c": {
+    "verdict": "judge_failed_gate",
+    "n": 16,
+    "exploratory_not_preregistered": {
+     "n": 16,
+     "in_range": 16,
+     "out_of_range": 0,
+     "unsure": 0,
+     "missing": 0,
+     "share_in_range": 1.0,
+     "verdict": "pass"
+    },
+    "sheet": "missing12"
+   },
+   "d": null,
+   "verdict": "mixed",
+   "e": {
+    "shared": [],
+    "A": [],
+    "B": [
+     "ἡμέρας μ΄. μέσου θέρους ἐν κοπρίᾳ (Kühn's full stop after μ΄ looks misplaced; I have taken μέσου θέρους ἐν κοπρίᾳ with καταχώσεις)"
+    ],
+    "verdict": "none"
+   },
+   "verdict_without_e": "mixed"
+  },
+  "Simp.10.pr": {
+   "locus": "Simp. 10.pr",
+   "difficulty_tier": "low",
+   "punch_density_per100": 1.48,
+   "a": {
+    "verdict": "pass",
+    "A": {
+     "term_recall": 1.0,
+     "n_terms": 8,
+     "content_recall": 0.631,
+     "n_content": 401,
+     "bt_tokens": 1152,
+     "verdict": "pass"
+    },
+    "B": {
+     "term_recall": 0.875,
+     "n_terms": 8,
+     "content_recall": 0.646,
+     "n_content": 401,
+     "bt_tokens": 1180,
      "verdict": "pass"
     }
    },
@@ -24523,47 +24795,59 @@
     "verdict": "pass"
    },
    "c": {
+    "verdict": "judge_failed_gate",
     "n": 16,
-    "in_range": 13,
-    "out_of_range": 2,
-    "unsure": 1,
-    "missing": 0,
-    "share_in_range": 0.812,
-    "verdict": "pass"
+    "exploratory_not_preregistered": {
+     "n": 16,
+     "in_range": 14,
+     "out_of_range": 2,
+     "unsure": 0,
+     "missing": 0,
+     "share_in_range": 0.875,
+     "verdict": "pass"
+    },
+    "sheet": "missing12"
    },
    "d": null,
    "verdict": "doubt",
    "e": {
     "shared": [
      "ὑπερεχούσας",
-     "Ἀτευρίστου",
      "ἐχωρήθη",
      "φοινικίζοντας",
      "λεσβιαζόντων",
-     "ῥωποπώλαις",
-     "παθοποιῶν"
+     "Ἀτευρίστου",
+     "ῥωποπώλαις"
     ],
     "A": [
-     "ΒΙΒΛΙΟΝ Κ",
      "ὑπερεχούσας",
-     "Ἀτευρίστου",
      "ἐχωρήθη",
+     "τὰ μέν γε πλεῖστα εἶναι τούτων ἐστὶ καὶ πρὸς τῆς πείρας ἀδύνατα ὑπάρχειν",
      "φοινικίζοντας",
      "λεσβιαζόντων",
+     "Ἀτευρίστου",
      "ῥωποπώλαις",
-     "παθοποιῶν"
+     "ἁλμυρὰ"
     ],
     "B": [
-     "ὑπερεχούσας",
-     "ἐχωρήθη",
-     "Ἀτευρίστου",
-     "ὅσῳ καὶ μεῖόν ἐστιν ἀδίκημα μόνον τι ποιῆσαι κακὸν ἢ μετὰ πολλῶν",
-     "θεωρημάτων",
-     "ῥωποπώλαις",
-     "κόλπου",
+     "ἐν αὐτῷ",
+     "ὑπεραυξανόμενον",
+     "ἐνδεικτικῶς",
+     "γεγράψεται",
      "φοινικίζοντας",
      "λεσβιαζόντων",
-     "παθοποιῶν"
+     "κόλπου",
+     "χίμεθλα",
+     "ὑπερεχούσας",
+     "Ἀτευρίστου",
+     "ἀγωγίμων",
+     "ὀνειροπομπῶν",
+     "μισήτρων",
+     "παθοποιῶν",
+     "εἶναι τούτων ἐστὶ",
+     "ῥωποπώλαις",
+     "ἐχωρήθη",
+     "θεωρημάτων"
     ],
     "verdict": "doubt"
    },
@@ -26228,64 +26512,125 @@
   "Simp.10.2.30": {
    "locus": "Simp. 10.2.30",
    "difficulty_tier": "low",
-   "punch_density_per100": 1.89,
+   "punch_density_per100": 2.26,
    "a": {
     "verdict": "pass",
     "A": {
-     "term_recall": 0.75,
+     "term_recall": 1.0,
      "n_terms": 8,
-     "content_recall": 0.56,
-     "n_content": 116,
-     "bt_tokens": 313,
+     "content_recall": 0.525,
+     "n_content": 59,
+     "bt_tokens": 134,
      "verdict": "pass"
     },
     "B": {
      "term_recall": 0.875,
      "n_terms": 8,
-     "content_recall": 0.603,
-     "n_content": 116,
-     "bt_tokens": 309,
+     "content_recall": 0.593,
+     "n_content": 59,
+     "bt_tokens": 130,
      "verdict": "pass"
     }
    },
    "b": {
     "n": 8,
-    "agree": 8,
-    "rate": 1.0,
+    "agree": 6,
+    "rate": 0.75,
     "verdict": "pass"
    },
    "c": {
+    "verdict": "judge_failed_gate",
     "n": 16,
-    "in_range": 16,
-    "out_of_range": 0,
-    "unsure": 0,
-    "missing": 0,
-    "share_in_range": 1.0,
+    "exploratory_not_preregistered": {
+     "n": 16,
+     "in_range": 16,
+     "out_of_range": 0,
+     "unsure": 0,
+     "missing": 0,
+     "share_in_range": 1.0,
+     "verdict": "pass"
+    },
+    "sheet": "missing12"
+   },
+   "d": null,
+   "verdict": "doubt",
+   "e": {
+    "shared": [
+     "πάτῳ"
+    ],
+    "A": [
+     "πάτῳ"
+    ],
+    "B": [
+     "πάτῳ",
+     "ἀποῤῥύπτεται",
+     "βουτύρῳ;"
+    ],
+    "verdict": "doubt"
+   },
+   "verdict_without_e": "pass"
+  },
+  "Simp.11.pr": {
+   "locus": "Simp. 11.pr",
+   "difficulty_tier": "low",
+   "punch_density_per100": 1.63,
+   "a": {
+    "verdict": "pass",
+    "A": {
+     "term_recall": 0.625,
+     "n_terms": 8,
+     "content_recall": 0.658,
+     "n_content": 73,
+     "bt_tokens": 190,
+     "verdict": "pass"
+    },
+    "B": {
+     "term_recall": 0.625,
+     "n_terms": 8,
+     "content_recall": 0.671,
+     "n_content": 73,
+     "bt_tokens": 194,
+     "verdict": "pass"
+    }
+   },
+   "b": {
+    "n": 8,
+    "agree": 6,
+    "rate": 0.75,
     "verdict": "pass"
+   },
+   "c": {
+    "verdict": "judge_failed_gate",
+    "n": 16,
+    "exploratory_not_preregistered": {
+     "n": 16,
+     "in_range": 16,
+     "out_of_range": 0,
+     "unsure": 0,
+     "missing": 0,
+     "share_in_range": 1.0,
+     "verdict": "pass"
+    },
+    "sheet": "missing12"
    },
    "d": null,
    "verdict": "doubt",
    "e": {
     "shared": [
      "ΚΡΑΣΕΩΕ",
-     "ΣΥΝΑΜΕΩς",
-     "πάτῳ"
+     "ΣΥΝΑΜΕΩς"
     ],
     "A": [
      "ΚΡΑΣΕΩΕ",
      "ΣΥΝΑΜΕΩς",
-     "ΒΙΒΛΙΟΝ Λ",
-     "κατ’ αὐτὰς",
-     "πάτῳ",
-     "παραπλησίως τῷ βουτύρῳ;"
+     "κατ’ αὐτὰς"
     ],
     "B": [
-     "πάτῳ",
-     "βουτύρῳ; (punctuation: Greek question mark, taken as a statement)",
-     "ΒΙΒΛΙΟΝ Λ (numeral corrupt; Book XI expected)",
-     "ΚΡΑΣΕΩΕ",
-     "ΣΥΝΑΜΕΩς",
-     "κατ’ αὐτὰς (feminine referring to neuter σπλάγχνα)"
+     "ΚΡΑΣΕΩΕ (corrupt for κράσεως)",
+     "ΣΥΝΑΜΕΩς (corrupt for δυνάμεως)",
+     "ΒΙΒΛΙΟΝ Λ (numeral Λ = 30; the unit is Book 11, so ΙΑ is expected)",
+     "ὄστρεα (here apparently testaceans/shelled animals in general rather than oysters specifically)",
+     "κατ’ αὐτὰς (feminine, with no clear antecedent after neuter σπλάγχνων; perhaps read κατ’ αὐτά)"
     ],
     "verdict": "doubt"
    },
@@ -29279,78 +29624,79 @@
   }
  },
  "summary": {
-  "n_units": 548,
+  "n_units": 553,
   "unit_verdicts": {
-   "doubt": 190,
-   "pass": 331,
+   "doubt": 193,
+   "pass": 330,
    "fail": 24,
+   "mixed": 3,
    "insufficient": 3
   },
   "a": {
-   "pass": 524,
+   "pass": 529,
    "fail": 24,
    "n_a_or_not_run": 0,
-   "pass_pct": 95.6,
+   "pass_pct": 95.7,
    "wilson95": [
-    93.57,
-    97.04
+    93.62,
+    97.07
    ]
   },
   "b": {
-   "pass": 425,
-   "fail": 120,
+   "pass": 428,
+   "fail": 122,
    "n_a_or_not_run": 3,
-   "pass_pct": 78.0,
+   "pass_pct": 77.8,
    "wilson95": [
-    74.31,
-    81.26
+    74.16,
+    81.09
    ]
   },
   "c": {
-   "pass": 494,
+   "pass": 488,
    "fail": 50,
-   "n_a_or_not_run": 4,
-   "pass_pct": 90.8,
+   "n_a_or_not_run": 15,
+   "pass_pct": 90.7,
    "wilson95": [
-    88.09,
-    92.96
+    87.96,
+    92.88
    ]
   },
   "b_term_level": {
-   "n": 3488,
-   "agree": 2831,
-   "pct": 81.16,
+   "n": 3528,
+   "agree": 2857,
+   "pct": 80.98,
    "wilson95": [
-    79.83,
-    82.43
+    79.65,
+    82.24
    ]
   },
   "b_by_class": {
    "punch": {
-    "n": 1741,
-    "agree": 1446,
-    "pct": 83.06,
+    "n": 1755,
+    "agree": 1454,
+    "pct": 82.85,
     "wilson95": [
-     81.22,
-     84.74
+     81.01,
+     84.54
     ]
    },
    "fourway_only": {
-    "n": 1747,
-    "agree": 1385,
-    "pct": 79.28,
+    "n": 1773,
+    "agree": 1403,
+    "pct": 79.13,
     "wilson95": [
-     77.31,
-     81.11
+     77.18,
+     80.96
     ]
    }
   },
   "a_mean_term_recall": {
-   "A": 0.797,
+   "A": 0.798,
    "B": 0.81
   },
   "a_mean_content_recall": {
-   "A": 0.657,
+   "A": 0.656,
    "B": 0.654
   },
   "c_gate": {
@@ -29361,15 +29707,33 @@
    "defective_anchor_misses": 0,
    "note": ""
   },
+  "c_gates_small_sheets": {
+   "missing12": {
+    "controls": 20,
+    "correct": 19,
+    "passed": false,
+    "misses": [
+     {
+      "item_id": "J00168",
+      "kind": "anchor",
+      "expected": "in_range",
+      "got": "out_of_range",
+      "english": "distinction"
+     }
+    ],
+    "defective_anchor_misses": 0,
+    "note": "gate failed; 1 control misses, 0 of them defective anchors"
+   }
+  },
   "c_exploratory_not_preregistered": null,
   "c_item_level": {
    "A": {
-    "in_range": 3217,
+    "in_range": 3257,
     "out_of_range": 146,
-    "unsure": 32
+    "unsure": 31
    },
    "B": {
-    "in_range": 3222,
+    "in_range": 3261,
     "unsure": 35,
     "out_of_range": 138
    }
@@ -29377,34 +29741,35 @@
   "d_reference_agreement": null,
   "memory_consistency": {
    "A": {
-    "n_with_prior": 2358,
-    "consistent": 2217,
-    "pct": 94.02
+    "n_with_prior": 2389,
+    "consistent": 2242,
+    "pct": 93.85
    },
    "B": {
-    "n_with_prior": 2359,
-    "consistent": 2208,
-    "pct": 93.6
+    "n_with_prior": 2387,
+    "consistent": 2227,
+    "pct": 93.3
    }
   },
   "uncertain_flags": {
    "A": 27,
-   "B": 113
+   "B": 114
   },
   "density_vs_disagreement_spearman": {
-   "rho": -0.087,
-   "n": 545
+   "rho": -0.092,
+   "n": 550
   },
   "e_shared_doubt": {
-   "units_with_shared_doubt": 195,
-   "of_units": 548,
-   "passing_units_with_shared_doubt": 190,
+   "units_with_shared_doubt": 200,
+   "of_units": 553,
+   "passing_units_with_shared_doubt": 193,
    "applied_to_verdict": true,
    "rule": "doubts.py (2026-12-13): an entry both translators list as unsure"
   },
   "unit_verdicts_without_e": {
-   "pass": 521,
+   "pass": 523,
    "fail": 24,
+   "mixed": 3,
    "insufficient": 3
   }
  }

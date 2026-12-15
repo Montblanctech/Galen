@@ -55,6 +55,27 @@ CONTENT_POS = {"NOUN", "VERB", "ADJ", "ADV"}
 MARK = re.compile(r"\s*\[\d+\]\s*")
 JUDGE_GROUP = 10
 
+
+def jpath(out: Path, base: str, tag: str | None) -> Path:
+    """A judge file, or the same file of a small sheet: judge_sheet.jsonl -> judge_sheet_<tag>.jsonl (2026-12-14).
+    A small sheet judges only the units it names and sits beside the work's own judge files without touching them."""
+    if not tag:
+        return out / base
+    stem, dot, ext = base.partition(".")
+    return out / f"{stem}_{tag}{dot}{ext}"
+
+
+def read_unit_list(spec: str | None) -> set[str] | None:
+    """--units: unit ids separated by commas, or a file with one id to a line."""
+    if not spec:
+        return None
+    p = Path(spec)
+    raw = p.read_text(encoding="utf-8").split() if p.exists() else spec.split(",")
+    ids = {x.strip() for x in raw if x.strip()}
+    if not ids:
+        sys.exit("--units names no unit")
+    return ids
+
 def bt_system(author: str, lang_name: str, style: str, term_word: str, key: str, src: str) -> str:
     """Back-translation system prompt; Galen's values give the cycle 1-4 prompt exactly."""
     return (f"Translate the English passage into {lang_name} prose of the kind {author} writes ({style}). "
@@ -375,7 +396,8 @@ def judge_user(items: list[dict], work: dict | None = None) -> str:
     return f"{len(items)} items. Answer with exactly {len(items)} JSON lines, one per item, in this order.\n\n" + "\n\n".join(parts)
 
 
-def cmd_build_judge(slug: str, key_out: Path, seed: int, subset: str | None, anchors_rule: str = "v03") -> None:
+def cmd_build_judge(slug: str, key_out: Path, seed: int, subset: str | None, anchors_rule: str = "v03",
+                    units_only: set[str] | None = None, tag: str | None = None) -> None:
     out = out_dir(slug)
     work = work_config(slug)
     jsys = judge_system_for(work)
@@ -385,14 +407,25 @@ def cmd_build_judge(slug: str, key_out: Path, seed: int, subset: str | None, anc
         rows = [r for r in rows if r["unit_id"] in cal]
     rng = random.Random(seed)
     items, key = [], []
+    if (units_only is None) != (tag is None):
+        sys.exit("--units and --judge-tag go together: a small sheet needs both")
     real = [r for r in rows if r["lsj_entry_id"] and r["greek_sentence"]]
-    for r in real:
-        for tag in RENDERINGS:
-            if r[f"rendering_{tag}"]:
+    # small sheet (2026-12-14): real items from the named units only; the 20 controls are still drawn from the whole
+    # work by the same rules, so the gate tests the judge as it does on a full sheet
+    graded = [r for r in real if units_only is None or r["unit_id"] in units_only]
+    if units_only is not None:
+        unknown = units_only - {r["unit_id"] for r in rows}
+        if unknown:
+            sys.exit(f"--units: not in this work's term table: {sorted(unknown)}")
+        if not graded:
+            sys.exit("--units: none of these units has a target with an LSJ entry; nothing to judge")
+    for r in graded:
+        for rtag in RENDERINGS:
+            if r[f"rendering_{rtag}"]:
                 iid = f"J{len(items) + 1:05d}"
                 items.append({"item_id": iid, "greek_sentence": r["greek_sentence"], "surface": r["surface"], "lemma": r["dilemma_lemma"] or r["odycy_lemma"],
-                              "lsj_headword": r["lsj_headword"], "lsj_entry": r["lsj_entry_text"], "english": r[f"rendering_{tag}"]})
-                key.append({"item_id": iid, "kind": "real", "unit_id": r["unit_id"], "target_no": r["target_no"], "rendering": tag, "expected": ""})
+                              "lsj_headword": r["lsj_headword"], "lsj_entry": r["lsj_entry_text"], "english": r[f"rendering_{rtag}"]})
+                key.append({"item_id": iid, "kind": "real", "unit_id": r["unit_id"], "target_no": r["target_no"], "rendering": rtag, "expected": ""})
     # anchors. v0.2: LSJ first-sense gloss (fails in context: the judge is asked about THIS sentence, and the first
     # sense is often not Galen's; 7 of 9 cycle 1-3 gates failed on anchors). v0.3 (2026-11-10): a target whose two
     # independent renderings agree after normalisation, whose shared rendering is a valid English gloss, and at least
@@ -449,30 +482,30 @@ def cmd_build_judge(slug: str, key_out: Path, seed: int, subset: str | None, anc
     items = [items[i] for i in order]
     pos = {it["item_id"]: n for n, it in enumerate(items)}
     key.sort(key=lambda k: pos[k["item_id"]])
-    write_jsonl(out / "judge_sheet.jsonl", items)
+    write_jsonl(jpath(out, "judge_sheet.jsonl", tag), items)
     groups = []
     for g0 in range(0, len(items), JUDGE_GROUP):
         grp = items[g0:g0 + JUDGE_GROUP]
         user = judge_user(grp, work)
         groups.append({"group_id": f"G{g0 // JUDGE_GROUP + 1:05d}", "item_ids": [it["item_id"] for it in grp], "system": jsys, "user": user, "prompt_sha256": sha256(jsys + "\n\n" + user)})
-    write_jsonl(out / "judge_requests.jsonl", groups)
+    write_jsonl(jpath(out, "judge_requests.jsonl", tag), groups)
     key_out.parent.mkdir(parents=True, exist_ok=True)
     with key_out.open("w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(key[0].keys()), lineterminator="\n")
         w.writeheader()
         w.writerows(key)
-    meta = {"spec": "firstdrafts_v02_spec.md" if anchors_rule == "v02" else "firstdrafts_v03_judge_note.md", "anchor_rule": anchors_rule, "seed": seed, "subset": subset, "n_items": len(items), "n_real": sum(k["kind"] == "real" for k in key), "n_anchor": len(anchors), "n_plant": len(plants),
+    meta = {"spec": "firstdrafts_v02_spec.md" if anchors_rule == "v02" else "firstdrafts_v03_judge_note.md", "anchor_rule": anchors_rule, "seed": seed, "subset": subset, "tag": tag, "units": sorted(units_only) if units_only else None, "n_items": len(items), "n_real": sum(k["kind"] == "real" for k in key), "n_anchor": len(anchors), "n_plant": len(plants),
             "n_groups": len(groups), "group_size": JUDGE_GROUP, "anchor_candidates_valid": len(cands), "first_sense_glosses_rejected_by_validator": n_invalid,
             "lsj_entry_chars": {"min": min(len(it["lsj_entry"]) for it in items), "median": sorted(len(it["lsj_entry"]) for it in items)[len(items) // 2], "max": max(len(it["lsj_entry"]) for it in items)},
             "key": "outside the repository until scored"}
-    (out / "judge_sheet_meta.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
+    jpath(out, "judge_sheet_meta.json", tag).write_text(json.dumps(meta, indent=1), encoding="utf-8")
     print(json.dumps(meta, indent=1))
     if len(anchors) < 10 or len(plants) < 10:
         sys.exit(f"could not build 10 anchors / 10 plants ({len(anchors)}/{len(plants)}): the gate needs 20 controls")
 
 
-def answers_from_groups(out: Path, rows: list[dict], backend: str) -> list[dict]:
-    sheet = {it["item_id"] for it in read_jsonl(out / "judge_sheet.jsonl")}
+def answers_from_groups(out: Path, rows: list[dict], backend: str, tag: str | None = None) -> list[dict]:
+    sheet = {it["item_id"] for it in read_jsonl(jpath(out, "judge_sheet.jsonl", tag))}
     ans, seen = [], set()
     for r in rows:
         objs = r.get("response") or []
@@ -494,7 +527,8 @@ def cmd_api_judge(slug: str, a) -> None:
 
     out = out_dir(slug)
     work = work_config(slug)
-    groups = {g["group_id"]: g for g in read_jsonl(out / "judge_requests.jsonl")}
+    tag = getattr(a, "judge_tag", None)
+    groups = {g["group_id"]: g for g in read_jsonl(jpath(out, "judge_requests.jsonl", tag))}
     if a.dry_run:
         from api_backend import dry_run_stage
 
@@ -506,12 +540,14 @@ def cmd_api_judge(slug: str, a) -> None:
         ce = json.loads(cp.read_text(encoding="utf-8"))
         item = ce.get("items", {}).get("judge_c")
         if item:
-            est = item["usd"] / max(1, len(groups)) * (0.5 if a.mode == "batch" else 1.0)
-    run_stage(stage="judge", work=slug, model="claude-sonnet-5-5", ids=list(groups), make_request=lambda i: (groups[i]["system"], groups[i]["user"], {"item_ids": groups[i]["item_ids"]}),
-              out_path=out / "judge_group_answers.jsonl", usage_path=out / "usage.jsonl", id_field="group_id", budget=a.budget, mode=a.mode,
+            if not tag:     # the estimate is for the work's full sheet; a small sheet gets none
+                est = item["usd"] / max(1, len(groups)) * (0.5 if a.mode == "batch" else 1.0)
+    label = "api" if a.mode == "direct" else "api_batch"
+    run_stage(stage="judge" if not tag else f"judge_{tag}", work=slug, model="claude-sonnet-5-5", ids=list(groups), make_request=lambda i: (groups[i]["system"], groups[i]["user"], {"item_ids": groups[i]["item_ids"]}),
+              out_path=jpath(out, "judge_group_answers.jsonl", tag), usage_path=out / "usage.jsonl", id_field="group_id", budget=a.budget, mode=a.mode,
               packet_size=a.packet_size or (16 if a.mode == "direct" else 100), workers=a.workers, max_tokens=a.max_tokens, effort=a.effort, est_usd_per_call=est, parse="jsonl", limit=a.limit)
-    ans = answers_from_groups(out, read_jsonl(out / "judge_group_answers.jsonl"), "api" if a.mode == "direct" else "api_batch")
-    items = {it["item_id"]: it for it in read_jsonl(out / "judge_sheet.jsonl")}
+    ans = answers_from_groups(out, read_jsonl(jpath(out, "judge_group_answers.jsonl", tag)), label, tag)
+    items = {it["item_id"]: it for it in read_jsonl(jpath(out, "judge_sheet.jsonl", tag))}
     missing = [i for i in items if i not in {r["item_id"] for r in ans}]
     if missing:   # v0.3: re-ask the unanswered items once, in groups of their own (cycle 2 lost 5 controls this way)
         re_groups = {}
@@ -520,13 +556,13 @@ def cmd_api_judge(slug: str, a) -> None:
             user = judge_user(grp, work)
             re_groups[f"R{g0 // JUDGE_GROUP + 1:05d}"] = {"system": judge_system_for(work), "user": user, "item_ids": [it["item_id"] for it in grp]}
         print(len(missing), "items unanswered; re-asking them in", len(re_groups), "groups")
-        run_stage(stage="judge_reask", work=slug, model="claude-sonnet-5-5", ids=list(re_groups),
+        run_stage(stage="judge_reask" if not tag else f"judge_reask_{tag}", work=slug, model="claude-sonnet-5-5", ids=list(re_groups),
                   make_request=lambda i: (re_groups[i]["system"], re_groups[i]["user"], {"item_ids": re_groups[i]["item_ids"]}),
-                  out_path=out / "judge_group_answers_reask.jsonl", usage_path=out / "usage.jsonl", id_field="group_id", budget=a.budget, mode=a.mode,
+                  out_path=jpath(out, "judge_group_answers_reask.jsonl", tag), usage_path=out / "usage.jsonl", id_field="group_id", budget=a.budget, mode=a.mode,
                   packet_size=a.packet_size or (16 if a.mode == "direct" else 100), workers=a.workers, max_tokens=a.max_tokens, effort=a.effort, est_usd_per_call=est, parse="jsonl", limit=a.limit)
         have = {r["item_id"] for r in ans}
-        ans += [r for r in answers_from_groups(out, read_jsonl(out / "judge_group_answers_reask.jsonl"), "api" if a.mode == "direct" else "api_batch") if r["item_id"] not in have]
-    write_jsonl(out / "judge_answers.jsonl", ans)
+        ans += [r for r in answers_from_groups(out, read_jsonl(jpath(out, "judge_group_answers_reask.jsonl", tag)), label, tag) if r["item_id"] not in have]
+    write_jsonl(jpath(out, "judge_answers.jsonl", tag), ans)
     print(len(ans), "of", len(items), "items judged; missing", len(set(items) - {r['item_id'] for r in ans}))
 
 
@@ -602,7 +638,48 @@ def memory_consistency(tt: list[dict]) -> dict:
 
 
 # ---------------------------------------------------------------- score
-def cmd_score(slug: str, key_path: Path | None, subset: str | None) -> None:
+def score_c(out: Path, key_path: Path, tag: str | None, units: list[dict], unit_ids: set[str], targets_by_unit: dict) -> tuple[dict, dict]:
+    """Check (c) from one judge sheet: its gate, and a verdict per unit. The work's own sheet (tag None) gives every
+    unit a verdict; a small sheet (2026-12-14) gives one only to the units it judged, under its own gate."""
+    c = {}
+    key = {k["item_id"]: k for k in csv.DictReader(key_path.open(encoding="utf-8"))}
+    ans = {r["item_id"]: r for r in read_jsonl(jpath(out, "judge_answers.jsonl", tag))}
+    sheet = {it["item_id"]: it for it in read_jsonl(jpath(out, "judge_sheet.jsonl", tag))}
+    controls = [k for k in key.values() if k["kind"] != "real"]
+    hits = sum(1 for k in controls if ans.get(k["item_id"], {}).get("verdict") == k["expected"])
+    gate = {"controls": len(controls), "correct": hits, "passed": hits == len(controls) and len(controls) == 20,
+            "misses": [{"item_id": k["item_id"], "kind": k["kind"], "expected": k["expected"], "got": ans.get(k["item_id"], {}).get("verdict", "missing"),
+                        "english": sheet.get(k["item_id"], {}).get("english", "")} for k in controls if ans.get(k["item_id"], {}).get("verdict") != k["expected"]]}
+    gate["defective_anchor_misses"] = sum(1 for m in gate["misses"] if m["kind"] == "anchor" and not valid_anchor_gloss(m["english"]))
+    gate["note"] = "" if gate["passed"] else ("gate failed; " + ("all misses are anchors the validator should have rejected" if gate["defective_anchor_misses"] == len(gate["misses"]) else f"{len(gate['misses'])} control misses, {gate['defective_anchor_misses']} of them defective anchors"))
+    per_unit = defaultdict(list)
+    for k in key.values():
+        if k["kind"] == "real" and k["unit_id"] in unit_ids:
+            per_unit[k["unit_id"]].append(ans.get(k["item_id"], {}).get("verdict", "missing"))
+            for r in targets_by_unit.get(k["unit_id"], []):
+                if r["target_no"] == k["target_no"]:
+                    r[f"judge_{k['rendering']}"] = ans.get(k["item_id"], {}).get("verdict", "missing")
+    for u in units:
+        if tag and u["unit_id"] not in per_unit:
+            continue
+        vs = per_unit.get(u["unit_id"], [])
+        cnt = Counter(vs)
+        share = (cnt["in_range"] / len(vs)) if vs else None
+        explor = None if not vs else {"n": len(vs), "in_range": cnt["in_range"], "out_of_range": cnt["out_of_range"], "unsure": cnt["unsure"], "missing": cnt["missing"],
+                                      "share_in_range": round(share, 3),
+                                      "verdict": "pass" if share >= THRESHOLDS["c_in_range_share_min"] and cnt["out_of_range"] <= THRESHOLDS["c_out_of_range_max"] else "fail"}
+        if not gate["passed"]:
+            c[u["unit_id"]] = {"verdict": "judge_failed_gate", "n": len(vs), "exploratory_not_preregistered": explor}
+        elif not vs:
+            c[u["unit_id"]] = {"verdict": "n/a", "n": 0}
+        else:
+            c[u["unit_id"]] = explor
+    dest = "judge_key_PUBLISHED_AFTER_SCORING.csv" if not tag else f"judge_key_{tag}_PUBLISHED_AFTER_SCORING.csv"
+    shutil.copy(key_path, out / dest)
+    return c, gate
+
+
+def cmd_score(slug: str, key_path: Path | None, subset: str | None, extra_judges: list[tuple[str, Path]] | None = None) -> None:
     out = out_dir(slug)
     units = restrict(read_jsonl(out / "units.jsonl"), out, subset)
     unit_ids = {u["unit_id"] for u in units}
@@ -631,37 +708,17 @@ def cmd_score(slug: str, key_path: Path | None, subset: str | None) -> None:
     c = {u["unit_id"]: {"verdict": "not_run"} for u in units}
     gate = None
     if key_path and (out / "judge_answers.jsonl").exists():
-        key = {k["item_id"]: k for k in csv.DictReader(key_path.open(encoding="utf-8"))}
-        ans = {r["item_id"]: r for r in read_jsonl(out / "judge_answers.jsonl")}
-        sheet = {it["item_id"]: it for it in read_jsonl(out / "judge_sheet.jsonl")}
-        controls = [k for k in key.values() if k["kind"] != "real"]
-        hits = sum(1 for k in controls if ans.get(k["item_id"], {}).get("verdict") == k["expected"])
-        gate = {"controls": len(controls), "correct": hits, "passed": hits == len(controls) and len(controls) == 20,
-                "misses": [{"item_id": k["item_id"], "kind": k["kind"], "expected": k["expected"], "got": ans.get(k["item_id"], {}).get("verdict", "missing"),
-                            "english": sheet.get(k["item_id"], {}).get("english", "")} for k in controls if ans.get(k["item_id"], {}).get("verdict") != k["expected"]]}
-        gate["defective_anchor_misses"] = sum(1 for m in gate["misses"] if m["kind"] == "anchor" and not valid_anchor_gloss(m["english"]))
-        gate["note"] = "" if gate["passed"] else ("gate failed; " + ("all misses are anchors the validator should have rejected" if gate["defective_anchor_misses"] == len(gate["misses"]) else f"{len(gate['misses'])} control misses, {gate['defective_anchor_misses']} of them defective anchors"))
-        per_unit = defaultdict(list)
-        for k in key.values():
-            if k["kind"] == "real" and k["unit_id"] in unit_ids:
-                per_unit[k["unit_id"]].append(ans.get(k["item_id"], {}).get("verdict", "missing"))
-                for r in targets_by_unit.get(k["unit_id"], []):
-                    if r["target_no"] == k["target_no"]:
-                        r[f"judge_{k['rendering']}"] = ans.get(k["item_id"], {}).get("verdict", "missing")
-        for u in units:
-            vs = per_unit.get(u["unit_id"], [])
-            cnt = Counter(vs)
-            share = (cnt["in_range"] / len(vs)) if vs else None
-            explor = None if not vs else {"n": len(vs), "in_range": cnt["in_range"], "out_of_range": cnt["out_of_range"], "unsure": cnt["unsure"], "missing": cnt["missing"],
-                                          "share_in_range": round(share, 3),
-                                          "verdict": "pass" if share >= THRESHOLDS["c_in_range_share_min"] and cnt["out_of_range"] <= THRESHOLDS["c_out_of_range_max"] else "fail"}
-            if not gate["passed"]:
-                c[u["unit_id"]] = {"verdict": "judge_failed_gate", "n": len(vs), "exploratory_not_preregistered": explor}
-            elif not vs:
-                c[u["unit_id"]] = {"verdict": "n/a", "n": 0}
-            else:
-                c[u["unit_id"]] = explor
-        shutil.copy(key_path, out / "judge_key_PUBLISHED_AFTER_SCORING.csv")
+        c_main, gate = score_c(out, key_path, None, units, unit_ids, targets_by_unit)
+        c.update(c_main)
+    small_gates = {}
+    for tag, skey in (extra_judges or []):
+        if not jpath(out, "judge_answers.jsonl", tag).exists():
+            sys.exit(f"--extra-judge {tag}: no {jpath(out, 'judge_answers.jsonl', tag).name}")
+        c_small, small_gates[tag] = score_c(out, skey, tag, units, unit_ids, targets_by_unit)
+        for uid, v in c_small.items():
+            if c.get(uid, {}).get("verdict") not in ("not_run", "n/a"):
+                print(f"note: {uid} had a (c) verdict from the work's sheet ({c[uid]['verdict']}); the small sheet {tag} replaces it")
+            c[uid] = {**v, "sheet": tag}
 
     # (d) and memory consistency (write back into the full term table)
     d = score_d(out, tt)
@@ -708,6 +765,7 @@ def cmd_score(slug: str, key_path: Path | None, subset: str | None) -> None:
         "a_mean_term_recall": {t: round(sum(v["term_recall"] for (u, tag), v in a_res.items() if tag == t and v["term_recall"] is not None) / max(1, sum(1 for (u, tag), v in a_res.items() if tag == t and v["term_recall"] is not None)), 3) for t in RENDERINGS} if a_res else None,
         "a_mean_content_recall": {t: round(sum(v["content_recall"] for (u, tag), v in a_res.items() if tag == t and v["content_recall"] is not None) / max(1, sum(1 for (u, tag), v in a_res.items() if tag == t and v["content_recall"] is not None)), 3) for t in RENDERINGS} if a_res else None,
         "c_gate": gate,
+        "c_gates_small_sheets": small_gates or None,
         "c_exploratory_not_preregistered": (dict(Counter(v["exploratory_not_preregistered"]["verdict"] for v in c.values() if v.get("exploratory_not_preregistered")))
                                             if gate and not gate["passed"] else None),
         "c_item_level": {t: dict(Counter(r.get(f"judge_{t}", "") for r in tt if r.get(f"judge_{t}"))) for t in RENDERINGS} if gate else None,
@@ -768,6 +826,10 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=20261109)
     ap.add_argument("--subset", choices=["calibration"], default=None)
     ap.add_argument("--anchors", choices=["v02", "v03"], default="v03", help="build-judge: anchor rule (v0.3 default, 2026-11-10)")
+    ap.add_argument("--units", help="build-judge: a small sheet for these unit ids only (comma list or a file, one id to a line); needs --judge-tag")
+    ap.add_argument("--judge-tag", help="build-judge, api-judge: name of a small sheet; its files are judge_*_<tag>.* beside the work's own")
+    ap.add_argument("--extra-judge", action="append", default=[], metavar="TAG=KEY",
+                    help="score: also score small sheet TAG with its key file; its units take their (c) verdict from it")
     add_api_args(ap)
     a = ap.parse_args()
     if a.dry_run and a.cmd not in ("api-bt", "api-judge"):
@@ -779,13 +841,19 @@ def main() -> None:
     elif a.cmd == "ingest-bt":
         cmd_ingest_bt(a.work, a.rendering, a.responses)
     elif a.cmd == "build-judge":
-        cmd_build_judge(a.work, a.key_out, a.seed, a.subset, a.anchors)
+        cmd_build_judge(a.work, a.key_out, a.seed, a.subset, a.anchors, read_unit_list(a.units), a.judge_tag)
     elif a.cmd == "api-judge":
         cmd_api_judge(a.work, a)
     elif a.cmd == "ingest-judge":
         cmd_ingest_judge(a.work, a.responses)
     else:
-        cmd_score(a.work, a.key, a.subset)
+        extra = []
+        for spec in a.extra_judge:
+            tag, eq, kp = spec.partition("=")
+            if not eq or not tag or not kp:
+                sys.exit(f"--extra-judge wants TAG=KEY, got {spec!r}")
+            extra.append((tag, Path(kp)))
+        cmd_score(a.work, a.key, a.subset, extra)
 
 
 if __name__ == "__main__":

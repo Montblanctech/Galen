@@ -5,10 +5,22 @@ dated on release and each gets a Zenodo DOI.
 
 ## [Unreleased]
 
+### Corrected: wrong book numbers in the drafts' book headings (2026-12-15)
+- **What was wrong.** The Greek heads some books with a letter counted as its place in the alphabet (ΒΙΒΛΙΟΝ Ζ for book 6, Η for 7, Θ for 8, Ι for 9, Κ for 10, Λ for 11). Where the drafts read the letter as a Greek numeral instead (Ζ = 7, Η = 8, … Λ = 30), their English heading names the wrong book. 16 headings across three works: *Simple Drugs* books 6–11, A on 7.pr and 8.pr, B on 6.pr, 7.pr, 8.pr, 9.pr and 11.pr ("Book 30 [Λ]"); *Composition of Drugs by Kind*, A on book 7, B on books 6 and 7; *Composition of Drugs by Place*, A on books 6 and 8, B on books 6–9. Every other book heading in all seventeen works was read and names its own book.
+- **Fixed on the page.** `page.py` (`BOOK_HEAD_FIX`) puts the right book number in those 16 headings on the pages and in `data.json`. Each fix names the exact wrong heading, so a fresh draft is left alone. The renderings, back-translations, checks and verdicts are unchanged (the translators' own doubt notes on these letters still show), and the Greek is shown as the edition prints it.
+- Pages of the three works rebuilt; nothing else on the site changes but the sitemap dates.
+
 ### Changed: shared doubts as check (e), counted in the verdict (2026-12-13)
 - `pipeline/firstdrafts/doubts.py`: the source words both translators listed as unsure, per passage, recorded as `e` in `checks.json` by `checks.py score` and shown on the page ("Both translators unsure of: …"). Prompted by Sean Coughlin's reading of *Simple Drugs* 6.1.1, which passed all three checks although both translators had listed τρίψις and εἰληφυῖα as unsure.
 - **Adopted in the verdict** (`doubts.APPLY_TO_VERDICT = True`), in a dated note written first (`firstdrafts_v04_doubt_note.md`): a passage that passes (a)–(c) but has a shared doubt reads "in doubt", not "pass". This changes the pre-registered unit rule after the fact, so both sets of verdicts are kept and reported side by side. Across all seventeen works, passing passages fall from 3,712 to 1,469 of 3,924; 2,243 are now in doubt. No model was called again.
 - Pages, landing, library and method pages rebuilt; the method page explains the new verdict and the scholarly table has an "In doubt" column. Each work's README has a dated section with its own counts.
+
+### Corrected: the book prefaces of *Simple Drugs* 6–11 drafted and checked again (2026-12-14)
+- **Simple Drugs, books 6–11** now has the units of the corrected splitter, 553 passages (548 before): the six prefaces are passages of their own (6.pr to 11.pr; book 6's preface, 1,411 Greek words, is drafted for the first time), the five entries that had carried a preface (6.9.8, 7.12.32, 8.24.2, 9.3.40, 10.2.30) hold only their own words, and 8.24.2 is joined to 8.24.1. The eleven passages were drafted again by the same two models with the same prompt and matched to their units word for word on the Greek; every other passage is unchanged.
+- **Checks on the eleven.** (a) all pass. (b) eight meet the 70% rule; 7.pr, 7.12.32 and 9.3.40 do not. (c) they were judged on a small sheet of their own, whose control gate failed 19 of 20, so check (c) is recorded as not available for them. `checks.py` can build, judge and score such a sheet beside the main one (`--units`, `--judge-tag`, `score --extra-judge`; tests in `tests/test_firstdrafts_checks_scoring.py`). With check (e): 330 pass, 193 in doubt, 24 fail, 3 mixed, 3 cannot be scored. Details in the work's README.
+- ***Commentary on Regimen in Acute Diseases***: the opening of book 2 (K. XV 514, 34 Greek words), dropped by the same fault, is drafted, checked and on the page: 406 passages.
+- Pages of both works, the library page and the term index rebuilt; the term index's links for the 24 openings moved on 2026-12-13 now point to the right book page.
+- **Printed volumes.** The interiors of the four volumes were read against this list: every opening named in the entry below already stands in its own book under its heading, and Vol. I has the six prefaces of books 6–11 in place. The statement below that the print files carry the misplacements was written before they were read, and is wrong.
 
 ### Corrected: book openings filed under the wrong book, and a credit (2026-12-13)
 Reported by Sean Coughlin (Czech Academy of Sciences) by email on 2026-12-13, for *Simple Drugs*; every work was then audited.

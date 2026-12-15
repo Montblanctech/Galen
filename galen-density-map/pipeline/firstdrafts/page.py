@@ -189,6 +189,27 @@ def flags_html(fl: list[tuple[str, dict]], src_lang: str) -> str:
             f"<details class=fl><summary>Flagged sentences ({len(fl)})</summary><ul>{''.join(items)}</ul></details>")
 
 
+# Opening headings whose book number the drafts misread (see main(); 2026-12-15): (work, rendering, unit) -> (wrong, right).
+BOOK_HEAD_FIX = {
+    ("comp-per-genera", "A", "K13.946"): ("KIND, BOOK 8.", "KIND, BOOK 7."),
+    ("comp-per-genera", "B", "K13.859"): ("KIND, BOOK VII.", "KIND, BOOK VI."),
+    ("comp-per-genera", "B", "K13.946"): ("KIND, BOOK VIII.", "KIND, BOOK VII."),
+    ("comp-sec-locos", "A", "K12.894"): ("PLACE, BOOK 7.", "PLACE, BOOK 6."),
+    ("comp-sec-locos", "A", "K13.116"): ("PLACE, BOOK IX.", "PLACE, BOOK VIII."),
+    ("comp-sec-locos", "B", "K12.894"): ("PLACES, BOOK VII.", "PLACES, BOOK VI."),
+    ("comp-sec-locos", "B", "K13.1"): ("PLACE, BOOK VIII.", "PLACE, BOOK VII."),
+    ("comp-sec-locos", "B", "K13.116"): ("PLACES, BOOK IX.", "PLACES, BOOK VIII."),
+    ("comp-sec-locos", "B", "K13.228"): ("PLACE, BOOK X.", "PLACE, BOOK IX."),
+    ("simpl-med-6-11", "A", "Simp.7.pr"): ("DRUGS, BOOK 8.", "DRUGS, BOOK 7."),
+    ("simpl-med-6-11", "A", "Simp.8.pr"): ("DRUGS, BOOK 9.", "DRUGS, BOOK 8."),
+    ("simpl-med-6-11", "B", "Simp.6.pr"): ("Drugs, Book Ζ [Seven].", "Drugs, Book 6."),
+    ("simpl-med-6-11", "B", "Simp.7.pr"): ("DRUGS, BOOK VIII.", "DRUGS, BOOK VII."),
+    ("simpl-med-6-11", "B", "Simp.8.pr"): ("DRUGS, BOOK IX.", "DRUGS, BOOK VIII."),
+    ("simpl-med-6-11", "B", "Simp.9.pr"): ("DRUGS, BOOK X.", "DRUGS, BOOK IX."),
+    ("simpl-med-6-11", "B", "Simp.11.pr"): ("DRUGS, BOOK 30 [Λ].", "DRUGS, BOOK 11."),
+}
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--work", default="adversus-lycum")
@@ -246,6 +267,19 @@ def main() -> None:
             resp = r.get("response") or {}
             if isinstance(resp.get("translation"), str):
                 resp["translation"] = resp["translation"].replace("[None] ", "").replace("[None]", "")
+    # Book numbers in the drafts' opening headings (2026-12-15). The Greek heads these books with a letter counted
+    # as its place in the alphabet (BIBLION Z for book 6, H for 7, ... K for 10, L for 11), and the drafts read some
+    # of those letters as Greek numerals (Z = 7, H = 8, ... L = 30), so their heading names the wrong book. The page
+    # shows the book the unit is from; the rest of the rendering and the unit files are unchanged. Each fix names the
+    # exact wrong heading, so a fresh draft that no longer has it is left alone.
+    for (wslug, t, uid), (bad, good) in BOOK_HEAD_FIX.items():
+        r = rend.get(t, {}).get(uid)
+        if r is None or (part_of.get(uid, {}).get("slug") if P else slug) != wslug:
+            continue
+        resp = r.get("response") or {}
+        tr = resp.get("translation")
+        if isinstance(tr, str) and bad in tr[:200]:
+            resp["translation"] = tr.replace(bad, good, 1)
     if not P:
         tt = list(csv.DictReader((out / "term_table.csv").open(encoding="utf-8")))
         checks = json.loads((out / "checks.json").read_text(encoding="utf-8")) if (out / "checks.json").exists() else {"units": {}, "summary": {}}

@@ -4801,8 +4801,8 @@ n83740,πλευριτικός,ADJ,other,n83740,πλευριτικός,suffering 
 n83740,πλευριτικός,ADJ,other,n83740,πλευριτικός,suffering from pleurisy,13,3,0,1.0,0,1,difficultate-respirationis,6,pleuritic,pleuritic (6),pleuritic (5); pleuritic patients (1),K. VII 788; K. VII 856; K. VII 857; K. VII 858; K. VII 859; K. VII 919
 n83741,πλευρῖτις,NOUN,diseases,n83741,πλευρῖτις,pleurisy,14,2,1,0.5,1,1,in-hipp-acut,9,pleuriti,pleuritis (7); pleurisies (2),pleuritis (7); pleurisies (2),K. XV 520; K. XV 522; K. XV 581; K. XV 704; K. XV 720; K. XV 724; K. XV 728; K. XV 820
 n83741,πλευρῖτις,NOUN,diseases,n83741,πλευρῖτις,pleurisy,14,2,1,0.5,1,1,difficultate-respirationis,5,pleurisy,pleurisies (5),pleurisies (5),K. VII 858; K. VII 862; K. VII 909; K. VII 910
-n83745,πλευρόν,NOUN,other,n83745,πλευρόν,rib,6,2,0,1.0,0,0,in-hipp-acut,3,side,side (3),side (3),K. XV 729; K. XV 852; K. XV 854
-n83745,πλευρόν,NOUN,other,n83745,πλευρόν,rib,6,2,0,1.0,0,0,difficultate-respirationis,3,side,side (3),side (3),K. VII 855; K. VII 874; K. VII 925
+n83745,πλευρόν,NOUN,other,n83745,πλευρόν,rib,7,2,0,1.0,0,0,in-hipp-acut,4,side,side (4),side (4),K. XV 514; K. XV 729; K. XV 852; K. XV 854
+n83745,πλευρόν,NOUN,other,n83745,πλευρόν,rib,7,2,0,1.0,0,0,difficultate-respirationis,3,side,side (3),side (3),K. VII 855; K. VII 874; K. VII 925
 n83754,πλέω,ADJ,other,n83754,πλέω,also,9,4,1,0.75,1,1,adversus-lycum,2,more,in excess of (1); 'more' (1),'more' (2),K. XVIIIA 241; K. XVIIIA 243
 n83754,πλέω,ADJ,other,n83754,πλέω,also,9,4,1,0.75,1,1,comp-per-genera,4,longer,for a longer time (2); for longer (1); more (1),for longer (2); for rather longer (1); more (1),K. XIII 398; K. XIII 419; K. XIII 468; K. XIII 593
 n83754,πλέω,ADJ,other,n83754,πλέω,also,9,4,1,0.75,1,1,difficultate-respirationis,2,more,more (2),more (2),K. VII 830; K. VII 919

@@ -35,3 +35,6 @@ galen-density-map/data/qc/lsgold/README.md	161,032	480 of the 161,032 loci are v
 galen-density-map/outputs/firstdrafts/vitruvius-3/README.md	84.3%	term-memory consistency | A 77.5%, B 84.3%	Vitruvius term-memory consistency, equal to an old LSJ-Gold score by chance
 docs/first-drafts/simpl-med/*.html	81.4%	330/408 (term level 81.4%)	Simple Drugs 1-5 A/B term agreement, not an LSJ-Gold score
 galen-density-map/outputs/firstdrafts/simpl-med-1-5/README.md	81.4%	**2,503 of 3,075 (81.4%)**	Simple Drugs 1-5 A/B term agreement, not an LSJ-Gold score
+firstdrafts_sample_read_2026-11-11.md	1,682	across all 1,682 passages	dated note of 2026-11-11 (count on that day)
+firstdrafts_v04_doubt_note.md	3,924	3,924 passages; 2,374 (60%)	dated note of 2026-12-13 (count on that day)
+firstdrafts_v04_doubt_note.md	3,924	fall from 3,712 to 1,469 of 3,924	dated note of 2026-12-13 (count on that day)
