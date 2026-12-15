@@ -203,7 +203,9 @@ def main() -> None:
         seg = toks[boundaries[k]:boundaries[k + 1]]
         wds = [t for t in seg if not t.get("pb")]
         pages = sorted({t["page"] for t in seg if t["page"]}, key=int)
-        chapters = sorted({t["chapter"] for t in seg if t["chapter"]}, key=chapter_key)
+        # chapters from the words too (2026-12-15): a page marker just before a new chapter's <div> carries the chapter
+        # before, which labelled each book's opening section with the previous book's last chapter (e.g. "ch. 6.17, 7.1")
+        chapters = sorted({t["chapter"] for t in wds if t["chapter"]}, key=chapter_key)
         # the book is taken from the words, not the page markers: a page marker just before a book's first <div> still
         # carries the previous book, which filed each book's title and opening lines under the book before it (2026-12-13)
         books = sorted({t.get("book") for t in wds if t.get("book")}, key=int)
