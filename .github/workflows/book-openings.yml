@@ -1,0 +1,24 @@
+# Book-opening check (added 2026-12-15 after Sean Coughlin's report on Simple Drugs 6-11): every published First
+# Drafts work must file each book's title and preface under its own book, with nothing dropped. The same check runs
+# by itself in the pipeline (generic.py / units.py before units.jsonl is written, translate.py before any translation
+# request); this job makes sure no change to the pipeline or the data gets past it.
+name: Book-opening check
+on:
+  pull_request:
+  push:
+    branches: [master]
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test dependencies
+        run: python -m pip install lxml pytest PyYAML requests beta-code
+      - name: Every published work opens each book in the right place
+        run: python -X utf8 galen-density-map/pipeline/firstdrafts/book_openings.py
+      - name: Splitter and guard tests
+        run: python -X utf8 -m pytest -q galen-density-map/tests/test_book_openings.py galen-density-map/tests/test_firstdrafts_generic.py

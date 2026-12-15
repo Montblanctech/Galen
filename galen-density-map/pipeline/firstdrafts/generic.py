@@ -611,6 +611,11 @@ def build(cfg: dict) -> dict:
     boundaries = unit_boundaries(toks, u)
     keep = u.get("keep")
     keep_vals = set(keep["values"]) if keep else None
+    # book-opening guard (2026-12-15): stop before tagging if a book's title or preface would be glued to the book
+    # before or dropped by the keep filter (book_openings.py; the Simple Drugs 6-11 bug Sean Coughlin reported)
+    from book_openings import check_tokens, require  # noqa: E402
+
+    require(check_tokens(toks, boundaries, keep_vals if keep and keep["level"] == "book" else None), cfg["slug"])
 
     tname = cfg["tagger"]["name"]
     if tname == "odycy_precomputed":
