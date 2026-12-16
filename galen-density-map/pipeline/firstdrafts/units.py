@@ -176,6 +176,11 @@ def main() -> None:
     if len(boundaries) > 2 and not any(not t.get("pb") for t in toks[boundaries[-2]:boundaries[-1]]):
         del boundaries[-2]
 
+    # book-opening guard (2026-12-15): stop if a book's opening would be glued to the book before or dropped
+    from book_openings import check_tokens, require  # noqa: E402
+
+    require(check_tokens(toks, boundaries, set(w["books"]) if w.get("books") else None), a.work)
+
     # --- punch list, tiers, four-way
     punch = {nfc(r["lemma"]): r["lsj_tier"] for r in csv.DictReader((GDM / "outputs" / "punch_list.csv").open(encoding="utf-8"))}
     v3 = {nfc(r["lemma"]): r["tier_v3"] for r in csv.DictReader((GDM / "outputs" / "phase3" / "punch_list_v3.csv").open(encoding="utf-8"))}
