@@ -5,6 +5,15 @@ dated on release and each gets a Zenodo DOI.
 
 ## [Unreleased]
 
+### Corrected: translation credit on the drafts index (2026-12-16)
+
+The drafts index (`first-drafts/`) said "Translations by William Pepperman". No person translated or edited the English:
+every word of it is output of the two language models, and no human edit of the drafts is on record. It now says "The
+English is machine translation by two Anthropic language models and has not been edited by a person. Prepared and
+published by William Pepperman (Galen Density Project, Montblanc Tech LLC)." Changed in `landing.py`, which writes the
+page, and in the published page. The printed volumes' credit ("translated with machine assistance; edited by William
+Pepperman") is not changed here; it will be corrected in the next edition of the books.
+
 ### Corrected: chapter labels on the first section of a book or chapter (2026-12-15)
 
 The label above 121 passages in 13 works listed a chapter the passage doesn't contain. It was always the chapter just
