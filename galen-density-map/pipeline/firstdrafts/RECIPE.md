@@ -103,6 +103,10 @@ A unit fails when it fails two of the three (thresholds pre-registered in `check
   (accent-blind, or one word inside the other's phrase) is marked "doubt" and does not pass; the verdict without (e)
   is kept beside it. *Cannot catch:* a word neither model doubts. It was added after a scholar showed a passage that
   passed (a)–(c) with both models agreeing on a wrong sense of a word both had listed as unsure.
+- **(f) Kühn's Latin** (added 2026-12-20, `latin.py`, `firstdrafts_v05_latin_note.md`). A model reader compares both
+  renderings with the Greek context and the Latin printed in Kühn (OCR of the scans). Run on a sample of passages so
+  far; `latin.py ingest` writes each work's `latin_check.json` from a run's kept flags, and `page.py` shows them under
+  the passage. Not counted in the verdict.
 
 None of the checks reads the passage as a scholar would. A passage without the red rule is not checked; it only did
 not fail. The reference check (d), on calibration passages with a published human translation, is reported beside

@@ -5,6 +5,17 @@ dated on release and each gets a Zenodo DOI.
 
 ## [Unreleased]
 
+### Added: Kühn's Latin on the draft pages, check (f) (2026-12-20)
+
+Under a passage, a new line shows where a model reader, comparing both renderings with the Greek context and with the
+Latin translation printed in Kühn's edition, found a rendering that does not fit: the Greek words, the Latin as the OCR
+read it from the scans, the sense the check thinks fits, and its reason. Simple Drugs 6.1.1 (southernwood) now shows
+Kühn's *pulvis* against the renderings' "rubbing" for τρίψις, the case Sean Coughlin reported. The renderings
+themselves are unchanged and the check does not count in a passage's verdict. So far it has been run on a sample of
+100 passages; 24 places in 19 passages are shown, in *Simple Drugs*, *Compound Drugs by Kind*, *Compound Drugs by
+Place*, *Antidotes*, *On Plethora* and the commentary on *Regimen in Acute Diseases*. Method and limits:
+`firstdrafts_v05_latin_note.md`; code `pipeline/firstdrafts/latin.py`; data `latin_check.json` in each work's folder.
+
 ### Corrected: translation credit on the drafts index (2026-12-16)
 
 The drafts index (`first-drafts/`) said "Translations by William Pepperman". No person translated or edited the English:

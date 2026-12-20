@@ -1,0 +1,175 @@
+{
+ "about": "Check (f), 2026-12-20: places where a model reader, given the Greek context and the Latin translation printed in Kühn's edition (read by OCR from the scans), found that a rendering does not fit. Run on a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; not counted in the unit verdict. clash_latin is the Latin as the OCR read it.",
+ "run": "context check v0.3 with Kühn's Latin, 2026-12-15",
+ "sample_units": [
+  "K12.1000-12.1001",
+  "K12.394-12.395",
+  "K12.402-12.403",
+  "K12.421-12.422",
+  "K12.452-12.453",
+  "K12.470-12.471",
+  "K12.474-12.475",
+  "K12.580",
+  "K12.582",
+  "K12.586-12.587",
+  "K12.618-12.619",
+  "K12.691-12.692",
+  "K12.701-12.702",
+  "K12.716-12.717",
+  "K12.757",
+  "K12.835",
+  "K12.842-12.843",
+  "K12.881-12.882",
+  "K12.887",
+  "K12.951-12.952",
+  "K12.960-12.961",
+  "K13.106-13.107",
+  "K13.175-13.176",
+  "K13.196-13.197",
+  "K13.208-13.209",
+  "K13.21-13.22",
+  "K13.354",
+  "K13.85-13.86",
+  "K13.92-13.93"
+ ],
+ "units": {
+  "K12.402-12.403": [
+   {
+    "greek": "νίτρῳ",
+    "drafts": [
+     "A"
+    ],
+    "type": "identity",
+    "severity": "medium",
+    "clash_greek": "ἀποσμήχων",
+    "clash_latin": null,
+    "fits": "natron / soda (sodium carbonate), as B's 'nitron'",
+    "reason": "The substance is used to scour the skin clean like a soap, which is the work of natron; 'nitre' in modern English is saltpetre, a different salt."
+   }
+  ],
+  "K12.421-12.422": [
+   {
+    "greek": "ἀνατρίψεις",
+    "drafts": [
+     "A"
+    ],
+    "type": "mis-sense",
+    "severity": "medium",
+    "clash_greek": "καταντλῶν τὴν κεφαλὴν ἀπόπλυνε",
+    "clash_latin": "affricabis",
+    "fits": "rub (the drug in) gently while the patient is in the tub",
+    "reason": "Removal of the drug is the next and separate step, done by pouring water over the head and washing it off, so ἀνατρίψεις is a rubbing of the scalp with the drug on, as Kühn's affricabis also takes it."
+   }
+  ],
+  "K12.452-12.453": [
+   {
+    "greek": "ἀρσενικοῦ",
+    "drafts": [
+     "B"
+    ],
+    "type": "identity",
+    "severity": "medium",
+    "clash_greek": "χρυσίζοντος ♀΄ ζ΄, ἢ ι΄, ἀσβέστου τὸ ἴσον",
+    "clash_latin": "Auripigmenti  auri  coloacis",
+    "fits": "golden (yellow) orpiment",
+    "reason": "A gold-coloured mineral ground with an equal weight of quicklime is the standard orpiment-and-lime depilatory, and Kühn writes auripigmentum, so this is orpiment, not arsenic in the modern sense."
+   }
+  ],
+  "K12.580": [
+   {
+    "greek": "ὀμφακίνου δραχ. δ΄",
+    "drafts": [
+     "A",
+     "B"
+    ],
+    "type": "identity",
+    "severity": "medium",
+    "clash_greek": "ὄξους τὸ αὔταρκες",
+    "clash_latin": null,
+    "fits": "omphacium, the (dried) juice of unripe grapes, weighed like the other dry ingredients",
+    "reason": "Every other ingredient is a dry solid weighed in drachms and the only liquid named is vinegar 'as much as suffices' to bind a pastille that is then dried, so an item of 4 drachms points to unripe-grape juice rather than unripe-olive oil; the Greek has no ἔλαιον and Kühn's line is lost in the OCR, so this is a probable, not certain, reading."
+   }
+  ],
+  "K12.618-12.619": [
+   {
+    "greek": "διὸ καὶ βλάπτονταί τινες",
+    "drafts": [
+     "A"
+    ],
+    "type": "structure",
+    "severity": "medium",
+    "clash_greek": "διὰ ταύτην αὐτοῦ τὴν κακοήθειαν",
+    "clash_latin": "ex  qua  etiam  aliqui",
+    "fits": "a relative clause on τὸ κακόηθες: 'its malignancy, through which some people are in fact harmed, ...'",
+    "reason": "The next clause names the malignancy as the thing that harms and drove physicians to roasting, so the harm comes from the malignancy itself, not, as A's new sentence 'For this reason' makes it, from the malignancy having been dimmed by ageing with castoreum."
+   }
+  ],
+  "K12.691-12.692": [
+   {
+    "greek": "δίει",
+    "drafts": [
+     "B"
+    ],
+    "type": "mis-sense",
+    "severity": "medium",
+    "clash_greek": "ἐκκλύζουσα ἐνύγραινε καὶ οὕτω κομίζου",
+    "clash_latin": "aqnam  immittito",
+    "fits": "send cold water through / wet it through with the ear syringe (inject, soak), not 'dissolve it'",
+    "reason": "The stuck sponge is to be moistened by flushing and then taken out whole, so δίει means passing the water in to soak it, as Kühn's 'aquam immittito' reads; a sponge is not dissolved."
+   }
+  ],
+  "K12.960-12.961": [
+   {
+    "greek": "ἀκάνθης τῆς Αἰγυπτίας",
+    "drafts": [
+     "A"
+    ],
+    "type": "identity",
+    "severity": "high",
+    "clash_greek": "γενναιότατα δὲ κηκίδων καὶ ῥοῦ τοῦ ἐπὶ τὰ ὄψα",
+    "clash_latin": "fpinae  Aegyptiae",
+    "fits": "the Egyptian thorn, i.e. the acacia tree (its fruit/pods)",
+    "reason": "It stands with oak galls and sumach among the most powerful astringents, which is the acacia (Egyptian thorn, Kühn's spina Aegyptia), not acanthus (bear's breech), a mild emollient plant."
+   },
+   {
+    "greek": "στρυφνῶν ἀπίων",
+    "drafts": [
+     "B"
+    ],
+    "type": "structure",
+    "severity": "medium",
+    "clash_greek": "τὸ τῶν στρυφνῶν κυδωνίων μήλων",
+    "clash_latin": "malornm  aufterorum  et  pyrornm  acerbornm",
+    "fits": "austere apples, or harsh (acerb) pears",
+    "reason": "As in the next sentence, στρυφνῶν stands before and qualifies its own fruit, so here it belongs to the pears (Kühn: pyrorum acerborum), not to the apples as a second adjective; there is no καί joining the pears to the apples."
+   }
+  ],
+  "K13.208-13.209": [
+   {
+    "greek": "κόψας καὶ λειώσας",
+    "drafts": [
+     "A"
+    ],
+    "type": "structure",
+    "severity": "medium",
+    "clash_greek": "τὸν χυλὸν ἢ τὸ ἀφέψημα",
+    "clash_latin": null,
+    "fits": "the pounding and grinding belong only to the dried foliage with its fruit: 'or if one gives the juice, or the decoction, or the dried foliage with the fruit pounded and ground fine'",
+    "reason": "A juice and a decoction are liquids and cannot be pounded and ground, so the participles go with ξηρὰν τὴν κόμην μετὰ τοῦ καρποῦ alone, not with all three objects as A has it."
+   },
+   {
+    "greek": "ὕδατος κεκραμένου",
+    "drafts": [
+     "A",
+     "B"
+    ],
+    "type": "mis-sense",
+    "severity": "medium",
+    "clash_greek": null,
+    "clash_latin": "mulfi diluti cyathis tribus",
+    "fits": "water that has been tempered (hot mixed with cold, i.e. lukewarm); Kühn's Latin instead reads diluted honey-wine (vini mulsi diluti), the vehicle Asclepiades uses in the neighbouring recipes",
+    "reason": "Water cannot itself be 'diluted', and Kühn's Latin gives three cyathi of diluted mulsum here, so κεκραμένου means a tempered or mixed drink, not 'diluted water' (B) or the opaque 'mixed water' (A)."
+   }
+  ]
+ }
+}

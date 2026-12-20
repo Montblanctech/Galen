@@ -1,0 +1,48 @@
+{
+ "about": "Check (f), 2026-12-20: places where a model reader, given the Greek context and the Latin translation printed in Kühn's edition (read by OCR from the scans), found that a rendering does not fit. Run on a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; not counted in the unit verdict. clash_latin is the Latin as the OCR read it.",
+ "run": "context check v0.3 with Kühn's Latin, 2026-12-15",
+ "sample_units": [
+  "K15.568-569",
+  "K15.580-581",
+  "K15.585",
+  "K15.591-592",
+  "K15.597-598",
+  "K15.744-745",
+  "K15.754-755",
+  "K15.758-759",
+  "K15.764-765",
+  "K15.771-772",
+  "K15.853"
+ ],
+ "units": {
+  "K15.568-569": [
+   {
+    "greek": "τούτου δ᾿ αὐτοῦ",
+    "drafts": [
+     "A",
+     "B"
+    ],
+    "type": "structure",
+    "severity": "medium",
+    "clash_greek": "τοῦ μὲν αἵματος ἐν αὐτῷ θερμανθέντος ἐπὶ πλέον ἡ ξανθὴ γεννᾶται χολὴ",
+    "clash_latin": null,
+    "fits": "when this same thing (the blood) is roasted through, or else thick blood, the black bile is generated",
+    "reason": "τούτου is masculine or neuter and answers τοῦ μὲν αἵματος in the μέν/δέ pair, so it points back to the blood; it cannot agree with the feminine ἡ ξανθὴ χολή, which both drafts make its referent."
+   }
+  ],
+  "K15.597-598": [
+   {
+    "greek": "στόμαχον",
+    "drafts": [
+     "A"
+    ],
+    "type": "identity",
+    "severity": "medium",
+    "clash_greek": "ὑφ᾿ ἧς ἡ γαστὴρ βαρύνεται",
+    "clash_latin": null,
+    "fits": "the mouth of the stomach (cardia), the sensitive upper orifice where gathered bile provokes temper and delirium",
+    "reason": "The passage names the stomach itself as γαστήρ, so the separate term στόμαχος, twice given as the place where bile collects, carries its Galenic technical sense of the stomach's mouth, not the stomach as a whole."
+   }
+  ]
+ }
+}
