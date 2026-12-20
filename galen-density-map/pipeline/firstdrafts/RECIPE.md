@@ -51,6 +51,12 @@ renderings on disk of the units before it in send order (a fresh work has none).
   into the next (25 for Kühn pages, 100 for Vitruvius sections, which in book 3 run 16 to 145 words, median 67); a title line alone
   joins the unit it heads; an empty tail joins the previous unit. The unit id is the first and last reference
   (`K18a.196-197`, `Vitr.3.1.7-3.1.8`). A config can keep only some books (`keep`).
+- *Book openings (checked automatically).* A book's title and preface must open a unit of their own: in a
+  section-based edition set `"marker_ref": "{book}.pr"` on the book level. `book_openings.py` stops the stage
+  when a unit would hold words of two books, when the keep filter would drop words of a kept book, or when a kept
+  book has no units; `translate.py build` runs the same check on `units.jsonl` before it writes any request, and
+  the Book-opening check workflow runs it on every published work on every push and pull request. Added
+  2026-12-15 after Sean Coughlin found each Simple Drugs 6-11 preface filed under the book before.
 - *Tagging.* `odycy_precomputed` aligns a frozen odyCy stream to the TEI words (Galen); `latincy` runs LatinCy
   `la_core_web_lg` on the TEI words themselves (no alignment) through `latin_tagger.py` in `.venv-lat`.
 - *Lexicon resolution.* `lsj`: the Dilemma lemma (LSJ convention), else the odyCy lemma, looked up in the stage-06

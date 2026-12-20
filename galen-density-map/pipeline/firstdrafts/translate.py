@@ -136,6 +136,11 @@ def cmd_build(slug: str) -> None:
     work = work_config(slug)
     system = system_for(work)
     units = read_jsonl(out / "units.jsonl")
+    # book-opening guard (2026-12-15): no translation requests from units that file a book's opening under the book
+    # before, or that lost a book's preface (book_openings.py)
+    from book_openings import check_units, require  # noqa: E402
+
+    require(check_units(units, work.get("unit"), slug), slug)
     tg = load_targets(out)
     reqs = []
     for i, u in enumerate(units):
