@@ -1,0 +1,1234 @@
+{
+ "about": "Desk notes, 2026-12-20: a third draft of the passage, made by a language model given the neighbouring passages, the Latin translation printed in Kühn's edition (read by OCR from the scans), the LSJ entries of the hard words, other places in Galen where they occur and, for Simple Drugs 6-11, the matching chapter of Dioscorides; with the note it left on each decision. Made for a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; the published renderings are unchanged and the unit verdict does not count it.",
+ "run": "scholar-desk pilot, 2026-12-20",
+ "model": "fable-5-2",
+ "sample_units": [
+  "K12.1000-12.1001",
+  "K12.394-12.395",
+  "K12.402-12.403",
+  "K12.421-12.422",
+  "K12.452-12.453",
+  "K12.470-12.471",
+  "K12.474-12.475",
+  "K12.580",
+  "K12.582",
+  "K12.586-12.587",
+  "K12.618-12.619",
+  "K12.691-12.692",
+  "K12.701-12.702",
+  "K12.716-12.717",
+  "K12.757",
+  "K12.835",
+  "K12.842-12.843",
+  "K12.881-12.882",
+  "K12.887",
+  "K12.951-12.952",
+  "K12.960-12.961",
+  "K13.106-13.107",
+  "K13.175-13.176",
+  "K13.196-13.197",
+  "K13.208-13.209",
+  "K13.21-13.22",
+  "K13.354",
+  "K13.85-13.86",
+  "K13.92-13.93"
+ ],
+ "units": {
+  "K12.1000-12.1001": {
+   "translation": "Manna and [12.1001] salt in equal amounts, dry: dab on with a feather. Another: smear on lees of sweet wine with honey. Another: misy and alum and sumach, with honey. Or smear on chalcitis with olive oil using a feather: very good. Or smear on olive leaves with olive oil. When it has been cleansed, smear on fruit of tamarisk with melicrat or wine. Or, having wiped it clean with bitter-vetch meal and honey, touch it also with oak-gall with honey. Or seed of tamarisk and a third part of split alum: smear on with olive oil. This works for spreading ulcers too. Or sprinkle pork fat or goose fat with manna and smear it on. Or oak-gall ground smooth, with olive oil. Or liquid alum, diluted. Or let them chew leaves of henna. Or touch on dry root of lycium. Or olive shoots ground smooth, with honey. Or oak-gall with salt. If it grows more intense and spreads in a putrefying manner, one must use mouth-rinses and gargles, the more vigorous of those for aphthae; and in particular brine, rather continually, or boil the sacred herb in water or wine and give it for rinsing or gargling.",
+   "uncertain_greek": [
+    "κατάψα",
+    "θαλλία"
+   ],
+   "notes": [
+    {
+     "greek": "κατάψα",
+     "english": "dab on",
+     "decided_by": "latin",
+     "note": "Taken as an imperative of καταψάω (stroke, rub lightly over), with the feather as instrument; the Latin has only 'adhibeto'."
+    },
+    {
+     "greek": "ὅταν δὲ καθαρθῇ",
+     "english": "When it has been cleansed",
+     "decided_by": "grammar",
+     "note": "Third singular passive with an unexpressed subject (the affected place); the Latin makes it plural, of the aphthae."
+    },
+    {
+     "greek": "ἀποσμήξας ὀροβίνῳ καὶ μέλιτι καὶ κηκίδι μετὰ μέλιτος προσάπτου",
+     "english": "having wiped it clean with bitter-vetch meal and honey, touch it also with oak-gall with honey",
+     "decided_by": "latin",
+     "note": "The clause is divided after the first μέλιτι: ὀροβίνῳ καὶ μέλιτι go with ἀποσμήξας, κηκίδι μετὰ μέλιτος with προσάπτου, as the Latin divides it; the repeated honey makes the other division impossible."
+    },
+    {
+     "greek": "σχιστῆς τὸ γ΄",
+     "english": "a third part of split alum",
+     "decided_by": "parallel",
+     "note": "σχιστή is elliptical for στυπτηρία σχιστή (parallels; Latin aluminis); τὸ γ΄ is the fraction, a third."
+    },
+    {
+     "greek": "στέαρ ὕειον ἢ χήνειον ἔμπασον μάννα",
+     "english": "sprinkle pork fat or goose fat with manna",
+     "decided_by": "grammar",
+     "note": "στέαρ is the object of ἔμπασον and μάννα (for μάννῃ, dative of the thing sprinkled) the powder; the Latin 'manna inspersa' agrees."
+    },
+    {
+     "greek": "θαλλία λεῖα",
+     "english": "olive shoots ground smooth",
+     "decided_by": "latin",
+     "note": "θαλλία as a diminutive of θαλλός, young (olive) shoots; the Latin has oleae germina."
+    },
+    {
+     "greek": "διακλύσμασι ... τοῖς πρὸς ἄφθας τοῖς εὐτονωτέροις",
+     "english": "mouth-rinses and gargles, the more vigorous of those for aphthae",
+     "decided_by": "grammar",
+     "note": "Both articular phrases are attributive to the datives governed by χρηστέον; LSJ διάκλυσμα 'lotion for washing out the mouth'."
+    },
+    {
+     "greek": "ἱερὰν βοτάνην",
+     "english": "the sacred herb",
+     "decided_by": "lsj",
+     "note": "LSJ under βοτάνη: ἱερὰ β. = περιστερεών (vervain); the Greek name is translated literally."
+    }
+   ]
+  },
+  "K12.394-12.395": {
+   "translation": "To what has been gathered together from them it suffices to mix a twelfth part of thapsia or of euphorbium; but if you should wish to make it stronger, of both together; for these drugs too, when judged by experience, were found to be among the effective ones. For, in order to have experience of more of them, to each of the physician friends who asked me [12.395] I used to give, improvising, now one and now another of those that have been judged by experience, and most were found to be excellent. But before all else we must remember the method in the use of them, which is common in the case of all drugs and especially of the strong ones; and for this very reason I often make mention of it, because it has great power. For let him who uses any one of the strong drugs apply it milder at the beginning, by the admixture, plainly, of the things that relax its power, such as are oil and wax and, among the simples, those which we said before to be weak, frankincense and the bark of reed and burnt roots and bitter almonds and all things of that kind. After the first use, when he comes to the second, he must consider what change the drug applied has produced in the affected part, and, looking to that, either mitigate the vehemence of its power or increase it.",
+   "uncertain_greek": [
+    "ῥίζαι κεκαυμέναι"
+   ],
+   "notes": [
+    {
+     "greek": "ἀμφοτέρων ἅμα",
+     "english": "of both together",
+     "decided_by": "grammar",
+     "note": "Genitive continuing θαψίας ἢ εὐφορβίου after δωδέκατον μέρος; the Greek does not say whether the twelfth is of each or of the two combined, and the English leaves it so."
+    },
+    {
+     "greek": "χάριν γὰρ τοῦ πλειόνων πεῖραν ἔχειν",
+     "english": "in order to have experience of more of them",
+     "decided_by": "grammar",
+     "note": "πλειόνων is objective genitive with πεῖραν (experience of more drugs), not 'more experience' as the Latin 'plurimum experientiae' has it."
+    },
+    {
+     "greek": "ἄλλο τι καὶ ἄλλο σχεδιάζων ἐδίδουν τῶν τῇ πείρᾳ κριθέντων",
+     "english": "I used to give, improvising, now one and now another of those that have been judged by experience",
+     "decided_by": "grammar",
+     "note": "τῶν ... κριθέντων is partitive with ἄλλο τι καὶ ἄλλο; ἑκάστῳ ... φίλων is the indirect object of ἐδίδουν."
+    },
+    {
+     "greek": "καλάμου φλοιὸς καὶ ῥίζαι κεκαυμέναι",
+     "english": "the bark of reed and burnt roots",
+     "decided_by": "grammar",
+     "note": "κεκαυμέναι is feminine plural and agrees with ῥίζαι only; whether καλάμου also governs ῥίζαι (roots of reed) cannot be settled from the endings."
+    },
+    {
+     "greek": "παραλλαγήν",
+     "english": "change",
+     "decided_by": "context",
+     "note": "The alteration the first application has produced in the part (Latin 'alterationem'), which then guides strengthening or weakening the drug."
+    }
+   ]
+  },
+  "K12.402-12.403": {
+   "translation": "℞ Of bear's hairs burnt, maidenhair burnt, roots of reed burnt, leaves of fig [12.403] burnt, a rag of Cilician cloth burnt, an equal amount of each; take up with bear's fat and cedar oil. At the time of use foment, and rubbing the place with fig leaves and cleaning it off with nitron, smear on the drug each day; and when the surface has become ulcerated, apply a cerate made with egg-yolk and wheaten and barley meal; anoint with fresh juice. Another, of Otho the Sicilian, proved successful. ℞ Of the smallest frogs burnt in a little pot, of the ash 1 part; mouse droppings, white hellebore, root of reed burnt, white pepper, an equal amount of each; take up in addition with vinegar and use, first rubbing and shaving the place. Another. ℞ Of the ash of burnt goat's hooves, juice of thapsia, alcyonium, mouse droppings, aphronitron, myrrh, white pepper, ginger, an equal amount of each; having rubbed them carefully, take up with goat's bile. [On the things written by Cleopatra in the Cosmetics.] In the Cosmetics of Cleopatra drugs for alopecias are written in that woman's own wording, which runs somewhat as follows. For alopecias.",
+   "uncertain_greek": [
+    "λεκίθου",
+    "χυλῷ προσφάτῳ"
+   ],
+   "notes": [
+    {
+     "greek": "πυρία",
+     "english": "foment",
+     "decided_by": "grammar",
+     "note": "Imperative of πυριάω, coordinate with κατάχριε, not the noun πυρία; the Latin is missing for this part of the passage."
+    },
+    {
+     "greek": "κιλικίου ῥάκους",
+     "english": "a rag of Cilician cloth",
+     "decided_by": "lsj",
+     "note": "κιλίκιον is the coarse goat-hair cloth; ῥάκους is the head noun with κεκαυμένου, κιλικίου a genitive of material."
+    },
+    {
+     "greek": "διὰ λεκίθου",
+     "english": "made with egg-yolk",
+     "decided_by": "context",
+     "note": "λέκιθος can be yolk (fem.) or pulse-porridge (masc.) and the genitive does not show gender; yolk is the usual base of a cerate, the meals then being the other ingredients."
+    },
+    {
+     "greek": "ἐπιτετευγμένον",
+     "english": "proved successful",
+     "decided_by": "grammar",
+     "note": "Perfect passive participle of ἐπιτυγχάνω, standard in recipe headings for a remedy that has hit its mark."
+    },
+    {
+     "greek": "ἀποξυρῶν. τὸν τόπον.",
+     "english": "first rubbing and shaving the place",
+     "decided_by": "grammar",
+     "note": "The printed full stop is ignored: τὸν τόπον is the object of both participles."
+    }
+   ]
+  },
+  "K12.421-12.422": {
+   "translation": "of bdellium [12.422] 2 ounces; of burnt myrtle one xestes; of bryon (others say splanchnon, others the aromatic kind) 3 ounces; of iris astragalitis (others say Illyrian) 2 ounces. Having pounded each one separately and sifted it through a fine sieve, you will mix them in sequence as has been written above. At the time of use, put about a third of the drug, or as much as suffices, into a bronze or earthenware vessel; then, having mixed in fragrant Italian wine so that it becomes thoroughly liquid, then set it on coals and stir with a small stick until it boils once, taking care that it is not burnt; then you will smear it on, bidding the patient sweat in the drug; then you will rub gently in the bath-tub, and, as is customary, pouring water over the head wash it off. Next, stavesacre pounded by itself and sifted you will mix into the drug at every four days of the use, and you will boil it likewise and smear it on in the same way, taking care that it does not run down into the eyes. As an unguent after the bath you will use one litra of myrtle oil triturated with 4 ounces of ladanum. Its potency is unfailing. Another for the same.",
+   "uncertain_greek": [
+    "σεσημμένην",
+    "παρ’ ἡμέρας τέσσαρας",
+    "ἐνιδροῦν"
+   ],
+   "notes": [
+    {
+     "greek": "βρύου, οἱ δὲ σπλάχνου, οἱ δὲ ἀρωματικοῦ",
+     "english": "of bryon (others say splanchnon, others the aromatic kind)",
+     "decided_by": "grammar",
+     "note": "Three parallel genitives with οἱ δέ marking variant ingredient names in other copies of the recipe; the Latin turns them into synonyms of one substance."
+    },
+    {
+     "greek": "σεσημμένην",
+     "english": "sifted",
+     "decided_by": "latin",
+     "note": "As printed the form belongs to σήπω ('rotted'); paired with κεκομμένην and echoing κόψας ... καὶ σήσας above, it is taken with the Latin 'cribratam' as a spelling of the perfect of σήθω."
+    },
+    {
+     "greek": "κελεύων ἐνιδροῦν τῷ φαρμάκῳ",
+     "english": "bidding the patient sweat in the drug",
+     "decided_by": "grammar",
+     "note": "ἐνιδρόω + dative, 'sweat in'; the Latin 'in aquam desidere' answers to a different verb and is not followed."
+    },
+    {
+     "greek": "παρ’ ἡμέρας τέσσαρας τῆς χρήσεως",
+     "english": "at every four days of the use",
+     "decided_by": "grammar",
+     "note": "παρά with accusative of time in the distributive sense (as παρ’ ἡμέραν, every other day); the Latin 'quatuor diebus illitionis' is no clearer."
+    },
+    {
+     "greek": "ἐν τῇ ἐμβάσει καὶ ὡς ἔθος ἔχει. καταντλῶν",
+     "english": "in the bath-tub, and, as is customary, pouring water over the head wash it off",
+     "decided_by": "latin",
+     "note": "The printed stop after ἔχει is ignored; ὡς ἔθος ἔχει goes with the washing off, as the Latin 'ac pro more' takes it."
+    },
+    {
+     "greek": "ἀμετάπτωτος ἡ δύναμις",
+     "english": "Its potency is unfailing",
+     "decided_by": "context",
+     "note": "ἀμετάπτωτος, 'not liable to change or fail', said of the compound's effect."
+    }
+   ]
+  },
+  "K12.452-12.453": {
+   "translation": "And sometimes there arises a need, [12.453] even for those who have many and deep ones, of a removal of them that is complete, yet not harsh, when either the whole body needs pitch-plastering, for we sometimes use this remedy in accordance with the reasoning of medicine, or again, when we were applying some plaster drug, it was necessary first to take off all the hairs of the part; which can indeed be done with a razor as well, but some, whether in truth or even making it up, say that they are afraid of the razor. For it is possible for the skin to be wounded by it. And some perhaps are afraid with good reason, and above all when the regions about the larynx have to be shaved. For these reasons taken together it is necessary for the physician to have experience of such drugs too, both of their composition and of their use. [Depilatories written by Crito, word for word thus.] Depilatories of hair. ℞ Of orpiment of golden colour 7 drachms, or 10, of quicklime the same, of starch 2 ounces, of the earth called in the Roman tongue Selinusian 1 ounce. Having rubbed everything down and sifted it through a very fine sieve, store it away.",
+   "uncertain_greek": [
+    "σκληρᾶς",
+    "ἐπιτεθέντων",
+    "♀΄"
+   ],
+   "notes": [
+    {
+     "greek": "οὐ μὴν σκληρᾶς γε παντελοῦς αὐτῶν ἀφαιρέσεως",
+     "english": "of a removal of them that is complete, yet not harsh",
+     "decided_by": "grammar",
+     "note": "Printed σκληρᾶς is genitive singular and agrees with ἀφαιρέσεως; the Latin 'non tamen duros' reads accusative plural σκληράς with τρίχας ('many and deep, yet not hard, hairs'), which matches the preceding context."
+    },
+    {
+     "greek": "φάρμακον ἐμπλαστὸν",
+     "english": "plaster drug",
+     "decided_by": "parallel",
+     "note": "ἐμπλαστόν is a drug spread on as a plaster (cf. ἐμπλάττοντες ὀθονίοις in the parallel), not 'pore-blocking' as the Latin 'quod meatus obducat'."
+    },
+    {
+     "greek": "ἐπιτεθέντων ἡμῶν",
+     "english": "when we were applying",
+     "decided_by": "context",
+     "note": "The form is aorist passive but the genitive absolute with ἡμῶν requires an active sense (ἐπιτιθέντων); so the Latin 'imponere velimus'."
+    },
+    {
+     "greek": "♀΄ ζ΄, ἢ ι΄",
+     "english": "7 drachms, or 10",
+     "decided_by": "latin",
+     "note": "The weight sign is unclear in the print; the Latin gives the drachm sign."
+    },
+    {
+     "greek": "πιττώσεως",
+     "english": "pitch-plastering",
+     "decided_by": "context",
+     "note": "The remedy of applying a pitch plaster to the body, which requires hairless skin; Latin 'picatione'."
+    }
+   ]
+  },
+  "K12.470-12.471": {
+   "translation": "These are the ones composed [12.471] of the most efficacious drugs, such as Archigenes mentioned when he mixed salt in with the other discutient drugs. For salt and chalcitis and burnt wine-lees and sandarach and unslaked lime are drugs most powerful in their faculties, heating and biting and dispersing. Of this class too are the biles of the hot and dry animals, which Archigenes did not mention, but only that of the pig, which is the most moderate of them all; and cinnabar too is on a level with it in power. Near to this are burnt shells and barley, and after these old olive oil.",
+   "uncertain_greek": [
+    "κριθαὶ"
+   ],
+   "notes": [
+    {
+     "greek": "τοὺς ἅλος",
+     "english": "salt",
+     "decided_by": "latin",
+     "note": "The printed τοὺς ἅλος is a misprint for τοὺς ἅλας (accusative plural, 'salt'); ἅλες follows at once and the Latin has salem."
+    },
+    {
+     "greek": "ἀλλὰ τῆς ὑείας μόνης ἁπασῶν οὔσης μετριωτάτης",
+     "english": "but only that of the pig, which is the most moderate of them all",
+     "decided_by": "grammar",
+     "note": "τῆς ὑείας (sc. χολῆς) is genitive with ἐμνημόνευσεν understood again; ἁπασῶν is partitive with the superlative."
+    },
+    {
+     "greek": "ἧς κατὰ τὴν δύναμίν ἐστι καὶ τὸ κιννάβαρι",
+     "english": "and cinnabar too is on a level with it in power",
+     "decided_by": "grammar",
+     "note": "ἧς (pig's bile) depends on τὴν δύναμιν: cinnabar is 'at the power of' pig's bile; the Latin 'ad cujus facultatem proxime accedit' agrees."
+    },
+    {
+     "greek": "αἵ τε κεκαυμέναι κόγχαι καὶ αἱ κριθαί",
+     "english": "burnt shells and barley",
+     "decided_by": "grammar",
+     "note": "The article is repeated before κριθαί, so κεκαυμέναι belongs to the shells only; κριθαί is plain barley (LSJ; Latin hordeum), though barley among caustics is unexpected."
+    },
+    {
+     "greek": "ἡ ἀκατάσβεστος τίτανος",
+     "english": "unslaked lime",
+     "decided_by": "latin",
+     "note": "Literally 'unquenched lime' (Latin calx viva)."
+    }
+   ]
+  },
+  "K12.474-12.475": {
+   "translation": "Of the drugs mentioned by Archigenes I would not use houseleek and white lead at all; for the former cools more vigorously than it is fitting for achores at their beginning to be cooled, while white lead has little cooling, but is one of the emplastic [12.475] drugs, and in its place one may use spodium and pompholyx. [On the things written by Apollonius in the first book of the Euporista for achores.] Apollonius wrote in the first book of the Euporista for achores, first, in these very words more or less: \"Anoint the head with rose oil.\" Second after it: \"With juice of beet, similarly.\" And third after these: \"Use tortoise's blood in the same manner.\" Fourth: \"Anoint the head with bay oil.\" And fifth: \"Anoint with saffron unguent similarly.\" Of these the one written first is the weakest, being useful in the case of children and of tender-fleshed women, when the affection is beginning; for it concocts and disperses and repels, doing all these moderately. The second, where he advises using the juice of beet, is more efficacious than the rose oil, being of discutient power, yet it is not able to suit achores that are strong and established. The tortoise's blood is a needless curiosity, and I never even attempted to make trial of it.",
+   "uncertain_greek": [
+    "συμβουλεύειν",
+    "ἰσχυροὺς κατεσκευασμένους"
+   ],
+   "notes": [
+    {
+     "greek": "ἀχῶρας",
+     "english": "achores",
+     "decided_by": "lsj",
+     "note": "LSJ 'scurf, dandriff', but Galen's own definition in the parallels is a small ulcer in the skin of the head, so the Greek term is kept."
+    },
+    {
+     "greek": "τὸ μὲν γὰρ ἐμψύχει γενναιότερον ἢ προσήκει ψύχεσθαι τοὺς ἀρχομένους ἀχῶρας",
+     "english": "the former cools more vigorously than it is fitting for achores at their beginning to be cooled",
+     "decided_by": "grammar",
+     "note": "τὸ μέν is the houseleek (answered by τὸ δὲ ψιμμύθιον); τοὺς ἀρχομένους ἀχῶρας is accusative subject of ψύχεσθαι after ἢ προσήκει."
+    },
+    {
+     "greek": "ἐμπλαστικῶν",
+     "english": "emplastic",
+     "decided_by": "lsj",
+     "note": "LSJ 'causing to adhere'; in Galen the class of drugs that plaster over the pores, kept as the technical term."
+    },
+    {
+     "greek": "ἀσθενέστατόν ἐστιν ἐπὶ παιδίων καὶ γυναικῶν ἁπαλοσάρκων, ἀρχομένῳ τῷ παθήματι χρήσιμον ὄν",
+     "english": "is the weakest, being useful in the case of children and of tender-fleshed women, when the affection is beginning",
+     "decided_by": "grammar",
+     "note": "ἐπὶ παιδίων ... is taken with χρήσιμον ὄν (as the Latin does), since 'weakest in the case of children' gives poor sense; ἀρχομένῳ τῷ παθήματι is dative with χρήσιμον."
+    },
+    {
+     "greek": "ἔνθα τὸ τοῦ τεύτλου χυλῷ χρῆσθαι συμβουλεύειν",
+     "english": "where he advises using the juice of beet",
+     "decided_by": "latin",
+     "note": "The printed infinitive συμβουλεύειν and τὸ ... χυλῷ do not construe; the Latin 'ubi betae succo uti consuluit' shows a finite συμβουλεύει (with τῷ ... χυλῷ), and that is the sense given."
+    },
+    {
+     "greek": "πρὸς τοὺς ἰσχυροὺς κατεσκευασμένους ἀχῶρας",
+     "english": "achores that are strong and established",
+     "decided_by": "latin",
+     "note": "Two attributes without a connective in the print; the Latin (fortes ac jam obfirmatos) reads them as coordinate, which is followed rather than taking ἰσχυρούς as if it were the adverb ἰσχυρῶς."
+    },
+    {
+     "greek": "περίεργον",
+     "english": "a needless curiosity",
+     "decided_by": "latin",
+     "note": "περίεργος of a remedy: over-elaborate and superfluous (Latin curiosum et supervacaneum)."
+    },
+    {
+     "greek": "ὡδί πως κατὰ λέξιν",
+     "english": "in these very words more or less",
+     "decided_by": "grammar",
+     "note": "κατὰ λέξιν 'word for word' qualified by ὡδί πως; both are kept."
+    }
+   ]
+  },
+  "K12.580": {
+   "translation": "[12.580] [Pastille for headache, which Antonius the root-cutter used, a man who had much experience of pharmacy.] ℞ Of juice of peucedanum 6 drachms; of poppy juice 4 drachms; of saffron 4 drachms; of myrrh 4 drachms; of scammony 4 drachms. Having ground them all smooth with vinegar, mould pastilles and dry them in the shade. At the time of use, dissolving one with vinegar, smear it on the forehead, beginning from one temple and ending at the other. In the case of those in fever, anoint using water. As Alexander used it, it runs as follows. ℞ Of peucedanum root, or of its juice, 1 drachm; of saffron 1 drachm; of myrrh 1 drachm; of opium 1 drachm. Take up with vinegar and make pastilles, and at the time of use, dissolving with vinegar, anoint the places where the pain is felt. Another, of Antigonus, who practised medicine with distinction in the army. ℞ Of bay berries, dry, ground smooth, cleaned, 4 drachms; of scammony 4 drachms; of poppy juice 4 drachms; of celery seed 8 drachms; of saffron 8 drachms; of myrrh 4 drachms; of omphacinon 4 drachms; of tufted thyme 8 drachms; of vinegar a sufficiency. Prepare and use as has been said before.",
+   "uncertain_greek": [
+    "ἀνιὼν",
+    "ὀμφακίνου"
+   ],
+   "notes": [
+    {
+     "greek": "ἀνιὼν μετ’ ὄξους",
+     "english": "dissolving one with vinegar",
+     "decided_by": "latin",
+     "note": "The printed ἀνιών ('going up') gives no sense; the Latin 'aceto dilutos' and the parallel ὄξει διαλύων in the next recipe show ἀνιείς (dissolving, cf. ἀνίημι of diluting) is meant, and that sense is translated."
+    },
+    {
+     "greek": "ὀμφακίνου",
+     "english": "of omphacinon",
+     "decided_by": "parallel",
+     "note": "Weighed in drachms among dry ingredients, so probably the dried unripe-grape juice (Latin omphacii, i.e. ὀμφακίου) as at K. 12.702 rather than unripe-olive oil; the printed form is kept as a name because the Greek does not decide it."
+    },
+    {
+     "greek": "τοὺς ἐν αἰσθήσει τόπους",
+     "english": "the places where the pain is felt",
+     "decided_by": "latin",
+     "note": "Literally 'the places in sensation'; in a headache recipe the sensation is the pain, as the Latin (locis dolorem sentientibus) takes it."
+    },
+    {
+     "greek": "ἐν στρατοπέδῳ ἐπισήμως ἰατρεύσαντος",
+     "english": "who practised medicine with distinction in the army",
+     "decided_by": "grammar",
+     "note": "Aorist participle in the genitive with Ἀντιγόνου (the recipe is 'of Antigonus'); ἐπισήμως is the adverb with ἰατρεύσαντος."
+    },
+    {
+     "greek": "δαφνίδων",
+     "english": "bay berries",
+     "decided_by": "latin",
+     "note": "δαφνίς is the berry of the bay (Latin baccarum lauri)."
+    },
+    {
+     "greek": "ῥιζοτόμος",
+     "english": "root-cutter",
+     "decided_by": "context",
+     "note": "Kept literal as the name of the trade (herb-gatherer) rather than the Latin's 'herbarius'."
+    }
+   ]
+  },
+  "K12.582": {
+   "translation": "[12.582] [Archigenes on apophlegmatisms and nasal infusions.] After these, apophlegmatisms by means of mustard or hyssop with boiled-down sweet wine, or of raisin triturated with pepper, or of honey mixed with oil, or of stavesacre triturated by itself or with honey. These things Archigenes wrote in his remedies for those suffering from headache; but Apollonius, in the remedies for pains of the teeth in the first book of the Euporista, wrote somewhat as follows, in these very words. For toothache, infusions into the nose. Infuse the juice of beet root, itself by itself, into the nose, and it relieves the pains of the teeth. Another. ℞ Of cumin as much as is taken with three fingers, and of myrrh as much as a bean, and of the inside of wild cucumber twice as much: having ground them and mixed them with woman's milk, form collyria and insert one into each of the nostrils; then in this state bid the patient draw up, for as long as it would take someone to go 5 stadia; then to blow the nose. This drug also works for earache.",
+   "uncertain_greek": [
+    "σταφίδος"
+   ],
+   "notes": [
+    {
+     "greek": "μετὰ γλυκέος καθεψημένου",
+     "english": "with boiled-down sweet wine",
+     "decided_by": "lsj",
+     "note": "ὁ γλυκύς (sc. οἶνος), sweet wine or grape-syrup, with the participle agreeing; Latin 'cum passo cocto'."
+    },
+    {
+     "greek": "σταφίδος μετὰ πεπέρεως τετριμμένης",
+     "english": "of raisin triturated with pepper",
+     "decided_by": "grammar",
+     "note": "The first σταφίδος has no ἀγρίας in the printed Greek, whereas the Latin has 'staphide silvestri' in both places; the Greek is followed, τετριμμένης agreeing with σταφίδος."
+    },
+    {
+     "greek": "σικύου ἀγρίου τὸ ἐντὸς ὅσον διπλάσιον",
+     "english": "of the inside of wild cucumber twice as much",
+     "decided_by": "latin",
+     "note": "τὸ ἐντός is the pulp ('medullae' in the Latin); 'twice as much' is relative to the bean-sized measure of myrrh just given."
+    },
+    {
+     "greek": "ἐφ’ ὅσον ἄν τις διέλθοι στάδια ε΄",
+     "english": "for as long as it would take someone to go 5 stadia",
+     "decided_by": "grammar",
+     "note": "A measure of time expressed by distance walked; potential optative with indefinite τις."
+    },
+    {
+     "greek": "ὡδί πως ἔγραψεν αὐτῇ λέξει",
+     "english": "wrote somewhat as follows, in these very words",
+     "decided_by": "context",
+     "note": "Galen's usual formula for a verbatim excerpt; both adverbial phrases are kept."
+    }
+   ]
+  },
+  "K12.586-12.587": {
+   "translation": "Having dissolved soap in juice of beet, [12.587] anoint the parts about the palate and the column of the mouth. This same thing is also an errhine. [The things written by Crito in the first book On Drugs, in his very words, thus.] Apophlegmatisms. Stavesacre chewed, both by itself and with pennyroyal. Another. ℞ Of stavesacre and origanum an oxybaphon each, nitron 2 drachms. Give them, ground fine, in the quantity of a spoonful, to chew until the mouth is filled; then let him open his mouth wide and let it flow. Another. ℞ Origanum 4 ounces, hyssop 4 drachms, stavesacre 4 drachms, aphronitron 2 drachms, mustard 2 drachms, pellitory 3 drachms. Grind fine and use. Another. ℞ Mustard 1 part, stavesacre 1 part. Pound and use. The drug-sellers use this. Another. ℞ Hyssop, thyme, origanum: use them both separately and together. Another. The inside of colocynth boiled in vinegar for a good length of time, the liquid being held in the mouth; or, the colocynth having been steeped in wine for a good length of time. Another. Garlic with seed of rocket and nitron. Another. ℞ Stavesacre 7 drachms.",
+   "uncertain_greek": [
+    "πλείονα χρόνον"
+   ],
+   "notes": [
+    {
+     "greek": "τὸν κίονα τοῦ στόματος",
+     "english": "the column of the mouth",
+     "decided_by": "latin",
+     "note": "κίων is the uvula ('columella' in the Latin); the literal term is kept."
+    },
+    {
+     "greek": "πλείονα χρόνον (first)",
+     "english": "boiled in vinegar for a good length of time",
+     "decided_by": "context",
+     "note": "It could go with κρατουμένου (held in the mouth a good while); taken with ἑψημένον because the second clause sets the same phrase with ἀποβραχείσης, and so the Latin."
+    },
+    {
+     "greek": "ὀριγάνου γο δ΄. ὑσσώπου δραχ. δ΄.",
+     "english": "Origanum 4 ounces, hyssop 4 drachms",
+     "decided_by": "grammar",
+     "note": "The printed Greek signs and numerals are kept; the Latin gives drachms for the origanum and 3 for the hyssop."
+    },
+    {
+     "greek": "χανὼν ἐάτω ῥεῖν",
+     "english": "let him open his mouth wide and let it flow",
+     "decided_by": "grammar",
+     "note": "χανών is aorist participle of χάσκω with the patient as subject of ἐάτω; what flows is the phlegm drawn into the mouth."
+    }
+   ]
+  },
+  "K12.618-12.619": {
+   "translation": "Sufficient, then, is also the mitigation of the poppy-juice that comes from the compound made of them having been kept for a time; for when roasted it loses its efficacy, whereas if it should be kept for a time mixed with the castoreum, it remains even then sufficiently active, while its malignity is dulled, through which some are in fact harmed, so that they see mistily for many days and are heavy in the head, and it makes them not digest their food well, if it is drunk; and on account of this malignity of it many of the physicians [12.619] had recourse to roasting. But since, again, in being roasted its efficacy is plainly dulled, for I have made trial of this many times, I judged it better to mix it unroasted, but to use it after a time. These things, then, have been said by the way, as useful to know; but the matter in hand was that no small harm comes to those who trust prescriptions of drugs that lack distinctions. And by many others too, in the same way, for many parts and affections, drugs have been written down without distinctions, since they do not know how great a power distinction has for the constitution of an art. In their case, then, I wonder at the confusion and lack of distinction, as in the case of Apollonius the Herophilean, since the man knew that Herophilus everywhere bids the physician understand what and of what kind and how great the cause of the disease is, and in what respect it chiefly holds sway, so that he may also make the treatment fitted to each.",
+   "uncertain_greek": [
+    "πραΰνης",
+    "οὖν θαυμάζω",
+    "διὸ"
+   ],
+   "notes": [
+    {
+     "greek": "ἡ ἐκ τοῦ μηκωνείου κεχρονίσθαι τὸ συντεθὲν ἐξ αὐτῶν πραΰνης",
+     "english": "the mitigation of the poppy-juice that comes from the compound made of them having been kept for a time",
+     "decided_by": "latin",
+     "note": "πραΰνης is not a form; read as the noun 'mitigation' (πράϋνσις) with ἡ, τοῦ μηκωνείου depending on it and ἐκ τοῦ governing the articular infinitive κεχρονίσθαι, as the Latin 'papaveris succi lenitas quae ex ... perennitate comparatur'."
+    },
+    {
+     "greek": "διὸ καὶ βλάπτονταί τινες",
+     "english": "through which some are in fact harmed",
+     "decided_by": "context",
+     "note": "Taken as δι’ ὃ with τὸ κακόηθες as antecedent (Latin 'ex qua'), since harm cannot follow from the malignity being dulled."
+    },
+    {
+     "greek": "ἐφ’ ὧν οὖν θαυμάζω ... ὡς ἐπ’ Ἀπολλωνίου",
+     "english": "In their case, then, I wonder at the confusion and lack of distinction, as in the case of Apollonius",
+     "decided_by": "latin",
+     "note": "The printed οὖν is translated; the Latin 'nihil miror ... quemadmodum in Apollonio' implies οὐ ('in their case I do not wonder so much as in that of Apollonius'), which suits the next sentence ἔτι δὲ μᾶλλον ἐπ’ Ἀρχιγένους."
+    },
+    {
+     "greek": "κατὰ τί μάλιστα δυναστεῦον",
+     "english": "in what respect it chiefly holds sway",
+     "decided_by": "grammar",
+     "note": "δυναστεῦον is neuter with τὸ αἴτιον; κατὰ τί is 'in respect of what', where the Latin has 'ubi'."
+    },
+    {
+     "greek": "ἀδιορίστοις γραφαῖς φαρμάκων",
+     "english": "prescriptions of drugs that lack distinctions",
+     "decided_by": "context",
+     "note": "ἀδιόριστος is the absence of the qualifying distinctions (διορισμοί) Galen demands, not vagueness in general."
+    }
+   ]
+  },
+  "K12.691-12.692": {
+   "translation": "having removed the clots, and then, having wrapped wool around a probe, dip it into lykion, and having diluted this with water smear the bleeding [12.692] place. Or soak a long tent in the lykion and insert it, then, grasping the nose from outside with the fingers, press upon it until the blood stops. Or, having ground chalkitis moderately fine and twisted a wick, dip it into cold water, then, having rolled it in the chalkitis, or by means of a priapiskos, insert it into the nostrils. Or use the split tent, pressing it in as far inward as possible. It is better also to let the finger down to the palate, so that the split tent may never slip out. Or, having crushed frankincense and dissolved it in the juice of polygonon, or having expressed the juice of leek seed, dip in the split tent or the wick. Or grind mint and dip it in. Or insert a dry sponge. Or, having put the little sponge into boiled sharp vinegar, apply it from outside to the bleeding nostril, pressing with an ear-probe until it is pushed forward. It is better that its end be tied with a linen thread by means of a needle, so that it may be easy to draw out. Take it out when you feel confident. But if the little sponge becomes dry and stuck fast inside, inject with an ear syringe containing cold water, and washing it out moisten it, and so remove it.",
+   "uncertain_greek": [
+    "πριαπίσκῳ",
+    "ἔκχηται",
+    "δίει"
+   ],
+   "notes": [
+    {
+     "greek": "κομισαμένη ... περιθεῖσα ... δεύσασα",
+     "english": "having removed ... having wrapped ... soak",
+     "decided_by": "grammar",
+     "note": "The participles are feminine because the excerpt of Heraclides is addressed to Antiochis; English second person carries no gender."
+    },
+    {
+     "greek": "ἢ πριαπίσκῳ ἐντίθει",
+     "english": "or by means of a priapiskos, insert it",
+     "decided_by": "grammar",
+     "note": "Dative taken as instrumental with ἐντίθει (a priapus-shaped plug as carrier); the Latin makes it a kind of tent ('linamentum priapiscum'), which the dative does not directly support."
+    },
+    {
+     "greek": "τῳ σχιστῷ μοτῷ",
+     "english": "the split tent",
+     "decided_by": "latin",
+     "note": "τῳ read as the article τῷ; σχιστός is taken as an attribute of μοτός (Latin 'linamento fissili'), and ὁ σχιστός afterwards as the same tent."
+    },
+    {
+     "greek": "εἰς τὴν ὑπερῴαν",
+     "english": "to the palate",
+     "decided_by": "parallel",
+     "note": "ὑπερῴα as the roof of the mouth, as in the anatomical parallels, not the LSJ sense 'upper room'."
+    },
+    {
+     "greek": "ἢ λιβανωτὸν ... χυλῷ. ἢ πράσου καρπὸν χυλίσασα τὸν σχιστόν. ἢ τὸ ἐλλύχνιον κάθιε.",
+     "english": "Or, having crushed frankincense and dissolved it in the juice of polygonon, or having expressed the juice of leek seed, dip in the split tent or the wick.",
+     "decided_by": "latin",
+     "note": "The printed full stops leave the participles without a main verb; with the Latin they are construed together with κάθιε, the split tent and the wick being its alternative objects."
+    },
+    {
+     "greek": "ὠτικῷ κλυστῆρι δίει",
+     "english": "inject with an ear syringe",
+     "decided_by": "grammar",
+     "note": "δίει taken as imperative of διίημι, 'send (liquid) through'; ἔχοντι agrees with κλυστῆρι."
+    }
+   ]
+  },
+  "K12.701-12.702": {
+   "translation": "Those, then, that are moderately of this kind repel the influxes, whereas the violent ones cause more pain, by roughening the tunics, [12.702] than they check the onrush of what is flowing in. A little of them is sometimes usefully mixed into the so-called sharp-sight compounds, since they draw together and tighten the substance of the eyes. Those that are moderately astringent are most useful for the so-called ophthalmias, and useful also for nearly all the other conditions, of ulcers and phlyctaenae and fluxes. Such are the leaves and flowers and juice of roses, and the fruit of heath, and the spike of nard, and further the leaf of malabathrum, and saffron and lycium, and what is named hypocist. A more violent astringency than these is shared by acacia and omphacinon, the juice of unripe grapes, these too being of the class of juices; and balaustion and the pomegranate calyces and the omphacitis galls are of the class of things that are strongly astringent.",
+   "uncertain_greek": [
+    "ὀμφάκινον"
+   ],
+   "notes": [
+    {
+     "greek": "πλέον ὀδυνᾷ ... ἢ ... ἀναστέλλει",
+     "english": "cause more pain ... than they check the onrush",
+     "decided_by": "grammar",
+     "note": "ἤ answers πλέον: the comparison is between the pain caused and the checking achieved; τραχύνοντα is n.pl. with τὰ σφοδρά; the Latin (quam juvant ... repellendo) agrees."
+    },
+    {
+     "greek": "συνάγοντα καὶ σφίγγοντα",
+     "english": "since they draw together and tighten",
+     "decided_by": "grammar",
+     "note": "Neuter plural participles agreeing by sense with the astringents (αὐτῶν), not with the singular ὀλίγον."
+    },
+    {
+     "greek": "ῥόδων φύλλα καὶ ἄνθη καὶ χυλὸς ἐρείκης τε καρπός",
+     "english": "the leaves and flowers and juice of roses, and the fruit of heath",
+     "decided_by": "grammar",
+     "note": "τε attaches ἐρείκης to καρπός as a new item, so χυλός still depends on ῥόδων; the Latin punctuates the same way."
+    },
+    {
+     "greek": "τὸ ὀμφάκινον",
+     "english": "omphacinon, the juice of unripe grapes",
+     "decided_by": "context",
+     "note": "Said to be 'of the class of juices' beside acacia, so the unripe-grape juice and not the oil of unripe olives that LSJ gives for ὀμφάκινον ἔλαιον; the Latin 'omphacium' points to a reading ὀμφάκιον, but the printed form is kept."
+    },
+    {
+     "greek": "αἱ κηκίδες αἱ ὀμφακίτιδες",
+     "english": "the omphacitis galls",
+     "decided_by": "lsj",
+     "note": "LSJ ὀμφακῖτις as substantive/epithet of the gall of Quercus infectoria; kept as the technical name."
+    }
+   ]
+  },
+  "K12.716-12.717": {
+   "translation": "For in these cases drugs made with the acrid juices are also in good repute, namely these: those moulded into the forms of collyria, the liquid compounds which physicians specifically call enchrista (for anointing in), such as they also prepare [12.717] for those beginning to suffer cataract. In the case of pterygia and sycoses, as I said, the detergent drugs are applied, some moulded into the form of collyria, others dry, without moulding; in these some have mixed a little of the septic drugs. Close to these are the drugs that cure the psora-like conditions in the eyelids, and that are for this reason called psorica. Of them all the strongest are those that melt away old calluses and those that treat the so-called pterygia, composed of the detergent and the septic drugs. [On the power of the ophthalmic drugs.] And now that I have very nearly completed the exposition of all the affections in the eyes and of the drugs by class, and the non-biting drugs by class have also been stated, such as I said are compounded from the washed metallic substances, it seems to me better to expound the powers of the other ophthalmic drugs as well.",
+   "uncertain_greek": [
+    "ἔγχρισται"
+   ],
+   "notes": [
+    {
+     "greek": "φάρμακα τάδε· εἰς κολλυρίων εἴδη ἀναπλαττόμενα αἱ καλούμεναι ... ἔγχρισται δυνάμεις ὑγραί",
+     "english": "namely these: those moulded into the forms of collyria, the liquid compounds which physicians specifically call enchrista",
+     "decided_by": "latin",
+     "note": "The printed Greek has no connective between the moulded collyria and the liquid compounds; the Latin (haec ipsa ... in collyriorum formam redacta ... et quae ...) shows two classes, so they are set side by side as two items without adding a word the Greek lacks."
+    },
+    {
+     "greek": "τοῖς ἀρχομένοις ὑποχεῖσθαι",
+     "english": "for those beginning to suffer cataract",
+     "decided_by": "latin",
+     "note": "ὑποχεῖσθαι is the verb of ὑπόχυσις (suffusio, cataract); the infinitive depends on ἀρχομένοις."
+    },
+    {
+     "greek": "σηπτικῶν",
+     "english": "septic",
+     "decided_by": "lsj",
+     "note": "LSJ 'putrefactive, septic'; kept technical (the Latin's 'erodentia' is looser)."
+    },
+    {
+     "greek": "ψωρώδεις διαθέσεις ... ψωρικά",
+     "english": "psora-like conditions ... psorica",
+     "decided_by": "lsj",
+     "note": "LSJ ψωρώδης 'of the nature of the itch, scabby' citing this passage; the drug name is kept so that the etymology Galen gives stays visible."
+    },
+    {
+     "greek": "τῆς ἁπάντων τῶν ἐν ὀφθαλμοῖς παθῶν τε καὶ κατὰ γένος φαρμάκων ἐξηγήσεως",
+     "english": "the exposition of all the affections in the eyes and of the drugs by class",
+     "decided_by": "grammar",
+     "note": "Both genitives (παθῶν, φαρμάκων) depend on ἐξηγήσεως, linked by τε καί; μοι is agent with the genitive absolute γενομένης."
+    }
+   ]
+  },
+  "K12.757": {
+   "translation": "[12.757] Cadmia 8 drachms, acacia 2 drachms, copper burnt and washed 3 drachms, aloes 3 drachms, white lead 3 drachms, Indian lycium 2½ drachms, myrrh 2½ drachms, Indian nard 2 drachms, saffron 2 drachms, castoreum one drachm, opium 1 drachm, gum 8 drachms. Water, and for the taking up, of eggs 10. The white collyrium, for fluxions and conditions; it is entitled the Delicate. ℞ Washed cadmia 16 drachms, white lead 8 drachms, starch 4 drachms, gum 4 drachms, tragacanth 4 drachms, opium 2 drachms. Take up with rain water. The use is with egg. The one made with Samian earth, entitled the Tender, for fluxions and conditions. ℞ Washed cadmia 12 drachms, white lead 12 drachms, Samian earth 12 drachms, opium 1 drachm, gum 4 drachms. Take up with water; the use is with egg. Another, anodyne, for flux of every kind, ulcers, intense pains, psydrakes, prolapses, chemoses, conditions of every kind. ℞ White lead 8 drachms, Samian earth 8 drachms, ash of pompholyx 12 drachms.",
+   "uncertain_greek": [
+    "τέρεννον",
+    "ὠῶν ι΄"
+   ],
+   "notes": [
+    {
+     "greek": "τέρεννον",
+     "english": "the Tender",
+     "decided_by": "context",
+     "note": "A by-form of τέρεν 'soft, tender', a name of the same type as τρυφερόν for a mild collyrium; the Latin 'terrenum' (earthy) is a guess from the sound and the Samian earth."
+    },
+    {
+     "greek": "πρὸς τὴν ἀνάληψιν ὠῶν ι΄",
+     "english": "for the taking up, of eggs 10",
+     "decided_by": "grammar",
+     "note": "The Greek has only 'of eggs'; the Latin specifies the whites ('candidorum ovorum'), which the printed text does not say."
+    },
+    {
+     "greek": "ἐπιφορὰς",
+     "english": "fluxions",
+     "decided_by": "context",
+     "note": "ἐπιφορά in the eye remedies is the onset of a flux upon the eye; Latin 'epiphoras'."
+    },
+    {
+     "greek": "σποδοῦ πομφόλυγος",
+     "english": "ash of pompholyx",
+     "decided_by": "lsj",
+     "note": "πομφόλυξ is the furnace sublimate (zinc oxide), here with σποδοῦ as head noun; the technical name is kept."
+    }
+   ]
+  },
+  "K12.835": {
+   "translation": "[12.835] [Heraclides of Tarentum's remedy for lichens, such as to remove them without ulceration.] ℞ Of barley-groats 8 drachms; of bull-glue 6 drachms; of chalcanthum 4 drachms; of chalcitis 4 drachms; of unfired sulphur 4 drachms; of aphronitrum 6 drachms; of alcyonium 4 drachms; of Aminaean myrrh 2 drachms; of vinegar 3 cotylae. Of Dionysius the fellow-pupil, such as to remove them without ulceration. ℞ Of barley meal 1 xestes; of chalcanthum 1 ounce; of the bark of the roots of wild dock one drachm; of unfired sulphur 1 drachm; of myrrh 1½ ounces; of gum 1 ounce; of vinegar 6 cotylae. Boil the dock root. When it has broken down, take it out and rub it, and take the barley meal and boil it in the liquid that is left, and when it is right, put in the rest, and take it up and use it. [Socration's boiled remedy.] ℞ Of ground emmer-groats 6 xestai; of unfired sulphur 16 drachms; of foreign misy 16 drachms; of chalcitis 16 drachms; of Cimolian earth 16 drachms; of aphronitrum 8 drachms; of alcyonium 8 drachms; of split alum 8 drachms; of asphodel root 8 drachms; of myrrh 8 drachms; of frankincense 8 drachms;",
+   "uncertain_greek": [
+    "Ἀμιναίας",
+    "συμμαθητοῦ"
+   ],
+   "notes": [
+    {
+     "greek": "λειχηνική",
+     "english": "remedy for lichens",
+     "decided_by": "grammar",
+     "note": "Feminine adjective used substantively (sc. δύναμις or ἔμπλαστρος), 'the lichen-compound'; λειχήν is kept as 'lichen', the skin affection, with no modern diagnosis."
+    },
+    {
+     "greek": "λαπάθου ἀγρίου τῶν ῥιζῶν τῶν φλοιῶν δραχμὴν μίαν",
+     "english": "of the bark of the roots of wild dock one drachm",
+     "decided_by": "grammar",
+     "note": "Chain of genitives: bark (φλοιῶν) of the roots (ῥιζῶν) of wild dock; the Latin gives 'sextarium unum' here and 'unciam' for the sulphur, differing from the printed quantities, which are kept."
+    },
+    {
+     "greek": "σμύρνης γο α S\"",
+     "english": "of myrrh 1½ ounces",
+     "decided_by": "latin",
+     "note": "γο is the ounce sign and S\" the half (Latin sesquiunc.)."
+    },
+    {
+     "greek": "σχιστῆς",
+     "english": "of split alum",
+     "decided_by": "parallel",
+     "note": "Elliptical for στυπτηρία σχιστή, as in Galen's parallels and the Latin 'aluminis scissi'; not 'split' anything else in a list of minerals."
+    },
+    {
+     "greek": "σμύρνης Ἀμιναίας",
+     "english": "of Aminaean myrrh",
+     "decided_by": "latin",
+     "note": "LSJ gives ἀμιναῖος only of the wine; here it is a named kind of myrrh, kept as a proper adjective as in the Latin (myrrhae Aminaeae)."
+    },
+    {
+     "greek": "Ἄλικος ἀληλεσμένου",
+     "english": "of ground emmer-groats",
+     "decided_by": "latin",
+     "note": "ἄλιξ, groats of emmer (alica), with the perfect passive participle of ἀλέω, 'ground'."
+    },
+    {
+     "greek": "Διονυσίου συμμαθητοῦ",
+     "english": "Of Dionysius the fellow-pupil",
+     "decided_by": "grammar",
+     "note": "Genitive of the author with an appositive noun; whose fellow-pupil is not said."
+    },
+    {
+     "greek": "ἀφρονίτρου",
+     "english": "of aphronitrum",
+     "decided_by": "lsj",
+     "note": "LSJ: a form of native soda, distinguished by Galen from ἀφρὸς νίτρου; kept as the technical name (the Latin wavers between squama and spuma nitri)."
+    }
+   ]
+  },
+  "K12.842-12.843": {
+   "translation": "[Green plaster which Pamphilus used for the so-called mentagra after the rupture of the blister.] ℞ Of wax 1 litra [12.843]; of scraped verdigris 6 ounces; of roasted resin 2 litrai; of oil 4 kyathoi; of the sharpest vinegar as much as suffices. The verdigris must be rubbed with vinegar in the sun. The meltable ingredients are melted and cooled, then scraped up and added to the liquid ones. [Demosthenes' green plaster.] ℞ Of wax 2 litrai; of roasted resin 1 litra; of scraped verdigris 4 ounces; of oil, in summer 4 kyathoi, in winter 6 kyathoi; of vinegar as much as suffices. [Herophilus' green plaster.] ℞ Of verdigris 2 drachmai; of manna 4 drachmai; of calf's suet 12 drachmai; of galbanum 3 drachmai; of wax 80 drachmai; of resin 20 drachmai; of vinegar a sufficiency. [Of Tryphon the elder, the plaster called 'of good colour'.] ℞ Of burnt copper 4 ounces; of round alum 2 ounces; of scraped verdigris 2 ounces; of Ammoniac salt 2 ounces; of manna 2 ounces; of wax 2 litrai; of roasted resin 2 litrai; of oil 10 ounces; of vinegar a sufficiency. [Of Antoninus; this one Timocrates applies after the excoriation of the lichens.] ℞ Of wax 100 drachmai; of Colophonian resin 200 drachmai; of Cyprian scale 12 drachmai; of round alum 12 drachmai;",
+   "uncertain_greek": [
+    "φρυκτοῦ"
+   ],
+   "notes": [
+    {
+     "greek": "φρυκτοῦ / φρυκτῆς",
+     "english": "roasted resin",
+     "decided_by": "parallel",
+     "note": "φρυκτή (sc. ῥητίνη) is the regular name (parallel: τῆς κολοφωνίας τε καὶ φρυκτῆς ὀνομαζομένης); the masculine/neuter φρυκτοῦ printed twice is taken as the same ingredient, as in the Latin 'resinae frictae'."
+    },
+    {
+     "greek": "μάννης",
+     "english": "manna",
+     "decided_by": "lsj",
+     "note": "μάννα (λιβάνου), frankincense powder; kept as the technical term."
+    },
+    {
+     "greek": "ἁλὸς ἀμμωνιακοῦ",
+     "english": "Ammoniac salt",
+     "decided_by": "lsj",
+     "note": "With ἁλός it is the rock-salt of Ammon, not gum ammoniacum (ἀμμωνιακὸν θυμίαμα)."
+    },
+    {
+     "greek": "Demosthenes' recipe",
+     "english": "(no manna)",
+     "decided_by": "grammar",
+     "note": "The Latin adds 'mannae trientem' after the verdigris; the printed Greek has no such item and none is supplied."
+    },
+    {
+     "greek": "Τρύφωνος ἀρχαίου ἡ εὔχρους λεγομένη",
+     "english": "Of Tryphon the elder, the plaster called 'of good colour'",
+     "decided_by": "grammar",
+     "note": "ἀρχαίου agrees with Τρύφωνος; ἡ εὔχρους is feminine with ἔμπλαστρος understood."
+    },
+    {
+     "greek": "τοῖς ὑγροῖς ἐπιβάλλεται",
+     "english": "added to the liquid ones",
+     "decided_by": "grammar",
+     "note": "Subject is τὰ τηκτά (melted, cooled, scraped up); τοῖς ὑγροῖς is the verdigris rubbed in vinegar."
+    }
+   ]
+  },
+  "K12.881-12.882": {
+   "translation": "Boil elm bark in wine and have it held in the mouth. [12.882] Also stag's horns boiled in wine. For teeth that are eaten away, boil caper root with sharp vinegar down to half and rinse the mouth with it lukewarm; or the bark in the same way. The same also works for pains. [Another fomentation for teeth both eaten away and in pain.] ℞ Unfired sulphur 1 part, butter 1 part. Let it set and foment by means of an ear-probe. Another, for pains of the teeth. Having applied salt to the teeth, take strained lye, warm it, and hold it in the mouth for a moderate time. There ought to have been added: in the case of pain of the gums. [Another, for a molar, stopping the pain within the hour.] ℞ Pepper, pellitory, juice of spurge, galbanum, 1 drachm each. Triturate, take up with the galbanum, and put it into the eaten-out hollow. Another. ℞ Pepper 1½ obols, Cnidian berry the same, galbanum 1½ drachms, aphronitron two obols, saffron 1½ obols, dry iris 1½ obols, tender roses ½ drachm. Rub them down, take up with honey, and having made it of the consistency of a plaster, plaster the molar with it.",
+   "uncertain_greek": [
+    "προσμίξας",
+    "πήξας"
+   ],
+   "notes": [
+    {
+     "greek": "ἅλατι προσμίξας τοὺς ὀδόντας",
+     "english": "Having applied salt to the teeth",
+     "decided_by": "latin",
+     "note": "Printed προσμίξας (bring into contact with) is translated; the Latin 'ex sale praefricato' points to προσμήξας, 'having rubbed the teeth with salt'."
+    },
+    {
+     "greek": "πήξας",
+     "english": "Let it set",
+     "decided_by": "grammar",
+     "note": "Aorist participle of πήγνυμι, 'make solid'; the Latin 'liquefacito' (melt) says the opposite and may render τήξας."
+    },
+    {
+     "greek": "πυρία διὰ μηλωτίδος",
+     "english": "foment by means of an ear-probe",
+     "decided_by": "parallel",
+     "note": "πυρία is imperative of πυριάω; the parallel from this same work has Galen fomenting painful ears διὰ μηλωτίδος wrapped in wool."
+    },
+    {
+     "greek": "ἔδει προσκεῖσθαι ἐπὶ τοῦ τῶν οὔλων πόνου",
+     "english": "There ought to have been added: in the case of pain of the gums",
+     "decided_by": "context",
+     "note": "A comment by Galen on his source's heading, not part of the recipe; so also the Latin 'Oportebat hic apponere'."
+    },
+    {
+     "greek": "εἰς τὸ βρῶμα",
+     "english": "into the eaten-out hollow",
+     "decided_by": "context",
+     "note": "βρῶμα here is the cavity of the decayed tooth (cf. τὸ βρῶμα τῆς μύλης just after), Latin 'in cavernam'."
+    }
+   ]
+  },
+  "K12.887": {
+   "translation": "[12.887] [The tooth-powder of Timocrates. For gums that are flabby, dank, bleeding, for loose teeth, molars that move, ozaenas, putrefactions, gumboils and all the affections in the mouth, and toothaches.] Take of the herb perdikias an Italian modius, in another copy a mina, of white and fine salt 1 xestes, of honey 1 hexagion. Pound, so that a rather crumbly mass results; then, having put it into a new pot, plaster this round with potter's clay. And let the lid be fitted on, having a hole at the middle, through which let it be stirred with a rod while it is roasted over a coal fire, until nothing either smoky or vaporous is carried up; then, having taken it from the fire and cooled it, take of it 14 drachms, white pepper 5 drachms, black pepper 6 drachms, pellitory 6 drachms, split alum burnt and quenched in dry wine 2 drachms, pumice, myrrh, hyssop, seed of celery, pennyroyal, 2 ounces each, mint, Illyrian iris, 3 drachms each. Having first dried these in the sun, pound, sift and mix them with what came from the pot, this having first been ground fine. Another. ℞ Fresh perdikion 10 drachms.",
+   "uncertain_greek": [
+    "ὠπτημένῳ",
+    "ἐπ’ αὐτοῦ"
+   ],
+   "notes": [
+    {
+     "greek": "ῥάβδῳ ἐξ ἀνθρακιᾶς. ὠπτημένῳ",
+     "english": "with a rod while it is roasted over a coal fire",
+     "decided_by": "latin",
+     "note": "The printed stop is ignored and ὠπτημένῳ (which cannot agree with feminine ῥάβδῳ) is referred to the contents of the pot, as the Latin 'medicamentum super prunas positum agitetur'."
+    },
+    {
+     "greek": "ἐπ’ αὐτοῦ",
+     "english": "of it",
+     "decided_by": "latin",
+     "note": "Partitive sense required by λάμβανε with a weight (Latin 'ex hoc'), as if ἀπ’ αὐτοῦ."
+    },
+    {
+     "greek": "ἐν ἄλλῳ μνᾶν",
+     "english": "in another copy a mina",
+     "decided_by": "latin",
+     "note": "A variant quantity reported from another manuscript (ἐν ἄλλῳ sc. ἀντιγράφῳ); Latin 'alii minam habent'."
+    },
+    {
+     "greek": "πλαδῶντα, μυδῶντα",
+     "english": "flabby, dank",
+     "decided_by": "context",
+     "note": "Two participles describing gums slack with moisture and sodden to the point of decay; the Latin 'madore laxatas putrescentesque' agrees."
+    },
+    {
+     "greek": "τῷ ἐκ τῆς χύτρας προλελειωμένῳ",
+     "english": "with what came from the pot, this having first been ground fine",
+     "decided_by": "grammar",
+     "note": "The perfect participle agrees with τῷ, the roasted mass, not with the dried ingredients."
+    }
+   ]
+  },
+  "K12.951-12.952": {
+   "translation": "In the case, then, of the external parts, whenever the part under treatment has formed an eschar, we leave off the strong drugs, passing over to those that remove eschars, [12.952] which quite plainly are of the detergent quality and power. But in the case of the parts in the mouth, on account of the nature of the region, it seems to me to be safe to mix with the detergent drugs some of the strong ones, which applied by themselves produce eschars. For this reason, then, we mix with honey, a most detergent thing, drugs that produce the eschars themselves. Just as in the case of foul ulcers, those at least that arise in the skin, we said that one must mix with the honey the things that are slightly detergent, frankincense, bitter vetch, iris, birthwort, and all others of the kind, by the same reasoning adding the opposites, as Hippocrates said. For the reasoning in both cases is one, holding to due proportion: to apply the detergent drug as it stands to the condition. And you will have the honey proportionate to the filth on ulcers when it has been mixed with the weak ones among the detergents.",
+   "uncertain_greek": [
+    "συμμέτρως ἔχων"
+   ],
+   "notes": [
+    {
+     "greek": "συμμέτρως ἔχων",
+     "english": "holding to due proportion",
+     "decided_by": "grammar",
+     "note": "Printed ἔχων is nominative masculine and can only agree with λογισμός; the Latin 'medicamentum moderate habens' implies ἔχον with φάρμακον ('to apply the detergent drug in a state proportionate to the condition')."
+    },
+    {
+     "greek": "ῥυπτικωτάτῳ μέλιτι",
+     "english": "with honey, a most detergent thing",
+     "decided_by": "grammar",
+     "note": "Superlative in predicate position with μέλιτι, dative governed by μίγνυμεν; the drugs producing eschars are the accusative object."
+    },
+    {
+     "greek": "τῶν ἐκτὸς",
+     "english": "the external parts",
+     "decided_by": "context",
+     "note": "Neuter, set against τῶν ἐν τῷ στόματι; the Latin supplies 'ulceribus'."
+    },
+    {
+     "greek": "τῷ μὲν ἐπὶ τῶν ἑλκῶν ῥύπῳ",
+     "english": "to the filth on ulcers",
+     "decided_by": "grammar",
+     "note": "Dative depending on σύμμετρον; τοῖς ἀσθενέσι is a second dative governed by μιχθέν, and the μέν is answered by ἐφ’ ὧν δὲ in what follows."
+    }
+   ]
+  },
+  "K12.960-12.961": {
+   "translation": "Similar to this is also the one made with [12.961] roses, and with vine tendrils and bramble and dog-rose and lentisk and ivy and henna and terebinth resin and buckthorn and aspalathus and galingale and pomegranate calyx and the so-called carob pods and roots of mulberry; and with hypocist, and austere apples or harsh pears, and the so-called oa (sorbs), which most people call oua, adding the letter υ at the first syllable of the name, so that the letters of the name are three in all, ο and υ and α, whereas according to those who speak proper Greek they are ο and α. Stronger than these are the decoction of myrtle and that of myrtle-berries, and that of harsh quinces, and of the soft twigs of kermes-oak and arbutus and smilax and Valonia oak, and of the acorns themselves, and of medlars and cornel-cherries and the fruit of the memaikylon. Most vigorous are those of oak-galls, and of the sumach that is put on relishes and of the tanners' sumach, and of the fruit of tamarisk, and of what is named the Egyptian acantha, likewise of its fruit. Each of these having been boiled, singly and together with others, one must gargle with the water.",
+   "uncertain_greek": [
+    "τερεβινθίνης",
+    "σμίλακος",
+    "κυπέρου"
+   ],
+   "notes": [
+    {
+     "greek": "τὸ διὰ ῥόδων",
+     "english": "the one made with roses",
+     "decided_by": "context",
+     "note": "Neuter article picks up the διακλύσματα (mouth-rinses) of the preceding sentence; the Latin supplies 'collutio ex decocto'."
+    },
+    {
+     "greek": "ἑλίκων τε ἀμπέλων",
+     "english": "with vine tendrils",
+     "decided_by": "latin",
+     "note": "ἑλίκων governs ἀμπέλων (tendrils of vines), one item, as the Latin pampinorum vitis takes it."
+    },
+    {
+     "greek": "τερεβινθίνης",
+     "english": "terebinth resin",
+     "decided_by": "grammar",
+     "note": "The printed feminine τερεβινθίνη is the resin, not the tree; the Latin 'terebinthi' reads it as the tree (τερεβίνθου), which suits a list of plants better, but the printed word is translated."
+    },
+    {
+     "greek": "κυπέρου",
+     "english": "galingale",
+     "decided_by": "parallel",
+     "note": "The LSJ entry supplied (κύπερον, a rope) does not fit; Galen's parallels list κύπερον among drying roots, i.e. κύπειρος, and the Latin has cyperi."
+    },
+    {
+     "greek": "ὄων ... οὖα",
+     "english": "oa (sorbs) ... oua",
+     "decided_by": "context",
+     "note": "The sentence is about the spelling of the name, so the Greek forms are kept in transliteration with the Greek letters."
+    },
+    {
+     "greek": "ῥοῦ τοῦ ἐπὶ τὰ ὄψα καὶ τῆς βυρσοδεψικῆς",
+     "english": "the sumach that is put on relishes and of the tanners' sumach",
+     "decided_by": "latin",
+     "note": "τῆς βυρσοδεψικῆς is elliptical for the tanning sumach (ῥοῦς βυρσοδεψικός in the parallels; Latin rhois culinarii ac coriarii), not 'the art of tanning'."
+    },
+    {
+     "greek": "μεμαικύλου καρποῦ",
+     "english": "the fruit of the memaikylon",
+     "decided_by": "context",
+     "note": "Left as a name: it is the arbutus fruit, but κόμαρος (arbutus) has just been listed separately for its twigs."
+    }
+   ]
+  },
+  "K13.106-13.107": {
+   "translation": "There remain two conditions that produce narrowness in the passages of the inspired pneuma: when either a quantity of thick and viscous humours is plastered into the [13.107] bronchia of the lung, or some swelling of the abscess kind forms in it. And the treatment has one part common to both conditions, and another part also proper to each: common, to use up and consume the excess of the moisture that generates the affections; proper, for the condition of the viscous and thick humours, by means of thinning and cleansing drugs, and for that of the abscess-like swellings, by means of thinning and drying ones, a treatment which in turn is common to all the abscesses in the depth of the body. Now the drinking of wine thin in consistency suits both, but the drink as a whole should be little for those in whom an abscess is forming somewhere, and much for those whose bronchia have been obstructed by the viscous and thick humours. For the drugs that scour away such humours in them of necessity provoke coughs, but what is scoured away is not easily spat up, because of its thickness. They therefore need more moisture, so that it may be brought up easily.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "τῆς μὲν ... τῆς δὲ ...",
+     "english": "for the condition of ... and for that of ...",
+     "decided_by": "grammar",
+     "note": "The feminine genitives resume διαθέσεως, dependent on ἴδιον; the Latin gives the same construction ('affectioni ... ei vero quae')."
+    },
+    {
+     "greek": "ἥ τις αὖ πάλιν ... ἐστι κοινή",
+     "english": "a treatment which in turn is common",
+     "decided_by": "grammar",
+     "note": "The feminine relative refers back to θεραπεία (the treatment by thinning and drying drugs); the Latin has lost a line here."
+    },
+    {
+     "greek": "βρογχίοις / βρογχία",
+     "english": "bronchia",
+     "decided_by": "parallel",
+     "note": "Galen's own usage (τὰ βρογχία τοῦ πνεύμονος obstructed by viscous humour) refers to the cartilaginous airways of the lung; the term is kept."
+    },
+    {
+     "greek": "τοὺς τοιούτους αὐτῶν χυμούς",
+     "english": "such humours in them",
+     "decided_by": "grammar",
+     "note": "αὐτῶν is the patients (picked up by αὐτοῖς in the next sentence), not the drugs."
+    }
+   ]
+  },
+  "K13.175-13.176": {
+   "translation": "For it is by these [13.176] smells that such patients are for the most part revived. No less must their extremities be held fast, and they themselves must be roused, by pricking the jaws and pulling up the hair or the ears. You will restore the patient from the faintness by giving bread in diluted wine, or also some other of the things able to restore all at once, such as eggs soft enough to sup, bulbs, snails. For each of these both wards off the excess moisture of the stomach and, having sufficient power in a small bulk, strengthens all at once. To those who hiccup give rue with wine, or nitron in melikraton, or celery, or castoreum, or abrotonon, or aristolochia, or Cretan daukos, or cumin, or anise, or ginger, or squill with vinegar and oil, or tordylon, or dittany, or calamint, or akoron, or asaron, or Celtic nard, or pennyroyal, each by itself and together.",
+   "uncertain_greek": [
+    "τορδύλου",
+    "διακρατητέον"
+   ],
+   "notes": [
+    {
+     "greek": "σέλινον",
+     "english": "celery",
+     "decided_by": "grammar",
+     "note": "The Latin has 'opium' here; the printed Greek is σέλινον and is translated as it stands."
+    },
+    {
+     "greek": "ἢ τορδύλου",
+     "english": "or tordylon",
+     "decided_by": "latin",
+     "note": "The printed genitive sits in a list of accusatives (strictly it could depend on μετ’, 'squill with vinegar and oil or with tordylon'); the Latin 'aut tordylion' takes it as a separate item, and so does the translation."
+    },
+    {
+     "greek": "τὸν πλάδον τοῦ στομάχου ... παραιτεῖται",
+     "english": "wards off the excess moisture of the stomach",
+     "decided_by": "context",
+     "note": "πλάδος is abundant flabby moisture; παραιτεῖται with a thing as object = averts, removes (Latin eximunt)."
+    },
+    {
+     "greek": "διακρατητέον",
+     "english": "must be held fast",
+     "decided_by": "context",
+     "note": "Verbal adjective of διακρατέω, 'hold fast'; the context just before prescribes ligatures of the extremities, which the Latin 'constringendae' reflects."
+    },
+    {
+     "greek": "ἀνακτήσῃ",
+     "english": "You will restore the patient",
+     "decided_by": "grammar",
+     "note": "Second person singular future middle with the participle διδούς; the object is supplied from the context."
+    }
+   ]
+  },
+  "K13.196-13.197": {
+   "translation": "But the affection becomes chronic, and at intervals of some days their belly breaks out in a discharge more in a mass, the matter having neither a fetor like that of what has been colliquated through heat, nor a like colour or consistency; rather, what is passed by these patients is less fetid and has the appearance of putrefied blood, not of colliquated flesh; and sometimes [13.197] what is passed might appear to you to be something like black blood, but to one who examines it accurately it is neither black blood nor clot, but as it were a kind of sediment of thick blood, close to black bile; and indeed more numerous colours, and colours hard to tell apart, show themselves in what is passed in such a condition. In both the dyscrasias, that in respect of heat and that in respect of cold, when the dyscrasia in respect of moisture and dryness is mixed with them, the excretions become moister in the case of that in respect of moisture, and drier in the case of that in respect of dryness. The aim of the treatment in such affections, then, is, as the common one, in accordance with the opposition to the dyscrasia, and, as the one proper to each, the aim that is opposite to each.",
+   "uncertain_greek": [
+    "ἐχόντων"
+   ],
+   "notes": [
+    {
+     "greek": "ἀθροώτερον",
+     "english": "more in a mass",
+     "decided_by": "lsj",
+     "note": "Comparative adverb of ἀθρόος, 'all at once, in a body': the belly discharges at intervals but then more copiously at one time (Latin 'majori copia')."
+    },
+    {
+     "greek": "οὔθ’ ὁμοίαν ἐχόντων τὴν δυσωδίαν τοῖς διὰ θερμότητα συντακεῖσιν",
+     "english": "the matter having neither a fetor like that of what has been colliquated through heat",
+     "decided_by": "latin",
+     "note": "Genitive absolute with unexpressed subject, taken as the excreta (as the following neuter δυσώδη ... ἔχοντα shows); τοῖς συντακεῖσιν is neuter, the things melted down in the hot dyscrasia, as in the Latin."
+    },
+    {
+     "greek": "ἰδέαν τε σεσηπότος αἵματος, οὐ συντετηκυίας ἔχοντα σαρκός",
+     "english": "has the appearance of putrefied blood, not of colliquated flesh",
+     "decided_by": "grammar",
+     "note": "ἔχοντα agrees with the neuter plural subject of διαχωρεῖται; both genitives depend on ἰδέαν."
+    },
+    {
+     "greek": "ἰλύς τις αἵματος παχέος",
+     "english": "a kind of sediment of thick blood",
+     "decided_by": "context",
+     "note": "ἰλύς, mud or dregs; ἐγγύς with the dative τῇ μελαίνῃ χολῇ, 'close to black bile'."
+    },
+    {
+     "greek": "δύσκριτα χρώματα",
+     "english": "colours hard to tell apart",
+     "decided_by": "lsj",
+     "note": "δύσκριτος in the sense 'hard to discern or determine', said of colours, not the prognostic sense 'of difficult crisis'."
+    },
+    {
+     "greek": "καθ’ ἑκάστην δὲ ἴδιος ὁ καθ’ ἑκάστην ἐναντίος",
+     "english": "as the one proper to each, the aim that is opposite to each",
+     "decided_by": "grammar",
+     "note": "ἴδιος and ἐναντίος agree with σκοπός; ἑκάστην is each dyscrasia."
+    }
+   ]
+  },
+  "K13.208-13.209": {
+   "translation": "This is what Asclepiades wrote; [13.209] and the herbs mentioned benefit those with liver complaints not only if one takes some of their roots, having prepared them as Asclepiades wrote, but also if one administers the juice or the decoction, or the foliage dry together with the fruit, having pounded and ground it smooth. The root of the maple too, pounded and ground smooth (for he mentions this as well), is of the same power as those mentioned. He gives 1 drachm of it with 3 cyathi of mixed water. And the drug made with Celtic nard, which he also mentions, is similar to these. He wrote it thus. ℞ Of Celtic nard 3 parts, of wormwood one part; having pounded and sifted them, take up with boiled honey and give a mystron to lick. And the one written next after this, being similar to it in other respects, has this in addition, that it cleanses the viscus more by way of the urine. Asclepiades wrote about it thus. Liver pastille, the bitter one. ℞ Of anise, seed of celery, asarum, bitter almonds cleaned, wormwood, 4 drachms of each. Prepare with water and mould pastilles and give 1 drachm.",
+   "uncertain_greek": [
+    "ὕδατος κεκραμένου"
+   ],
+   "notes": [
+    {
+     "greek": "ἐὰν τῶν ῥιζῶν τις αὐτῶν προσφέρηται, σκευάσας",
+     "english": "if one takes some of their roots, having prepared them",
+     "decided_by": "grammar",
+     "note": "τις is the subject (σκευάσας agrees with it), τῶν ῥιζῶν a partitive object of the middle προσφέρηται; the active προσφέρῃ in the second limb is 'administer'."
+    },
+    {
+     "greek": "ξηρὰν τὴν κόμην μετὰ τοῦ καρποῦ",
+     "english": "the foliage dry together with the fruit",
+     "decided_by": "grammar",
+     "note": "ξηράν is predicative to τὴν κόμην; κόψας καὶ λειώσας agree with the subject and apply to this last item."
+    },
+    {
+     "greek": "μεθ’ ὕδατος κεκραμένου κυάθων γ΄",
+     "english": "with 3 cyathi of mixed water",
+     "decided_by": "latin",
+     "note": "The Latin has 'cum vini mulsi diluti cyathis tribus', pointing to a different Greek (οἴνου or οἰνομέλιτος κεκραμένου, as in the following recipe); the printed ὕδατος κεκραμένου is translated as it stands."
+    },
+    {
+     "greek": "τὸ τούτῳ γεγραμμένον ἐφεξῆς",
+     "english": "the one written next after this",
+     "decided_by": "latin",
+     "note": "τούτῳ is governed by ἐφεξῆς (next to this recipe), not a dative of agent; αὐτῷ then depends on παραπλήσιον (Latin: quod post hoc scriptum est, consimile ipsi)."
+    },
+    {
+     "greek": "πλέον ἔχει τὸ ... μᾶλλον ἐκκαθαίρειν",
+     "english": "has this in addition, that it cleanses ... more",
+     "decided_by": "grammar",
+     "note": "The articular infinitive is the object of πλέον ἔχει ('has as an advantage')."
+    },
+    {
+     "greek": "μύστρον",
+     "english": "a mystron",
+     "decided_by": "context",
+     "note": "A spoon-measure; kept as the technical unit."
+    },
+    {
+     "greek": "τοὺς ἡπατικούς",
+     "english": "those with liver complaints",
+     "decided_by": "lsj",
+     "note": "Masculine plural of the patients, formed like the ὠτικός/ὀφθαλμικός group; no modern diagnosis implied."
+    }
+   ]
+  },
+  "K13.21-13.22": {
+   "translation": "That it is composed of drugs having the powers which I have stated, it is better that those who have made themselves familiar with these writings should remember. [13.22] But even if they should not have the memory of it ready to hand, still, at this very time in which they are learning such drugs, let them read with care the sixth and the 7th and the 8th book On the Power of Simple Drugs. For in those I wrote out the whole material of drugs, all that are roots and leaves and flowers and seeds and fruits and saps and juices of the things that grow out of the earth, that is, of all plants. When, then, you have heard these things, now turn your mind to what Andromachus wrote about this drug. An arteriace which I use. Roots of fern, as stout as possible, are washed until they become thoroughly clean and let go everything earthy; then they are aired dry for one day and are cut up into three-finger lengths and crushed. Of these, 10 pounds; and they are put into a pot newly brought into use, and 10 xestai of sweet water; and it is boiled until 5 xestai are left; and they are pressed out, and the liquid is put into a double vessel, and the aromatics in coarse pieces. ℞ Indian nard 4 drachms, cinnamon 6 drachms.",
+   "uncertain_greek": [
+    "ψύχονται",
+    "ἐγκεκαινισμένην"
+   ],
+   "notes": [
+    {
+     "greek": "ὃ δὲ ... σύγκειται",
+     "english": "That it is composed of drugs having the powers which I have stated",
+     "decided_by": "grammar",
+     "note": "ὃ is taken as introducing the fact clause that is the object of μεμνῆσθαι (as the Latin 'Quod vero'), with ἐχόντων agreeing with φαρμάκων and ἃς with δυνάμεις."
+    },
+    {
+     "greek": "ψύχονται ἡμέραν μίαν",
+     "english": "they are aired dry for one day",
+     "decided_by": "context",
+     "note": "After washing, ψύχω in the sense 'dry by airing' fits the procedure; the Latin 'perfrigerantur' takes it as 'cooled'."
+    },
+    {
+     "greek": "τὰ δ’ ἀρώματα ἁδρομερῆ",
+     "english": "and the aromatics in coarse pieces",
+     "decided_by": "lsj",
+     "note": "ἁδρομερής 'of coarse, large parts', opposed to λεπτομερής; predicate of ἀρώματα with βάλλεται understood from the μέν clause (cf. κόψας ἁδρομερῶς in the parallel)."
+    },
+    {
+     "greek": "ἢ ἁπάντων φυτῶν",
+     "english": "that is, of all plants",
+     "decided_by": "context",
+     "note": "ἢ restates τῶν ἐκ τῆς γῆς φυομένων rather than offering an alternative; the Latin merges the two into one phrase."
+    },
+    {
+     "greek": "δίπλωμα",
+     "english": "a double vessel",
+     "decided_by": "latin",
+     "note": "The vessel set inside another for gentle heating; Latin 'duplum vas'."
+    }
+   ]
+  },
+  "K13.354": {
+   "translation": "[13.354] The same thing also rids one of long-standing headaches, in a similar manner of use, which Damocrates the physician wrote down in verses. [On the gouty and arthritic affections.] It has been said before, in the account of sciatica, that such affections are the offspring of fluxes that come down upon the regions of the joints, so that their treatment too keeps to a single mode, that of evacuating what has come down. While, then, it is still flowing in, one must bring the aim of the remedies under the common principle of inflowing humours, repelling and driving back; but when it no longer flows in, dispersing what has come down. The material of the drugs by which these things are effected is of many kinds, as in the other affections too, the more intelligent having at the beginning conceived them by a certain technical conjecture, one man at one time and another at another, and the best of them having been judged by trial. Wherefore I too, just as in the other affections, so in these as well, shall write down the finest of those tested by the men before me.",
+   "uncertain_greek": [
+    "ἄλλοτ’ ἄλλου"
+   ],
+   "notes": [
+    {
+     "greek": "ἄλλοτ’ ἄλλου",
+     "english": "one man at one time and another at another",
+     "decided_by": "grammar",
+     "note": "Genitive singular in distributive apposition to the genitive absolute νοησάντων τῶν συνετωτέρων; the Latin 'modo hoc modo aliud' makes it the object."
+    },
+    {
+     "greek": "τῇ πείρᾳ καὶ τῶν ἀρίστων κεκριμένων",
+     "english": "and the best of them having been judged by trial",
+     "decided_by": "grammar",
+     "note": "A second genitive absolute answering νοησάντων μὲν, with τῇ πείρᾳ instrumental to κεκριμένων."
+    },
+    {
+     "greek": "τῶν πεπειραμένων τοῖς πρὸ ἐμοῦ",
+     "english": "of those tested by the men before me",
+     "decided_by": "grammar",
+     "note": "Perfect passive participle (neuter, the drugs) with dative of agent; partitive genitive depending on τὰ κάλλιστα."
+    },
+    {
+     "greek": "ἣν Δαμοκράτης ... ἔγραψεν",
+     "english": "which Damocrates the physician wrote down in verses",
+     "decided_by": "grammar",
+     "note": "ἣν is feminine and so refers to χρήσει, the manner of use, not to the drug."
+    }
+   ]
+  },
+  "K13.85-13.86": {
+   "translation": "of Samian earth, [13.86] of hypocist, 2 drachms each; of opium, saffron, balaustion, tragacanth, 1 drachm each; of plantain juice. [The pastille made with amber. It works for those who spit blood, for those with a cough whether chronic or recent, for consumptives, for those who bring matter up, for those with empyema, for coeliacs, for dysenterics, for those suffering from inflation. It is also a good ear remedy.] ℞ Of clean psyllium (fleawort) 45 drachms; of Illyrian iris, mastic, filings of amber, saffron, 30 drachms each; of opium 15 drachms. Put the psyllium into hot water and let it soak, and when the water has become viscous and gluey, press out the liquid; having prepared the drug with this, mould pastilles and give three obols' weight to those going off to sleep. Let the water be 3 xestai. In other copies the psyllium is steeped for 3 days, then boiled until it has boiled up three times, then lifted from the fire and again left for three days, and then the liquid is separated off for the preparation of the drug.",
+   "uncertain_greek": [
+    "ἀναφορικοῖς"
+   ],
+   "notes": [
+    {
+     "greek": "χυλοῦ ἀρνογλώσσου",
+     "english": "of plantain juice",
+     "decided_by": "grammar",
+     "note": "A bare genitive with no quantity or verb in the printed Greek; the Latin supplies 'excipe succo plantaginis' (take up with plantain juice), which the Greek does not say."
+    },
+    {
+     "greek": "ἀναφορικοῖς",
+     "english": "for those who bring matter up",
+     "decided_by": "parallel",
+     "note": "Stands in the same list after the blood-spitters in the parallel from this work; taken of expectoration from the chest; the Latin merely transliterates (anaphoricis)."
+    },
+    {
+     "greek": "ἔστι δὲ καὶ ὠτικὴ ἀγαθή",
+     "english": "It is also a good ear remedy",
+     "decided_by": "grammar",
+     "note": "Feminine adjective with δύναμις understood (a compound for the ear), LSJ ὠτικός 'of or for the ear'."
+    },
+    {
+     "greek": "ἕως ἀναβράσῃ τρίς",
+     "english": "until it has boiled up three times",
+     "decided_by": "grammar",
+     "note": "τρίς goes with ἀναβράσῃ inside the ἕως clause; the Latin's word order (ter donec ebulliat coquitur) is ambiguous but compatible."
+    },
+    {
+     "greek": "ξε. γ΄",
+     "english": "3 xestai",
+     "decided_by": "context",
+     "note": "Abbreviation of ξέσται, the measure (Latin sextarii)."
+    }
+   ]
+  },
+  "K13.92-13.93": {
+   "translation": "of white pepper [13.93] 2½ drachmai; of saffron 5 drachmai; of henbane seed 4 drachmai; of poppy juice 5 drachmai; of myrrh 5 drachmai; of nard three obols; of black cassia 4 drachmai. Having made them fine, take them up with sweet wine into troches of 1 drachma each, and store them away so that they do not take up moisture; give with two kyathoi of warm water, and to those suffering from cholera with cold water. Another anodyne for all internal affections, which I use. ℞ Of black cassia, myrrh, opium, storax, saffron, 1 drachma each (some say 1 drachma and three obols each); form troches of three obols or of two obols. Give to those in fever with water, to those without fever in wine, to hepatics in hydromel, and to pleuritics also. It is also effective against cough. Another, the 'triangular', a drying anodyne. ℞ Of henbane seed 4 drachmai; of celery seed 4 drachmai; of anise 2 drachmai; of opium 2 drachmai. Form troches with water and give with cold water, early in the morning and in the evening, one each time. Another wonderful anodyne, of Asclepiades, for all internal affections. ℞ Of seseli, chamaipitys, the herb bechion, seed of wild rue, seed of daukos, 6 drachmai each; of henbane seed, opium, 8 drachmai each;",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "κασσίας μελαίνης δραχμὰς δ΄",
+     "english": "of black cassia 4 drachmai",
+     "decided_by": "grammar",
+     "note": "The Latin gives 'drach. duas'; the printed Greek numeral δ΄ (4) is kept."
+    },
+    {
+     "greek": "ἀναλάμβανε γλυκεῖ τροχίσκους",
+     "english": "take them up with sweet wine into troches",
+     "decided_by": "lsj",
+     "note": "γλυκεῖ is the substantive ὁ γλυκύς, sweet wine (Latin 'cum passo'); τροχίσκους is the resulting form."
+    },
+    {
+     "greek": "ἡπατικοῖς ἐν ὑδρομέλιτι καὶ πλευριτικοῖς",
+     "english": "to hepatics in hydromel, and to pleuritics also",
+     "decided_by": "latin",
+     "note": "καὶ πλευριτικοῖς shares the vehicle of the hepatics, as the Latin 'itidem et pleuriticis' takes it."
+    },
+    {
+     "greek": "ἕνα καὶ ἕνα",
+     "english": "one each time",
+     "decided_by": "context",
+     "note": "Distributive: one troche in the morning and one in the evening (Latin 'unus pro vice')."
+    },
+    {
+     "greek": "ἡ τρίγωνος",
+     "english": "the 'triangular'",
+     "decided_by": "context",
+     "note": "A named troche (referred to in the context before as τῇ τριγώνῳ); feminine with ἀνώδυνος understood."
+    }
+   ]
+  }
+ }
+}

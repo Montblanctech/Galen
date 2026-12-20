@@ -1,0 +1,508 @@
+{
+ "about": "Desk notes, 2026-12-20: a third draft of the passage, made by a language model given the neighbouring passages, the Latin translation printed in Kühn's edition (read by OCR from the scans), the LSJ entries of the hard words, other places in Galen where they occur and, for Simple Drugs 6-11, the matching chapter of Dioscorides; with the note it left on each decision. Made for a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; the published renderings are unchanged and the unit verdict does not count it.",
+ "run": "scholar-desk pilot, 2026-12-20",
+ "model": "fable-5-2",
+ "sample_units": [
+  "Simp.6.1.1",
+  "Simp.6.7.1",
+  "Simp.7.10.3",
+  "Simp.7.10.44-7.10.45",
+  "Simp.7.10.49",
+  "Simp.7.11.20",
+  "Simp.7.12.19",
+  "Simp.7.12.4",
+  "Simp.8.16.34-8.16.35",
+  "Simp.8.18.45",
+  "Simp.8.19.8-8.19.9",
+  "Simp.8.20.8-8.21.1",
+  "Simp.8.22.2",
+  "Simp.9.3.18"
+ ],
+ "units": {
+  "Simp.6.1.1": {
+   "translation": "[6.1.1] [1. On abrotonon and apsinthion and the species of each.] Of abrotonon, this herb, one need write neither the form, after so many and such men, nor the particular activities, as those men did, who set them forth, even if not with proper distinctions, yet at any rate clearly. More will be said about them by us too in the treatise On the Composition of Drugs and in that On Readily Procurable Remedies, and at times also in the books of the Therapeutic Method, whenever need calls. But only that which has been the purpose from the beginning, to examine the general powers of all drugs: this is in order in the case of the others too, and now at once it must be done, and it must be said that abrotonon is hot and dry in power, placed somewhere in the third order and remove beyond the well-proportioned, and having a certain discutient and cutting power. Of the same power, too, is rubbing that has taken up some of it, as is also the flesh-producing and biting effect. That such an order is assessed in relation to the well-tempered nature has been said many times before. We discovered its temperament not least by inferring from the taste, for it is considerably bitter; and such a savour was shown, being earthy in substance, to be made fine by abundant heat, so as both to heat and to dry in no mean degree. Nevertheless by the qualified experience also, about which it has been said many times earlier, having tested it accurately, we found this drug to be of the same temperament. For whether, having chopped the foliage together with the flowers (for the remaining twiggy part of it is useless), you sprinkle it upon a clean ulcer, it appears biting and irritating; or whether, having steeped it in oil, you should wish to pour it over either the head or the belly, it will be found strongly heating. And moreover, as to all who are seized periodically with rigors, if you rub these too with it before the onset, they shiver less; nor indeed does it escape the perception, at once upon being applied, that it heats. That it is likely to destroy worms, being bitter, is evident even before the trial, if we remember anything of what was said in the fourth of these commentaries about the nature of the bitter savour. And you will know at once that it also has a certain discutient and cutting power. But also, that this must belong to it more than to apsinthion you will be able to infer, first, from the taste; for abrotonon has a share of a very slight harshness, but apsinthion of no little; and next also from the fact that abrotonon is bad for the stomach, as indeed seriphon is too, whereas apsinthion is good for the stomach. For it was shown about these things also earlier that the bitter, itself by itself, is altogether bad for the stomach, while the austere or harsh or, in general, astringent is good for the stomach; and when the qualities are mixed with one another the more vehement would prevail. These things, then, suffice for you to know in this treatise. For it will be shown in the books of the Therapeutic Method how one might best use such a drug. And for this reason no longer seek to hear either that, plastered on with boiled quince or with bread, it heals inflammations of the eyes, or that it discusses phymata when boiled, ground smooth, with raw barley-meal. For neither of these nor any of the others is proper to the present treatise; rather, for those who make their teaching an empirical one, it is written in the readily procurable drugs, while all who wish to practise the art rationally have need of the Therapeutic Method. For, among other things, one might even be harmed rather than helped by such an account. Now Hippocrates, when he writes in the Aphorisms, 'Pains of the eyes are resolved by the drinking of neat wine, or a bath, or fomentation, or phlebotomy, or purging', yet does not add which pains the drinking of neat wine resolves, and which the bath, and which fomentation, which phlebotomy, and which purging, one would, I think, excuse, for three reasons. For he was composing an aphoristic teaching, in which, for the sake of conciseness, it is conceded that most things be said in this way; and he wrote down all the things that cure the pains, even if he did not determine for what sort of pain which of them is suited; or again, in many places of his other writings he gave us the starting-points for the distinctions in the things so stated. But all who have written neither in other books about such aphorisms nor in a detailed and lengthy treatise, and write aphoristically and briefly, or, in addition to this, indicate one thing out of many, harm us in more cases than they help. For since there are many differences among ophthalmias, and one of them requires the aforesaid plaster while the rest are harmed by it, he who uses it upon all without distinction will harm far more than he will help. In this manner, then, we must write not about abrotonon only but about all the others too, finding the powers that lie in heating and cooling or moistening or drying from the methods I have often stated, but all that are brought about in virtue of the peculiarity of the whole substance, by experience alone. It has been shown about such powers too that they are the deleterious, the protective against deleterious things, and the purgative. For of these it is not possible to make the discovery by reasoning, but one can only find some plausible surmise in certain cases, not indeed in all, as this very point too has been made clear in what went before. But about the powers discovered in this way I shall give my account separately in what follows, when I have first gone through, for each kind of drug, those that lie in heating and cooling, moistening and drying, and all that follow upon these. Having added, however, this much more about abrotonon I shall bring the account to a close: that the most admirable Pamphilus, although he writes of this as his first herb and, even if of none of those that follow, would perhaps have wished to be an eyewitness of this one at least, has nevertheless gone very greatly astray in thinking that the plant is named santonicum by the Romans. For abrotonon differs from santonicum, as Dioscorides too wrote most accurately in the third book On Materials, and all know this much, both physicians and dealers in petty wares. For of abrotonon there are two species, the one held to be male, the other female, as this too has been distinguished in Dioscorides and in Pamphilus and in countless others. But a thing different from it is apsinthion, of which in turn one must set down species, these too being three, of which one they call by the same name as the genus, apsinthion, such as is above all the Pontic, another seriphon, and another santonicum. And if one should say that apsinthion is one thing, seriphon another, and santonicum another, it makes no difference for present purposes. For we have not come to divide a name, but are in earnest about the things themselves. Since, therefore, these too are plainly different from one another in their forms, their tastes and their powers, let a man, if he wishes, name them all by a single appellation, but let him teach their powers accurately. We, then, said that the forms have been sufficiently stated by Dioscorides and by not a few others, so that there is no need to write again what has been rightly said by those before us. But if they left anything undetermined in the powers of this plant, which is indeed the reason why I came to this exposition, I shall try to add it. Apsinthion is less hot than those mentioned, as having a share of the most astringency. And if this is also less fine-particled than they, it is then in the same manner less attenuating than they, yet certainly not less drying. Of the others, santonicum, which has its appellation from the country of Santonia in which it grows, is very near in power to seriphon, falling short by some little in attenuating and heating and drying. Seriphon itself is less hot than abrotonon but hotter than apsinthion, and considerably bad for the stomach, and displays as it were a certain saltiness together with bitterness, and further has a small share of harshness. So too abrotonon and santonicum are considerably bad for the stomach. For among them only apsinthion, and especially the Pontic, is good for the stomach, because it has a share of the most astringency. Abrotonon when burnt is hot and dry in power, still more than dry gourd when burnt and root of dill. For those suit ulcers that are moist and at the same time callous without inflammation, and for this reason seem to have agreed especially with those on the foreskin of the pudendum. But the ash of abrotonon is biting to all ulcers. And for this reason it suits alopecias too, with a fine-particled oil, namely castor oil or radish oil or Sicyonian or old oil, and above all the Sabine. And it calls forth beards that are slow in coming up, with any whatever of the oils mentioned, and no less than with those when it is moistened with mastic oil. For it is rarefying, in addition to being fine-particled and biting and hot; and these are the powers of it that one ought most to know, requiring nothing further of the particulars in this treatise.",
+   "uncertain_greek": [
+    "ἡ τρίψις αὐτοῦ εἰληφυῖα",
+    "τὸ σαρκωτικόν",
+    "εἴτε τὸ πρὸς τούτοις",
+    "ἕπεται",
+    "ἔξοδον"
+   ],
+   "notes": [
+    {
+     "greek": "ἡ τρίψις αὐτοῦ εἰληφυῖα",
+     "english": "rubbing that has taken up some of it",
+     "decided_by": "grammar",
+     "note": "αὐτοῦ taken as partitive genitive with εἰληφυῖα (rubbing that has received some of the drug), in view of ἀνατρίβοις below; the Latin (pulvis hujus sumptus) takes τρίψις as the triturated powder."
+    },
+    {
+     "greek": "ὥσπερ τὸ σαρκωτικόν τε καὶ δακνῶδες",
+     "english": "as is also the flesh-producing and biting effect",
+     "decided_by": "latin",
+     "note": "Rendered as printed, with the Latin (sarcoticam tum mordentem); σαρκωτικόν sits oddly with a drug later called biting to every ulcer, and the clause may be corrupt."
+    },
+    {
+     "greek": "τοῦτο κᾀπὶ τῶν ἄλλων μὲν ἕπεται",
+     "english": "this is in order in the case of the others too",
+     "decided_by": "latin",
+     "note": "ἕπεται taken impersonally as 'follows, is consistent' (Latin consentaneum est), answered by καὶ νῦν δὲ ἤδη ποιητέον."
+    },
+    {
+     "greek": "τῇ διωρισμένῃ πείρᾳ",
+     "english": "the qualified experience",
+     "decided_by": "context",
+     "note": "Galen's technical term for a trial made under defined conditions, described earlier in the work."
+    },
+    {
+     "greek": "ῥίγεσιν",
+     "english": "rigors",
+     "decided_by": "lsj",
+     "note": "LSJ 'shivering fit, as in ague'; κατὰ περιόδους and πρὸ τῆς εἰσβολῆς fix the periodic paroxysm, not cold weather."
+    },
+    {
+     "greek": "φαρμακείη",
+     "english": "purging",
+     "decided_by": "latin",
+     "note": "In the Hippocratic aphorism φαρμακείη is purgation by drug (Latin purgatio)."
+    },
+    {
+     "greek": "ἢ καὶ πολλαχόθι",
+     "english": "or again, in many places",
+     "decided_by": "grammar",
+     "note": "Printed ἢ kept, though this is the third of the three reasons and the Latin (tum multis in locis) joins it as 'and'."
+    },
+    {
+     "greek": "ὑπὲρ τῶν τοιούτων ἀφορισμῶν",
+     "english": "about such aphorisms",
+     "decided_by": "grammar",
+     "note": "Printed ἀφορισμῶν translated; the Latin (de talibus distinctionibus) points to διορισμῶν, 'such distinctions'."
+    },
+    {
+     "greek": "εἴτε τὸ πρὸς τούτοις",
+     "english": "or, in addition to this",
+     "decided_by": "grammar",
+     "note": "The printed words barely construe and are rendered as closely as possible; the Latin (insuper etiam) points to ἔτι τε πρὸς τούτοις, 'and further, besides'."
+    },
+    {
+     "greek": "εὑρίσκουσιν",
+     "english": "finding",
+     "decided_by": "grammar",
+     "note": "Dative plural participle agreeing with ἡμῖν (the agent of γραπτέον), not a third-person plural verb."
+    },
+    {
+     "greek": "δηλητήριοί τέ εἰσι καὶ δηλητηρίων ἀλεξητήριοι καὶ καθαρτικοί",
+     "english": "they are the deleterious, the protective against deleterious things, and the purgative",
+     "decided_by": "grammar",
+     "note": "The adjectives are feminine, agreeing with δυνάμεις understood from ὅσα ... ἀποτελοῦνται; the terms name classes of whole-substance powers."
+    },
+    {
+     "greek": "ῥωποπῶλαι",
+     "english": "dealers in petty wares",
+     "decided_by": "context",
+     "note": "Sellers of small wares including drugs and unguents; the Latin pharmacopolae narrows it."
+    },
+    {
+     "greek": "ἔξοδον",
+     "english": "exposition",
+     "decided_by": "latin",
+     "note": "Taken with the Latin (narrationem) as equivalent to διέξοδος, a setting-out in words, rather than a departure."
+    },
+    {
+     "greek": "κικίνῳ",
+     "english": "castor oil",
+     "decided_by": "lsj",
+     "note": "LSJ: oil made from the κίκι-tree, the castor-oil plant; the parallels list it with radish and old oil as fine-particled."
+    },
+    {
+     "greek": "ἀραιωτικὸν",
+     "english": "rarefying",
+     "decided_by": "latin",
+     "note": "Opening the pores of the skin (Latin rarefaciendi vim), which explains the use for hair and beard."
+    }
+   ]
+  },
+  "Simp.6.7.1": {
+   "translation": "[6.7.1] [1. On hedyosmon.] Hedyosmon; but some call it mint. For there is another mint, not fragrant, which they also call calaminth. Both are pungent to those tasting them and hot in power, from somewhere in the third order of heating things. The fragrant mint, however, is weaker than calaminth and less heating. For, to speak generally, the one is as it were a wild kind, the other cultivated, so that on account of the moisture that accrues to it from garden cultivation it also moderately incites to sexual intercourse. And this is common to all things that have a share of half-concocted and flatulent moisture. Because of such a temperament of the herb some also apply it, with barley-meal, upon abscesses, which calaminth cannot do, since it heats and dries more vehemently than such cases require. It has also something bitter and harsh in itself, and by the bitter it destroys worms, while by the harsh, when drunk with oxycrate, it checks recent bringings-up of blood. And it is fine-particled in substance, if any other herb is.",
+   "uncertain_greek": [
+    "ἢ τὰ τοιαῦτα"
+   ],
+   "notes": [
+    {
+     "greek": "ἔνιοι δὲ μίνθην προσαγορεύουσιν",
+     "english": "but some call it mint",
+     "decided_by": "grammar",
+     "note": "The printed Greek has bare μίνθην; the Latin (minthen odoratam) implies an added εὐώδη, which I have not supplied."
+    },
+    {
+     "greek": "τῷ σφοδρότερον ἢ τὰ τοιαῦτα θερμαίνειν καὶ ξηραίνειν",
+     "english": "since it heats and dries more vehemently than such cases require",
+     "decided_by": "latin",
+     "note": "Brachylogy after the comparative, taken with the Latin (quam id genus poscant) as referring to the abscesses; 'than things of this kind do' (drugs like mint) is grammatically possible too."
+    },
+    {
+     "greek": "στρυφνὸν",
+     "english": "harsh",
+     "decided_by": "context",
+     "note": "Galen's στρυφνόν is the stronger grade of astringent taste (Latin acerbum), kept distinct from αὐστηρόν and στῦφον."
+    },
+    {
+     "greek": "ἀλφίτων",
+     "english": "barley-meal",
+     "decided_by": "latin",
+     "note": "Latin polenta; the ordinary sense of ἄλφιτα."
+    }
+   ]
+  },
+  "Simp.7.10.3": {
+   "translation": "[7.10.3] [3. On the phragmites reed.] Some have written that the root of the phragmites reed, with bulbs, draws out arrow-points and splinters from the depth, as though some drawing power belonged to it. We ourselves, however, have not made trial of it; but so far as one may infer by the taste, it has a share of no small detergent power, and one not at all pungent. The green leaves, moreover, cool moderately, these too having a share of the detergent power. Its bark, when burnt, becomes of a considerably fine-particled and discutient power, having something detergent as well, so as both to dry and to heat in somewhere about the third order, and indeed to dry more than to heat. But one ought to be on one's guard against what is called its anthele. For when it falls into the ears it is plastered in so that it cannot be loosened, and it harms the hearing, so as often to produce deafness.",
+   "uncertain_greek": [
+    "ἀναπολύτως"
+   ],
+   "notes": [
+    {
+     "greek": "ἥκιστα δριμείας",
+     "english": "and one not at all pungent",
+     "decided_by": "grammar",
+     "note": "δριμείας is genitive feminine agreeing with δυνάμεως, further qualifying the detergent power."
+    },
+    {
+     "greek": "τὰ μέντοι φύλλα τὰ χλωρὰ μετρίως ἐμψύχει",
+     "english": "The green leaves, moreover, cool moderately",
+     "decided_by": "grammar",
+     "note": "The Latin omits τὰ χλωρὰ μετρίως ἐμψύχει altogether; the Greek is plain and is translated in full."
+    },
+    {
+     "greek": "ἀκίδας",
+     "english": "arrow-points",
+     "decided_by": "context",
+     "note": "ἀκίς is a barb or arrow-head, paired with σκόλοπας for bodies lodged deep in the flesh (Latin aculeos)."
+    },
+    {
+     "greek": "ἀνθήλην",
+     "english": "anthele",
+     "decided_by": "latin",
+     "note": "The downy plume of the reed, kept transliterated as a named thing (τὴν καλουμένην; Latin anthelen)."
+    },
+    {
+     "greek": "ἀναπολύτως",
+     "english": "so that it cannot be loosened",
+     "decided_by": "latin",
+     "note": "Taken as an adverb from ἀν-απόλυτος, 'not to be released' (Latin ut avelli non possit)."
+    }
+   ]
+  },
+  "Simp.7.10.44-7.10.45": {
+   "translation": "[7.10.44] [44. On koronopous.] The root of koronopous is believed to benefit coeliacs when eaten. [7.10.45] [45. On kostos.] Kostos partakes of very little of the bitter, but of very much of the pungent and hot, both quality and power, so that it even ulcerates; whence they rub the body with it, with oil, before the onset in those who shiver periodically. So too in sciatics and paralytics, and in general in those cases in which the object is either to heat some part or to draw some humour from the depth to the surface, they resort to kostos. For the same cause it is diuretic and a bringer-on of the menses, and it suits ruptures and spasms and pains of the sides. And because of the bitterness that is present with these it also kills flat worms, and because of this same bitterness they use it also against ephelides, with water or honey. There is also present in its krasis a certain flatulent moisture, because of which it also incites to sexual intercourse, with oinomeli.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "πεπίστευται κοιλιακοὺς ὠφελεῖν ἐσθιομένη",
+     "english": "is believed to benefit coeliacs when eaten",
+     "decided_by": "dioscorides",
+     "note": "Dioscorides 2.130 has ἡ ῥίζα πρὸς κοιλιακοὺς ἐσθιομένη; ἐσθιομένη agrees with ῥίζα, and Galen reports it as hearsay with πεπίστευται."
+    },
+    {
+     "greek": "βραχείας μὲν πάνυ τῆς πικρᾶς, πλείστης δὲ τῆς δριμείας καὶ θερμῆς ... ποιότητός τε καὶ δυνάμεως",
+     "english": "of very little of the bitter, but of very much of the pungent and hot, both quality and power",
+     "decided_by": "grammar",
+     "note": "All the genitives depend on μετέχει; the feminine adjectives agree with ποιότητος and δυνάμεως, which belong to both members."
+    },
+    {
+     "greek": "πρὸ τῆς καταβολῆς",
+     "english": "before the onset",
+     "decided_by": "context",
+     "note": "καταβολή of the periodic attack of rigor (Latin 'ante accessionem'), with ἐπὶ τῶν κατὰ περίοδον ῥιγούντων."
+    },
+    {
+     "greek": "πρὸς ἀφροδίσια παρορμᾷ",
+     "english": "incites to sexual intercourse",
+     "decided_by": "grammar",
+     "note": "The Latin OCR reads 'ventrem excitat'; the Greek ἀφροδίσια is unambiguous."
+    },
+    {
+     "greek": "ῥήγματά τε καὶ σπάσματα",
+     "english": "ruptures and spasms",
+     "decided_by": "latin",
+     "note": "The standing pair for tears and strains of muscle or sinew (Latin 'rupta, convulsa'); kept as technical terms."
+    },
+    {
+     "greek": "πρὸς τὰς ἐφήλεις",
+     "english": "against ephelides",
+     "decided_by": "context",
+     "note": "Technical term for the sun-caused spots on the face (Latin 'ex sole maculas') kept transliterated."
+    }
+   ]
+  },
+  "Simp.7.10.49": {
+   "translation": "[7.10.49] [49. On wild cabbage.] Wild cabbage is hotter and drier in temperament than the cultivated, just as nearly all the other wild things too are stronger in both powers than the cultivated ones of the same kind. Hence neither is it taken inside the body without harm, since it has withdrawn further from the human temperament. And for this very reason it is also more bitter to those tasting it than the cultivated. For the cultivated too has something somewhat bitter and pungent, but the wild has each of the two strong, wherefore it also discusses and cleanses off more vehemently than the cultivated.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "τὰ ἄγρια τῶν ὁμογενῶν ἡμέρων ἰσχυρότερα",
+     "english": "the wild things are stronger than the cultivated ones of the same kind",
+     "decided_by": "grammar",
+     "note": "τῶν ὁμογενῶν ἡμέρων is the genitive of comparison after ἰσχυρότερα, not a partitive with τὰ ἄγρια."
+    },
+    {
+     "greek": "ἀποκεχωρηκυῖα",
+     "english": "since it has withdrawn",
+     "decided_by": "grammar",
+     "note": "Feminine nominative participle agreeing with the understood κράμβη ἀγρία, causal to οὐδ’ ἀλύπως λαμβάνεται."
+    }
+   ]
+  },
+  "Simp.7.11.20": {
+   "translation": "[7.11.20] [20. On lycium.] Lycium, or pyxacanthus, is a thorny tree, from which the so-called lycium also is made: that is, the liquid drug which they use for bruises about the eyes and for inflammations and ulcerations in the seat and the mouth, for herpetes and putrefactions and the malignant among ulcers, and for ears running with pus, chafings and paronychiae. For it is of a drying power, being composed of substances of different kinds, the one fine-particled, discutient and hot, the other earthy and cold, from which it has its astringency. But this quality itself belongs to the drug in altogether small amount, whereas its discussing and drying is not small, but in the second degree of remove; and in heat it is placed somewhere about the middle and well-proportioned things. Hence they use the drug for differing affections also: as a detergent for the things that darken the pupils, and as a contracting agent, administering it to coeliac and dysenteric patients and for the female flux. Now this lycium is produced in greatest quantity in Lycia and Cappadocia. The other, the Indian, is stronger for every purpose.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "συνακτικῷ",
+     "english": "as a contracting agent",
+     "decided_by": "lsj",
+     "note": "LSJ gives 'constrictive' of drugs citing Galen, and the parallels pair it against ἑλκτική and διαφορητική; Latin contrahente agrees."
+    },
+    {
+     "greek": "ὑπώπια",
+     "english": "bruises about the eyes",
+     "decided_by": "latin",
+     "note": "Latin sugillata confirms the sense of livid bruising under the eye rather than the face generally."
+    },
+    {
+     "greek": "περὶ τὰ μέσα πως τέτακται καὶ σύμμετρα",
+     "english": "is placed somewhere about the middle and well-proportioned things",
+     "decided_by": "grammar",
+     "note": "τὰ μέσα καὶ σύμμετρα is one neuter plural phrase governed by περί, with πως softening τέτακται."
+    }
+   ]
+  },
+  "Simp.7.12.19": {
+   "translation": "[7.12.19] [19. On the Median apple-tree.] Median apple-tree. The fruit of this is no longer called Median apple, but citron, by everyone. In its seed it has the acid quality and a drying power predominant, so as to be of the third order among drying and cooling things; in its rind it has here too received a share of a drying temperament, but of one having no little pungency, wherefore this too dries in the second degree of remove. Yet it is not cold, but either well-proportioned or a little below. Its flesh is of thick juice, phlegmatic and cold; for this itself is eaten, just as the rind also is. But the seed is all inedible, both the moist and acid part, about which I spoke first, and the kernel found within it, which is truly seed; and this is bitter and, plainly, discutient and drying, standing removed from the well-proportioned somewhere in the second order. And the leaves too are of a drying and discutient power.",
+   "uncertain_greek": [
+    "κατωτέρω"
+   ],
+   "notes": [
+    {
+     "greek": "ἔχον",
+     "english": "it has",
+     "decided_by": "grammar",
+     "note": "Neuter participle agreeing with κιτρίον (the fruit), with ἐπικρατοῦσαν predicative to both ποιότητα and δύναμιν."
+    },
+    {
+     "greek": "σπέρμα",
+     "english": "seed",
+     "decided_by": "context",
+     "note": "Galen first uses σπέρμα loosely of the moist acid core and then says the kernel inside is the seed properly; I keep 'seed' throughout so his own correction stands."
+    },
+    {
+     "greek": "ὀξῶδες",
+     "english": "acid",
+     "decided_by": "lsj",
+     "note": "LSJ 'like vinegar, acid', matching τὴν ὀξεῖαν ποιότητα earlier in the chapter and Latin acidum."
+    },
+    {
+     "greek": "ξηραίνει τοῦτο",
+     "english": "this too dries",
+     "decided_by": "grammar",
+     "note": "τοῦτο is neuter, so the subject is the citron considered in its rind, not ὁ φλοιός directly (the Latin makes it the rind)."
+    },
+    {
+     "greek": "βραχύ τι κατωτέρω",
+     "english": "a little below",
+     "decided_by": "latin",
+     "note": "Kept literal with the Latin (paulo infra): a little below the well-proportioned, presumably on the side of cold."
+    }
+   ]
+  },
+  "Simp.7.12.4": {
+   "translation": "[7.12.4] [4. On mandragora.] Mandragora has the cooling power predominant, so as to be of the third order of cooling things. Nevertheless it also has a share of some heat and, in its apples at least, of moisture too, whence these are also soporific in power. The bark of the root, being the strongest part, not only cools but also dries, while the rest, the inner part, is weak.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "κωματώδη τὴν δύναμιν",
+     "english": "soporific in power",
+     "decided_by": "latin",
+     "note": "Active sense, 'inducing coma or deep sleep' (Latin soporem conciliandi vim), with ταῦτα referring to τὰ μῆλα."
+    },
+    {
+     "greek": "κατά γε τὰ μῆλα καὶ ὑγρότητος",
+     "english": "and, in its apples at least, of moisture too",
+     "decided_by": "grammar",
+     "note": "ὑγρότητος is a second genitive with μετέχει, limited by κατά γε τὰ μῆλα."
+    }
+   ]
+  },
+  "Simp.8.16.34-8.16.35": {
+   "translation": "[8.16.34] [34. On polypody.] Polypody has the sweet together with the austere quality predominant, so as to be of a power considerably drying and without biting. [8.16.35] [35. On prasion.] Prasion, just as it is bitter to the taste, so also for those who use it has an activity agreeing with such a savour, unblocking both liver and spleen, thoroughly cleansing the parts in thorax and lung, and urging on the menses. But also when applied as a plaster it both cleanses and discusses. And one might place it, in heat, in the second order, somewhere where this is already being completed, and in dryness in the third, either at its middle and being completed. Its juice they use, with honey, for sharpness of sight; moreover they also purge jaundice through the nostrils, and they employ it for pains of the ears that have already become chronic, in so far as there is need to unblock and thoroughly cleanse both the passage itself and the offshoots of the meninges.",
+   "uncertain_greek": [
+    "ἤτοι μεσούσης καὶ συμπληρουμένης"
+   ],
+   "notes": [
+    {
+     "greek": "ἤτοι μεσούσης καὶ συμπληρουμένης",
+     "english": "either at its middle and being completed",
+     "decided_by": "grammar",
+     "note": "Printed καί kept; ἤτοι expects ἢ, and the Latin (medii aut completi) reads 'at its middle or completed', which is surely the sense."
+    },
+    {
+     "greek": "τὰς τῶν μηνίγγων ἀποφύσεις",
+     "english": "the offshoots of the meninges",
+     "decided_by": "lsj",
+     "note": "μῆνιγξ in the plural is the membranes enclosing the brain (LSJ; parallels on brain and spinal marrow); their offshoots are the prolongations lining the auditory passage, not the ear-drum."
+    },
+    {
+     "greek": "ἐκφράττον",
+     "english": "unblocking",
+     "decided_by": "latin",
+     "note": "Removing obstruction (Latin obstructione liberans), neuter participle agreeing with πράσιον along with διακαθαῖρον and προτρέπον."
+    },
+    {
+     "greek": "ξηραντικῆς ἱκανῶς ἀδήκτου",
+     "english": "considerably drying and without biting",
+     "decided_by": "grammar",
+     "note": "ἱκανῶς modifies ξηραντικῆς; ἀδήκτου is a second attribute of δυνάμεως (Latin citra morsum)."
+    },
+    {
+     "greek": "ἰκτέρους καθαίρουσι",
+     "english": "they purge jaundice",
+     "decided_by": "grammar",
+     "note": "ἰκτέρους is the direct object, the disease in the plural, cleared by errhine use of the juice (διὰ ῥινῶν)."
+    }
+   ]
+  },
+  "Simp.8.18.45": {
+   "translation": "[8.18.45] [45. On rock symphytum.] Rock symphytum is composed of opposite powers. For it has something cutting, by which it is of a nature to clear out the pus contained in thorax and lung. And it has also something contracting, by which it gives help against the bringings-up of blood as well; and third, in addition to these, a certain moisture, hot not beyond measure, on account of which it appears sweet to those tasting it and pleasant to the sense of smell. When chewed it is thirst-quenching, and it heals the roughnesses in the windpipe. And in virtue of the mixture of all the powers mentioned it is able at one and the same time to discuss and to draw together and bind bodies tight. For this reason it is both applied to intestinal hernias and drunk with oxymel for spasms and ruptures. All who give it, boiling it in wine, for dysentery and the red flux use it as drying and contracting, and all who give it for nephritis, as clearing out and cutting.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "ἄδιψον",
+     "english": "thirst-quenching",
+     "decided_by": "latin",
+     "note": "Active sense (Latin sitim extinguit), required by διαμασώμενον: it keeps the chewer from thirst."
+    },
+    {
+     "greek": "ἀρτηρίᾳ",
+     "english": "windpipe",
+     "decided_by": "parallel",
+     "note": "The same phrase τὰς τῆς ἀρτηρίας τραχύτητας in the cancanum chapter refers to the rough artery, the trachea."
+    },
+    {
+     "greek": "ῥοῦν ἐρυθρὸν",
+     "english": "the red flux",
+     "decided_by": "grammar",
+     "note": "The Greek has no γυναικεῖον; the Latin adds muliebre, which I have not imported."
+    },
+    {
+     "greek": "σπάσματα καὶ ῥήγματα",
+     "english": "spasms and ruptures",
+     "decided_by": "latin",
+     "note": "The standard pair for torn and strained fibres (Latin convulsa et rupta), not convulsive fits."
+    }
+   ]
+  },
+  "Simp.8.19.8-8.19.9": {
+   "translation": "[8.19.8] [8. On tragacanth.] Tragacanth has a power similar to gum, a certain emplastic power and a rather blunted pungency. And indeed it also dries in like manner to that. [8.19.9] [9. On tragion.] Of tragion the leaves, the fruit and the tear are of a drawing and discutient power. It is also fine-particled and hot in power, from somewhere in the third order already, at its beginning. It draws splinters together and breaks up stones and moves the menses when drunk in the weight of a drachm. This tragion is produced in Crete alone, and resembles the mastic-tree. The other tragion, the one smaller than this, whose leaves are like scolopendrium, appears in many places, but has a share of no small astringent power, so as to suit the flux-like affections also.",
+   "uncertain_greek": [
+    "ἀμβλυωτέραν",
+    "συνάγει"
+   ],
+   "notes": [
+    {
+     "greek": "δριμύτητα ἀμβλυωτέραν",
+     "english": "a rather blunted pungency",
+     "decided_by": "grammar",
+     "note": "As printed, δριμύτητα is a second object of ἔχει with a comparative adjective; the Latin (quae acrimoniam hebetat) points to a different reading, δριμύτητος ἀμβλυντικήν, 'blunting acridity', which suits gum better."
+    },
+    {
+     "greek": "σκόλοπάς τε συνάγει",
+     "english": "It draws splinters together",
+     "decided_by": "grammar",
+     "note": "Printed συνάγει translated literally; the Latin extrahit implies a verb of drawing out (ἀνάγει or ἐξάγει), which fits the drawing power just stated."
+    },
+    {
+     "greek": "δάκρυον",
+     "english": "tear",
+     "decided_by": "context",
+     "note": "The exuded gum of the plant, kept as the technical 'tear'."
+    },
+    {
+     "greek": "ἐκ τῆς τρίτης ἤδη που τάξεως κατ’ ἀρχάς",
+     "english": "from somewhere in the third order already, at its beginning",
+     "decided_by": "latin",
+     "note": "κατ’ ἀρχάς limits τάξεως (Latin in principio tertii ordinis), not the time of action."
+    },
+    {
+     "greek": "τὰ ῥοώδη τῶν παθημάτων",
+     "english": "the flux-like affections",
+     "decided_by": "latin",
+     "note": "Affections consisting in fluxes (Latin fluxionum affectus)."
+    }
+   ]
+  },
+  "Simp.8.20.8-8.21.1": {
+   "translation": "[8.20.8] [8. On hyssop.] Hyssop heats and dries in the third rank, and it is also of fine parts. [8.21.1] [1. On lentils.] Lentils are strongly astringent, and stand midway between heat and cold. Moreover they also dry in the second rank. Now their body itself dries and stops the belly, whereas the decoction urges it on; which is why the first water is poured off whenever they are taken for the sake of checking it.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "θερμαίνει καὶ ξηραίνει",
+     "english": "heats and dries",
+     "decided_by": "grammar",
+     "note": "The Latin reverses the order (deficcat et calefacit); the Greek order is kept."
+    },
+    {
+     "greek": "ἐπισχέσεως ἕνεκα",
+     "english": "for the sake of checking it",
+     "decided_by": "dioscorides",
+     "note": "ἐπίσχεσις is the stopping of the belly (Latin 'retentionis causa'); Dioscorides 2.107 has the same practice: the first water is poured off because the decoction loosens the belly."
+    }
+   ]
+  },
+  "Simp.8.22.2": {
+   "translation": "[8.22.2] [2. On chamaedrys.] Chamaedrys has the bitter quality predominating, and it is also somewhat acrid. From these, plainly, it follows as it should that it melts down the spleen, sets urine and menses in motion, cuts thickness of humours, and cleans out the obstructions in the viscera. One might place it in the third rank in respect of drying and heating, and indeed more so in respect of drying than of heating.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "δεόντως",
+     "english": "as it should",
+     "decided_by": "latin",
+     "note": "Adverb with the whole run of verbs (τήκει … ἐκκαθαίρει): the effects follow duly from the bitter and acrid qualities; the Latin has 'merito'."
+    },
+    {
+     "greek": "σπλῆνα τήκει",
+     "english": "melts down the spleen",
+     "decided_by": "dioscorides",
+     "note": "The apparatus to Dioscorides 3.98 shows the same phrase (τήκει) of the spleen; Latin 'lienes colliquat'; kept literal rather than 'reduces'."
+    }
+   ]
+  },
+  "Simp.9.3.18": {
+   "translation": "[9.3.18] [18. On nitron.] Nitron has been said earlier too to be of a power midway between aphronitron and salt; when burnt it comes nearer to aphronitron, being rendered finer in its parts by the burning. Accordingly it dries and disperses and, if it is taken inside the body, it cuts and thins the thick and viscous humours far more than salt does. Aphronitron, on the other hand, no one even swallows unless there is great necessity, seeing that it is bad for the stomach, although it is in fact more cutting than nitron. At any rate a certain countryman used to employ it in cases of choking from mushrooms, and was held in good repute throughout. But nitron, both burnt and unburnt, and still more its foam, we ourselves also use in such cases.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "ἐπεί τοι μᾶλλόν ἐστι νίτρου τμητικόν",
+     "english": "although it is in fact more cutting than nitron",
+     "decided_by": "context",
+     "note": "ἐπεί τοι is taken as the corrective 'and yet/although': the clause explains why one might still use it under necessity (hence γοῦν and the countryman), not why it is bad for the stomach; the Latin has the causal 'quandoquidem'."
+    },
+    {
+     "greek": "ἐπὶ γοῦν μυκήτων πνιγόντων",
+     "english": "in cases of choking from mushrooms",
+     "decided_by": "grammar",
+     "note": "πνιγόντων is active participle agreeing with μυκήτων, 'mushrooms that are choking (the eater)'; the Latin breaks off at 'ad fungos'."
+    },
+    {
+     "greek": "αὐτοῦ τῷ ἀφρῷ",
+     "english": "its foam",
+     "decided_by": "lsj",
+     "note": "αὐτοῦ = of the nitron; ἀφρὸς νίτρου is kept distinct from ἀφρόνιτρον, as LSJ notes Galen distinguishes them and as the parallels list them separately."
+    },
+    {
+     "greek": "κακοστόμαχον",
+     "english": "bad for the stomach",
+     "decided_by": "latin",
+     "note": "Neuter with ὄν, of the drug; Latin 'inimicum stomacho'."
+    }
+   ]
+  }
+ }
+}

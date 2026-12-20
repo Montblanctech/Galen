@@ -1,0 +1,73 @@
+{
+ "about": "Desk notes, 2026-12-20: a third draft of the passage, made by a language model given the neighbouring passages, the Latin translation printed in Kühn's edition (read by OCR from the scans), the LSJ entries of the hard words, other places in Galen where they occur and, for Simple Drugs 6-11, the matching chapter of Dioscorides; with the note it left on each decision. Made for a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; the published renderings are unchanged and the unit verdict does not count it.",
+ "run": "scholar-desk pilot, 2026-12-20",
+ "model": "fable-5-2",
+ "sample_units": [
+  "K15.181-182",
+  "K15.189-190"
+ ],
+ "units": {
+  "K15.181-182": {
+   "translation": "And the spring, just as it has its temperament in the middle between the extremes, so also [182] needs a middle regimen, colder and moister as compared with the winter, but hotter and drier as compared with the summer. From these things, then, it is clear how one ought to understand the regimen stated by him for the summer and autumn; so that for me it is fitting to pass over it, while for those who read many times and apply their mind carefully everything has been said clearly, so as to need no exegesis concerning the passages spoken up to this point. In summer one should be nourished with the barley-cake soft and with the drink watery and plentiful and with the relishes all boiled, and one must use these in this way whenever it is summer, so that the body may be cool and soft. For indeed the season is hot and dry and makes bodies burning and parched.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "ψυχροτέρας μὲν καὶ ὑγροτέρας, ὡς πρὸς τὸν χειμῶνα",
+     "english": "colder and moister as compared with the winter",
+     "decided_by": "grammar",
+     "note": "Genitives agreeing with διαίτης; ὡς πρός + accusative is 'relative to' (that is, to winter's regimen); the Latin OCR has the adjectives out of order."
+    },
+    {
+     "greek": "περὶ τὰς ἄχρι δεῦρο λελεγμένας",
+     "english": "concerning the passages spoken up to this point",
+     "decided_by": "grammar",
+     "note": "Feminine plural with ῥήσεις understood, the Hippocratic lemmata so far; the Latin 'hactenus deducta series' paraphrases."
+    },
+    {
+     "greek": "τοῖσιν ὄψοισι πᾶσιν ἑφθοῖσι",
+     "english": "with the relishes all boiled",
+     "decided_by": "grammar",
+     "note": "ἑφθοῖσι is predicative like μαλακῇ and ὑδαρέϊ καὶ πολλῷ; ὄψα are whatever is eaten with the cereal staple (Latin 'obsoniis')."
+    },
+    {
+     "greek": "καυματώδεα καὶ αὐχμηρά",
+     "english": "burning and parched",
+     "decided_by": "latin",
+     "note": "Predicate accusatives with ποιέει; Latin 'aestuosa et squalida'."
+    }
+   ]
+  },
+  "K15.189-190": {
+   "translation": "And this is the same as saying [190] 'not always', which he added neither to the habit of the body nor to the other age; for one must always choose the regimen proper to each body. One must, therefore, make the regimens with regard to the age and the season and the custom and the country and the bodily forms, setting oneself against the conditions that establish themselves, both heats and winter colds; for thus they would be most in health. This statement has been made by him universally, and clearly and truly, having already been gone through by us many times in many places. And one ought to walk quickly in winter, but in summer to take it gently, unless one is walking through burning heat.",
+   "uncertain_greek": [
+    "τοῖσι καθισταμένοισι"
+   ],
+   "notes": [
+    {
+     "greek": "ἐναντιούμενον τοῖσι καθισταμένοισι καὶ θάλπεσι καὶ χειμῶσιν",
+     "english": "setting oneself against the conditions that establish themselves, both heats and winter colds",
+     "decided_by": "grammar",
+     "note": "ἐναντιούμενον is accusative singular agreeing with the unexpressed subject of ποιέεσθαι; καθισταμένοισι is a neuter participle (the prevailing conditions, Latin 'constitutionibus') specified by καὶ ... καί."
+    },
+    {
+     "greek": "τὰ εἴδεα",
+     "english": "the bodily forms",
+     "decided_by": "latin",
+     "note": "Hippocratic εἶδος of the build or type of body; Latin 'corporum habitu'."
+    },
+    {
+     "greek": "ἡσυχῇ ἔχειν",
+     "english": "to take it gently",
+     "decided_by": "context",
+     "note": "Opposed to ταχέως of walking, and Galen's comment after says the opposite aim is pursued in summer unless one walks in the sun, so it is slow walking, not staying at rest."
+    },
+    {
+     "greek": "ὅπερ οὔτε τῇ ἕξει τοῦ σώματος οὔτε τῇ ἡλικίᾳ προσέθηκεν ἑτέρᾳ",
+     "english": "which he added neither to the habit of the body nor to the other age",
+     "decided_by": "grammar",
+     "note": "ἑτέρᾳ agrees with ἡλικίᾳ (the other age-group, the young, as against the elders for whom he wrote 'for most of the time')."
+    }
+   ]
+  }
+ }
+}

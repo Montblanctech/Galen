@@ -5,6 +5,16 @@ dated on release and each gets a Zenodo DOI.
 
 ## [Unreleased]
 
+### Added: desk notes on the draft pages (2026-12-20)
+
+For the 100 sampled passages, a line under the passage now opens to a third machine draft and the notes it left. This
+draft was not made blind: the model had the neighbouring passages, Kühn's Latin, the LSJ entries of the hard words,
+other places in Galen where they occur and, for Simple Drugs 6-11, Dioscorides, and it wrote down what decided each
+choice. On Simple Drugs 6.1.1 the note on τρίψις records that Kühn's Latin takes it as the powder. The two published
+renderings and the verdicts are unchanged. In a blind test the desk draft was not clearly better than a plain fresh
+draft by the same model, so it is shown as evidence, not as a corrected text. Method, test and limits:
+`firstdrafts_v06_desk_note.md`; code `pipeline/firstdrafts/desk.py`; data `desk_notes.json` in each work's folder.
+
 ### Added: Kühn's Latin on the draft pages, check (f) (2026-12-20)
 
 Under a passage, a new line shows where a model reader, comparing both renderings with the Greek context and with the

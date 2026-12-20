@@ -1,0 +1,145 @@
+{
+ "about": "Desk notes, 2026-12-20: a third draft of the passage, made by a language model given the neighbouring passages, the Latin translation printed in Kühn's edition (read by OCR from the scans), the LSJ entries of the hard words, other places in Galen where they occur and, for Simple Drugs 6-11, the matching chapter of Dioscorides; with the note it left on each decision. Made for a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; the published renderings are unchanged and the unit verdict does not count it.",
+ "run": "scholar-desk pilot, 2026-12-20",
+ "model": "fable-5-2",
+ "sample_units": [
+  "K18a.379",
+  "K18a.382-383",
+  "K18a.389-390"
+ ],
+ "units": {
+  "K18a.379": {
+   "translation": "[379] But in another treatise there will be written an account of the glands in their whole constitution, both what they are and what kinds of things they signify and are capable of in what kinds of cases. The glands, then, one must not take hold of as well, nor whatever lies further in than the glands; for the danger is great. He has called the entire nature of the nature of the glands their 'oulomelie', which he promised to teach elsewhere; yet no such book of Hippocrates On the oulomelie of the glands is preserved. But one of the more recent Hippocrateans wrote a small booklet and entitled it Hippocrates' On the oulomelie of the glands, which in both its diction and its thought falls very far short of the genuine writings of Hippocrates; nor indeed has any of the earlier physicians made mention of it, and not even those who composed the catalogues know the book.",
+   "uncertain_greek": [
+    "οὐλομελίης"
+   ],
+   "notes": [
+    {
+     "greek": "περὶ ἀδένων οὐλομελίης",
+     "english": "an account of the glands in their whole constitution",
+     "decided_by": "context",
+     "note": "Galen's own gloss follows (τὴν ὁλόκληρον φύσιν); οὐλομελίης is genitive depending on περί with ἀδένων dependent on it; the word is transliterated where Galen discusses it as a word and as a title."
+    },
+    {
+     "greek": "ἀδένων",
+     "english": "glands",
+     "decided_by": "parallel",
+     "note": "The LSJ entry supplied is for the adverb ἅδην; the word here is the genitive plural of ἀδήν, 'gland', as in the parallels (ἀδὴν among the simple parts)."
+    },
+    {
+     "greek": "προσεπιλαμβάνειν",
+     "english": "take hold of as well",
+     "decided_by": "grammar",
+     "note": "προσ-επι-: grasp in addition to the skin when it is pinched up for the cautery; the object is τοὺς ἀδένας and ὅσα ἐσωτέρω."
+    },
+    {
+     "greek": "ὅτι τέ εἰσι",
+     "english": "what they are",
+     "decided_by": "grammar",
+     "note": "ὅ τι (indirect question) paired with οἷα … σημαίνουσι, not the conjunction ὅτι."
+    },
+    {
+     "greek": "οἱ τοὺς πίνακας ποιήσαντες",
+     "english": "those who composed the catalogues",
+     "decided_by": "context",
+     "note": "πίνακες are the bibliographical lists of an author's works, here of the Hippocratic books."
+    }
+   ]
+  },
+  "K18a.382-383": {
+   "translation": "If, then, it should be let down so far as to touch the ribs, or should be raised only very little, it is not possible even to view the depth of the armpit, much less to stretch up the skin with the fingers and burn it through; and when the upper arm has been lifted to the utmost, it is not possible to stretch up with the fingers any [383] amount of skin worth mentioning either. For in this position it is stretched tight around the underlying bodies, and at the same time the nerves too come to lie close at hand. One must raise the upper arm and draw it away from the armpit to such a degree as is seen to offer us the place, and to let us slip the fingers under easily and be able to draw the skin against it and burn it through. Once it has become possible to do these things, it is proper to undertake the operation in this position, and no longer to stretch the arm up any further. For we were raising the upper arm for no other reason than to be able to stretch up the skin about the armpit with the fingers far enough to burn it through, just as he himself said before; so that, if it were in fact possible for us to perform these things with it let down, what is needed is a position of the upper arm that makes the skin slacker; for thus it will be stretched up the most, and the business of the operation will be in every way free from danger. So much for the armpit; and these holds are sufficient, if the eschars are rightly placed.",
+   "uncertain_greek": [
+    "καθήμενος",
+    "καθημένους",
+    "οἷον ὁρᾶται τὸ χωρίον ἡμῖν παρέξειν",
+    "καταλήψιες"
+   ],
+   "notes": [
+    {
+     "greek": "εἰ … εἴη καθήμενος",
+     "english": "If it should be let down",
+     "decided_by": "context",
+     "note": "Subject is ὁ βραχίων (masc. nom. participle, with ἐξῃρμένος following); printed καθήμενος, literally 'sitting, settled', is rendered as the arm hanging down, which is what καθειμένος would say; the bare second εἴη is joined with 'or'."
+    },
+    {
+     "greek": "ἐνεργεῖν ἡμᾶς ταῦτα καθημένους τοῦ βραχίονος σχήματός ἐστι χρεία",
+     "english": "for us to perform these things with it let down, what is needed is a position of the upper arm",
+     "decided_by": "context",
+     "note": "Printed καθημένους agrees with ἡμᾶς ('us sitting'), which gives no sense in the argument; I have rendered it of the arm, as at the opening of the passage (probably καθειμένου τοῦ βραχίονος), and taken ἐργαζομένου with σχήματος. This departs from the printed ending and should be checked."
+    },
+    {
+     "greek": "τὰ νεῦρα πρόχειρα γίγνεται",
+     "english": "the nerves too come to lie close at hand",
+     "decided_by": "parallel",
+     "note": "The LSJ entry supplied is for the noun; the adjective πρόχειρος, 'at hand, within easy reach' (as in the Galenic parallels), fits: with the arm fully raised the nerves lie just under the stretched skin and in the way of the cautery."
+    },
+    {
+     "greek": "οἷόν τε γένηται ταῦτα πράττειν",
+     "english": "Once it has become possible to do these things",
+     "decided_by": "grammar",
+     "note": "The subjunctive γένηται has no conjunction in the printed text (ὅταν or ἐπειδὰν has dropped out, or the sentence division is wrong); a temporal clause is supplied to carry the main clause προσίεσθαι προσήκει."
+    },
+    {
+     "greek": "καταλήψιες",
+     "english": "holds",
+     "decided_by": "context",
+     "note": "In the Hippocratic lemma the word is the gripping of the skin taken up for the cautery (context after: αἱ καταλήψεις κατὰ τὸ δέρμα), or the means of holding the joint; 'holds' leaves both open."
+    },
+    {
+     "greek": "ἐσχάραι",
+     "english": "eschars",
+     "decided_by": "lsj",
+     "note": "LSJ medical sense, citing Hp. Art. 11: the eschar left by burning, here the cautery marks themselves."
+    }
+   ]
+  },
+  "K18a.389-390": {
+   "translation": "The inner region of the articulation you are to understand as that of the tendon which, together with the vein and not between, circumscribes the armpit on the outside; and further as that of that line, at the intervals I required it to stand off, an interval between the humeral vein and the exactly anterior middle line; so that, on this very division, whatever is higher than the [390] outer tendon at the armpit would not be behind the articulation: there is the hollow of the shoulder-blade, just as the part at the shoulder is the armpit, and the upper part is that between the acromion and the head of the upper arm. One must, then, treat the sores through the whole course of the treatment without ever stretching the arm strongly upward, but moderately, only so far as the care of the sores requires; for they would be less chilled (for it is advantageous to keep all burns covered, so that they may also be treated suitably), and they would gape less, there would be less haemorrhage, and spasm would less supervene.",
+   "uncertain_greek": [
+    "τοῦ μετὰ τῆς φλεβὸς καὶ οὐ μεταξὺ τῆς μασχάλης περιγράφοντος ἔξωθεν τένοντος",
+    "ὧν ἠξίουν ἀπέχειν διαστημάτων μεταξὺ διάστημά τι",
+    "οὐκ ἂν ὀπίσω",
+    "τὸ κατ’ ὦμον ἡ μασχάλη",
+    "ἐκπλήσσοιτο"
+   ],
+   "notes": [
+    {
+     "greek": "τοῦ μετὰ τῆς φλεβὸς καὶ οὐ μεταξὺ τῆς μασχάλης περιγράφοντος ἔξωθεν τένοντος",
+     "english": "that of the tendon which, together with the vein and not between, circumscribes the armpit on the outside",
+     "decided_by": "grammar",
+     "note": "The printed text is translated as it stands (περιγράφοντος with τένοντος, τῆς μασχάλης taken as its object); the context before (vein and armpit tendons as boundaries) suggests the original was 'the space between (τὸ μεταξὺ) the vein and the tendon that circumscribes the armpit', with ἔσωθεν rather than ἔξωθεν. No Latin survives for this passage."
+    },
+    {
+     "greek": "ὧν ἠξίουν ἀπέχειν διαστημάτων μεταξὺ διάστημά τι τῆς ὠμιαίας φλεβὸς καὶ τῆς τ’ ἀκριβῶς προσθίας μέσης γραμμῆς",
+     "english": "at the intervals I required it to stand off, an interval between the humeral vein and the exactly anterior middle line",
+     "decided_by": "context",
+     "note": "Refers back to the line placed outside the midline at the same distance as the humeral vein stands from it (context before: μέχρι τοσούτου … ὧν ἡ φλὲψ αὕτη τῆς ἀπλατοῦς ἀφέστηκεν); the syntax of the printed genitives is broken and is rendered closely."
+    },
+    {
+     "greek": "οὐκ ἂν ὀπίσω τῆς διαρθρώσεώς ἐστι τὸ σιμὸν τῆς ὠμοπλάτης",
+     "english": "would not be behind the articulation: there is the hollow of the shoulder-blade",
+     "decided_by": "grammar",
+     "note": "οὐκ ἂν with indicative ἐστι is not construable; probably ὀπίσω μὲν stood here ('behind the articulation is the hollow of the shoulder-blade'), answered by τὸ δ’ ἄνω, and τὸ κατ’ ὦμον may conceal τὸ κάτω ('the part below is the armpit'). The printed words are kept."
+    },
+    {
+     "greek": "σιμὸν",
+     "english": "hollow",
+     "decided_by": "lsj",
+     "note": "LSJ: hollow, concave, opp. κυρτός; the parallel τὰ σιμὰ τῶν ὠμοπλατῶν confirms the concave face of the shoulder-blade."
+    },
+    {
+     "greek": "ἐκπλήσσοιτο",
+     "english": "they would gape",
+     "decided_by": "context",
+     "note": "Galen's own gloss in the context after: τουτέστιν ἐπὶ πλέον διΐστασθαι τοῖς χείλεσιν τὸ ἕλκος, the sore standing apart at its lips; the Hippocratic word is not 'be struck with terror' here."
+    },
+    {
+     "greek": "ὠμιαίας φλεβὸς",
+     "english": "humeral vein",
+     "decided_by": "lsj",
+     "note": "LSJ cites this very place (18(1).386) for ὠμιαία φλέψ, the humero-cephalic vein; the ancient name is kept."
+    }
+   ]
+  }
+ }
+}

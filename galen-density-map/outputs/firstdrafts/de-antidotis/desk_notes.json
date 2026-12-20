@@ -1,0 +1,93 @@
+{
+ "about": "Desk notes, 2026-12-20: a third draft of the passage, made by a language model given the neighbouring passages, the Latin translation printed in Kühn's edition (read by OCR from the scans), the LSJ entries of the hard words, other places in Galen where they occur and, for Simple Drugs 6-11, the matching chapter of Dioscorides; with the note it left on each decision. Made for a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; the published renderings are unchanged and the unit verdict does not count it.",
+ "run": "scholar-desk pilot, 2026-12-20",
+ "model": "fable-5-2",
+ "sample_units": [
+  "K14.51-52",
+  "K14.74-75"
+ ],
+ "units": {
+  "K14.51-52": {
+   "translation": "But I shall make this plain as well, in accordance with [52] the succession from Andromachus of those who prepare it for Caesar down to the present, namely how they compound it. And so that this too may be hard to falsify, it will be set out in metrical language by the lines written below. A paste of hedychroon has of maron two drachmas, and equal amounts in turn of asarum, and of amaracus, and of aspalathus, and of schoenus, and of fragrant calamus, and of phu from Pontus, and of balsam-wood, and of opobalsam three drachmas, and those of cinnamon are equal, and of costus in addition to it. And of myrrh six drachmas, and of the leaf of malabathrum, and an equal amount in turn of Indian nard and of yellow saffron. And indeed of cassia too they are equal, but double of amomum. And let the remaining one, from rocky Chios, be a drachma's weight, mastic; and knead in turn with Falernian wine.",
+   "uncertain_greek": [
+    "ξυλοβαλσάμου τ', ὀποβαλσάμου τε δραχμὰς τρεῖς"
+   ],
+   "notes": [
+    {
+     "greek": "ἐκ πόντου τε Φοῦ",
+     "english": "and of phu from Pontus",
+     "decided_by": "context",
+     "note": "φοῦ is the drug (Pontic phu is the standard kind in these recipes), so πόντου is the region Pontus, not 'the sea', despite the lower-case print."
+    },
+    {
+     "greek": "ξυλοβαλσάμου τ', ὀποβαλσάμου τε δραχμὰς τρεῖς",
+     "english": "and of balsam-wood, and of opobalsam three drachmas",
+     "decided_by": "grammar",
+     "note": "The genitives run on from Ἴσας (two drachmas each); it is not certain from the syntax whether balsam-wood belongs to the two-drachma group or shares the three drachmas with opobalsam (τ' … τε could pair them), so the English keeps the same ambiguity and punctuation."
+    },
+    {
+     "greek": "μάγμα",
+     "english": "paste",
+     "decided_by": "lsj",
+     "note": "LSJ: thick unguent, esp. μ. ἡδύχρουν as an ingredient of Andromachus' theriac; a kneaded mass made into troches (context after), hence 'paste'."
+    },
+    {
+     "greek": "ἵνα δὲ καὶ αὐτὴ δυσπαραποίητος ᾖ",
+     "english": "so that this too may be hard to falsify",
+     "decided_by": "grammar",
+     "note": "αὐτή is feminine, referring to the preparation/composition (σκευασία, σύνθεσις) understood from the heading and from συντιθέασιν; verse protects the weights against alteration."
+    },
+    {
+     "greek": "Καὶ μὴν καὶ κασίης ἴσαι, διπλαῖ δέ τ' ἀμώμου",
+     "english": "And indeed of cassia too they are equal, but double of amomum",
+     "decided_by": "grammar",
+     "note": "ἴσαι and διπλαῖ are nominative feminine plural with δραχμαί understood, as with εἰσὶν ἴσαι above: equal to the six of the preceding group, and twice that for amomum."
+    },
+    {
+     "greek": "φυρήσασθαι",
+     "english": "knead",
+     "decided_by": "grammar",
+     "note": "Infinitive used as imperative, the usual idiom of recipe verse."
+    }
+   ]
+  },
+  "K14.74-75": {
+   "translation": "For according to the composition of the antidote written in prose by the younger Andromachus, [75] and according to the tradition that has come down to us up to the present, aglaia is not the name of any drug either; and the drug that draws twelve drachmas in weight is stated in every respect concordantly by both the elder and the younger Andromachus, and nothing outside those is added of which anyone will suppose the name aglaia to be said; so that perhaps the man who composed the elegy thought fit to add aglaia as an epithet of the frankincense. Next he mentions black pepper and dittany and horehound and rheon, things known to everyone. But the written text given to us by tradition has 'the heavy' added to the pepper. This is larger than the other pepper, and has its rind both thinner and less wrinkled. In the case of rheon too there is adulteration of it as well, since, right in the places where it grows, some people take it fresh and boil it down so that it gives up its juice; that juice they boil and send to us as being pure and unmixed with water, while the rheon they dry and dispatch as though it too had not been boiled down beforehand.",
+   "uncertain_greek": [
+    "τὰς δραχ. ιβ΄. ἕλκον τῷ σταθμῷ τὸ φάρμακον πάντα"
+   ],
+   "notes": [
+    {
+     "greek": "τὰς δραχ. ιβ΄. ἕλκον τῷ σταθμῷ τὸ φάρμακον πάντα συμφώνως εἴρηται",
+     "english": "the drug that draws twelve drachmas in weight is stated in every respect concordantly",
+     "decided_by": "latin",
+     "note": "Printed singular kept, with πάντα adverbial as the Latin takes it (omnino concordi sententia); but ἐκείνων following and the recipe parallel (a whole group ἀνὰ δραχ. ιβ΄ including frankincense) suggest the original was plural, 'all the drugs weighing twelve drachmas'."
+    },
+    {
+     "greek": "τὸ βαρύσταθμον",
+     "english": "'the heavy'",
+     "decided_by": "grammar",
+     "note": "βαρύ-σταθμον, 'heavy in weight', a designation of a kind of pepper (the next sentence describes it as larger, with thinner and smoother rind); the Latin 'aequale pondus' answers to a different word (ἰσόσταθμον) and is not followed."
+    },
+    {
+     "greek": "ἐκεῖνον μὲν ἑψήσαντες πέμπουσιν ἡμῖν, ὡς εἰλικρινῆ καὶ ἄμικτον ὕδατι",
+     "english": "that juice they boil and send to us as being pure and unmixed with water",
+     "decided_by": "grammar",
+     "note": "ἐκεῖνον is masculine, so it is τὸν χυλόν; εἰλικρινῆ and ἄμικτον agree with it; τὸ δὲ ῥῆον answers it."
+    },
+    {
+     "greek": "ῥήου",
+     "english": "rheon",
+     "decided_by": "lsj",
+     "note": "LSJ: ῥῆον = ῥᾶ, rhubarb; the Greek drug name is kept, as the Latin keeps rheu/rheon."
+    },
+    {
+     "greek": "ἀγλαΐα",
+     "english": "aglaia",
+     "decided_by": "context",
+     "note": "Transliterated, since the argument is whether the word in Andromachus' verse (ἀγλαΐην στήσαιο) is a drug name or an epithet ('splendour') of the frankincense."
+    }
+   ]
+  }
+ }
+}
