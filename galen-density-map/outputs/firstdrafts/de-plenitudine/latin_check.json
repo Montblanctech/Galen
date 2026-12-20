@@ -1,0 +1,25 @@
+{
+ "about": "Check (f), 2026-12-20: places where a model reader, given the Greek context and the Latin translation printed in Kühn's edition (read by OCR from the scans), found that a rendering does not fit. Run on a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; not counted in the unit verdict. clash_latin is the Latin as the OCR read it.",
+ "run": "context check v0.3 with Kühn's Latin, 2026-12-15",
+ "sample_units": [
+  "K7.546-547",
+  "K7.558-559",
+  "K7.576-577"
+ ],
+ "units": {
+  "K7.576-577": [
+   {
+    "greek": "ἕως οὗ λέγεται",
+    "drafts": [
+     "A"
+    ],
+    "type": "mis-sense",
+    "severity": "medium",
+    "clash_greek": "ἀλλ’, ὥσπερ εἴωθα, μελαγχολικὸν",
+    "clash_latin": "quatenus ita dicitur",
+    "fits": "'so far as it is (so) called' / 'for as long as it goes by the name melancholic humour', as B",
+    "reason": "Galen says that at this very stage he does call the humour 'melancholic', so the parenthesis cannot mean 'until it is called melancholic humour'; Kühn reads 'quatenus ita dicitur'."
+   }
+  ]
+ }
+}

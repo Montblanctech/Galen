@@ -1,0 +1,63 @@
+{
+ "about": "Check (f), 2026-12-20: places where a model reader, given the Greek context and the Latin translation printed in Kühn's edition (read by OCR from the scans), found that a rendering does not fit. Run on a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; not counted in the unit verdict. clash_latin is the Latin as the OCR read it.",
+ "run": "context check v0.3 with Kühn's Latin, 2026-12-15",
+ "sample_units": [
+  "Simp.6.1.1",
+  "Simp.6.7.1",
+  "Simp.7.10.3",
+  "Simp.7.10.44-7.10.45",
+  "Simp.7.10.49",
+  "Simp.7.11.20",
+  "Simp.7.12.19",
+  "Simp.7.12.4",
+  "Simp.8.16.34-8.16.35",
+  "Simp.8.18.45",
+  "Simp.8.19.8-8.19.9",
+  "Simp.8.20.8-8.21.1",
+  "Simp.8.22.2",
+  "Simp.9.3.18"
+ ],
+ "units": {
+  "Simp.6.1.1": [
+   {
+    "greek": "τρίψις",
+    "drafts": [
+     "A",
+     "B"
+    ],
+    "type": "mis-sense",
+    "severity": "high",
+    "clash_greek": "ἐπιπάττοις ἕλκει καθαρῷ",
+    "clash_latin": "pulvis hujas fumptus",
+    "fits": "the ground powder of the plant (its trituration), taken or applied, not a rubbing or massage",
+    "reason": "The passage goes on to pound the foliage and flowers and sprinkle them dry on a clean ulcer, where they prove biting, which matches the 'flesh-forming and biting' said of the τρίψις, and Kühn renders it pulvis."
+   },
+   {
+    "greek": "ἔξοδον",
+    "drafts": [
+     "B"
+    ],
+    "type": "mis-sense",
+    "severity": "medium",
+    "clash_greek": "οὗ δὴ χάριν",
+    "clash_latin": "narrationem venimus",
+    "fits": "exposition, detailed account (as if διέξοδον)",
+    "reason": "Galen says that supplying what his predecessors left undistinguished is the very purpose for which he came to this ἔξοδος, so it is his main account, not a digression, and Kühn has narrationem."
+   }
+  ],
+  "Simp.8.19.8-8.19.9": [
+   {
+    "greek": "σχίνῳ",
+    "drafts": [
+     "A"
+    ],
+    "type": "identity",
+    "severity": "medium",
+    "clash_greek": "γεννᾶται δ’ ἐν Κρήτῃ μόνῃ τοῦτο τὸ τράγιον",
+    "clash_latin": "lentifco  alliraile",
+    "fits": "the lentisk, i.e. the mastic tree (the plant), not mastic the resin",
+    "reason": "The comparison is of one growing plant to another, as the parallel 'whose leaves resemble scolopendrion' shows, and Kühn has 'lentisco'; bare 'mastic' in English reads as the resin."
+   }
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "about": "Check (f), 2026-12-20: places where a model reader, given the Greek context and the Latin translation printed in Kühn's edition (read by OCR from the scans), found that a rendering does not fit. Run on a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; not counted in the unit verdict. clash_latin is the Latin as the OCR read it.",
+ "run": "context check v0.3 with Kühn's Latin, 2026-12-15",
+ "sample_units": [
+  "K13.1002-1003",
+  "K13.1037",
+  "K13.1045-1046",
+  "K13.405-406",
+  "K13.409-410",
+  "K13.432-433",
+  "K13.468-469",
+  "K13.502-503",
+  "K13.573-574",
+  "K13.606-607",
+  "K13.652-653",
+  "K13.773-774",
+  "K13.826-827",
+  "K13.835-836",
+  "K13.843-844",
+  "K13.864-865",
+  "K13.920",
+  "K13.963",
+  "K13.991"
+ ],
+ "units": {
+  "K13.405-406": [
+   {
+    "greek": "ἄχρις ἂν",
+    "drafts": [
+     "A"
+    ],
+    "type": "mis-sense",
+    "severity": "high",
+    "clash_greek": "μηκέτι δ’ ἐφισταμένου μηδενὸς, οὐδ’ ἀποχεῖν ἔτι προσήκει",
+    "clash_latin": "quumque nihil amplius innatat",
+    "fits": "as long as (the pouring off and re-grinding is repeated for as long as a scum of litharge still comes up with the liquid)",
+    "reason": "The next clause says pouring off stops once nothing floats any more, so the scum is what the washing removes and its appearance cannot be the end point; A's 'until there appears' would stop the washing at the first scum."
+   }
+  ],
+  "K13.468-469": [
+   {
+    "greek": "ἐμμέσου",
+    "drafts": [
+     "B"
+    ],
+    "type": "mis-sense",
+    "severity": "medium",
+    "clash_greek": "τὸ μέλλον ἀναλαμβάνεσθαι τοῖς μοτοῖς φάρμακον",
+    "clash_latin": null,
+    "fits": "a drug applied on lint tents (ἐμμότου φαρμάκου, an 'emmoton'), i.e. the plaster thinned with rose-oil until it is soft enough to be taken up on lint",
+    "reason": "The passage has just described softening the drug so that it can be taken up on the lint tents, and melting the green plaster with rose-oil serves the same use, so the consistency meant is that of a lint-applied drug, not a drug of 'intermediate character'; note that Kühn's Latin (mediocris medicamenti) follows the printed ἐμμέσου, so this is a textual judgement."
+   }
+  ],
+  "K13.864-865": [
+   {
+    "greek": "ἀρσενικὸν",
+    "drafts": [
+     "B"
+    ],
+    "type": "identity",
+    "severity": "medium",
+    "clash_greek": "ἅλες ἀμμωνιακοὶ καὶ τὸ καλούμενον",
+    "clash_latin": "et quod auripigmentum vocatur",
+    "fits": "orpiment (yellow arsenic sulphide)",
+    "reason": "It is introduced as a named mineral ('the so-called') beside sal ammoniac in a list of mineral plaster ingredients, and Kühn renders it auripigmentum, so the substance is orpiment, not arsenic in the modern sense."
+   }
+  ]
+ }
+}

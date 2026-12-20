@@ -1,0 +1,29 @@
+{
+ "about": "Check (f), 2026-12-20: places where a model reader, given the Greek context and the Latin translation printed in Kühn's edition (read by OCR from the scans), found that a rendering does not fit. Run on a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; not counted in the unit verdict. clash_latin is the Latin as the OCR read it.",
+ "run": "context check v0.3 with Kühn's Latin, 2026-12-15",
+ "sample_units": [
+  "K11.452-453",
+  "K11.500-501",
+  "K11.525-526",
+  "K11.624-625",
+  "K11.688-689",
+  "K11.692-693",
+  "K11.754-755"
+ ],
+ "units": {
+  "K11.452-453": [
+   {
+    "greek": "κᾂν εἴ τι τῶν στυφόντων παρακέοιτο",
+    "drafts": [
+     "A"
+    ],
+    "type": "structure",
+    "severity": "medium",
+    "clash_greek": "ταῦτα σύμπαντα προσαγορεύομεν ἁλυκά",
+    "clash_latin": "etiam fi-aftringentium quippiam adjunctum fit",
+    "fits": "a concessive clause: 'even if some astringency is present alongside' (in the salty substance itself)",
+    "reason": "κἂν εἰ with the optative is a concession attached to the naming of all such things as salty, as Kühn's 'etiam si ... adjunctum sit' shows, not an object of 'washing away'; A turns it into astringent matter lying on the tongue that the salty thing washes off."
+   }
+  ]
+ }
+}

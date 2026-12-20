@@ -1,0 +1,64 @@
+{
+ "about": "Check (f), 2026-12-20: places where a model reader, given the Greek context and the Latin translation printed in Kühn's edition (read by OCR from the scans), found that a rendering does not fit. Run on a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; not counted in the unit verdict. clash_latin is the Latin as the OCR read it.",
+ "run": "context check v0.3 with Kühn's Latin, 2026-12-15",
+ "sample_units": [
+  "K14.51-52",
+  "K14.74-75"
+ ],
+ "units": {
+  "K14.51-52": [
+   {
+    "greek": "ξυλοβαλσάμου τ'",
+    "drafts": [
+     "B"
+    ],
+    "type": "structure",
+    "severity": "medium",
+    "clash_greek": "ὀποβαλσάμου τε δραχμὰς τρεῖς",
+    "clash_latin": "ligni et fucci. quem. balfamon edit.",
+    "fits": "balsam wood and balsam juice together, three drachms (each)",
+    "reason": "The paired τ' ... τε joins xylobalsamum to opobalsamum before δραχμὰς τρεῖς, and Kühn likewise takes wood and juice of balsam together with the three drachms, so B's stop after xylobalsam puts it in the two-drachm group."
+   },
+   {
+    "greek": "κρόκοιο",
+    "drafts": [
+     "A"
+    ],
+    "type": "identity",
+    "severity": "medium",
+    "clash_greek": "Ἴσον δ' αὖ Ἰνδῆς νάρδου",
+    "clash_latin": null,
+    "fits": "saffron (the dried stigmas), six drachms like the nard",
+    "reason": "The word stands in a weighed list of dried aromatics equal to the Indian nard, where κρόκος is the drug saffron and not the crocus plant."
+   }
+  ],
+  "K14.74-75": [
+   {
+    "greek": "ἕλκον τῷ σταθμῷ τὸ φάρμακον πάντα",
+    "drafts": [
+     "A",
+     "B"
+    ],
+    "type": "structure",
+    "severity": "medium",
+    "clash_greek": "οὐδὲν ἔξωθεν ἐκείνων πρόσκειται",
+    "clash_latin": null,
+    "fits": "all the drugs entered at twelve drachms each (the whole twelve-drachm group of the recipe) are named identically by the elder and the younger Andromachus",
+    "reason": "The plural ἐκείνων ('nothing beyond those') picks up πάντα as a set of several drugs at twelve drachms apiece, so the phrase is not about one single drug weighing twelve drachms."
+   },
+   {
+    "greek": "καθ' οὗ",
+    "drafts": [
+     "A",
+     "B"
+    ],
+    "type": "structure",
+    "severity": "medium",
+    "clash_greek": "οὐδὲν ἔξωθεν ἐκείνων πρόσκειται",
+    "clash_latin": null,
+    "fits": "nothing beyond those is added of which one could suppose the name aglaia to be said (the relative goes with 'nothing', not with 'those ingredients')",
+    "reason": "The singular οὗ agrees with οὐδὲν and not with the plural ἐκείνων, so Galen says there is no extra item for the name to refer to, not that the listed ingredients are what aglaia is said of."
+   }
+  ]
+ }
+}
