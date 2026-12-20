@@ -1,0 +1,135 @@
+{
+ "about": "Desk notes, 2026-12-20: a third draft of the passage, made by a language model given the neighbouring passages, the Latin translation printed in Kühn's edition (read by OCR from the scans), the LSJ entries of the hard words, other places in Galen where they occur and, for Simple Drugs 6-11, the matching chapter of Dioscorides; with the note it left on each decision. Made for a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; the published renderings are unchanged and the unit verdict does not count it.",
+ "run": "scholar-desk pilot, 2026-12-20",
+ "model": "fable-5-2",
+ "sample_units": [
+  "K7.835-836",
+  "K7.841-842",
+  "K7.846-847",
+  "K7.909-910"
+ ],
+ "units": {
+  "K7.835-836": {
+   "translation": "Is it not, then, in the name of Zeus, by now clear that Hippocrates does not say that the breath becomes sparse and large in every [836] delirium? Unless perhaps you think, my good man, that the 'diminished' (minythōdes) differs in no way from the large. For if so, it is plain that you do not even know what sort of thing 'to diminish' (minythein) is, and think it the same as 'to increase'. Do not, then, learn things of this sort from us, but go to those who teach the first letters. But just as the man who is ignorant of 'to diminish' has not learned these, so neither has he read the writings of Hippocrates. For he would assuredly have found in them, ten thousand times over, 'to diminish' (minythein) and 'to be diminished' (minythēnai) and 'diminution' (minythēsis), inflected everywhere in practically all numbers and genders and cases, signifying the opposite of increase and of increasing, so that the 'diminished' too would be the opposite of what has been increased. If, then, what has been increased is large, the 'diminished' is small. So too, then, when he was recounting the second day of Pythion, he called him 'short-breathed' (brachypnoos). For shortness of breath (brachypnoia), you see, indicates that both the activity itself and the rest become short; just as length of breath (makropnoia), conversely, indicates that both have been lengthened.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "τὸ μινυθῶδες",
+     "english": "the 'diminished' (minythōdes)",
+     "decided_by": "context",
+     "note": "LSJ gives 'weak', but Galen's argument derives it from μινύθειν as the opposite of ηὐξημένον and equates it with μικρόν, so 'diminished' is required."
+    },
+    {
+     "greek": "ταῦτα οὐκ ἔμαθεν",
+     "english": "has not learned these",
+     "decided_by": "grammar",
+     "note": "ταῦτα picks up τὰ πρῶτα γράμματα of the previous sentence (so the Latin 'elementa')."
+    },
+    {
+     "greek": "καὶ τὴν ἐνέργειαν αὐτὴν ... καὶ τὴν ἡσυχίαν",
+     "english": "both the activity itself and the rest",
+     "decided_by": "context",
+     "note": "ἐνέργεια is the respiratory movement and ἡσυχία the pause between breaths; ἄμφω in the next clause refers to these two."
+    }
+   ]
+  },
+  "K7.841-842": {
+   "translation": "Here, at any rate, 'short-breathed' has again plainly been said in antithesis [842] to her having breath large and rare, and no one any longer, not even if he were altogether the most dull-witted of men, could be in doubt that Hippocrates does not say that the respiration becomes rare and large in all who are delirious. At any rate, in the case of one and the same woman he mentions each of the two kinds of dyspnoea in succession, and going on a little further still he writes somewhat as follows: 'On the twentieth, much talk, and again she settled down; voiceless, short-breathed.' Then, having said 'on the twenty-first she died', at the end of the whole account he has added this: 'In her, to the end, breath rare, large; she was insensible to everything; she was always wrapping herself up.' It is clear, then, from all that we have set alongside, that Hippocrates knows the large and rare breath as occurring in the delirious at one time, its opposite at another, and at another both befalling the same person by turns. And I think I shall show you, if you apply your mind and do not listen cursorily to what is said, that in the very patients he recorded the cause of each of the aforesaid differences is indicated by him.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "ἡ βραχύπνοος εἴρηται τῇ μέγα καὶ ἀραιὸν ἐχούσῃ πνεῦμα",
+     "english": "'short-breathed' has again plainly been said in antithesis to her having breath large and rare",
+     "decided_by": "grammar",
+     "note": "ἡ βραχύπνοος is the word (in its feminine form, of the woman) as subject of εἴρηται; the dative τῇ … ἐχούσῃ depends on κατ’ ἀντίθεσιν, the same woman in her other state; Latin 'per oppositionem … ad eam quae'."
+    },
+    {
+     "greek": "ἱδρύνθη, ἄφωνος",
+     "english": "she settled down; voiceless",
+     "decided_by": "grammar",
+     "note": "ἱδρύνθη aorist passive of ἱδρύω, 'became settled, quiet' (cf. ἐνιδρύνθη σιγῶσα in the context before); the Latin runs the two together (sedata est obmutescens), the Greek punctuation is kept."
+    },
+    {
+     "greek": "ἀναισθήτως πάντων εἶχεν",
+     "english": "she was insensible to everything",
+     "decided_by": "context",
+     "note": "ἔχειν with adverb and genitive; Galen's exposition in the context after (ὅτι μηδὲν ᾐσθάνετο) confirms πάντων as neuter, 'of all things'."
+    },
+    {
+     "greek": "ἐνδεικνυμένην αὐτῷ … τὴν αἰτίαν",
+     "english": "the cause … is indicated by him",
+     "decided_by": "latin",
+     "note": "Participle agrees with τὴν αἰτίαν after δείξειν; αὐτῷ taken as dative of agent with the passive (Latin 'ab ipso indicari')."
+    },
+    {
+     "greek": "διὰ τέλεος",
+     "english": "to the end",
+     "decided_by": "context",
+     "note": "Galen's own explanation a few pages on: τὸ μέχρι τέλους … διὰ παντὸς τοῦ νοσήματος."
+    }
+   ]
+  },
+  "K7.846-847": {
+   "translation": "For not once nor twice, but very many times, the phrase 'to the end' (dia teleos) is found in him, and it is applied to no [847] other single thing than when he wishes to indicate 'through the whole of the time'. So that this remains a difficulty in any case, whether we suppose 'to the end' itself to signify 'dia chronou' or something else. Or rather it is not even a difficulty at all, but we are vexing ourselves to no purpose. For what intervenes rarely does not, in any of the things so expressed, break up the assertion that is made in general terms, just as if we were also to speak thus: 'In this woman the breath was large and rare through the whole of the time, but shortness of breath intervened at some point, on rare occasion.' And that this sort of thing is customary for Hippocrates himself can be shown both from his other books and from the third book of the Epidemics itself, in which this patient too is recorded. For in setting out the pestilential constitution he began somewhat as follows: 'A southerly year, rainy, windlessness to the end.' And going on a little way he says: 'The etesian winds blew slight, scattered.'",
+   "uncertain_greek": [
+    "μήτε τοίνυν οὐδ’ ἄπορόν ἐστιν"
+   ],
+   "notes": [
+    {
+     "greek": "μήτε τοίνυν οὐδ’ ἄπορόν ἐστιν",
+     "english": "Or rather it is not even a difficulty at all",
+     "decided_by": "latin",
+     "note": "μήτε has no correlative and cannot stand; the following ἀλλ’ shows a self-correction, and the Latin has 'Imo sane neque dubium est', which points to something like ἢ μᾶλλον or μήποτε; rendered by the sense of the correction."
+    },
+    {
+     "greek": "ἄπορον μένει πάντως, εἴτε … εἴθ’ ἕτερόν τι",
+     "english": "remains a difficulty in any case, whether … or something else",
+     "decided_by": "grammar",
+     "note": "πάντως goes with the εἴτε … εἴτε alternatives ('either way'), not as an intensifier of ἄπορον (Latin 'prorsus')."
+    },
+    {
+     "greek": "τὸ διὰ χρόνου",
+     "english": "'dia chronou'",
+     "decided_by": "context",
+     "note": "Left transliterated because its sense (through the time, or at an interval) is the very point in dispute in this argument, and Galen concludes just after that it is not the same as διὰ τέλεος."
+    },
+    {
+     "greek": "τὸ σπανίως παρεμπῖπτον",
+     "english": "what intervenes rarely",
+     "decided_by": "grammar",
+     "note": "Neuter participle as subject of διακόπτει, with τὴν … ἀπόφανσιν as object and ἐν οὐδενὶ τῶν οὕτως λεγομένων as the sphere."
+    },
+    {
+     "greek": "ἄπνοια διὰ τέλεος",
+     "english": "windlessness to the end",
+     "decided_by": "context",
+     "note": "ἄπνοια here is absence of winds, not of breathing, as the context after explains (ἄπνουν εἶπε τὸ ἔτος, ὅτι μήτ’ ἄλλοι τινὲς ἄνεμοι …); Latin 'sine flatibus'."
+    }
+   ]
+  },
+  "K7.909-910": {
+   "translation": "For in pleurisies and peripneumonias and synanches and [910] orthopnoeas the breath becomes frequent and small; and even if there should be no pleurisy, but only pain present in the sides, the breath will be frequent and small, just as also if [the pain is] about the mouth of the stomach, or the gullet, or the head of the spleen, or the convex parts of the liver. For indeed when some pain is present here too, the breath must of necessity become small and frequent, and much more so if it should arise about the diaphragm and the part of it that joins the peritoneum and the muscles that lie around it there. And yet even if the peritoneum has been affected not in this place only, but also, and to a greater degree, lower down, the diaphragm perceives the injury to it and so makes the breath small and frequent. And the greater affections of the belly itself, those accompanied by pain and swelling, and the lower parts of the spleen and of the liver, these too no less make the breath frequent and small; and in general, whether there be some swelling that presses upon and cramps any one whatever of the respiratory organs, or pain about some part so near to the respiratory organs as to be moved along with them when they are moved, the breath will be frequent and small.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "περὶ τὸ στόμα τῆς κοιλίας, ἢ τὸν στόμαχον",
+     "english": "about the mouth of the stomach, or the gullet",
+     "decided_by": "context",
+     "note": "Since the mouth of the stomach is named separately, στόμαχος here must be the oesophagus; the Latin merely transliterates (stomachum)."
+    },
+    {
+     "greek": "κατωτέρω μειζόνως πεπονθὸς",
+     "english": "affected ... also, and to a greater degree, lower down",
+     "decided_by": "grammar",
+     "note": "μειζόνως is an adverb of degree with πεπονθός (supply ᾖ), not with κατωτέρω as the Latin 'longe inferius' takes it."
+    },
+    {
+     "greek": "πυκνὸν καὶ μικρὸν",
+     "english": "frequent and small",
+     "decided_by": "context",
+     "note": "In Galen's classification of dyspnoea πυκνόν is opposed to ἀραιόν (interval) and μικρόν to μέγα (size); the Latin 'densus' is a calque."
+    }
+   ]
+  }
+ }
+}

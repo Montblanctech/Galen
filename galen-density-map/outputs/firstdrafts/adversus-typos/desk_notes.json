@@ -1,0 +1,74 @@
+{
+ "about": "Desk notes, 2026-12-20: a third draft of the passage, made by a language model given the neighbouring passages, the Latin translation printed in Kühn's edition (read by OCR from the scans), the LSJ entries of the hard words, other places in Galen where they occur and, for Simple Drugs 6-11, the matching chapter of Dioscorides; with the note it left on each decision. Made for a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; the published renderings are unchanged and the unit verdict does not count it.",
+ "run": "scholar-desk pilot, 2026-12-20",
+ "model": "fable-5-2",
+ "sample_units": [
+  "K7.479-480",
+  "K7.483-484"
+ ],
+ "units": {
+  "K7.479-480": {
+   "translation": "Since, then, nothing is so useful, and especially in fevers, as to know beforehand the beginnings of the paroxysms that are to come, if someone is able straight from the beginning [480] to accomplish this by technical conjecture, he will benefit the patient very greatly through the whole of the disease; but if right at the beginning he is unable, yet as time goes on becomes able, he will help the patient for the remaining time; for indeed the sooner he arrives at foreknowledge of the form of the disease, for so much longer a time will he benefit the sick man. One must try, then, straight from the beginning to discern what sort of fever it is, as has been shown in the treatises On Crises, and for the most part it is possible to know it securely through the tokens given in those; but if some doubt should arise on the first day, one must decide it on the second; and if it should ever escape this day too, on the third at any rate it will certainly be recognized; and if after all it should ever slip past this one too, as rarely happens, yet on the fourth it will of necessity be recognized; and if someone has not even on this day by now recognized the form of the disease, but is still at a loss, this man is ignorant of a great part of the art.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "στοχασμῷ τεχνικῷ",
+     "english": "by technical conjecture",
+     "decided_by": "latin",
+     "note": "Galen's term for reasoned conjecture within the art, as opposed to guessing; Latin 'artificiosa conjectura' (the Latin covers only this opening sentence)."
+    },
+    {
+     "greek": "εἰ δὲ καὶ ταύτην γέ ποτε ἐκφύγοι",
+     "english": "and if it should ever escape this day too",
+     "decided_by": "grammar",
+     "note": "ταύτην picks up τῇ δευτέρᾳ (ἡμέρᾳ) as object; the subject is carried over from τοῦτον (the fever, i.e. its kind), which is also the subject of γνωρισθήσεται."
+    },
+    {
+     "greek": "εἰς πρόνοιαν ... τῆς τοῦ νοσήματος ἰδέας",
+     "english": "at foreknowledge of the form of the disease",
+     "decided_by": "context",
+     "note": "πρόνοια here is knowing beforehand (cf. προγινώσκειν above), not providence or care; ἰδέα is the specific form or type of the disease."
+    }
+   ]
+  },
+  "K7.483-484": {
+   "translation": "It is possible, then, for the interweaving of the simple periods to be also of this sort: that on the first of the days a quotidian has begun; on the second a tertian; and that on the third there can be a tertian, and there can also be a quartan, for this is unclear before the fifth; then on the fourth the second paroxysm of the quartan that began on the first day, [484] and the second of the tertian that began on the second. And it is quite clear that the fifth of the days will have two paroxysms, the second of the tertian that began on the third day and the second of the quartan that began on the second day; and the sixth, the second of the quartan begun on the third, and the third of the tertian begun on the second. And it is possible, the rest being the same, for two other tertians, or two other quartans, to have begun on the third of the days. For since the fourth of the days on such a hypothesis has nothing in common with the third, it is possible for two tertians, and for two quartans, and for one tertian and one quartan to begin on the third day. But one may wonder at those who put together such interweavings, if they never conceived that it is possible for the paroxysms of the two types to come together at the same hour; and if this should happen, their tokens of the correspondence are destroyed. At any rate, on the hypothesis before us it is possible for the quartan beginning on the first of the days to begin at the second hour, and the quartan at the eleventh.",
+   "uncertain_greek": [
+    "ἀμφημερινὸν",
+    "τὸν δὲ τεταρταῖον ἑνδεκάτῃ"
+   ],
+   "notes": [
+    {
+     "greek": "ἀμφημερινὸν ἦρχθαι",
+     "english": "a quotidian has begun",
+     "decided_by": "grammar",
+     "note": "Printed text translated (Latin 'quotidiana' agrees), though the sequel speaks of the quartan that began on the first day and of a quartan begun on the second, so the reckoning requires a quartan here; the inconsistency is in the transmitted text."
+    },
+    {
+     "greek": "τὸν δὲ τεταρταῖον ἑνδεκάτῃ",
+     "english": "and the quartan at the eleventh",
+     "decided_by": "grammar",
+     "note": "ἑνδεκάτῃ agrees with ὥρᾳ understood (eleventh hour, not day); the second τεταρταῖον is suspect (a tertian or the second-day fever is expected) and the Latin breaks off before it, so the printed word is kept."
+    },
+    {
+     "greek": "ἐπιπλοκὴν",
+     "english": "interweaving",
+     "decided_by": "parallel",
+     "note": "Technical term for the combination of several simple fever-periods in one patient (Latin 'implicatio'); cf. ἐπιπλέκεται of fevers in the parallels."
+    },
+    {
+     "greek": "τὰ τῆς ἀνταποδόσεως ... γνωρίσματα",
+     "english": "tokens of the correspondence",
+     "decided_by": "context",
+     "note": "The context before defines ἀνταποδόσεις as these physicians' own name for the proportional correspondences of the paroxysms; Latin 'repetitionis' is looser."
+    },
+    {
+     "greek": "αὐτοῖς",
+     "english": "their",
+     "decided_by": "grammar",
+     "note": "Dative of interest with διέφθαρται, referring to those who compose the interweavings."
+    }
+   ]
+  }
+ }
+}

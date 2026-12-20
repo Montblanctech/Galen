@@ -1,0 +1,267 @@
+{
+ "about": "Desk notes, 2026-12-20: a third draft of the passage, made by a language model given the neighbouring passages, the Latin translation printed in Kühn's edition (read by OCR from the scans), the LSJ entries of the hard words, other places in Galen where they occur and, for Simple Drugs 6-11, the matching chapter of Dioscorides; with the note it left on each decision. Made for a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; the published renderings are unchanged and the unit verdict does not count it.",
+ "run": "scholar-desk pilot, 2026-12-20",
+ "model": "fable-5-2",
+ "sample_units": [
+  "K11.452-453",
+  "K11.500-501",
+  "K11.525-526",
+  "K11.624-625",
+  "K11.688-689",
+  "K11.692-693",
+  "K11.754-755"
+ ],
+ "units": {
+  "K11.452-453": {
+   "translation": "But any man who has sense knows [453] what I mean. And when the body that comes near the tongue vehemently dries it and draws it together and roughens it to a greater depth, as unripe wild pears and cornel-cherries do, everything of this kind is named harsh, differing from the austere things by intensification. But what we call 'astringent' is, however, not really to be found said by Theophrastus and his followers. It seems, then, to signify something the same as the austere, or to be some common genus of this and of the harsh. But all those things which, in touching the tongue, do not draw it together nor bind it tight as the astringent things do, but are seen to do the complete opposite, scouring and washing off, even if some one of the astringent things should be lying beside, all these we call salty. Those that scour still more than these, to the point of also roughening distressingly, are called bitter. Those that bite and eat through with strong heat, pungent. Those that bite without it are called acid, and there belongs to them also the property of leavening.",
+   "uncertain_greek": [
+    "κράνες",
+    "στυφνὸν",
+    "παρακέοιτο"
+   ],
+   "notes": [
+    {
+     "greek": "στυφνὸν ... στρυφνοῦ",
+     "english": "harsh",
+     "decided_by": "context",
+     "note": "στυφνόν and στρυφνοῦ are the same quality (the stronger degree of the austere) under two spellings; rendered alike and kept distinct from στῦφον/στύφοντα 'astringent' (Latin acerbum vs astringens)."
+    },
+    {
+     "greek": "κράνες",
+     "english": "cornel-cherries",
+     "decided_by": "latin",
+     "note": "Nominative plural parallel to ἀχράδες ἄωροι; the form is odd for κράνα/κράνεια but the Latin 'corna' and the sense confirm the cornel fruit."
+    },
+    {
+     "greek": "κᾂν εἴ τι τῶν στυφόντων παρακέοιτο",
+     "english": "even if some one of the astringent things should be lying beside",
+     "decided_by": "grammar",
+     "note": "παρακέοιτο taken as optative of παράκειμαι with τι as subject, a concessive clause (Latin 'etiam si astringentium quippiam adjunctum sit'); it could also be felt as the thing washed off."
+    },
+    {
+     "greek": "οὐ πάνυ μέντοι πρὸς τῶν περὶ τὸν Θεόφραστον",
+     "english": "not really to be found said by Theophrastus and his followers",
+     "decided_by": "grammar",
+     "note": "πρός + genitive of agent with εἰρημένον; οἱ περί τινα rendered 'Theophrastus and his followers' where the Latin has only 'a Theophrasto'."
+    },
+    {
+     "greek": "τὸ ζυμοῦν",
+     "english": "the property of leavening",
+     "decided_by": "latin",
+     "note": "Articular infinitive as subject of πρόσεστι; Latin 'fermentandi vim'."
+    }
+   ]
+  },
+  "K11.500-501": {
+   "translation": "But in fact they ought not to have argued [501] in this way, that if something is biting, this is at once also throat-rasping, but that only the biting things are throat-rasping; for in that way all the throat-rasping things would be biting. But this very thing, that only the biting things appear throat-rasping, both has been said contrary to sense-perception, for the fatty things too appear throat-rasping, and the point in question has been readily assumed, confirmed neither from sense-perception nor from demonstration. And further, in addition to these things, it belongs to men who are ignorant of what sort of condition that of rasping in the throat is, which it is perhaps better to explain to them. Rasping in the throat comes about when some unevenness forms in the pharynx contrary to nature. For the breath, being accustomed always to travel by a road clean and smooth, whenever it strikes against certain projections along it, produces a certain agitation and as it were an uneven shaking in the pharynx, and thus the animal is provoked to cough. For just as nature has wrought into animals many other innate affections for the sake of their preservation, in the same way also sneezing and cough.",
+   "uncertain_greek": [
+    "κερχνῶδες"
+   ],
+   "notes": [
+    {
+     "greek": "κερχνῶδες / κέρχνειν",
+     "english": "throat-rasping / rasping in the throat",
+     "decided_by": "context",
+     "note": "Galen himself defines κέρχνειν below as an unevenness in the pharynx that jars the breath and provokes cough, so LSJ 'causing hoarseness' is too narrow and the Latin 'tussim movere' names the consequence, not the condition."
+    },
+    {
+     "greek": "κλόνον τέ τινα καὶ οἷον ἀνώμαλον σεισμὸν",
+     "english": "a certain agitation and as it were an uneven shaking",
+     "decided_by": "parallel",
+     "note": "The same pair σεισμόν τε καὶ κλόνον with ἀνώμαλον occurs in Galen on rigor; LSJ's physiological sense 'agitation' fits (Latin 'tumultum')."
+    },
+    {
+     "greek": "ἀγνοούντων ἐστὶν ἀνθρώπων",
+     "english": "it belongs to men who are ignorant",
+     "decided_by": "grammar",
+     "note": "Predicate genitive of characteristic with ἐστίν, the subject being their argument; ὁποία ... διάθεσις is the indirect question depending on ἀγνοούντων."
+    },
+    {
+     "greek": "τοῖς ζώοις",
+     "english": "into animals",
+     "decided_by": "grammar",
+     "note": "Dative with ἐναπειργάσατο; the Latin narrows it to 'hominibus', which the Greek does not say."
+    }
+   ]
+  },
+  "K11.525-526": {
+   "translation": "But, being eager to set an end to the present [526] discussion, I return again to olive oil. For it is an attribute of it, first, as a nutriment perhaps to heat us, whenever it is taken inside the body. For it seems to some physicians and philosophers of no mean repute that, just as from foods, so also from olive oil there comes about a certain accretion to the body. And it is also an attribute of it, as a drug, to be in a way in the middle between the things that heat and the things that cool us; and it belongs to it also, as a covering, to heat us, and the most proper likeness of its nature above all seems to me to be something of this kind. For just as each of our garments also, being heated by us ourselves, is of a nature to heat us in return, so also is olive oil. But just as none of those becomes hotter than the heating body itself, so neither does olive oil.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "ἥ γε κυριωτάτη μάλιστα εἰκὼν τῆς φύσεως αὐτοῦ",
+     "english": "the most proper likeness of its nature above all",
+     "decided_by": "parallel",
+     "note": "κυριώτατος in Galen of what applies in the strict and proper sense (κυριώτατα ... λέγομεν); the Latin maxime propria imago agrees, and τοιαύτη τις is the predicate."
+    },
+    {
+     "greek": "ὡς τροφῇ ... ὡς φαρμάκῳ ... ὡς σκεπάσματι",
+     "english": "as a nutriment ... as a drug ... as a covering",
+     "decided_by": "grammar",
+     "note": "The three datives agree with αὐτῷ (the oil), marking three capacities in which it is considered."
+    },
+    {
+     "greek": "πρόσθεσις τοῦ σώματος",
+     "english": "accretion to the body",
+     "decided_by": "latin",
+     "note": "πρόσθεσις is the physiological term for the addition of nutriment to the body's substance (Latin corpori ... appositionem), the genitive being objective."
+    },
+    {
+     "greek": "τῷ παρόντι λόγῳ",
+     "english": "the present discussion",
+     "decided_by": "context",
+     "note": "λόγος is left as 'discussion'; the Latin libro makes it the book, which the Greek word may but need not mean."
+    }
+   ]
+  },
+  "K11.624-625": {
+   "translation": "But those still hotter than these cut and divide and part asunder the substance, so that of necessity they appear biting, just as [625] both boiling water and fire itself do. And of cold things too, in the same way, those which draw together, but do not yet tear apart the continuity of the body that comes near them, are cold only, and not yet in any way biting as well. But those which, in addition to drawing together, tear apart (and plainly all such things employ their compression violently) present themselves as biting. Now to draw together and to congeal the underlying matter is always peculiar to the cold, and to diffuse and to melt, to the hot; but common to both, when they have been increased beyond measure, is to bite. Those, then, that are cold and hot in the strict degree lay hold, in addition to all the other parts that we spoke of before, loose-textured and soft, at this point of our skin also. And I remember once journeying through snow so deep that nothing of the ground appeared bare; and the air was clear, manifestly so to perfection, and a wind was blowing off the snow, so exceedingly cold as to bite not the eyes alone, or the nostrils also, but the whole face as well. And if anyone put even a hand outside, it laid hold of this likewise.",
+   "uncertain_greek": [
+    "πλησιάζοντος"
+   ],
+   "notes": [
+    {
+     "greek": "κοινὸν δ’ ἀμφοῖν ἀμετρότερα αὐξηθέντων τὸ δάκνειν",
+     "english": "but common to both, when they have been increased beyond measure, is to bite",
+     "decided_by": "grammar",
+     "note": "ἀμφοῖν is genitive with κοινόν (cold and hot), αὐξηθέντων a genitive participle agreeing with it, and ἀμετρότερα an adverbial neuter plural."
+    },
+    {
+     "greek": "πρὸς τοῖς ἄλλοις ἅπασιν οἷς ἔμπροσθεν εἴπομεν ἀραιοῖς τε καὶ μαλακοῖς μέλεσιν",
+     "english": "in addition to all the other parts that we spoke of before, loose-textured and soft",
+     "decided_by": "grammar",
+     "note": "πρός + dative 'in addition to'; οἷς is attracted to the case of its antecedent μέλεσιν, and the two adjectives agree with μέλεσιν (the Latin makes the same construction)."
+    },
+    {
+     "greek": "ἀκριβῶς ἐστι ψυχρὰ καὶ θερμά",
+     "english": "cold and hot in the strict degree",
+     "decided_by": "context",
+     "note": "Answered in context_after by ὅσα δ’ ἀπολείπεται τῆς ἄκρας ψύξεως ἢ θερμότητος, so ἀκριβῶς means the extreme, unqualified degree (Latin summe)."
+    },
+    {
+     "greek": "τοῦ πλησιάζοντος σώματος",
+     "english": "of the body that comes near them",
+     "decided_by": "grammar",
+     "note": "Present active participle of πλησιάζω, 'the body approaching / in contact'; the Latin contracti corporis does not render this word."
+    },
+    {
+     "greek": "πιλήσει",
+     "english": "compression",
+     "decided_by": "context",
+     "note": "πίλησις, literally felting, is Galen's term for the packing together done by cold (cf. συνάγειν, πηγνύειν here)."
+    }
+   ]
+  },
+  "K11.688-689": {
+   "translation": "And still finer of parts than these, although they are earthy in their consistencies, are lime and the cantharis and the sea-hare; of which some mount as far as the regions about the liver, and some even as far as the bladder and the thorax, acquiring the fiery quality besides in so great an interval [689] of their passage. But aristolochia and iris are finer of parts even than these very things; for indeed they partake more than these of moist substance and of airy, and it is clear from their being neither so dry and brittle nor so heavy; and on this account they have escaped the class of the deleterious things. And indeed the cantharis too, when at times it is taken in small quantity and mixed with what is fitting, in addition to doing no harm to the bladder also cleanses the kidneys thoroughly, and the more drastic at least of the diuretic drugs have something of cantharis in them too. But about such things there is another discussion. That the bitter flavour co-exists with bodies that are dry in their temperament, it is possible to infer also from the fact that bitter things are of all things the hardest to putrefy, and least generate worms and certain other animals, such as are of a nature to arise in roots and herbs and fruits when they are putrefying. For it is in moist bodies most of all that we see both worms and putrefactions arising.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "τίτανος",
+     "english": "lime",
+     "decided_by": "context",
+     "note": "In context_before τίτανος stands with ash and soot as a burnt, fine-parted earthy body and as a swallowed corrosive, so quicklime, not gypsum or chalk (Latin calx)."
+    },
+    {
+     "greek": "ἐν τῷ τοσούτῳ διαστήματι τῆς φορᾶς τὸ πυρῶδες προσκτώμενα",
+     "english": "acquiring the fiery quality besides in so great an interval of their passage",
+     "decided_by": "grammar",
+     "note": "προσκτώμενα is neuter plural nominative agreeing with τινὰ μὲν ... ἔνια δέ (the drugs), τὸ πυρῶδες its object, and τῆς φορᾶς depends on διαστήματι."
+    },
+    {
+     "greek": "κραῦρα",
+     "english": "brittle",
+     "decided_by": "grammar",
+     "note": "κραῦρος is 'brittle, friable', paired here with ξηρά; the Latin dura ('hard') is loose."
+    },
+    {
+     "greek": "ἐξέφυγε",
+     "english": "they have escaped",
+     "decided_by": "grammar",
+     "note": "Singular verb with the neuter plural subject understood (aristolochia and iris, taken up as neuters in ξηρὰ καὶ κραῦρα ... βαρέα)."
+    },
+    {
+     "greek": "ὁ δὲ πικρὸς χυμὸς ὅτι ... συνυπάρχει ... πάρεστι συλλογίσασθαι",
+     "english": "That the bitter flavour co-exists ..., it is possible to infer",
+     "decided_by": "grammar",
+     "note": "The ὅτι clause, with its subject placed before the conjunction, is the object of συλλογίσασθαι, and κἀκ τοῦ ... εἶναι ... γεννᾶν is the ground of the inference; χυμός here is the gustatory quality, not a bodily humour."
+    },
+    {
+     "greek": "δραστικώτερα",
+     "english": "more drastic",
+     "decided_by": "context",
+     "note": "Of drugs, 'more active, more effective' (Latin efficaciora); the traditional pharmacological term is kept."
+    }
+   ]
+  },
+  "K11.692-693": {
+   "translation": "And indeed such water will at once be more bitter as well, [693] just as if you should also choose to boil it down over fire; for whatever salt thing you heat through further will be bitter for you. Thus, at any rate, the very water of the Asphaltite lake too, being contained in a hollow and hot place and being baked through by the sun, becomes bitter. For this reason, indeed, it is more bitter in summer than in winter. And if, having drawn off some of it, you should set it down in a hollow vessel and a sunny place, just as we too did in the season of summer, straightway it appears to you to have become more bitter than it was. But all these things bear sufficient witness to what was said a little before about the generation of the bitter. That, however, for the sake of which the discussion turned aside to the Asphaltite lake has not yet all been stated by me. For in that water there manifestly arises neither any animal nor any plant; and moreover, of both the rivers that discharge into it, which have very large and very numerous fish, and especially the one near Jericho, which they name the Jordan, not even one of the fish passes beyond the mouths of the rivers.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "πικρότερον αὐτοῦ ... γεγονός",
+     "english": "to have become more bitter than it was",
+     "decided_by": "grammar",
+     "note": "αὐτοῦ is the genitive of comparison with πικρότερον ('than itself'), and γεγονός a supplementary participle with φαίνεται."
+    },
+    {
+     "greek": "τῶν ... ποταμῶν ἀμφοτέρων ... ἐχόντων",
+     "english": "of both the rivers ..., which have ...",
+     "decided_by": "grammar",
+     "note": "The genitive depends on οὐδ’ εἷς τῶν ἰχθύων and τὰ στόματα; ἐχόντων and ἐμβαλόντων agree with ποταμῶν, and τοῦ πλησίον Ἰεριχοῦντος is in apposition, 'the one near Jericho'."
+    },
+    {
+     "greek": "ἐν ἀγγείῳ κοίλῳ καὶ προσηλίῳ χωρίῳ",
+     "english": "in a hollow vessel and a sunny place",
+     "decided_by": "grammar",
+     "note": "κοίλῳ goes with ἀγγείῳ and προσηλίῳ with χωρίῳ, both governed by ἐν; the Latin takes it the same way."
+    },
+    {
+     "greek": "ἐξοπτώμενον",
+     "english": "being baked through",
+     "decided_by": "context",
+     "note": "Galen's account of bitterness as the product of thorough baking (κατόπτησις in context_after), so the cooking sense is kept."
+    }
+   ]
+  },
+  "K11.754-755": {
+   "translation": "For by neither altering all at once, as the vehemently hot things do, nor passing through with difficulty, as those of thick parts do, [755] it has an activity that escapes notice, seeing that of alterations the sudden changes are most perceptible, and of passages-through the violent ones. For the thick-parted caustic, in whatever part it settles, gives distress, being fixed in after the manner of a thorn. But that one is eschar-forming in like manner to the caustics. Those, however, with which the discussion is now engaged neither produce an eschar and are called septic, though they have not obtained a proper appellation. For the truly septic things are those that moisten together with heating. Nevertheless we call them so by the likeness of the symptom, for a painless destruction comes about from both; now the modes of things being destroyed are several. For things overcooled and overheated and overmoistened and overdried are destroyed, but we do not say that all things that are destroyed putrefy, but those that suffer this with a foul smell. About the names, then, one ought not to be very earnest.",
+   "uncertain_greek": [
+    "αἰσθητικαὶ",
+    "καυστικοῖς"
+   ],
+   "notes": [
+    {
+     "greek": "αἰσθητικαὶ",
+     "english": "perceptible",
+     "decided_by": "context",
+     "note": "Formally 'capable of perceiving', but predicated of μεταβολαί and explaining λανθάνουσαν it must mean 'perceived' (Latin 'sensibiles'); the printed form is translated in that sense."
+    },
+    {
+     "greek": "ὁμοίως τοῖς καυστικοῖς",
+     "english": "in like manner to the caustics",
+     "decided_by": "grammar",
+     "note": "Printed text kept; the preceding context compares the eschars to those from cauteries (καυστήρων), so καυστικοῖς may be a slip, and the Latin is broken here and gives no help."
+    },
+    {
+     "greek": "τῇ τοῦ συμπτώματος ὁμοιότητι",
+     "english": "by the likeness of the symptom",
+     "decided_by": "context",
+     "note": "Causal dative; σύμπτωμα is the resulting effect common to both kinds (painless destruction), as the γάρ clause states."
+    },
+    {
+     "greek": "οὔτε ἐσχάραν ἐργάζεται καὶ καλεῖται σηπτικὰ",
+     "english": "neither produce an eschar and are called septic",
+     "decided_by": "grammar",
+     "note": "οὔτε ... καί coordination with neuter plural subject and singular verbs; τετυχηκότα is concessive with σηπτικά."
+    },
+    {
+     "greek": "σκόλοπος δίκην ἐμπεπαρμένον",
+     "english": "being fixed in after the manner of a thorn",
+     "decided_by": "grammar",
+     "note": "Perfect passive participle of ἐμπείρω agreeing with τὸ παχυμερὲς καυστικόν (Latin 'stipitis ritu infixum')."
+    }
+   ]
+  }
+ }
+}

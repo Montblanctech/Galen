@@ -1,0 +1,764 @@
+{
+ "about": "Desk notes, 2026-12-20: a third draft of the passage, made by a language model given the neighbouring passages, the Latin translation printed in Kühn's edition (read by OCR from the scans), the LSJ entries of the hard words, other places in Galen where they occur and, for Simple Drugs 6-11, the matching chapter of Dioscorides; with the note it left on each decision. Made for a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; the published renderings are unchanged and the unit verdict does not count it.",
+ "run": "scholar-desk pilot, 2026-12-20",
+ "model": "fable-5-2",
+ "sample_units": [
+  "K13.1002-1003",
+  "K13.1037",
+  "K13.1045-1046",
+  "K13.405-406",
+  "K13.409-410",
+  "K13.432-433",
+  "K13.468-469",
+  "K13.502-503",
+  "K13.573-574",
+  "K13.606-607",
+  "K13.652-653",
+  "K13.773-774",
+  "K13.826-827",
+  "K13.835-836",
+  "K13.843-844",
+  "K13.864-865",
+  "K13.920",
+  "K13.963",
+  "K13.991"
+ ],
+ "units": {
+  "K13.1002-1003": {
+   "translation": "And when it has been turned to juice and has taken on thickness, [1003] squeeze the juice off through a linen cloth and keep it; and having weighed out the 4 litrai by weight, and mixing in the oil, boil the whole over charcoal. And when fine bubbles, coming after larger ones, and close-set, rise upon the contents of the pot, sprinkle on the litharge ground smooth; then boil with a soft and continuous fire, until, the juice having been parched off together with the fat, the drug shall be a quince-yellow plaster, of good colour, not staining, yet not very hard. Having devised this in addition to the old drugs, he called the drug, with good reason, the one 'through juices'. Another. And this drug too is of the same kind, even if it is prepared through other ingredients.",
+   "uncertain_greek": [
+    "συνεκφρυγεὶς"
+   ],
+   "notes": [
+    {
+     "greek": "ἐπαναστῶσι τοῖς ἐν τῇ χύτρᾳ",
+     "english": "rise upon the contents of the pot",
+     "decided_by": "grammar",
+     "note": "τοῖς ἐν τῇ χύτρᾳ is dative with the ἐπ- of the verb; λεπταί and πυκναί both qualify πομφόλυγες, and ἐκ μειζόνων is 'after (in place of) larger ones'."
+    },
+    {
+     "greek": "Ἕως ὅ τε χυλὸς τῷ λίπει συνεκφρυγεὶς, Τὸ φάρμακον ... ἔσται",
+     "english": "until, the juice having been parched off together with the fat, the drug shall be",
+     "decided_by": "grammar",
+     "note": "The nominative participle with χυλός has no finite verb of its own (the construction shifts to τὸ φάρμακον ἔσται), so it is rendered as an absolute clause."
+    },
+    {
+     "greek": "Ταύτην ἐφευρὼν τοῖς παλαιοῖς φαρμάκοις",
+     "english": "Having devised this in addition to the old drugs",
+     "decided_by": "grammar",
+     "note": "ἐφ-ευρών with the dative: found in addition to the remedies already existing; the Latin's 'vetustis qui invenit pharmacis' leaves the dative vague."
+    },
+    {
+     "greek": "μηλίνη",
+     "english": "quince-yellow",
+     "decided_by": "lsj",
+     "note": "The colour class of plaster (μήλινος, quince-yellow), as in the parallels on τὰς μηλίνας ὀνομαζομένας ἐμπλάστρους."
+    },
+    {
+     "greek": "διὰ χυλῶν",
+     "english": "'through juices'",
+     "decided_by": "context",
+     "note": "The name of the plaster (diachylon), given literally because the verse explains the name by the juices used."
+    }
+   ]
+  },
+  "K13.1037": {
+   "translation": "[1037] propolis, 1 litra; terebinth resin, 1 litra; old oil, 2 litrai; cyprinum oil, iris unguent, almond oil, 2 litrai each; Syrian unguent, 3 litrai; opopanax, 1 litra. Prepare. Another green akopon, as Clemens Sertorius gives it, which I use. ℞ Scraped verdigris, 6 ounces; phrykte resin, 4 ounces; myrtle oil, 1 litra; mastic oil, 1 litra; old oil, 1 litra; bay oil, 2 litrai; Syrian unguent, 1 litra; gleukinon oil, 3 litrai; lamb suet, 3 ounces; Pontic wax, 3 litrai; galbanum, 1 litra; tender leaves of myrtle, green leaves of rue, green libanotis, tender leaves of bay, 6 ounces each; of the herb salvia, a half-litra. Chop the green things and steep them in the oils for a night and a day, then boil them down together with the things that melt. When you take it from the fire, put in the verdigris, and having strained it, store it away. It works for every pain of the sinews. Another akopon, a heating one, as Castus gives it, for chronic conditions, for spasms. ℞ Pitch-oil, 1 xestes; Syrian unguent, the equal amount; Illyrian iris, an equal amount; terebinth resin, 1 litra; axungia, 1 litra; scrapings of a ship, 1 ounce;",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "Συριακοῦ λίτρας γ΄",
+     "english": "Syrian unguent, 3 litrai",
+     "decided_by": "grammar",
+     "note": "The printed Greek numeral is γ΄ (3); the Latin OCR appears to read 2 (lib. ij), so the Latin may rest on a different figure; the Greek is followed."
+    },
+    {
+     "greek": "ῥητίνης φρυκτῆς",
+     "english": "phrykte resin",
+     "decided_by": "lsj",
+     "note": "φρυκτή is the name of a kind of resin (LSJ; τὴν φρυκτὴν ὀνομαζομένην in the parallel), so it is kept as a name, not 'roasted'."
+    },
+    {
+     "greek": "κυπρίνου",
+     "english": "cyprinum oil",
+     "decided_by": "parallel",
+     "note": "The oil of κύπρος listed among oils and unguents, not LSJ's κύπρινος 'of copper'."
+    },
+    {
+     "greek": "ἐφέψε μετὰ τῶν τηκτῶν",
+     "english": "boil them down together with the things that melt",
+     "decided_by": "context",
+     "note": "τὰ τηκτά are the meltable ingredients (wax, suet, resin, galbanum) as opposed to the herbs and the oils."
+    },
+    {
+     "greek": "νεύρων",
+     "english": "sinews",
+     "decided_by": "context",
+     "note": "νεῦρα in the akopa covers nerves and tendons alike; 'sinews' keeps the ancient breadth."
+    },
+    {
+     "greek": "ξύσματος πλοίου",
+     "english": "scrapings of a ship",
+     "decided_by": "latin",
+     "note": "The pitch-and-wax scraped from ships' hulls (Latin rasurae navalis), rendered literally."
+    }
+   ]
+  },
+  "K13.1045-1046": {
+   "translation": "Having chopped coarsely the things that ought to be chopped, pour water over them, or conversely put the chopped things into it, and pour on in addition the wine and the oil, [1046] and leave it to stand overnight, and on the following day boil it until these things floating in it are boiled down and the oil takes on the quality from the things that have been boiled. All this comes about with time. Then, having lifted it off and pressed out the refuse, throw in besides the wax and the resin and the bdellium. Another, a green akopon, for sciatica and paralyses. This I used in the case of Phorte. ℞ Terebinth resin, 1 litra; manna, 4 ounces; galbanum, 4 ounces; aphronitron, 4 ounces; ammoniac incense, 4 ounces; opopanax, 4 ounces; goat suet, 6 ounces; verdigris, 5 ounces; cyprinum oil, 1 kotyle; iris oil, 1½ kotylai; quince oil, 4 ounces; Syrian unguent, 3 ounces; pepper, 3 ounces, but some say 4 ounces; old oil, 1½ xestai; adarke, 1 ounce; vinegar, as much as fully suffices. Rub the verdigris and the opopanax and the aphronitron smooth with the vinegar, and having melted the rest pour it over them. Another akopon for chronic sciatica, for ankyloses and paralyses; it is exceedingly effective. ℞ Old oil and iris oil, 6 litrai; and bay oil, 6 litrai; pyrakinon oil, 6 litrai; wax, 6 litrai; terebinth resin, 2 ounces;",
+   "uncertain_greek": [
+    "ἔμπαλιν",
+    "ἐπὶ Φόρτῃ",
+    "πυρακείνου"
+   ],
+   "notes": [
+    {
+     "greek": "ἐπίχεε ὕδωρ καὶ ἔμπαλιν τὰ κεκομμένα",
+     "english": "pour water over them, or conversely put the chopped things into it",
+     "decided_by": "grammar",
+     "note": "The δέ after προσεπίχεε closes the first clause, so τὰ κεκομμένα goes with ἔμπαλιν ('the other way round'); the Latin (ac rursus tunsis vinum oleumque adjungito) joins it to the next clause, and ἔμπαλιν may hide an imperative such as ἔμβαλε."
+    },
+    {
+     "greek": "ἐπὶ Φόρτῃ",
+     "english": "in the case of Phorte",
+     "decided_by": "grammar",
+     "note": "ἐπί with the dative of a person treated, as usual in these recipe notes; the Latin 'in Phorte' leaves open a place-name."
+    },
+    {
+     "greek": "κυπρίνου",
+     "english": "cyprinum oil",
+     "decided_by": "parallel",
+     "note": "The oil of κύπρος (henna), measured in kotylai among other oils, as in the parallels (ἢ μύρῳ ἰρίνῳ ἢ κυπρίνῳ); not LSJ's κύπρινος 'of copper'."
+    },
+    {
+     "greek": "μάννης",
+     "english": "manna",
+     "decided_by": "lsj",
+     "note": "Frankincense powder (μάννα λιβάνου), kept as the technical term."
+    },
+    {
+     "greek": "μηλίνου",
+     "english": "quince oil",
+     "decided_by": "lsj",
+     "note": "μήλινον (μύρον) among the oils of the recipe, not the colour term."
+    },
+    {
+     "greek": "πυρακείνου",
+     "english": "pyrakinon oil",
+     "decided_by": "latin",
+     "note": "An oil listed between bay oil and wax; the word is not otherwise known to me and the Latin only transliterates (pyracini), so it is transliterated."
+    }
+   ]
+  },
+  "K13.405-406": {
+   "translation": "But if it is prepared beforehand by being triturated with vinegar or wine and dried, it becomes a remedy for such as are, on account of moisture, hard-to-cicatrize [406] ulcers. And if you should wish it to be free of bite, you will use it washed. [How one should wash litharge and the other metallic substances.] And it is easily washed, because by reason of its innate weight it quickly settles in the liquids in which it is levigated. It becomes most completely free of bite, then, when it has been washed with water; but to bodies of keen sensation it brings a slight sensation of biting when it has been washed with vinegar or wine. And one must, after levigating it sufficiently with the liquid through the whole day, let it settle during the night, then on the following day at dawn pour off the liquid and pour on other in its turn, then again triturate in the same way and pour off again on the following day, and do this so long as there appears together with the liquid a kind of fine scum, as it were, of the litharge. But when nothing any longer stands upon the surface, it is no longer proper to pour off either; to triturate it for several days more, however, even if nothing floats upon it, is better. And do this in hot sun; for in this way the drug becomes more drying.",
+   "uncertain_greek": [
+    "ἄχνη"
+   ],
+   "notes": [
+    {
+     "greek": "ἄχνη",
+     "english": "a kind of fine scum, as it were",
+     "decided_by": "lsj",
+     "note": "LSJ: anything that comes off the surface, froth of liquids or fine dust of solids; since it is said ἐφίστασθαι (to stand on top of the liquid) the floating film is meant, and the Latin only transliterates (achne dicta)."
+    },
+    {
+     "greek": "ἄχρις ἂν ... φαίνηται",
+     "english": "so long as there appears",
+     "decided_by": "context",
+     "note": "The next sentence (when nothing any longer stands on the surface, stop pouring off) shows that the pouring off continues while the scum appears, not until it appears as the Latin donec might suggest."
+    },
+    {
+     "greek": "ὑφισταμένη ταχέως τοῖς ὑγροῖς",
+     "english": "it quickly settles in the liquids",
+     "decided_by": "grammar",
+     "note": "ὑφισταμένη is feminine nominative agreeing with the understood λιθάργυρος and gives the reason with διὰ τὸ σύμφυτον βάρος."
+    },
+    {
+     "greek": "τελεώτατα μὲν οὖν ἄδηκτος γίγνεται δι’ ὕδατος πλυθεῖσα",
+     "english": "It becomes most completely free of bite, then, when it has been washed with water",
+     "decided_by": "grammar",
+     "note": "A new sentence contrasted by μέν/δέ with washing in vinegar or wine; the Latin runs it on with unde and blurs the contrast."
+    }
+   ]
+  },
+  "K13.409-410": {
+   "translation": "[On the white plasters prepared with litharge and psimythion.] Physicians prepare the white plasters by mixing psimythion with the litharge either for the sake of the colour, or in order to add some astringency and cooling to the drug; but seeing that it also turns black [410] whenever such a thing is boiled for longer, and especially when over wood, and that perhaps not even smokeless, nor in clean air, they are compelled to lift it quickly from the fire, and for this very reason to mix in neither abundant water nor oil. With good reason, then, they thought of throwing some resin into it besides, so that it might be ductile and coherent, taking on a certain viscosity, and especially when the liquid resin is mixed in. But the drug becomes worse upon such a mixture, since resin has something biting as well, while its drying power is not at all a vigorous one, and of this, as you have learned, ulcers have the greatest need. Now some resins are even very biting, and all of them will be spoken of again; but the mildest among them are two: first the terebinth resin, and second that named larix. It is better, then, to mix in some of these, whenever one wishes to prepare a plaster of this sort. And all become much pleasanter to the touch, both those prepared with resin when they take on some wax, and those prepared with wax when resin has been mixed with them. One must therefore throw in wax too in addition to the resin.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "ὅλκιμόν τε καὶ συνεχὲς",
+     "english": "ductile and coherent",
+     "decided_by": "latin",
+     "note": "ὅλκιμος of a mass that draws out without breaking (Latin sequax ac sibi continuum), explained by the γλισχρότης the resin gives."
+    },
+    {
+     "greek": "δακνῶδες μέν τι καὶ ῥητίνης ἐχούσης, τὸ ξηραντικὸν δὲ οὐ πάνυ τι γενναῖον",
+     "english": "since resin has something biting as well, while its drying power is not at all a vigorous one",
+     "decided_by": "grammar",
+     "note": "One genitive absolute; ἐχούσης governs both δακνῶδές τι and τὸ ξηραντικόν, with γενναῖον predicative; οὗ refers back to τὸ ξηραντικόν."
+    },
+    {
+     "greek": "τίνες μὲν οὖν ῥητίναι",
+     "english": "Now some resins",
+     "decided_by": "context",
+     "note": "Indefinite τινές despite the printed accent; answered by αἱ πρᾳόταται δέ (Latin quaedam)."
+    },
+    {
+     "greek": "ψιμυθίου",
+     "english": "psimythion",
+     "decided_by": "lsj",
+     "note": "White lead, kept in its Greek name as a technical term alongside litharge."
+    }
+   ]
+  },
+  "K13.432-433": {
+   "translation": "And when it has become one and no longer stains, take away the [433] charcoal fire and add the marrow. And when you have cooled it, add the myrrh and the frankincense, and after kneading it soft, use it. In this too, then, one must praise Heras, for not leaving it in our hands to boil the plaster in whatever way we might wish, but adding the direction himself. For the obvious course was to boil the psimythion together with the litharge straight from the beginning, as in the other white plasters; and we ourselves are accustomed to do this for the most part, and indeed that man himself wrote so in the case of others. But in the case of this one at least he bids us put it in later, not adding the reason why it is better to do this, yet indicating that there is not one manner of boiling that is equally useful in all cases, but that in some it is possible to make even two and three, altering not only the colour but also the power of the drugs. So in the case of this plaster now before us he did not wish the psimythion to be boiled with the litharge, knowing that it both fails to keep its exact whiteness in being boiled down and puts off the astringency which it has together with its cooling.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "ἀμόλυντος",
+     "english": "no longer stains",
+     "decided_by": "latin",
+     "note": "Of a plaster boiled until it does not soil the fingers; the Latin nec polluentia takes it the same way."
+    },
+    {
+     "greek": "ἀποδίδου",
+     "english": "add",
+     "decided_by": "context",
+     "note": "Imperative used twice in Heras' recipe for putting an ingredient into the pot (marrow, then myrrh and frankincense); the Latin injicitur / miscetur confirms."
+    },
+    {
+     "greek": "αὐτὸν προσγράψαντα",
+     "english": "adding the direction himself",
+     "decided_by": "grammar",
+     "note": "Accusative participle parallel to ἀπολιπόντα, both agreeing with τὸν Ἥραν; the understood object is the manner of boiling just mentioned."
+    },
+    {
+     "greek": "ὑπαλλάττοντας",
+     "english": "altering",
+     "decided_by": "grammar",
+     "note": "Accusative plural, the unexpressed personal subject of ποιήσασθαι (those who prepare the plasters), not agreeing with τρόπους understood with δύο καὶ τρεῖς."
+    },
+    {
+     "greek": "ἣν ἔχει μετὰ τῆς ψύξεως",
+     "english": "which it has together with its cooling",
+     "decided_by": "grammar",
+     "note": "The relative clause belongs to τὴν στύψιν, and μετά + genitive joins the cooling to the astringency as a second property the raw psimythion possesses."
+    }
+   ]
+  },
+  "K13.468-469": {
+   "translation": "as, for instance, in the case of the very drug now before us, the one made with the cerate and verdigris, to consider whether the ulcer has been filled with flesh, or flesh has not been generated and it has been found foul and full of moisture, or, in addition to its not having been filled with flesh, [469] some sensation of biting has arisen in the patient, and the ulcerated part has appeared hotter or redder. If, then, it shall appear too weak, you will increase its power by an admixture of honey or of verdigris; but if too strong, you will mix in oil or rose oil, softening the drug that is going to be taken up on the pledgets. At the moment of need, then, the cerate and the verdigris are mixed in this way, as I said they were once mixed by me. But let those who practise healing have in readiness a plaster already made, the one which from its colour they call 'green', adequate also to treat fresh wounds, such as are not large, and capable also of being melted with rose oil to the consistency of an intermediate drug. And it will need to contain some resin too, either the Colophonian, which is also named 'fried', or the terebinth resin. And it has been said that what is named larix is in a way similar to the terebinth resin. Here too the quantity of their mixture is a matter of conjecture.",
+   "uncertain_greek": [
+    "ἐμμέσου"
+   ],
+   "notes": [
+    {
+     "greek": "ἐπὶ καιροῦ μὲν ... παρασκευὴ δ’ ἔστω",
+     "english": "At the moment of need, then, ... But let those who practise healing have in readiness",
+     "decided_by": "context",
+     "note": "The μέν/δέ contrast is between mixing extemporaneously when the case arises and keeping a plaster ready made; the Latin Commode misses this."
+    },
+    {
+     "greek": "ἐμμέσου φαρμάκου",
+     "english": "an intermediate drug",
+     "decided_by": "latin",
+     "note": "The printed Greek is translated, with the Latin mediocris medicamenti; but the context (τοῖς μοτοῖς just above) suggests the true reading may be ἐμμότου, a drug applied on pledgets."
+    },
+    {
+     "greek": "ἐμπλάστρου γεγονυίας ... ἱκανῆς ... δυναμένης",
+     "english": "a plaster already made ... adequate ... and capable",
+     "decided_by": "grammar",
+     "note": "All three are feminine genitives agreeing with ἐμπλάστρου, which depends on παρασκευή."
+    },
+    {
+     "greek": "ἐὰν μὲν οὖν ἀσθενέστερον φανεῖται",
+     "english": "If, then, it shall appear too weak",
+     "decided_by": "grammar",
+     "note": "The neuter comparative agrees with the understood φάρμακον, not with the ulcer, as αὐτοῦ τὴν δύναμιν παραυξήσεις shows."
+    },
+    {
+     "greek": "τῆς κολοφωνίας τε καὶ φρυκτῆς ὀνομαζομένης",
+     "english": "the Colophonian, which is also named 'fried'",
+     "decided_by": "parallel",
+     "note": "The same pairing in another passage of Galen shows that Colophonian and φρυκτή are two names of one resin, contrasted with the terebinth resin."
+    }
+   ]
+  },
+  "K13.502-503": {
+   "translation": "And there is also one book of Menecrates, entitled [503] 'The Emperor, Written Out in Full Letters, of Noteworthy Drugs'. Whatever finest drugs, then, have been written down by these men and are praised by them, and those of which we ourselves have experience, both from among these very written ones and from those which our teachers used, and whatever has been discovered in addition by us too, this I shall write in what follows, explaining of what kind each of them is. But now that I have gone through the green ones, next after these I shall write the quince-yellow ones. [Quince-yellow plasters.] Just as most of the green plasters become such because of the verdigris predominating in them, and especially the better-coloured among them, in the same way so do the quince-yellow ones also. But the green ones have the verdigris unboiled, and the quince-yellow have it boiled, yet moderately; since if you boil it for longer, you will produce those called by some 'two-coloured' and by others 'tawny'. And it is the custom of physicians to call simply green and quince-yellow and tawny those which both glue together wounds that are not very large and bring to a scar the ulcers which it is the custom of physicians to call aperistata, and which fill the hollow ones with flesh when melted with rose oil.",
+   "uncertain_greek": [
+    "ἐπὶ τὰς χλωρὰς διῆλθον",
+    "ὁλογράμματος"
+   ],
+   "notes": [
+    {
+     "greek": "αὐτοκράτωρ ὁλογράμματος ἀξιολόγων φαρμάκων",
+     "english": "'The Emperor, Written Out in Full Letters, of Noteworthy Drugs'",
+     "decided_by": "grammar",
+     "note": "A book title: ὁλογράμματος is nominative agreeing with αὐτοκράτωρ (the quantities written in full words, not signs), and the genitive depends on the title as a whole; αὐτοκράτωρ is the imperial title as in the parallels and the Latin (imperator integris literis descriptus)."
+    },
+    {
+     "greek": "νυνὶ δὲ ἐπὶ τὰς χλωρὰς διῆλθον",
+     "english": "But now that I have gone through the green ones",
+     "decided_by": "latin",
+     "note": "Printed ἐπί with διῆλθον is hard; the sense wanted, and the Latin's 'viridibus relatis', point to ἐπεί ('since I have gone through'), which the asyndeton before ἐφεξῆς also suggests."
+    },
+    {
+     "greek": "ἀπερίστατα",
+     "english": "aperistata",
+     "decided_by": "context",
+     "note": "Galen gives it as the physicians' own term for ulcers without attendant complication, so it is kept as a term; the relative ἅ refers to ἕλκη only."
+    },
+    {
+     "greek": "κιῤῥὰς",
+     "english": "tawny",
+     "decided_by": "lsj",
+     "note": "κιρρός, orange-tawny between πυρρός and ξανθός; the parallel says the same of verdigris boiled longer (γίνεται γὰρ οὗτος ὁ ἰὸς κίῤῥος)."
+    },
+    {
+     "greek": "ὑπ’ ἐνίων μὲν ... ὑπ’ ἐνίων δὲ",
+     "english": "by some ... and by others",
+     "decided_by": "grammar",
+     "note": "Agents of καλουμένας, two groups of physicians giving two names to the same plasters."
+    },
+    {
+     "greek": "σαρκοῦσί τε τὰ κοῖλα τηκόμεναι διὰ ῥοδίνου",
+     "english": "and which fill the hollow ones with flesh when melted with rose oil",
+     "decided_by": "grammar",
+     "note": "σαρκοῦσι is a third verb of the ὅσαι clause; τηκόμεναι is feminine nominative with the plasters, τὰ κοῖλα being hollow ulcers."
+    }
+   ]
+  },
+  "K13.573-574": {
+   "translation": "I, then, when I first ventured to alter the common course of the treatment of those wounded in the nerves, estimated to what degree of moistness and heat the [574] affected body comes. And when a certain young man was shown to me who, at the first joint of the middle finger of the right hand, had from a contusion the whole region about the nerve at the place of it so moist that it was already putrefying, the putrefying part itself I poulticed with strained lye and raw meal (know that I so call barley meal), while the part that was not putrefying, but was tense and in pain, I bathed with much hot oil, then wiped it dry with dry wool and smeared round it a cerate as moist as the one we use on fractures, containing euphorbium mixed in. And this too had been prepared by me on my own devising on an occasion of the following kind. A certain man came to me in a severe winter and, showing me his knee, said that it was easily affected when it had taken cold, and was at once benefited by warming things; and he asked to get some drug of that kind, for having travelled in frost he had been chilled through and was in more violent pain than at other times. 'Now, then,' he said, 'I am going off to bathe, but I shall send for the drug from the bath.'",
+   "uncertain_greek": [
+    "κατ’ αὐτὴν",
+    "ὠμῆς λύσεως"
+   ],
+   "notes": [
+    {
+     "greek": "κονίας στακτῆς",
+     "english": "strained lye",
+     "decided_by": "parallel",
+     "note": "στακτῆς is an adjective with κονίας (lye obtained by percolation), as in Galen's ἡ στακτὴ καλουμένη κονία and the parallel where barley meal is boiled in it; LSJ's 'oil of myrrh' does not apply, and the Latin lixivia stillatitia agrees."
+    },
+    {
+     "greek": "ὠμῆς λύσεως",
+     "english": "raw meal",
+     "decided_by": "context",
+     "note": "Galen glosses the term himself as barley meal (the compound ὠμήλυσις, meal of unparched grain); the Latin merely transliterates it as cruda lysi."
+    },
+    {
+     "greek": "τὸ κατ’ αὐτὴν περὶ τῷ νεύρῳ χωρίον",
+     "english": "the whole region about the nerve at the place of it",
+     "decided_by": "grammar",
+     "note": "αὐτήν is feminine and cannot refer to ἄρθρον or δακτύλου; it is taken with περιθλάσεως (the region at the contusion), though χειρός is also possible."
+    },
+    {
+     "greek": "καταντλήσας ... ἐκμάξας ... περιέχρισα",
+     "english": "I bathed with much hot oil, then wiped it dry with dry wool and smeared round it",
+     "decided_by": "grammar",
+     "note": "The object of all three is τὸ μὴ σηπόμενον μέν, τεταμένον δὲ καὶ ὀδυνώμενον, set against τὸ μὲν σηπόμενον αὐτὸ κατέπλασα."
+    },
+    {
+     "greek": "πάσχειν αὐτὸ ῥιγῶσαν",
+     "english": "it was easily affected when it had taken cold",
+     "decided_by": "grammar",
+     "note": "ῥιγῶσαν is the neuter accusative aorist participle of ῥιγόω agreeing with αὐτό (the knee); the Latin rigore id affici gives the same sense."
+    }
+   ]
+  },
+  "K13.606-607": {
+   "translation": "Where, however, both skin and a membrane upon it and in some places flesh as well lie in front, the biting drug, if it is also of fine parts, effects the same treatment upon the nerve as your drug does [607] when it touches the affected nerve itself alone, laid bare. And one must make it of the first importance that the mouth of narrow punctures stand open, in order that the hot drug applied from outside, being attractive of the things in the depth, may through it draw off in vapour the moisture about the affected nerve; so that in such cases it is proper also to cut open the mouth of the puncture further, with two incisions in the skin that cut one another at right angles. These things, then, I said, and many others of those that have been stated by us before, to the man who had gone so far wrong in the treatment of the child wounded in the nerve that through the faulty course of treatment it was seized with convulsion and died. It is plain, then, that the nature of the punctured part too will indicate that the puncture is at one time free of danger, and at another suspect, whenever we see a nerve lying beneath, as in the case of the boy who was punctured in the upper arm.",
+   "uncertain_greek": [
+    "δακκῶδες"
+   ],
+   "notes": [
+    {
+     "greek": "δακκῶδες",
+     "english": "biting",
+     "decided_by": "latin",
+     "note": "The printed form is a misprint for δακνῶδες (compare δακνωδέστερον in the preceding context and the Latin mordax)."
+    },
+    {
+     "greek": "εἶπον",
+     "english": "I said",
+     "decided_by": "context",
+     "note": "First person singular: Galen is reporting his own words to the erring physician (ἐγὼ δ’ ... ἔφην αὐτῷ in the context before); the Latin dixit is wrong."
+    },
+    {
+     "greek": "ἵνα ἐξατμίζῃ ... τὸ ... φάρμακον ... τὴν ... ὑγρότητα",
+     "english": "in order that the hot drug ... may through it draw off in vapour the moisture",
+     "decided_by": "grammar",
+     "note": "τὸ φάρμακον is the subject and τὴν ὑγρότητα the object of the transitive ἐξατμίζῃ, with ἑλκτικὸν ὑπάρχον τῶν ἐν τῷ βάθει in apposition to the subject."
+    },
+    {
+     "greek": "αὐτοῦ μόνου ψαύῃ γυμνοῦ τοῦ πεπονθότος νεύρου",
+     "english": "touches the affected nerve itself alone, laid bare",
+     "decided_by": "grammar",
+     "note": "All the genitives go together as the object of ψαύῃ; the Latin wrongly makes ipsum solum refer to the drug."
+    },
+    {
+     "greek": "βραχίονα",
+     "english": "upper arm",
+     "decided_by": "context",
+     "note": "The following context speaks of the nerves that pass through the armpit and mount upon the βραχίων on their way to the whole limb, so the upper arm specifically."
+    }
+   ]
+  },
+  "K13.652-653": {
+   "translation": "But since some ulcers become hard to cicatrize from the ichors and humours that flow in upon the ulcerated parts, [653] and others because the affected part itself corrupts what flows in, even if it be good, the ulcers of the second kind they call in the specific sense hard to cicatrize and malignant; in these some are at times compelled to cut out or to burn the whole of the affected part, using either escharotic drugs or fire. And since there is considerable latitude in each of the two kinds, in that one ulcer is more and another less hard to cicatrize and malignant, it is necessary that the number of the drugs that heal them be as great as that of the ulcers themselves. With good reason, then, each of those who have a single drug professing to cicatrize malignant ulcers often fails. For he whose purpose is to treat all such ulcers must have at least two made ready, which are of the same profession and power, but differ from one another not simply by the more and the less, but, as one might say most clearly, by the most and the least.",
+   "uncertain_greek": [
+    "ἕκαστον"
+   ],
+   "notes": [
+    {
+     "greek": "ἕκαστον τῶν ἕν ἐχόντων φάρμακον ἐπαγγελλόμενον",
+     "english": "each of those who have a single drug professing to cicatrize",
+     "decided_by": "context",
+     "note": "Printed ἕκαστον is neuter, but the verb ἀποτυγχάνει and the following ᾧ πρόκειται want a person (the Latin has omnes qui ... habent, i.e. ἕκαστος); ἐπαγγελλόμενον agrees with φάρμακον either way."
+    },
+    {
+     "greek": "αὐτοῦ τοῦ πεπονθότος μορίου διαφθείροντος τὸ ἐπιῤῥέον",
+     "english": "because the affected part itself corrupts what flows in",
+     "decided_by": "grammar",
+     "note": "Genitive absolute giving the second cause, parallel to ἐκ τῶν ἐπιῤῥεόντων; τὸ ἐπιῤῥέον is the object and the subject of εἰ καὶ χρηστὸν εἴη."
+    },
+    {
+     "greek": "ἐπαγγελίας",
+     "english": "profession",
+     "decided_by": "context",
+     "note": "The claim made for a drug (what it professes to do), picked up from ἐπαγγελλόμενον just above."
+    },
+    {
+     "greek": "τῷ μάλιστα τε καὶ ἥκιστα",
+     "english": "by the most and the least",
+     "decided_by": "grammar",
+     "note": "Superlatives set against the comparatives μᾶλλόν τε καὶ ἧττον: the two drugs stand at the extremes of strength."
+    }
+   ]
+  },
+  "K13.773-774": {
+   "translation": "Of galbanum, at any rate, Heras wrote six drachmas and one obol and a half, while others wrote ten drachmas and a half, just as others again [774] wrote twenty-five, having increased the rest too in proportion, so that nowhere in the proportion is an obol or a half-obol mentioned. You must therefore pay attention, when you compare the panaceas written by the others with this one, to whether they have everything double or quadruple, and, if everything has been increased in proportion, not suppose those to be different from this one. [The Isis, called by some that of Epigonus.] It is a drug of many uses, the one which they call Isis, praised by all. And I shall now set down what Heras wrote about it, which runs thus word for word. The one called by some that of Epigonus, and by some Isis, which works for every wound and for those in the head with bones cut through. It makes them healthy without reopening; it works also for punctures, splinters, human bites, dog bites, and it draws out the venoms of the viper, of scorpions, of sea-dragons and of the sting-ray, and it works for fractures in the limbs accompanied by a wound.",
+   "uncertain_greek": [
+    "ἀνασκευῆς",
+    "δέκα δραχμὰς καὶ ἡμίσειαν"
+   ],
+   "notes": [
+    {
+     "greek": "χωρὶς ἀνασκευῆς",
+     "english": "without reopening",
+     "decided_by": "context",
+     "note": "ἀνασκευή taken as the breaking up or undoing of what has closed, said after wounds of the head with bone cut through; the Latin's 'citra reparationem' is no clearer, and 'without relapse' is also possible."
+    },
+    {
+     "greek": "ὀβολὸν ἕνα καὶ ἥμισυν",
+     "english": "one obol and a half",
+     "decided_by": "grammar",
+     "note": "ἥμισυν agrees with ὀβολόν: six drachmas plus one and a half obols, i.e. a quarter of twenty-five drachmas."
+    },
+    {
+     "greek": "δέκα δραχμὰς καὶ ἡμίσειαν",
+     "english": "ten drachmas and a half",
+     "decided_by": "grammar",
+     "note": "Translated as printed, though the argument (double and quadruple of 6 dr. 1½ ob., the quadruple being 25) calls for twelve and a half."
+    },
+    {
+     "greek": "κᾂν ἀνάλογον ᾖ πάντα ηὐξημένα",
+     "english": "if everything has been increased in proportion",
+     "decided_by": "grammar",
+     "note": "ἀνάλογον is adverbial with ηὐξημένα; the Latin omits it."
+    },
+    {
+     "greek": "δρακόντων θαλασσίων καὶ τρυγόνος",
+     "english": "of sea-dragons and of the sting-ray",
+     "decided_by": "latin",
+     "note": "Two venomous fishes (Latin draconis marini, pastinacae); the genitives all depend on ἰούς."
+    },
+    {
+     "greek": "ἀνθρωπόδηκτα",
+     "english": "human bites",
+     "decided_by": "lsj",
+     "note": "Neuter plural used as a noun, 'things bitten by a man', paired with κυνόδηκτα as in the parallel."
+    }
+   ]
+  },
+  "K13.826-827": {
+   "translation": "The one [827] entitled \"made with plants\". ℞ pomegranate peel, 8 drachms; myrtle leaves, 8 drachms; dry walnut shells, 8 drachms; fruit of the acantha, 8 drachms; oak-galls, 4 drachms; rock salt, 8 drachms. All are crushed, then kneaded with vinegar and put into an earthenware vessel, then baked and ground smooth with vinegar. And when it is in good condition, add myrrh, 4 drachms; frankincense, 2 drachms; and form into troches. The use is with vinegar. From Terentius, entitled \"the astringent\". It works against every spreading ulcer and the conditions about the anus. ℞ sandarach, misy, chalcanthum, split alum, two drachms each; myrrh, copper scale, aloe, chalcitis, 3 drachms each; pomegranate calyces, flower of roses, oak-galls, 4 drachms each; acacia juice, 8 drachms; pomegranate peel, 8 drachms. Take up with a decoction of myrtle-berries boiled down to the half. A troche for creeping affections. Of Areius, for herpetes. ℞ Cimolian earth, 8 drachms; roasted misy, 16 drachms; Sinopic ruddle, 3 drachms. Rub each separately with water, then, having mixed them together, form into troches. The use is with vinegar. Another, the one made with origanum. ℞ origanum, 2 drachms; olive leaves, 2 drachms; acacia, 2 drachms.",
+   "uncertain_greek": [
+    "ῥόδων ἄνθους"
+   ],
+   "notes": [
+    {
+     "greek": "ἀκάνθης καρποῦ",
+     "english": "fruit of the acantha",
+     "decided_by": "parallel",
+     "note": "In Galen's astringent lists ὁ καρπὸς τῆς Αἰγυπτίας ἀκάνθης (the pods of the Egyptian thorn) stands beside galls and pomegranate peel exactly as here; the Greek does not say 'Egyptian', so the plant name is kept."
+    },
+    {
+     "greek": "καρύων λεπύρων ξηρῶν",
+     "english": "dry walnut shells",
+     "decided_by": "grammar",
+     "note": "ξηρῶν agrees with λεπύρων, on which καρύων depends: the dry husks or shells of nuts (Latin nucis putaminum siccorum); κάρυον unqualified is taken as the walnut."
+    },
+    {
+     "greek": "σιδίων / κυτίνων ῥοᾶς",
+     "english": "pomegranate peel / pomegranate calyces",
+     "decided_by": "lsj",
+     "note": "σίδιον is the rind of the pomegranate and κύτινος its flower-calyx, so the two are kept apart in the same recipe."
+    },
+    {
+     "greek": "μύρτων ἀφεψήματι, εἰς τὸ ἥμισυ ἀφεψημένων",
+     "english": "a decoction of myrtle-berries boiled down to the half",
+     "decided_by": "grammar",
+     "note": "μύρτων is from μύρτον, the berry (the leaves were μυρσίνης φύλλα above), and ἀφεψημένων agrees with it."
+    },
+    {
+     "greek": "τροχίσκος πρὸς ἑρπηστικά. Ἀρείου πρὸς ἕρπητας.",
+     "english": "A troche for creeping affections. Of Areius, for herpetes.",
+     "decided_by": "context",
+     "note": "Two heading phrases over the one recipe that follows, a general title and then the author's own; ἕρπης is kept as the technical term 'herpes' and ἑρπηστικά rendered by its sense."
+    },
+    {
+     "greek": "ιστ΄",
+     "english": "16",
+     "decided_by": "context",
+     "note": "ι + στ (stigma), i.e. 10 + 6; the Latin has xvj."
+    }
+   ]
+  },
+  "K13.835-836": {
+   "translation": "℞ Acacia, [836] 8 drachmas; misy, 4 drachmas; opium, 2 drachmas; frankincense, 4 drachmas. Take up with vinegar. It works also for herpetes. Another, working for the same. ℞ Opium, 4 drachmas; acacia, 4 drachmas; diphryges, 4 drachmas; split alum, 4 drachmas. Take up with water, use with vinegar. Another, for erysipelas. ℞ Psimythion, 8 drachmas; native sulphur, 4 drachmas; meconium, 2 drachmas; leaves of rue, 2 drachmas; split alum, 4 drachmas; Cimolian earth, 2 drachmas; starch, 2 drachmas; honey and vinegar. For herpetes, that of Tiberius Caesar. ℞ Diphryges, meconium, split alum, acacia, 3 ounces each. Taking it up with vinegar or water, use it. The keranitis, of many uses. ℞ Arsenikon, 32 drachmas; aristolochia, 32 drachmas, but some say 8; iris, 32 drachmas; oak-gall, 16 drachmas, but some say 8 drachmas; round alum, 6 drachmas; chalcitis, 6 drachmas; copper scale, 16 drachmas; chalcanthum, 8 drachmas; dry resin, 8 drachmas; vinegar, 4 choes. Rub it smooth, in the heats under the Dog-star, with a bronze mortar and pestle. But if you do not have a bronze mortar, put in 1 mina of the scale, which is 100 drachmas. The troche called Bithynian, prepared in Sicily:",
+   "uncertain_greek": [
+    "κερανίτος"
+   ],
+   "notes": [
+    {
+     "greek": "δοίδυκι",
+     "english": "pestle",
+     "decided_by": "grammar",
+     "note": "δοῖδυξ is the pestle that goes with the mortar; the Latin 'cochleario' (spoon) is wrong, and χαλκῇ governs both."
+    },
+    {
+     "greek": "λείου",
+     "english": "Rub it smooth",
+     "decided_by": "grammar",
+     "note": "Imperative of λειόω, not the genitive of λεῖος; the datives of time and instrument depend on it."
+    },
+    {
+     "greek": "θείου ἀπύρου",
+     "english": "native sulphur",
+     "decided_by": "latin",
+     "note": "Sulphur that has not been through the fire (Latin sulfuris ignem non experti)."
+    },
+    {
+     "greek": "ἡ κερανίτος",
+     "english": "The keranitis",
+     "decided_by": "latin",
+     "note": "A proper name of the troche, transliterated as the Latin does (Ceranitis); the printed form is not a regular nominative."
+    },
+    {
+     "greek": "ἀῤῥενικοῦ",
+     "english": "Arsenikon",
+     "decided_by": "context",
+     "note": "The yellow mineral (orpiment), kept in its Greek name as a technical term."
+    },
+    {
+     "greek": "μηκωνείου",
+     "english": "meconium",
+     "decided_by": "context",
+     "note": "The poppy preparation μηκώνειον, distinguished in these recipes from ὄπιον, so not rendered 'opium' or simply 'poppy' as the Latin does."
+    }
+   ]
+  },
+  "K13.843-844": {
+   "translation": "of the External Remedies, which he entitles Marcellas.] Andromachus [844] mixed together the dry remedies suited according to affection with those according to the affected parts. But by Asclepiades they have been written with the distinction drawn, in the fifth book, those according to affection being shown under headings of their own, and those that go with an affected place also under headings of their own. For without a place there have been written by him the cicatrizing ones and the eschar-forming ones and those suited to spreading ulcers and to anthrakes, and those called blood-stanching; and with an affected place, all those for polypus and ozaenae and the haemorrhages from the nostrils and the spreading ulcers in the mouth and flabby gums and the callous-ridged risings on the chin, and for paronychiae and pterygia and for the fissures in the anus and for haemorrhoids. And some have even got their name from the affected part, yet are suited to the other parts as well, such as are also those called 'cephalic' by the physicians, which are pre-eminently suited in the case of the bones, but are able also to fill with flesh the ulcerations that arise in the whole body. For in the case of the head it is not as head that they are of a nature to be most suited.",
+   "uncertain_greek": [
+    "ὀχθώδεις"
+   ],
+   "notes": [
+    {
+     "greek": "τῶν ἐκτὸς, ἃ Μαρκέλλας ἐπιγράφει.]",
+     "english": "of the External Remedies, which he entitles Marcellas.]",
+     "decided_by": "context",
+     "note": "This is the end of the bracketed heading begun in the preceding context (the dry remedies written by Asclepiades in the fifth book of the Externals); the Latin adds a verb not in the Greek."
+    },
+    {
+     "greek": "τὰ κατὰ πάθος ἁρμόττοντα ξηρὰ τοῖς κατὰ τὰ πεπονθότα",
+     "english": "the dry remedies suited according to affection with those according to the affected parts",
+     "decided_by": "grammar",
+     "note": "ξηρά is the noun (dry remedies, powders); τοῖς κατὰ τὰ πεπονθότα is dative with ἀνέμιξε, with ξηροῖς understood."
+    },
+    {
+     "greek": "ὀχθώδεις ἐπαναστάσεις",
+     "english": "callous-ridged risings",
+     "decided_by": "lsj",
+     "note": "ὀχθώδης is 'like a bank', used of raised hard edges; the Latin duras excrescentias gives only the hardness, and its genis is wrong for γενείων (chin)."
+    },
+    {
+     "greek": "ἐν δακτυλίῳ ῥαγάδας",
+     "english": "the fissures in the anus",
+     "decided_by": "latin",
+     "note": "δακτύλιος is the anus here, between paronychiae and haemorrhoids; the Latin ani rhagadas agrees."
+    },
+    {
+     "greek": "οὐχ ὡς κεφαλῆς ἁρμόττειν μάλιστα πέφυκεν",
+     "english": "it is not as head that they are of a nature to be most suited",
+     "decided_by": "context",
+     "note": "The subject is the cephalic remedies (neuter plural with singular verb); the following context explains that they suit bared bone anywhere, not the head as such."
+    }
+   ]
+  },
+  "K13.864-865": {
+   "translation": "for they have also something that soothes pains, implanting a numbing coldness [865] in the parts they are next to. 'Moderate numbness is resolvent of pain,' says Hippocrates. And he added also, of the metallic substances, both the scale of copper and the fissile alum, about which I spoke earlier, each of which drugs is suited to malignant ulcers. And aloe he mixed in from among the drugs that astringe and dry without biting, and the manna from among those that concoct and soothe and bring to suppuration. The pine resin he added as material for the making of a plaster, just as also the wax and the oil; and together with this it also comes about that through them the vehemence of the acrid drugs is tempered. The pine resin, however, has a drying property as well, and the more so the drier it is, which is just the kind he requires one to put in. And he says that some have also mixed into the drug chrysocolla and Eretrian earth, both of which heal those ulcers that are hard to cure. Contrariwise to these, ammoniac salt and what is called arsenikon are of a nature to irritate ulcers by their acridity, but they are also suited to the putrid ones.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "ἐντιθεῖσαι τοῖς πλησιάζουσι",
+     "english": "implanting ... in the parts they are next to",
+     "decided_by": "grammar",
+     "note": "ἐντιθεῖσαι is feminine nominative plural, agreeing with the cold herbs (henbane and poppy) of the preceding sentence; τοῖς πλησιάζουσι is neuter dative, as the Latin propinquis partibus takes it."
+    },
+    {
+     "greek": "τὴν δὲ πιτυΐνην ὡς ὕλην εἰς ἐμπλάστρου γένεσιν",
+     "english": "The pine resin he added as material for the making of a plaster",
+     "decided_by": "grammar",
+     "note": "The accusative has no verb of its own; ἔμιξε is carried over from the sentence before."
+    },
+    {
+     "greek": "ἅμα δὲ καὶ τούτῳ συμβαίνει πραΰνεσθαι δι’ αὐτῶν",
+     "english": "and together with this it also comes about that through them ... is tempered",
+     "decided_by": "grammar",
+     "note": "τούτῳ goes with ἅμα (together with their serving as material), and δι’ αὐτῶν refers to resin, wax and oil."
+    },
+    {
+     "greek": "ὅσῳ περ ἂν ξηροτέρα τοσούτῳ μᾶλλον οἵαν περ ἀξιοῖ βάλλειν",
+     "english": "and the more so the drier it is, which is just the kind he requires one to put in",
+     "decided_by": "latin",
+     "note": "The clause is elliptical (ᾖ understood); οἵαν refers to the drier resin, and the Latin (quo siccior, hoc magis, qualem injicere praecipit) reads it the same way."
+    },
+    {
+     "greek": "ἀρσενικὸν",
+     "english": "arsenikon",
+     "decided_by": "context",
+     "note": "Kept as the Greek mineral name (the Latin gives auripigmentum, orpiment) so as not to suggest the modern element."
+    }
+   ]
+  },
+  "K13.920": {
+   "translation": "[920] Andromachus, who possessed the greatest proficiency in drugs, praised this one and used to give it to his friends. He said that there were of litharge three times 40 drachmas and another twice 12; of white Pontic wax a number equal to these; of the pure ammoniac three times 20 and twelve more; of frankincense twice 4; of copper scale and of scale of stomoma, again of each ingredient twice 4; of the pure terebinth resin three times 12; and eighteen kotylai of castor oil by measure; of greasy wool, burnt, 18.",
+   "uncertain_greek": [
+    "Δέκ’ ὀκτὼ δ΄.",
+    "ιη΄"
+   ],
+   "notes": [
+    {
+     "greek": "Δέκ’ ὀκτὼ δ΄. ἐλαίου κικίνου κοτύλας μέτρῳ",
+     "english": "and eighteen kotylai of castor oil by measure",
+     "decided_by": "latin",
+     "note": "The printed δ΄ is taken as the particle δ’ (elided δέ) and not the numeral 4; δέκ’ ὀκτώ then counts the kotylai, as the Latin has it (octodecim heminas)."
+    },
+    {
+     "greek": "Ἐρίων ιη΄. τῶν ῥυπαρῶν κεκαυμένων",
+     "english": "of greasy wool, burnt, 18",
+     "decided_by": "grammar",
+     "note": "ιη΄ is the numeral 18 with the partitive genitive ἐρίων; no unit is expressed in the Greek (drachmas are the running unit of the verses), and the Latin's 'totidem heminas' supplies one the Greek does not have."
+    },
+    {
+     "greek": "ἑκάστου μίγματος",
+     "english": "of each ingredient",
+     "decided_by": "context",
+     "note": "μίγμα here is each thing mixed in (the two scales just named), not the compound as a whole."
+    },
+    {
+     "greek": "Ἔχων μεγίστην ἕξιν",
+     "english": "who possessed the greatest proficiency",
+     "decided_by": "latin",
+     "note": "ἕξις as trained skill, with ἐν φαρμάκοις depending on it (Latin in pharmacis peritus maxime)."
+    },
+    {
+     "greek": "λεπίδος στομώματος",
+     "english": "scale of stomoma",
+     "decided_by": "latin",
+     "note": "The scale of hardened iron (steel), kept in the Greek term as the Latin keeps it."
+    }
+   ]
+  },
+  "K13.963": {
+   "translation": "[963] will be these: sometimes both are new, sometimes both old, sometimes the oil is old and the fat fresh, or the reverse, fresh oil and old fat being put in. But in respect of the proportion of the three simple drugs themselves to one another there are other differences, more numerous. For either the three are mixed equal in weight and in measure (and many say that the plaster compounded by Mnasaeus himself consists of three equal parts), or two are equal and the third not equal but less or more, or the three are mixed unequal. It is quite plain, then, that many differences will arise. For when more litharge has been put in, the drug will become milder in its power, and when less, stronger; and more emollient if we put in more of the fat, more discutient if more of the oil. For indeed something else as well comes in besides when more oil has been put in, oil having great power to make the drug more discutient. And this is, as I have said in the first book, if you boil it longer. At any rate, if you boil the litharge alone in more oil, the drug will be more drying.",
+   "uncertain_greek": [
+    "ἔχοντος"
+   ],
+   "notes": [
+    {
+     "greek": "ἔσονται",
+     "english": "will be these:",
+     "decided_by": "context",
+     "note": "The passage opens mid-sentence; the subject is αἱ διαφοραὶ δ΄ ('the differences [are] four') at the end of context_before, and the genitives that follow are genitive absolutes describing each case."
+    },
+    {
+     "greek": "μαλακώτερον τῇ δυνάμει",
+     "english": "milder in its power",
+     "decided_by": "context",
+     "note": "Opposed to ἰσχυρότερον ('stronger') in the same sentence, so 'soft' of strength (gentle, mild), and kept distinct from μαλακτικώτερον 'more emollient' in the next clause."
+    },
+    {
+     "greek": "μεγάλην ἔχοντος δύναμιν",
+     "english": "oil having great power",
+     "decided_by": "grammar",
+     "note": "ἔχοντος is genitive and can only agree with ἐλαίου; the Latin (quod magnam vim ... obtinet) attaches it to ἄλλο τι as if it read ἔχον, which gives the easier sense (the 'something else' being the longer boiling), but the printed Greek is translated."
+    },
+    {
+     "greek": "ἢ τῶν τριῶν ἀνίσων μιγνυμένων",
+     "english": "or the three are mixed unequal",
+     "decided_by": "grammar",
+     "note": "Genitive absolute closing the three-way ἤτοι ... ἢ ... ἢ division, with the remark about Mnasaeus parenthetical inside the first limb."
+    },
+    {
+     "greek": "διαφορητικώτερον",
+     "english": "more discutient",
+     "decided_by": "parallel",
+     "note": "Standard Galenic sense of διαφορητικός, a drug that disperses through the pores; the Latin discutiet agrees."
+    }
+   ]
+  },
+  "K13.991": {
+   "translation": "[991] Then after this he writes another one too, made with salts, and after both again another, but one that professes to disperse choirades and dropsical conditions of the liver and of the spleen. But it seemed better to me to write these drugs among the discutient plasters. [On the chalastic drugs.] Certain drugs are customarily called chalastic by almost all the more recent physicians, those under which, as the name itself also shows, the parts that have been stretched slacken. For 'to have been slackened' is said in opposition to 'to have been drawn tense'. At any rate it has been written somewhere by Hippocrates too, thus: 'Of hard skin, softening; of skin drawn tense, slackening.' If, then, one were to use the names in their proper sense, he will say that certain drugs are emollient of bodies that have been hardened, those, plainly, that dissolve their hardness, just as he will also say that those are chalastic which cure tension.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "ἐφ’ ὧν ... χαλᾷ τὰ τετανυμένα μόρια",
+     "english": "those under which ... the parts that have been stretched slacken",
+     "decided_by": "grammar",
+     "note": "χαλᾷ is intransitive with the neuter plural μόρια as subject; ἐφ’ ὧν gives the drugs under whose application this happens (the Latin makes the drugs the subject)."
+    },
+    {
+     "greek": "χαλαστικὰ τὰς τῆς τάσεως ἰατικά",
+     "english": "those are chalastic which cure tension",
+     "decided_by": "context",
+     "note": "Printed τάς has no noun to agree with; the parallel with τὰ λυτικὰ τῆς σκληρότητος requires τὰ τῆς τάσεως ἰατικά (Latin quae tensioni medentur), ἰατικός taking the genitive."
+    },
+    {
+     "greek": "χοιράδας",
+     "english": "choirades",
+     "decided_by": "context",
+     "note": "The scrofulous gland-swellings, kept in the Greek term so as to avoid a modern diagnosis."
+    },
+    {
+     "greek": "ὑδερώδεις διαθέσεις",
+     "english": "dropsical conditions",
+     "decided_by": "lsj",
+     "note": "ὑδερώδης 'of a dropsical nature'; the genitives ἥπατος καὶ σπληνός depend on διαθέσεις, and both accusatives on διαφορεῖν."
+    },
+    {
+     "greek": "μαλακτικὰ",
+     "english": "emollient",
+     "decided_by": "parallel",
+     "note": "The physicians' term for drugs that soften what is hardened (ἃ καλεῖν ἔθος ἐστὶ τοῖς ἰατροῖς μαλακτικά), predicate of φάρμακα with the genitive of the bodies softened."
+    }
+   ]
+  }
+ }
+}

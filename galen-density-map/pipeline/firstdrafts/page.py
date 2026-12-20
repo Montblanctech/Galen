@@ -25,6 +25,7 @@ from pathlib import Path
 from datetime import date
 
 import chrome as C
+import desk as DESK
 import latin as LATIN
 from common import LANG, LEXICA, REPO, WORKS, draft_words, marker_re, out_dir, read_jsonl, work_config
 
@@ -153,7 +154,7 @@ def meth_html(w: dict, T: dict, slug: str, built, P: dict | None) -> str:
 
 
 FLAG_NOTE = "places for a reader to look, not confirmed errors"
-FLAG_CSS = """.flags{font:13px/1.45 system-ui,"Segoe UI",sans-serif;color:#7a4a00;margin:.35rem 0 0} .flags.none{color:#777} details.fl ul{margin:.2rem 0;padding-left:1.2rem;font-size:.86em} details.fl li{margin:.25rem 0}
+FLAG_CSS = """.flags{font:13px/1.45 system-ui,"Segoe UI",sans-serif;color:#7a4a00;margin:.35rem 0 0} .flags.none{color:#777} details.fl ul{margin:.2rem 0;padding-left:1.2rem;font-size:.86em} details.fl li{margin:.25rem 0} details.fl .deskdraft{margin:.3rem 0 .4rem;font-size:.92em}
 body.read .flags{max-width:38rem;margin:-.6rem auto 1.1rem;color:#8a6a3a} body.read .flags.none{display:none}
 @media(prefers-color-scheme:dark){body.read .flags{color:#d2b07a}}
 """
@@ -231,6 +232,7 @@ def main() -> None:
     part_of: dict[str, dict] = {}   # unit id -> its part (a work in parts only)
     flags: dict[str, list[tuple[str, dict]]] = {}
     latin_flags: dict[str, list[dict]] = {}   # check (f), latin.py: per unit, the places the Kühn's-Latin check raised
+    desk_notes: dict[str, dict] = {}          # desk.py: per unit, the desk draft and the notes it left
     if P:
         units, rend, tt, cku, psum, n_targets = [], {t: {} for t in RENDERINGS}, [], {}, [], 0
         for ps in P["parts"]:
@@ -247,6 +249,7 @@ def main() -> None:
             pck = json.loads((po / "checks.json").read_text(encoding="utf-8"))
             cku.update(pck["units"])
             latin_flags.update(LATIN.load(po))
+            desk_notes.update(DESK.load(po))
             pm = json.loads((po / "units_meta.json").read_text(encoding="utf-8"))
             n_targets += pm.get("n_targets", 0)
             psum.append((ps, pck.get("summary", {}), pm, us))
@@ -260,6 +263,7 @@ def main() -> None:
     else:
         out = out_dir(slug)
         latin_flags.update(LATIN.load(out))
+        desk_notes.update(DESK.load(out))
         units = read_jsonl(out / "units.jsonl")
         rend = {t: {r["unit_id"]: r for r in read_jsonl(out / f"renderings_{s}.jsonl")} for t, s in RENDERINGS.items()}
     # A Kühn page marker whose number the TEI lacks comes out as "[None]" (in-hipp-salubri K15.178); it marks nothing,
@@ -328,7 +332,7 @@ def main() -> None:
         app.append("</table>")
     else:
         app.append(sum_row(s, units, meta.get('n_targets', '')) + "</table>")
-    app.append(f"<p class=\"small meth\">Check (a): the English back-translated into {T['adj']} by a third model shares at least half of the unit's term lemmas with the source. Check (b): the two renderings agree on at least 70% of the unit's target terms. Check (c): a model judge, salted with 10 planted errors and 10 anchors it had to get right, finds at least 80% of the term renderings within the {T['lex']['short']} entry's senses, with at most 2 outside. A unit fails when it fails two of three. Check (e), added 2026-12-13: a unit that would pass but where both translators listed the same {T['adj']} word as unsure is marked in doubt and does not pass, however well the renderings agree (firstdrafts_v04_doubt_note.md).{LATIN.METH if latin_flags else ''}</p>")
+    app.append(f"<p class=\"small meth\">Check (a): the English back-translated into {T['adj']} by a third model shares at least half of the unit's term lemmas with the source. Check (b): the two renderings agree on at least 70% of the unit's target terms. Check (c): a model judge, salted with 10 planted errors and 10 anchors it had to get right, finds at least 80% of the term renderings within the {T['lex']['short']} entry's senses, with at most 2 outside. A unit fails when it fails two of three. Check (e), added 2026-12-13: a unit that would pass but where both translators listed the same {T['adj']} word as unsure is marked in doubt and does not pass, however well the renderings agree (firstdrafts_v04_doubt_note.md).{LATIN.METH if latin_flags else ''}{DESK.METH if desk_notes else ''}</p>")
     if P:
         app.append(f"<p class=\"small meth\">Flags, under each passage: {FLAG_NOTE}. Sentence by sentence, each rendering is compared with the Greek for numbers, negations and words of more or less, "
                      "and for the names of drugs and parts of the body (a name in the English with none in the Greek, or a name in the Greek with none in the English). "
@@ -376,6 +380,8 @@ def main() -> None:
                          f'Agreement checks cannot vouch for these words; read them against the {esc(T["adj"])}.</div>')
         if latin_flags.get(uid):
             parts.append(LATIN.flags_html(latin_flags[uid], src_lang))
+        if desk_notes.get(uid):
+            parts.append(DESK.notes_html(desk_notes[uid], src_lang))
         if P:
             parts.append(flags_html(flags.get(uid, []), src_lang))
         if rows:

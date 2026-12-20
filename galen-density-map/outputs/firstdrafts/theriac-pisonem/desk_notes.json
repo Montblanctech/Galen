@@ -1,0 +1,132 @@
+{
+ "about": "Desk notes, 2026-12-20: a third draft of the passage, made by a language model given the neighbouring passages, the Latin translation printed in Kühn's edition (read by OCR from the scans), the LSJ entries of the hard words, other places in Galen where they occur and, for Simple Drugs 6-11, the matching chapter of Dioscorides; with the note it left on each decision. Made for a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; the published renderings are unchanged and the unit verdict does not count it.",
+ "run": "scholar-desk pilot, 2026-12-20",
+ "model": "fable-5-2",
+ "sample_units": [
+  "K14.212-213",
+  "K14.233-234",
+  "K14.269-270"
+ ],
+ "units": {
+  "K14.212-213": {
+   "translation": "It was then that, your boy being very tender, this place, having been bruised all round, was violently parted from the underlying parts, [213] and after that, having gathered pus, required incision as well; and the boy, like a grown man already, bearing everything with endurance, was treated with fair success, being by natural gift well trained, as though from some doctrine of philosophy, in steadfastness and courage towards what was upon him. And you, standing by, watched so closely, and attended to all that was being done by us, that if ever anything was done even offhandedly, you at once stood over it and exhorted us, in the words of Hippocrates, to do nothing at random. And I, observing something of even greater zeal, watched more inquisitively what was being done by you.",
+   "uncertain_greek": [
+    "ἐπιεικῶς"
+   ],
+   "notes": [
+    {
+     "greek": "περιεργότερον",
+     "english": "more inquisitively",
+     "decided_by": "parallel",
+     "note": "Adverb with ἔβλεπον, as in Galen's περιεργότερον ἐπισκοποῖτο ('examine more closely'); the Latin difficilius a te fieri makes it describe Piso's action, which the syntax does not allow."
+    },
+    {
+     "greek": "τι καὶ φιλοτιμότερον θεώμενος",
+     "english": "observing something of even greater zeal",
+     "decided_by": "grammar",
+     "note": "τι with the neuter comparative is the object of θεώμενος and looks forward to what Piso does in the next sentence (rearranging the dressings with his own fingers)."
+    },
+    {
+     "greek": "ἀπέστη τῶν ὑποκειμένων",
+     "english": "was parted from the underlying parts",
+     "decided_by": "grammar",
+     "note": "Intransitive aorist of ἀφίστημι with a genitive of separation, subject ὁ τόπος; the following participle συναγαγών (pus) has the same subject."
+    },
+    {
+     "greek": "ἐπιεικῶς ἐθεραπεύετο",
+     "english": "was treated with fair success",
+     "decided_by": "lsj",
+     "note": "ἐπιεικῶς as 'fairly, reasonably well' with the verb; the Latin praeter expectationem has no support in the Greek word."
+    },
+    {
+     "greek": "παρέργως",
+     "english": "offhandedly",
+     "decided_by": "latin",
+     "note": "'As a side-matter', i.e. carelessly; the Latin oscitanter agrees, and it is answered by μηδὲν εἰκῇ ποιεῖν."
+    }
+   ]
+  },
+  "K14.233-234": {
+   "translation": "For as to the basilisk (the beast is yellowish, and has three prominences on its head, as they say), the report is that by merely being seen, and by being heard hissing, it kills those who have heard and those who have seen it; and that, of the other animals, if any should so much as touch the [234] creature when it has been killed, it too dies at once, and for this reason the whole race of the other beasts guards against being near it. And the dryinus snake, which passes its life among the roots of oaks, is so wicked at destroying miserably that if anyone, they say, should tread upon it, his feet are flayed, and a great swelling arises over the whole of the legs. And, what is still more wonderful, they say that even if someone should wish to treat him, the hands of these are flayed as well. And if someone should even wish, striving against it, to kill the beast itself, they say that he deems everything delightful to be foul and is able to smell nothing else. And the haemorrhous and the haemorrhois bring about a destruction of men that is like their own names. For, haemorrhaging through the mouth and the nostrils and the whole body, so they perish. Just as also those from the dipsas, miserably destroyed by the burning fever; for these too, thirsting exceedingly and being violently burnt up, sometimes even bursting asunder, die.",
+   "uncertain_greek": [
+    "εὐφραντὸν"
+   ],
+   "notes": [
+    {
+     "greek": "ὁ μὲν γὰρ βασιλίσκος ... ὅτι",
+     "english": "For as to the basilisk ..., the report is that",
+     "decided_by": "grammar",
+     "note": "The nominative is left hanging (anacoluthon) and the ὅτι clauses depend on φασιν inside the parenthesis; English supplies 'the report is'."
+    },
+    {
+     "greek": "πᾶν αὐτοῦ τὸ γένος τῶν ἄλλων θηρίων ἐγγὺς εἶναι φυλάττεται",
+     "english": "the whole race of the other beasts guards against being near it",
+     "decided_by": "grammar",
+     "note": "αὐτοῦ depends on ἐγγύς (near it, the basilisk), while πᾶν τὸ γένος τῶν ἄλλων θηρίων is the subject of the middle φυλάττεται; the Latin agrees."
+    },
+    {
+     "greek": "τούτων τὰς χεῖρας",
+     "english": "the hands of these",
+     "decided_by": "grammar",
+     "note": "The plural τούτων picks up the indefinite τις ('whoever would treat him'), a sense construction; the Latin curantium takes it so."
+    },
+    {
+     "greek": "πᾶν τὸ εὐφραντὸν",
+     "english": "everything delightful",
+     "decided_by": "latin",
+     "note": "The Greek says only 'everything gladdening'; the Latin narrows it to pleasant odours (gratum odorem) on the strength of the next clause, which is plausible but is not in the Greek."
+    },
+    {
+     "greek": "ὑπὸ τοῦ καύσου",
+     "english": "by the burning fever",
+     "decided_by": "latin",
+     "note": "καῦσος is the technical name of the ardent fever (Latin causo febre), which fits the thirst and burning that follow."
+    },
+    {
+     "greek": "οἴδημα",
+     "english": "swelling",
+     "decided_by": "lsj",
+     "note": "The general sense 'swelling' is kept; nothing in this narrative passage invokes Galen's restricted definition of the soft painless tumour."
+    }
+   ]
+  },
+  "K14.269-270": {
+   "translation": "But if he should be purged just as though he had not even [270] taken the antidote, it becomes manifest that its strength is slack and faded, so as not even to master the power of the drug. And the measure of the draught of it is not the same in all cases, just as neither is the liquid in which we dissolve it when we give it. For in the cases previously mentioned, dissolving the bulk of a Pontic nut with three cyathi of wine, so we are accustomed to give it to those who take it to drink. But in the other affections we use both the measure and the liquid differently. For, adapting ourselves to the difference of the affections, we both measure the quantity of the drug and judge what liquid is suitable for the mixing. For the antidote is of a nature to help not only against the bites of wild beasts and against deleterious drugs, but it has also been found by you, from its use in actual trial, to be a protective remedy against the greatest of the other affections as well.",
+   "uncertain_greek": [
+    "ὑφ᾿ ὑμῶν"
+   ],
+   "notes": [
+    {
+     "greek": "ὑφ᾿ ὑμῶν",
+     "english": "by you",
+     "decided_by": "grammar",
+     "note": "The printed Greek has the second person plural; the Latin a nobis translates ὑφ᾿ ἡμῶν ('by us'), a different reading, so the printed text is followed."
+    },
+    {
+     "greek": "ὡς μηδὲ τὴν ἀντίδοτον λαβὼν",
+     "english": "just as though he had not even taken the antidote",
+     "decided_by": "grammar",
+     "note": "ὡς with the nominative participle λαβών, agreeing with the person purged: a comparison, not a result clause."
+    },
+    {
+     "greek": "ἄτονός τε καὶ ἐξίτηλός ἐστιν ἡ ἰσχὺς",
+     "english": "its strength is slack and faded",
+     "decided_by": "context",
+     "note": "The strength is the antidote's, as in context_before (ἐξίτηλόν τε καὶ ἄτονον ... ποιεῖ τὸ φάρμακον), and τοῦ φαρμάκου in the result clause is the purgative."
+    },
+    {
+     "greek": "Ποντικοῦ καρύου τὸ μέγεθος",
+     "english": "the bulk of a Pontic nut",
+     "decided_by": "latin",
+     "note": "The Pontic nut is the hazelnut (Latin avellanae nucis), a standard dose-size; τὸ μέγεθος is the object of ἀνιέντες."
+    },
+    {
+     "greek": "ἀλεξητήριον φάρμακον",
+     "english": "a protective remedy",
+     "decided_by": "context",
+     "note": "Predicate with οὖσα εὑρέθη; the sense of ἀλεξητήριος is 'warding off', which is kept in place of the Latin praesentaneum."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "about": "Desk notes, 2026-12-20: a third draft of the passage, made by a language model given the neighbouring passages, the Latin translation printed in Kühn's edition (read by OCR from the scans), the LSJ entries of the hard words, other places in Galen where they occur and, for Simple Drugs 6-11, the matching chapter of Dioscorides; with the note it left on each decision. Made for a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; the published renderings are unchanged and the unit verdict does not count it.",
+ "run": "scholar-desk pilot, 2026-12-20",
+ "model": "fable-5-2",
+ "sample_units": [
+  "K7.546-547",
+  "K7.558-559",
+  "K7.576-577"
+ ],
+ "units": {
+  "K7.546-547": {
+   "translation": "But if it is [547] in a state of fatigue, it came to be so affected after more exertions; and if the man did not exert himself at all, the part itself does not become fatigued through fatigue, but in another way; so that it is true to say that, since there is a sensation of tension without having exercised, there is certainly plethora. And, when they speak thus, the sign becomes both inseparable and peculiar, each of the two following the other of necessity; for the tension without exercises follows upon plethora, for it becomes an inseparable sign of it, as being brought about by the plethora as cause; whereas the increase of the blood to such a degree as not yet to distend the veins is not yet plethora. Why ever, then, did Erasistratus make mention in his account of upper arms and lower legs and hands? For indeed such tension arises also in the neck and the upper back and the loin and in the chest and in the lower belly.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "κοπῶδες",
+     "english": "in a state of fatigue / fatigued",
+     "decided_by": "context",
+     "note": "Of a part, 'having the condition of κόπος' (the context before opposes κοπῶδες to πληθωρικόν); Latin 'lassa'."
+    },
+    {
+     "greek": "ὡς μηδέπω διατείνειν τὰς φλέβας",
+     "english": "as not yet to distend the veins",
+     "decided_by": "grammar",
+     "note": "Result clause with the increase as subject of the active διατείνειν and τὰς φλέβας its object; the Latin 'ut venae distendi amplius non possint' reverses the sense."
+    },
+    {
+     "greek": "ὡς ὑπὸ αἰτίου τῆς πληθώρας ἀποτελούμενον",
+     "english": "as being brought about by the plethora as cause",
+     "decided_by": "grammar",
+     "note": "ἀποτελούμενον agrees with σημεῖον; τῆς πληθώρας is taken in apposition to αἰτίου (the plethora as cause) rather than 'the cause of the plethora', since the tension follows from plethora."
+    },
+    {
+     "greek": "μεταφρένῳ",
+     "english": "upper back",
+     "decided_by": "lsj",
+     "note": "The back between the shoulders, distinguished here from ὀσφύς (loin); Latin 'dorso'."
+    },
+    {
+     "greek": "καθ’ ὑπογάστριον",
+     "english": "in the lower belly",
+     "decided_by": "grammar",
+     "note": "The Latin omits this last member; the Greek is translated in full."
+    }
+   ]
+  },
+  "K7.558-559": {
+   "translation": "But when first I reminded him of two men whom he himself had recently ordered to be phlebotomized, the one suffering vehemently from ophthalmia, the other having fallen out of his carriage, then got entangled in the reins and been dragged a good way, so that some parts were bruised; and after this, when he kept silence, I recalled also another, whom, he too being moderately feverish but not bearing the pain of the head, he phlebotomized; and another, a pleuritic, [559] this one too not having the whole of the said syndrome; he was brought into the greatest perplexity. And so then I went through for him at greater length some other similar cases as well, but I also kept reminding him about those already mentioned, that he had phlebotomized them when they were so far from having the whole syndrome that I for my part said I did not recall even any two of these things being present in the men. For the one who fell out of the carriage, a man exercising every day, and sufficiently evacuated by all the customary excretions, and eating moderate amounts, and spending nearly the whole day with us, and seeming neither to him nor to anyone else to need evacuation, when he had been thrown down and was bruised in some parts, he judged to deserve phlebotomy, though he had acquired neither any redness, nor swelling of vessels, nor anything else of the things belonging to the syndrome, but only had pain in the bruised parts.",
+   "uncertain_greek": [
+    "ἱμᾶσι"
+   ],
+   "notes": [
+    {
+     "greek": "ἱμᾶσι",
+     "english": "the reins",
+     "decided_by": "lsj",
+     "note": "Leather straps of a carriage, which LSJ gives as traces or reins; a man thrown out and dragged is most naturally caught in the reins (Latin 'loris')."
+    },
+    {
+     "greek": "τοσούτῳ δέοντας αὐτοὺς ἅπασαν ἔχειν τὴν συνδρομὴν ... ὥστ’",
+     "english": "when they were so far from having the whole syndrome that",
+     "decided_by": "grammar",
+     "note": "δέοντας is a participle agreeing with αὐτούς, object of ἐφλεβοτόμησεν, with dative of degree answered by ὥστε; the Latin is jumbled here."
+    },
+    {
+     "greek": "οὐδὲ δύο τινὰ τούτων ... τοῖς ἀνθρώποις ὑπάρχοντα",
+     "english": "not ... even any two of these things being present in the men",
+     "decided_by": "grammar",
+     "note": "δύο τινά neuter plural with ὑπάρχοντα, τούτων the items of the syndrome, τοῖς ἀνθρώποις dative with ὑπάρχω."
+    },
+    {
+     "greek": "μήτε ἐκείνῳ μήτε ἄλλῳ τινὶ δοκοῦντα",
+     "english": "seeming neither to him nor to anyone else",
+     "decided_by": "grammar",
+     "note": "ἐκείνῳ is the empiric teacher (ἐκεῖνος above), not the patient; the Latin 'ipsius' obscures this."
+    },
+    {
+     "greek": "συνδρομήν",
+     "english": "syndrome",
+     "decided_by": "context",
+     "note": "The Empiricist technical term, defined just before as the aggregate of all the things that make it up; kept technical as the Latin does."
+    }
+   ]
+  },
+  "K7.576-577": {
+   "translation": "And the very symptoms of theirs now mentioned, except the lack of colour, belong to humours that have taken hold of brain and stomach; [577] for sleeplessness and sleep come about through the brain, and appetites and loss of appetite through the stomach, as it is disposed differently at different times. And it is clear that the mouth of the belly has here been called 'stomach', in which the phlegm that had collected, as was said a little before, produced the appetites; and of the bilious humours, in the case of the yellow they will be thirsty and nauseous, and their mouth is bitter; and in the case of the black, despondent, and sullen, and fearful, and without thirst, and full of saliva, and averse to food not all, but some of them. But those are considerably hungry in whom the black bile has the acid quality prevailing; and this comes about when it is rendered more malignant. But so long as it is only as it were a sediment of blood, and not yet precisely acid, it is perhaps better (so long as it is called melancholic humour) not even yet to call such a humour black bile, but, as I am accustomed, melancholic, because it has come near to becoming black bile.",
+   "uncertain_greek": [
+    "(μελαγχολικὸς χυμὸς ἕως οὗ λέγεται)"
+   ],
+   "notes": [
+    {
+     "greek": "ἐγκέφαλόν τε καὶ στόμαχον κατειληφότων ἐστίν",
+     "english": "belong to humours that have taken hold of brain and stomach",
+     "decided_by": "grammar",
+     "note": "κατειληφότων is a genitive plural predicate with ἐστίν (sc. χυμῶν, from αὐτῶν), governing the two accusatives; the Latin 'et ea quae cerebrum et stomachum occupant' misconstrues it as a second exception."
+    },
+    {
+     "greek": "φοβεροὶ",
+     "english": "fearful",
+     "decided_by": "context",
+     "note": "Of melancholic patients in a list with δύσθυμοι and σκυθρωποί the passive-state sense 'timorous' is required, against the Latin 'horribiles'."
+    },
+    {
+     "greek": "τῶν δὲ χολωδῶν",
+     "english": "and of the bilious humours",
+     "decided_by": "context",
+     "note": "Partitive genitive answering τὸ μὲν φλέγμα, divided by ἐπὶ μὲν τῆς ξανθῆς ... ἐπὶ δὲ τῇ μελαίνῃ; the Latin makes it persons ('qui flava bile abundant')."
+    },
+    {
+     "greek": "οἷον ἰλὺς αἵματος",
+     "english": "as it were a sediment of blood",
+     "decided_by": "latin",
+     "note": "ἰλύς is the dregs or lees that settle out; Latin 'sanguinis faex'."
+    },
+    {
+     "greek": "(μελαγχολικὸς χυμὸς ἕως οὗ λέγεται)",
+     "english": "(so long as it is called melancholic humour)",
+     "decided_by": "grammar",
+     "note": "The bracketed words look like an intruded marginal note and break the syntax; rendered as a parenthesis in place (Latin 'quatenus ita dicitur')."
+    }
+   ]
+  }
+ }
+}

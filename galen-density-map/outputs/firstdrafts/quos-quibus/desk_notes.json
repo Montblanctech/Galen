@@ -1,0 +1,22 @@
+{
+ "about": "Desk notes, 2026-12-20: a third draft of the passage, made by a language model given the neighbouring passages, the Latin translation printed in Kühn's edition (read by OCR from the scans), the LSJ entries of the hard words, other places in Galen where they occur and, for Simple Drugs 6-11, the matching chapter of Dioscorides; with the note it left on each decision. Made for a sample of passages only (sample_units). Machine-made, not reviewed by a scholar; the published renderings are unchanged and the unit verdict does not count it.",
+ "run": "scholar-desk pilot, 2026-12-20",
+ "model": "fable-5-2",
+ "sample_units": [
+  "K11.343"
+ ],
+ "units": {
+  "K11.343": {
+   "translation": "[343] GALEN'S WHOM ONE SHOULD PURGE, AND WITH WHAT PURGATIVES, AND WHEN. Those who have healthy bodies are troublesome to purge; for they become dizzy and are griped, and the purgation goes forward with difficulty in them, and besides this they are also quickly prostrated. All these things come about because the purgative drug strives to draw the humour proper to it, but, through its lack of that humour, colliquates the blood and the flesh, in order that it may draw from them what is proper to it.",
+   "uncertain_greek": [],
+   "notes": [
+    {
+     "greek": "τῷ δ’ ἀπορεῖν αὐτοῦ ... συντήκοντος",
+     "english": "but, through its lack of that humour, colliquates",
+     "decided_by": "grammar",
+     "note": "τῷ ἀπορεῖν is a causal articular infinitive; συντήκοντος is a second participle in the genitive absolute with τοῦ καθαρτικοῦ φαρμάκου, parallel to ἐφιεμένου."
+    }
+   ]
+  }
+ }
+}
